@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Esempi generati: tenuti e scartati per motivo</title>
+<script src="https://cdn.plot.ly/plotly-4.1.1.min.js" charset="utf-8"></script>
+<style>
+html, body {margin: 0; padding: 0; background: transparent;}
+#chart {width: 100%;}
+</style>
+</head>
+<body>
+<div id="chart" role="img" aria-label="Esempi generati: tenuti e scartati per motivo"></div>
+<script type="application/json" id="spec">{"data":[{"hovertemplate":"%{y}: %{x}<extra><\/extra>","marker":{"color":["#d6455d","#d6455d","#e07b39"]},"orientation":"h","x":[1,12,800],"y":["copia un esempio privato","doppione","tenuti"],"type":"bar"}],"layout":{"template":{"data":{"scatter":[{"type":"scatter"}]}},"title":{"font":{"size":15},"text":"Esempi generati: tenuti e scartati per motivo","x":0.01,"xanchor":"left"},"font":{"family":"Inter, -apple-system, Segoe UI, Roboto, sans-serif","size":13,"color":"#8a8f98"},"margin":{"l":230,"r":20,"t":80,"b":50},"legend":{"orientation":"h","yanchor":"bottom","y":1.0,"xanchor":"left","x":0.0},"height":360,"paper_bgcolor":"rgba(0,0,0,0)","plot_bgcolor":"rgba(0,0,0,0)","xaxis":{"showgrid":false,"zeroline":false,"linecolor":"rgba(138,143,152,0.25)","title":{"text":"esempi"}},"yaxis":{"gridcolor":"rgba(138,143,152,0.25)","zeroline":false}}}</script>
+<script type="application/json" id="breaks">{"F1 macro sul test reale per dati di addestramento": "F1 macro sul test reale<br>per dati di addestramento", "F1 macro aggiungendo esempi agli 8 reali per classe": "F1 macro aggiungendo esempi<br>agli 8 reali per classe", "Somiglianza con l'esempio privato più vicino": "Somiglianza con<br>l'esempio privato più vicino", "Esempi generati: tenuti e scartati per motivo": "Esempi generati:<br>tenuti e scartati per motivo", "F1 per intento: prima e dopo i dati sintetici": "F1 per intento:<br>prima e dopo i dati sintetici"}</script>
+<script>
+(function () {
+  var spec = JSON.parse(document.getElementById("spec").textContent);
+  var breaks = JSON.parse(document.getElementById("breaks").textContent);
+  var layout = spec.layout;
+  layout.autosize = true;
+  // Narrow screens: smaller fonts, wrapped titles, legend below the plot, narrower left margin
+  if (document.getElementById("chart").clientWidth < 600) {
+    var wideLeft = (layout.margin.l || 60) > 120;
+    layout.margin = Object.assign({}, layout.margin, {l: wideLeft ? 150 : 45, r: 12, t: 105});
+    layout.font = Object.assign({}, layout.font, {size: 11});
+    layout.title = Object.assign({}, layout.title, {font: Object.assign({}, (layout.title || {}).font, {size: 13})});
+    if (layout.title && breaks[layout.title.text]) layout.title.text = breaks[layout.title.text];
+    if (layout.showlegend !== false && spec.data.length > 1) {
+      layout.legend = Object.assign({}, layout.legend, {yanchor: "top", y: -0.25, xanchor: "left", x: 0.0});
+      layout.margin = Object.assign({}, layout.margin, {b: 110});
+    }
+    layout.height = Math.max(320, Math.round((layout.height || 420) * 0.9));
+  }
+  Plotly.newPlot("chart", spec.data, layout, {responsive: true, displaylogo: false, displayModeBar: false});
+})();
+</script>
+</body>
+</html>

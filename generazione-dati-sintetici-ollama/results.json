@@ -1,0 +1,180 @@
+{
+ "dataset": "Banking77 (PolyAI, CC BY 4.0)",
+ "labels": [
+  "card_about_to_expire",
+  "card_acceptance",
+  "card_linking",
+  "card_payment_wrong_exchange_rate",
+  "disposable_card_limits",
+  "get_disposable_virtual_card",
+  "getting_virtual_card",
+  "order_physical_card",
+  "reverted_card_payment?",
+  "visa_or_mastercard"
+ ],
+ "seeds_per_label": 8,
+ "per_label_requested": 80,
+ "test_rows": 400,
+ "scores": {
+  "seeds only": {
+   "accuracy": 0.8775,
+   "macro_f1": 0.8751364789989158
+  },
+  "seeds + synthetic": {
+   "accuracy": 0.9175,
+   "macro_f1": 0.9175101334711903
+  },
+  "synthetic only": {
+   "accuracy": 0.91,
+   "macro_f1": 0.9100773272913676
+  },
+  "seeds + real": {
+   "accuracy": 0.945,
+   "macro_f1": 0.9451636688158189
+  }
+ },
+ "intervals_95": {
+  "seeds only": [
+   0.8406764636283707,
+   0.904228693088642
+  ],
+  "seeds + synthetic": [
+   0.8877281561840645,
+   0.9415395535011106
+  ],
+  "synthetic only": [
+   0.8799905122315811,
+   0.9368142861348746
+  ],
+  "seeds + real": [
+   0.9207789212171085,
+   0.9651902935212024
+  ]
+ },
+ "curve": [
+  {
+   "source": "real",
+   "k": 0,
+   "mean": 0.875,
+   "std": 0.0
+  },
+  {
+   "source": "real",
+   "k": 10,
+   "mean": 0.917,
+   "std": 0.004
+  },
+  {
+   "source": "real",
+   "k": 20,
+   "mean": 0.934,
+   "std": 0.006
+  },
+  {
+   "source": "real",
+   "k": 40,
+   "mean": 0.933,
+   "std": 0.008
+  },
+  {
+   "source": "real",
+   "k": 80,
+   "mean": 0.941,
+   "std": 0.003
+  },
+  {
+   "source": "synthetic",
+   "k": 0,
+   "mean": 0.875,
+   "std": 0.0
+  },
+  {
+   "source": "synthetic",
+   "k": 10,
+   "mean": 0.874,
+   "std": 0.017
+  },
+  {
+   "source": "synthetic",
+   "k": 20,
+   "mean": 0.885,
+   "std": 0.009
+  },
+  {
+   "source": "synthetic",
+   "k": 40,
+   "mean": 0.898,
+   "std": 0.009
+  },
+  {
+   "source": "synthetic",
+   "k": 80,
+   "mean": 0.918,
+   "std": 0.0
+  }
+ ],
+ "copying": [
+  {
+   "group": "real",
+   "n": 510,
+   "overlap_mean": 0.093,
+   "overlap_p95": 0.454,
+   "nearest_mean": 0.469,
+   "nearest_p95": 0.79,
+   "nearest_above_0_9": 7
+  },
+  {
+   "group": "synthetic",
+   "n": 800,
+   "overlap_mean": 0.018,
+   "overlap_p95": 0.111,
+   "nearest_mean": 0.256,
+   "nearest_p95": 0.451,
+   "nearest_above_0_9": 0
+  }
+ ],
+ "audit": {
+  "rows": 800,
+  "by_label": {
+   "card_about_to_expire": 80,
+   "card_acceptance": 80,
+   "card_linking": 80,
+   "card_payment_wrong_exchange_rate": 80,
+   "disposable_card_limits": 80,
+   "get_disposable_virtual_card": 80,
+   "getting_virtual_card": 80,
+   "order_physical_card": 80,
+   "reverted_card_payment?": 80,
+   "visa_or_mastercard": 80
+  },
+  "balance_min_over_max": 1.0,
+  "labels_without_seeds": [],
+  "seed_labels_missing": [],
+  "issues": {
+   "personal_data": 0,
+   "seed_names_or_codes": 0,
+   "copies_8_words_from_seed": 0,
+   "near_duplicates": 0
+  },
+  "seed_overlap_4gram": {
+   "mean": 0.018,
+   "p95": 0.111,
+   "max": 0.385
+  }
+ },
+ "timing": {
+  "model": "qwen3.5:9b",
+  "model_calls": 85,
+  "minutes": 12.4,
+  "output_tokens": 16470,
+  "output_tokens_per_second": 22.2,
+  "kept": 800,
+  "rejected": {
+   "duplicate": 12,
+   "copies_seed": 1
+  },
+  "seconds_per_kept_example": 0.93
+ },
+ "agent_view_chars": 1411,
+ "seed_runs_in_agent_view": 0
+}

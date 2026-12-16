@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>F1 macro sul test reale per dati di addestramento</title>
+<script src="https://cdn.plot.ly/plotly-4.1.1.min.js" charset="utf-8"></script>
+<style>
+html, body {margin: 0; padding: 0; background: transparent;}
+#chart {width: 100%;}
+</style>
+</head>
+<body>
+<div id="chart" role="img" aria-label="F1 macro sul test reale per dati di addestramento"></div>
+<script type="application/json" id="spec">{"data":[{"error_x":{"array":[0.029092214089726176,0.02673695884350702,0.024029420029920368,0.020026624705383522],"arrayminus":[0.034460015370545105,0.030086815059786498,0.029781977287125727,0.024384747598710454],"color":"#8a8f98","symmetric":false,"type":"data"},"hovertemplate":"%{y}<br>F1 macro %{x:.3f}<extra><\/extra>","marker":{"color":["#8a8f98","#e07b39","#2f6fed","#3aa76d"]},"orientation":"h","text":["0.88","0.91","0.92","0.95"],"textposition":"inside","x":[0.8751364789989158,0.9100773272913676,0.9175101334711903,0.9451636688158189],"y":["solo esempi reali (8)","solo sintetici","reali + sintetici","reali + altrettanti reali"],"type":"bar"}],"layout":{"template":{"data":{"scatter":[{"type":"scatter"}]}},"title":{"font":{"size":15},"text":"F1 macro sul test reale per dati di addestramento","x":0.01,"xanchor":"left"},"font":{"family":"Inter, -apple-system, Segoe UI, Roboto, sans-serif","size":13,"color":"#8a8f98"},"margin":{"l":190,"r":20,"t":80,"b":50},"legend":{"orientation":"h","yanchor":"bottom","y":1.0,"xanchor":"left","x":0.0},"height":380,"paper_bgcolor":"rgba(0,0,0,0)","plot_bgcolor":"rgba(0,0,0,0)","xaxis":{"showgrid":false,"zeroline":false,"linecolor":"rgba(138,143,152,0.25)","range":[0,1],"title":{"text":"F1 macro (intervallo al 95%)"}},"yaxis":{"gridcolor":"rgba(138,143,152,0.25)","zeroline":false}}}</script>
+<script type="application/json" id="breaks">{"F1 macro sul test reale per dati di addestramento": "F1 macro sul test reale<br>per dati di addestramento", "F1 macro aggiungendo esempi agli 8 reali per classe": "F1 macro aggiungendo esempi<br>agli 8 reali per classe", "Somiglianza con l'esempio privato più vicino": "Somiglianza con<br>l'esempio privato più vicino", "Esempi generati: tenuti e scartati per motivo": "Esempi generati:<br>tenuti e scartati per motivo", "F1 per intento: prima e dopo i dati sintetici": "F1 per intento:<br>prima e dopo i dati sintetici"}</script>
+<script>
+(function () {
+  var spec = JSON.parse(document.getElementById("spec").textContent);
+  var breaks = JSON.parse(document.getElementById("breaks").textContent);
+  var layout = spec.layout;
+  layout.autosize = true;
+  // Narrow screens: smaller fonts, wrapped titles, legend below the plot, narrower left margin
+  if (document.getElementById("chart").clientWidth < 600) {
+    var wideLeft = (layout.margin.l || 60) > 120;
+    layout.margin = Object.assign({}, layout.margin, {l: wideLeft ? 150 : 45, r: 12, t: 105});
+    layout.font = Object.assign({}, layout.font, {size: 11});
+    layout.title = Object.assign({}, layout.title, {font: Object.assign({}, (layout.title || {}).font, {size: 13})});
+    if (layout.title && breaks[layout.title.text]) layout.title.text = breaks[layout.title.text];
+    if (layout.showlegend !== false && spec.data.length > 1) {
+      layout.legend = Object.assign({}, layout.legend, {yanchor: "top", y: -0.25, xanchor: "left", x: 0.0});
+      layout.margin = Object.assign({}, layout.margin, {b: 110});
+    }
+    layout.height = Math.max(320, Math.round((layout.height || 420) * 0.9));
+  }
+  Plotly.newPlot("chart", spec.data, layout, {responsive: true, displaylogo: false, displayModeBar: false});
+})();
+</script>
+</body>
+</html>
