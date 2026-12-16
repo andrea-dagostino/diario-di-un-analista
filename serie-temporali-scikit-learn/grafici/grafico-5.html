@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Errore sul periodo finale per orizzonte di previsione</title>
+<script src="https://cdn.plot.ly/plotly-4.1.1.min.js" charset="utf-8"></script>
+<style>
+html, body {margin: 0; padding: 0; background: transparent;}
+#chart {width: 100%;}
+</style>
+</head>
+<body>
+<div id="chart" role="img" aria-label="Errore sul periodo finale per orizzonte di previsione"></div>
+<script type="application/json" id="spec">{"data":[{"hovertemplate":"Ridge su lag, giorno %{x}: %{text} °C<extra><\/extra>","line":{"color":"#2f6fed","dash":"solid","width":2},"marker":{"size":7},"mode":"lines+markers+text","name":"Ridge su lag","text":["1,71","1,94","1,98","1,99","1,99","1,99","1,99"],"textfont":{"color":"#8a8f98","size":11},"textposition":"top center","x":["1","2","3","4","5","6","7"],"y":[1.7133934406748323,1.9439399022332577,1.9805570376341846,1.984683391274204,1.986111530116403,1.9866305084556832,1.9849258304268957],"type":"scatter"},{"hovertemplate":"naive (ultimo valore noto), giorno %{x}: %{text} °C<extra><\/extra>","line":{"color":"#3aa76d","dash":"solid","width":2},"marker":{"size":7},"mode":"lines+markers+text","name":"naive (ultimo valore noto)","text":["1,95","2,53","2,72","2,76","2,81","2,82","2,76"],"textfont":{"color":"#8a8f98","size":11},"textposition":"top center","x":["1","2","3","4","5","6","7"],"y":[1.9527397260273973,2.5282191780821917,2.7189041095890407,2.7563013698630137,2.813972602739726,2.823561643835616,2.7642465753424657],"type":"scatter"},{"hovertemplate":"naive stagionale, giorno %{x}: %{text} °C<extra><\/extra>","line":{"color":"#e07b39","dash":"dot","width":2},"marker":{"size":7},"mode":"lines+markers+text","name":"naive stagionale","text":["2,97","2,97","2,97","2,97","2,97","2,97","2,97"],"textfont":{"color":"#8a8f98","size":11},"textposition":"top center","x":["1","2","3","4","5","6","7"],"y":[2.9654794520547947,2.9654794520547947,2.9654794520547947,2.9654794520547947,2.9654794520547947,2.9654794520547947,2.9654794520547947],"type":"scatter"}],"layout":{"template":{"data":{"scatter":[{"type":"scatter"}]}},"title":{"font":{"size":15},"text":"Errore sul periodo finale per orizzonte di previsione","x":0.01,"xanchor":"left"},"font":{"family":"Inter, -apple-system, Segoe UI, Roboto, sans-serif","size":13,"color":"#8a8f98"},"margin":{"l":50,"r":20,"t":80,"b":60},"legend":{"orientation":"h","yanchor":"bottom","y":1.0,"xanchor":"left","x":0.0},"height":460,"paper_bgcolor":"rgba(0,0,0,0)","plot_bgcolor":"rgba(0,0,0,0)","xaxis":{"showgrid":false,"zeroline":false,"linecolor":"rgba(138,143,152,0.25)","title":{"text":"giorni avanti"},"type":"category"},"yaxis":{"gridcolor":"rgba(138,143,152,0.25)","zeroline":false,"title":{"text":"MAE (°C)"},"range":[1.3,3.4]},"hovermode":"x unified"}}</script>
+<script>
+(function () {
+  var spec = JSON.parse(document.getElementById("spec").textContent);
+  var layout = spec.layout;
+  layout.autosize = true;
+  // Narrow screens: smaller fonts, wrapped titles and legends moved below the plot
+  if (document.getElementById("chart").clientWidth < 600) {
+    var wideLeft = (layout.margin.l || 50) > 80;
+    layout.margin = Object.assign({}, layout.margin, {l: wideLeft ? 125 : Math.min(layout.margin.l || 50, 45), r: wideLeft ? 42 : 12, t: 110});
+    layout.font = Object.assign({}, layout.font, {size: 11});
+    layout.title = Object.assign({}, layout.title, {font: Object.assign({}, (layout.title || {}).font, {size: 13})});
+    var breaks = {"Temperatura minima giornaliera a Melbourne: sviluppo e periodo finale": "Temperatura minima giornaliera<br>a Melbourne: sviluppo e periodo finale",
+                  "Previsioni a un giorno e valori reali, periodo finale": "Previsioni a un giorno e valori reali,<br>periodo finale",
+                  "TimeSeriesSplit con 5 blocchi sui dati di sviluppo": "TimeSeriesSplit con 5 blocchi<br>sui dati di sviluppo",
+                  "Scarto tra errore dichiarato ed errore reale sul periodo finale": "Scarto tra errore dichiarato<br>ed errore reale sul periodo finale",
+                  "Errore sul periodo finale per orizzonte di previsione": "Errore sul periodo finale<br>per orizzonte di previsione",
+                  "Temperatura minima a Melbourne e previsione dei 7 giorni successivi": "Temperatura minima a Melbourne<br>e previsione dei 7 giorni successivi"};
+    if (layout.title && breaks[layout.title.text]) layout.title.text = breaks[layout.title.text];
+    if (layout.legend && !(layout.legend.y < 0)) {
+      var hasButtons = !!(layout.updatemenus && layout.updatemenus.length);
+      layout.legend = Object.assign({}, layout.legend, {yanchor: "top", y: hasButtons ? -1.0 : -0.2, xanchor: "left", x: 0.0});
+      layout.margin = Object.assign({}, layout.margin, {b: hasButtons ? 250 : 80});
+    } else if (layout.legend) {
+      layout.legend = Object.assign({}, layout.legend, {y: -0.36});
+      layout.margin = Object.assign({}, layout.margin, {b: 140});
+    }
+    if (layout.updatemenus && layout.updatemenus.length) {
+      layout.xaxis = Object.assign({}, layout.xaxis, {tickangle: 0, tickfont: {size: 10}});
+      layout.updatemenus = layout.updatemenus.map(function (m) { return Object.assign({}, m, {y: -0.3}); });
+      layout.margin = Object.assign({}, layout.margin, {b: 215});
+    }
+    if (layout.title && (layout.title.text || "").indexOf("orizzonte di previsione") >= 0) {
+      spec.data.forEach(function (tr) { if (tr.mode && tr.mode.indexOf("text") >= 0) tr.mode = "lines+markers"; });
+      if (layout.xaxis && layout.xaxis.title) layout.xaxis.title = Object.assign({}, layout.xaxis.title, {standoff: 6});
+      layout.legend = Object.assign({}, layout.legend, {yanchor: "top", y: -0.3, xanchor: "left", x: 0.0});
+      layout.margin = Object.assign({}, layout.margin, {b: 150});
+    }
+    if (layout.title && (layout.title.text || "").indexOf("7 giorni successivi") >= 0) {
+      layout.legend = Object.assign({}, layout.legend, {yanchor: "top", y: -0.22, xanchor: "left", x: 0.0});
+      layout.margin = Object.assign({}, layout.margin, {b: 140});
+      layout.xaxis = Object.assign({}, layout.xaxis, {nticks: 4});
+    }
+    layout.height = Math.max(320, Math.round((layout.height || 420) * 0.85));
+  }
+  Plotly.newPlot("chart", spec.data, layout, {responsive: true, displaylogo: false, displayModeBar: false});
+})();
+</script>
+</body>
+</html>

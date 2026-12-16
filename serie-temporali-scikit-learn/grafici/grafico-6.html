@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Temperatura minima a Melbourne e previsione dei 7 giorni successivi</title>
+<script src="https://cdn.plot.ly/plotly-4.1.1.min.js" charset="utf-8"></script>
+<style>
+html, body {margin: 0; padding: 0; background: transparent;}
+#chart {width: 100%;}
+</style>
+</head>
+<body>
+<div id="chart" role="img" aria-label="Temperatura minima a Melbourne e previsione dei 7 giorni successivi"></div>
+<script type="application/json" id="spec">{"data":[{"hoverinfo":"skip","line":{"width":0},"mode":"lines","showlegend":false,"x":["1990-12-31T00:00:00","1991-01-01T00:00:00","1991-01-02T00:00:00","1991-01-03T00:00:00","1991-01-04T00:00:00","1991-01-05T00:00:00","1991-01-06T00:00:00","1991-01-07T00:00:00"],"y":[13.0,15.437976498816507,16.45738309596784,16.791647339142298,16.943166211182458,16.968499749853983,17.01157813389693,16.991897173468498],"type":"scatter"},{"fill":"tonexty","fillcolor":"rgba(214,69,93,0.15)","hoverinfo":"skip","line":{"width":0},"mode":"lines","name":"± errore medio sul periodo finale","x":["1990-12-31T00:00:00","1991-01-01T00:00:00","1991-01-02T00:00:00","1991-01-03T00:00:00","1991-01-04T00:00:00","1991-01-05T00:00:00","1991-01-06T00:00:00","1991-01-07T00:00:00"],"y":[13.0,12.011189617466844,12.569503291501327,12.830533263873928,12.973799428634049,12.996276689621176,13.038317116985564,13.022045512614707],"type":"scatter"},{"hovertemplate":"%{x|%d/%m/%Y}: %{y:.1f} °C<extra><\/extra>","line":{"color":"#2f6fed","width":1.5},"mode":"lines","name":"temperatura osservata","x":["1990-11-02T00:00:00.000000","1990-11-03T00:00:00.000000","1990-11-04T00:00:00.000000","1990-11-05T00:00:00.000000","1990-11-06T00:00:00.000000","1990-11-07T00:00:00.000000","1990-11-08T00:00:00.000000","1990-11-09T00:00:00.000000","1990-11-10T00:00:00.000000","1990-11-11T00:00:00.000000","1990-11-12T00:00:00.000000","1990-11-13T00:00:00.000000","1990-11-14T00:00:00.000000","1990-11-15T00:00:00.000000","1990-11-16T00:00:00.000000","1990-11-17T00:00:00.000000","1990-11-18T00:00:00.000000","1990-11-19T00:00:00.000000","1990-11-20T00:00:00.000000","1990-11-21T00:00:00.000000","1990-11-22T00:00:00.000000","1990-11-23T00:00:00.000000","1990-11-24T00:00:00.000000","1990-11-25T00:00:00.000000","1990-11-26T00:00:00.000000","1990-11-27T00:00:00.000000","1990-11-28T00:00:00.000000","1990-11-29T00:00:00.000000","1990-11-30T00:00:00.000000","1990-12-01T00:00:00.000000","1990-12-02T00:00:00.000000","1990-12-03T00:00:00.000000","1990-12-04T00:00:00.000000","1990-12-05T00:00:00.000000","1990-12-06T00:00:00.000000","1990-12-07T00:00:00.000000","1990-12-08T00:00:00.000000","1990-12-09T00:00:00.000000","1990-12-10T00:00:00.000000","1990-12-11T00:00:00.000000","1990-12-12T00:00:00.000000","1990-12-13T00:00:00.000000","1990-12-14T00:00:00.000000","1990-12-15T00:00:00.000000","1990-12-16T00:00:00.000000","1990-12-17T00:00:00.000000","1990-12-18T00:00:00.000000","1990-12-19T00:00:00.000000","1990-12-20T00:00:00.000000","1990-12-21T00:00:00.000000","1990-12-22T00:00:00.000000","1990-12-23T00:00:00.000000","1990-12-24T00:00:00.000000","1990-12-25T00:00:00.000000","1990-12-26T00:00:00.000000","1990-12-27T00:00:00.000000","1990-12-28T00:00:00.000000","1990-12-29T00:00:00.000000","1990-12-30T00:00:00.000000","1990-12-31T00:00:00.000000"],"y":[11.8,13.0,11.1,12.5,18.3,19.2,15.4,13.1,11.5,8.6,12.6,13.8,14.6,13.2,12.3,8.8,10.7,9.9,8.3,15.0,12.2,10.5,11.1,13.0,12.9,8.8,14.7,14.7,12.7,13.3,13.2,16.2,17.3,20.5,20.2,19.4,15.5,14.1,11.0,11.1,14.0,11.4,12.5,13.4,13.6,13.9,17.2,14.7,15.4,13.1,13.2,13.9,10.0,12.9,14.6,14.0,13.6,13.5,15.7,13.0],"type":"scatter"},{"hovertemplate":"%{text}<extra><\/extra>","line":{"color":"#d6455d","dash":"dash","width":2},"marker":{"size":6},"mode":"lines+markers","name":"previsione Ridge","text":["","previsione a 1 giorno: 13,73 °C<br>errore medio sul periodo finale: ±1,71 °C","previsione a 2 giorni: 14,51 °C<br>errore medio sul periodo finale: ±1,94 °C","previsione a 3 giorni: 14,81 °C<br>errore medio sul periodo finale: ±1,98 °C","previsione a 4 giorni: 14,96 °C<br>errore medio sul periodo finale: ±1,99 °C","previsione a 5 giorni: 14,98 °C<br>errore medio sul periodo finale: ±1,99 °C","previsione a 6 giorni: 15,03 °C<br>errore medio sul periodo finale: ±1,99 °C","previsione a 7 giorni: 15,01 °C<br>errore medio sul periodo finale: ±1,99 °C"],"x":["1990-12-31T00:00:00","1991-01-01T00:00:00","1991-01-02T00:00:00","1991-01-03T00:00:00","1991-01-04T00:00:00","1991-01-05T00:00:00","1991-01-06T00:00:00","1991-01-07T00:00:00"],"y":[13.0,13.724583058141675,14.513443193734584,14.811090301508113,14.958482819908253,14.98238821973758,15.024947625441246,15.006971343041602],"type":"scatter"}],"layout":{"template":{"data":{"scatter":[{"type":"scatter"}]}},"shapes":[{"line":{"color":"#b8bcc4","dash":"dash","width":1},"type":"line","x0":"1990-12-31T12:00:00","x1":"1990-12-31T12:00:00","xref":"x","y0":0,"y1":1,"yref":"y domain"}],"annotations":[{"font":{"color":"#8a8f98"},"showarrow":false,"text":"fine dei dati","x":"1990-12-31T12:00:00","xanchor":"right","xref":"x","y":1,"yanchor":"top","yref":"y domain"}],"title":{"font":{"size":15},"text":"Temperatura minima a Melbourne e previsione dei 7 giorni successivi","x":0.01,"xanchor":"left"},"font":{"family":"Inter, -apple-system, Segoe UI, Roboto, sans-serif","size":13,"color":"#8a8f98"},"margin":{"l":50,"r":20,"t":80,"b":60},"legend":{"orientation":"h","yanchor":"bottom","y":1.0,"xanchor":"left","x":0.0},"height":460,"paper_bgcolor":"rgba(0,0,0,0)","plot_bgcolor":"rgba(0,0,0,0)","xaxis":{"showgrid":false,"zeroline":false,"linecolor":"rgba(138,143,152,0.25)","tickvals":["1990-11-01T00:00:00","1990-11-15T00:00:00","1990-11-29T00:00:00","1990-12-13T00:00:00","1990-12-27T00:00:00"],"ticktext":["1 nov","15 nov","29 nov","13 dic","27 dic"],"range":["1990-10-31T00:00:00","1991-01-09T00:00:00"]},"yaxis":{"gridcolor":"rgba(138,143,152,0.25)","zeroline":false,"title":{"text":"°C"}}}}</script>
+<script>
+(function () {
+  var spec = JSON.parse(document.getElementById("spec").textContent);
+  var layout = spec.layout;
+  layout.autosize = true;
+  // Narrow screens: smaller fonts, wrapped titles and legends moved below the plot
+  if (document.getElementById("chart").clientWidth < 600) {
+    var wideLeft = (layout.margin.l || 50) > 80;
+    layout.margin = Object.assign({}, layout.margin, {l: wideLeft ? 125 : Math.min(layout.margin.l || 50, 45), r: wideLeft ? 42 : 12, t: 110});
+    layout.font = Object.assign({}, layout.font, {size: 11});
+    layout.title = Object.assign({}, layout.title, {font: Object.assign({}, (layout.title || {}).font, {size: 13})});
+    var breaks = {"Temperatura minima giornaliera a Melbourne: sviluppo e periodo finale": "Temperatura minima giornaliera<br>a Melbourne: sviluppo e periodo finale",
+                  "Previsioni a un giorno e valori reali, periodo finale": "Previsioni a un giorno e valori reali,<br>periodo finale",
+                  "TimeSeriesSplit con 5 blocchi sui dati di sviluppo": "TimeSeriesSplit con 5 blocchi<br>sui dati di sviluppo",
+                  "Scarto tra errore dichiarato ed errore reale sul periodo finale": "Scarto tra errore dichiarato<br>ed errore reale sul periodo finale",
+                  "Errore sul periodo finale per orizzonte di previsione": "Errore sul periodo finale<br>per orizzonte di previsione",
+                  "Temperatura minima a Melbourne e previsione dei 7 giorni successivi": "Temperatura minima a Melbourne<br>e previsione dei 7 giorni successivi"};
+    if (layout.title && breaks[layout.title.text]) layout.title.text = breaks[layout.title.text];
+    if (layout.legend && !(layout.legend.y < 0)) {
+      var hasButtons = !!(layout.updatemenus && layout.updatemenus.length);
+      layout.legend = Object.assign({}, layout.legend, {yanchor: "top", y: hasButtons ? -1.0 : -0.2, xanchor: "left", x: 0.0});
+      layout.margin = Object.assign({}, layout.margin, {b: hasButtons ? 250 : 80});
+    } else if (layout.legend) {
+      layout.legend = Object.assign({}, layout.legend, {y: -0.36});
+      layout.margin = Object.assign({}, layout.margin, {b: 140});
+    }
+    if (layout.updatemenus && layout.updatemenus.length) {
+      layout.xaxis = Object.assign({}, layout.xaxis, {tickangle: 0, tickfont: {size: 10}});
+      layout.updatemenus = layout.updatemenus.map(function (m) { return Object.assign({}, m, {y: -0.3}); });
+      layout.margin = Object.assign({}, layout.margin, {b: 215});
+    }
+    if (layout.title && (layout.title.text || "").indexOf("orizzonte di previsione") >= 0) {
+      spec.data.forEach(function (tr) { if (tr.mode && tr.mode.indexOf("text") >= 0) tr.mode = "lines+markers"; });
+      if (layout.xaxis && layout.xaxis.title) layout.xaxis.title = Object.assign({}, layout.xaxis.title, {standoff: 6});
+      layout.legend = Object.assign({}, layout.legend, {yanchor: "top", y: -0.3, xanchor: "left", x: 0.0});
+      layout.margin = Object.assign({}, layout.margin, {b: 150});
+    }
+    if (layout.title && (layout.title.text || "").indexOf("7 giorni successivi") >= 0) {
+      layout.legend = Object.assign({}, layout.legend, {yanchor: "top", y: -0.22, xanchor: "left", x: 0.0});
+      layout.margin = Object.assign({}, layout.margin, {b: 140});
+      layout.xaxis = Object.assign({}, layout.xaxis, {nticks: 4});
+    }
+    layout.height = Math.max(320, Math.round((layout.height || 420) * 0.85));
+  }
+  Plotly.newPlot("chart", spec.data, layout, {responsive: true, displaylogo: false, displayModeBar: false});
+})();
+</script>
+</body>
+</html>

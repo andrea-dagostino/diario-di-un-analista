@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scarto tra errore dichiarato ed errore reale sul periodo finale</title>
+<script src="https://cdn.plot.ly/plotly-4.1.1.min.js" charset="utf-8"></script>
+<style>
+html, body {margin: 0; padding: 0; background: transparent;}
+#chart {width: 100%;}
+</style>
+</head>
+<body>
+<div id="chart" role="img" aria-label="Scarto tra errore dichiarato ed errore reale sul periodo finale"></div>
+<script type="application/json" id="spec">{"data":[{"cliponaxis":false,"hovertemplate":"split casuale + media mobile errata: %{x:.1f}%<extra><\/extra>","marker":{"color":"#d6455d"},"name":"split casuale + media mobile errata","orientation":"h","text":["-96,5%","-73,0%","-26,3%"],"textfont":{"color":"#8a8f98"},"textposition":"outside","x":[-96.5,-73.0,-26.3],"y":["temperature Melbourne","passeggeri aerei","CO2 Mauna Loa"],"type":"bar"},{"cliponaxis":false,"hovertemplate":"split casuale: %{x:.1f}%<extra><\/extra>","marker":{"color":"#e0a839"},"name":"split casuale","orientation":"h","text":["+15,2%","-40,1%","-9,9%"],"textfont":{"color":"#8a8f98"},"textposition":"outside","x":[15.2,-40.1,-9.9],"y":["temperature Melbourne","passeggeri aerei","CO2 Mauna Loa"],"type":"bar"},{"cliponaxis":false,"hovertemplate":"TimeSeriesSplit: %{x:.1f}%<extra><\/extra>","marker":{"color":"#2f6fed"},"name":"TimeSeriesSplit","orientation":"h","text":["+11,1%","+12,8%","-3,6%"],"textfont":{"color":"#8a8f98"},"textposition":"outside","x":[11.1,12.8,-3.6],"y":["temperature Melbourne","passeggeri aerei","CO2 Mauna Loa"],"type":"bar"}],"layout":{"template":{"data":{"scatter":[{"type":"scatter"}]}},"shapes":[{"line":{"color":"#b8bcc4","width":1},"type":"line","x0":0,"x1":0,"xref":"x","y0":0,"y1":1,"yref":"y domain"}],"title":{"font":{"size":15},"text":"Scarto tra errore dichiarato ed errore reale sul periodo finale","x":0.01,"xanchor":"left"},"font":{"family":"Inter, -apple-system, Segoe UI, Roboto, sans-serif","size":13,"color":"#8a8f98"},"margin":{"l":170,"r":50,"t":60,"b":110},"legend":{"orientation":"h","yanchor":"top","y":-0.2,"xanchor":"left","x":0.0},"height":460,"paper_bgcolor":"rgba(0,0,0,0)","plot_bgcolor":"rgba(0,0,0,0)","xaxis":{"showgrid":true,"zeroline":false,"linecolor":"rgba(138,143,152,0.25)","title":{"text":"scarto % (negativo = errore sottostimato)"},"range":[-115,35],"gridcolor":"rgba(138,143,152,0.25)"},"yaxis":{"gridcolor":"rgba(138,143,152,0.25)","zeroline":false,"autorange":"reversed","showgrid":false},"barmode":"group"}}</script>
+<script>
+(function () {
+  var spec = JSON.parse(document.getElementById("spec").textContent);
+  var layout = spec.layout;
+  layout.autosize = true;
+  // Narrow screens: smaller fonts, wrapped titles and legends moved below the plot
+  if (document.getElementById("chart").clientWidth < 600) {
+    var wideLeft = (layout.margin.l || 50) > 80;
+    layout.margin = Object.assign({}, layout.margin, {l: wideLeft ? 125 : Math.min(layout.margin.l || 50, 45), r: wideLeft ? 42 : 12, t: 110});
+    layout.font = Object.assign({}, layout.font, {size: 11});
+    layout.title = Object.assign({}, layout.title, {font: Object.assign({}, (layout.title || {}).font, {size: 13})});
+    var breaks = {"Temperatura minima giornaliera a Melbourne: sviluppo e periodo finale": "Temperatura minima giornaliera<br>a Melbourne: sviluppo e periodo finale",
+                  "Previsioni a un giorno e valori reali, periodo finale": "Previsioni a un giorno e valori reali,<br>periodo finale",
+                  "TimeSeriesSplit con 5 blocchi sui dati di sviluppo": "TimeSeriesSplit con 5 blocchi<br>sui dati di sviluppo",
+                  "Scarto tra errore dichiarato ed errore reale sul periodo finale": "Scarto tra errore dichiarato<br>ed errore reale sul periodo finale",
+                  "Errore sul periodo finale per orizzonte di previsione": "Errore sul periodo finale<br>per orizzonte di previsione",
+                  "Temperatura minima a Melbourne e previsione dei 7 giorni successivi": "Temperatura minima a Melbourne<br>e previsione dei 7 giorni successivi"};
+    if (layout.title && breaks[layout.title.text]) layout.title.text = breaks[layout.title.text];
+    if (layout.legend && !(layout.legend.y < 0)) {
+      var hasButtons = !!(layout.updatemenus && layout.updatemenus.length);
+      layout.legend = Object.assign({}, layout.legend, {yanchor: "top", y: hasButtons ? -1.0 : -0.2, xanchor: "left", x: 0.0});
+      layout.margin = Object.assign({}, layout.margin, {b: hasButtons ? 250 : 80});
+    } else if (layout.legend) {
+      layout.legend = Object.assign({}, layout.legend, {y: -0.36});
+      layout.margin = Object.assign({}, layout.margin, {b: 140});
+    }
+    if (layout.updatemenus && layout.updatemenus.length) {
+      layout.xaxis = Object.assign({}, layout.xaxis, {tickangle: 0, tickfont: {size: 10}});
+      layout.updatemenus = layout.updatemenus.map(function (m) { return Object.assign({}, m, {y: -0.3}); });
+      layout.margin = Object.assign({}, layout.margin, {b: 215});
+    }
+    if (layout.title && (layout.title.text || "").indexOf("orizzonte di previsione") >= 0) {
+      spec.data.forEach(function (tr) { if (tr.mode && tr.mode.indexOf("text") >= 0) tr.mode = "lines+markers"; });
+      if (layout.xaxis && layout.xaxis.title) layout.xaxis.title = Object.assign({}, layout.xaxis.title, {standoff: 6});
+      layout.legend = Object.assign({}, layout.legend, {yanchor: "top", y: -0.3, xanchor: "left", x: 0.0});
+      layout.margin = Object.assign({}, layout.margin, {b: 150});
+    }
+    if (layout.title && (layout.title.text || "").indexOf("7 giorni successivi") >= 0) {
+      layout.legend = Object.assign({}, layout.legend, {yanchor: "top", y: -0.22, xanchor: "left", x: 0.0});
+      layout.margin = Object.assign({}, layout.margin, {b: 140});
+      layout.xaxis = Object.assign({}, layout.xaxis, {nticks: 4});
+    }
+    layout.height = Math.max(320, Math.round((layout.height || 420) * 0.85));
+  }
+  Plotly.newPlot("chart", spec.data, layout, {responsive: true, displaylogo: false, displayModeBar: false});
+})();
+</script>
+</body>
+</html>
