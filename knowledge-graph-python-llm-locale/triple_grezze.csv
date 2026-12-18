@@ -1,0 +1,24 @@
+chunk,subject,predicate,object
+0,Marta Rossi,fonda,Aurora Robotics
+0,Luca Bianchi,fonda,Aurora Robotics
+0,Aurora Robotics,ha sede a,Torino
+0,Aurora Robotics,progetta,robot per i magazzini
+0,Aurora Robotics,ha lo stabilimento principale a,Mirafiori
+0,Aurora Robotics,assume,Carlo Esposito
+0,Carlo Esposito,lavora in,stabilimento di Mirafiori
+0,Carlo Esposito,coordina,team che costruisce Polaris
+0,Aurora Robotics,ha come robot di punta,Polaris
+1,Aurora Robotics,firma contratto con,Logistica Alpina
+1,Logistica Alpina,ha sede a,Verona
+1,Logistica Alpina,usa,Polaris
+1,Fondo Piemonte Tech,investe in,Aurora Robotics
+1,Marta Rossi,è amministratrice delegata di,Aurora Robotics
+1,Marta Rossi,presenta,Polaris X
+2,Aurora Robotics,apre,ufficio commerciale
+2,ufficio commerciale,è situato a,Berlino
+2,Sofia Keller,dirige,ufficio commerciale
+2,Sofia Keller,lavorava per,Logistica Alpina
+2,Aurora Robotics,avvia,laboratorio congiunto
+2,Politecnico di Torino,avvia,laboratorio congiunto
+2,laboratorio congiunto,si trova a,Torino
+2,laboratorio congiunto,collabora con,Carlo Esposito

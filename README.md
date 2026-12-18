@@ -9,6 +9,7 @@ Ogni articolo ha la sua cartella, con lo stesso nome dello slug dell'articolo su
 | Articolo | Cartella | Articolo sul blog |
 |---|---|---|
 | Serie temporali con scikit-learn: previsioni senza leakage | [serie-temporali-scikit-learn/](serie-temporali-scikit-learn/) | https://www.diariodiunanalista.it/posts/serie-temporali-scikit-learn/ (in uscita il 22/12/2026) |
+| Knowledge graph in Python: estrarre entità e relazioni da testi con un LLM locale | [knowledge-graph-python-llm-locale/](knowledge-graph-python-llm-locale/) | https://www.diariodiunanalista.it/posts/knowledge-graph-python-llm-locale/ (in uscita il 12/1/2027) |
 
 ## Licenza
 

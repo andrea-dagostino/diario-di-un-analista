@@ -1,0 +1,23 @@
+id,soggetto,predicato,oggetto,trovata_9b,nota_9b,trovata_0.8b,nota_0.8b
+1,Marta Rossi,fonda,Aurora Robotics,sì,tripla corretta,sì,tripla corretta
+2,Luca Bianchi,fonda,Aurora Robotics,sì,tripla corretta,sì,tripla corretta
+3,Aurora Robotics,progetta,robot per i magazzini,sì,tripla corretta,sì,tripla corretta
+4,Aurora Robotics,ha lo stabilimento principale a,Mirafiori,sì,«ha lo stabilimento principale a Mirafiori»,no,estratta «ha sede a Mirafiori» (parziale)
+5,Aurora Robotics,assume,Carlo Esposito,sì,«Aurora Robotics assume Carlo Esposito»,no,direzione invertita: «Carlo Esposito assume responsabile della produzione»
+6,Carlo Esposito,lavora a,Mirafiori,sì,"«lavora in stabilimento di Mirafiori», ricondotto da alias",sì,oggetto «stabilimento di Mirafiori» ricondotto da alias
+7,Carlo Esposito,coordina,team,sì,oggetto «team che costruisce Polaris»,sì,oggetto «team che costruisce Polaris»
+8,team,costruisce,Polaris,no,contenuta nell'oggetto della tripla 7,no,contenuta nell'oggetto della tripla 7
+9,Aurora Robotics,firma un contratto con,Logistica Alpina,sì,«firma contratto con Logistica Alpina»,sì,predicato prolisso con l'oggetto
+10,Logistica Alpina,ha sede a,Verona,sì,«ha sede a Verona»,no,mancante
+11,Logistica Alpina,usa,Polaris,sì,«usa Polaris»,no,soggetto sbagliato: «Aurora Robotics usa Polaris...»
+12,Fondo Piemonte Tech,investe in,Aurora Robotics,sì,«investe in Aurora Robotics»,sì,predicato prolisso
+13,Marta Rossi,amministratrice delegata di,Aurora Robotics,sì,«è amministratrice delegata di Aurora Robotics»,no,tripla scartata (testo spurio del modello)
+14,Marta Rossi,presenta,Polaris X,sì,«presenta Polaris X»,no,mancante
+15,Polaris X,presentato al,Salone di Berlino,no,mancante: il Salone di Berlino non compare,no,mancante
+16,Aurora Robotics,apre,ufficio commerciale,sì,«apre ufficio commerciale»,sì,predicato prolisso (a Berlino)
+17,ufficio commerciale,diretto da,Sofia Keller,sì,«Sofia Keller dirige ufficio commerciale»,no,mancante
+18,Sofia Keller,lavorava per,Logistica Alpina,sì,«lavorava per Logistica Alpina»,sì,tripla corretta
+19,Aurora Robotics,avvia,laboratorio congiunto,sì,«avvia laboratorio congiunto»,sì,predicato prolisso
+20,Politecnico di Torino,avvia,laboratorio congiunto,sì,«avvia laboratorio congiunto»,sì,predicato prolisso
+21,laboratorio congiunto,si trova a,Torino,sì,«si trova a Torino»,no,mancante
+22,laboratorio congiunto,collabora con,Carlo Esposito,sì,«collabora con Carlo Esposito»,no,soggetto sbagliato: «Aurora Robotics collabora...»
