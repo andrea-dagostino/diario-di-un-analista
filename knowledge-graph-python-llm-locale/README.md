@@ -15,4 +15,4 @@ Il notebook prende un testo italiano di prova di 159 parole, fa estrarre le trip
 
 ## Ambiente
 
-Colab o Kaggle con GPU da 16 GB (la run dell'articolo è su Kaggle, due GPU T4: 23 triple in 173,4 s). Senza GPU il notebook ripiega su `qwen3.5:2b`; la variabile d'ambiente `KG_MODEL` permette di forzare un altro modello. La prima cella installa Ollama e le librerie con `uv`.
+Colab o Kaggle con GPU da 16 GB (la run dell'articolo è su Kaggle, due GPU T4: 23 triple in 168,1 s). Senza GPU il notebook ripiega su `qwen3.5:2b`; la variabile d'ambiente `KG_MODEL` permette di forzare un altro modello. La prima cella installa Ollama e le librerie con `uv`.
