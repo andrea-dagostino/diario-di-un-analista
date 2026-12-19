@@ -4,7 +4,7 @@
 
 Notebook dell'articolo [Knowledge graph in Python: estrarre entità e relazioni da testi con un LLM locale](https://www.diariodiunanalista.it/posts/knowledge-graph-python-llm-locale/) su diariodiunanalista.it (in uscita il 12/1/2027).
 
-Il notebook prende un testo italiano di prova di 159 parole, fa estrarre le triple (soggetto, predicato, oggetto) a un LLM locale via Ollama — `qwen3.5:9b` con una GPU NVIDIA, `qwen3.5:2b` senza — le valida con uno schema Pydantic, normalizza le entità e costruisce un grafo NetworkX con due grafici Plotly interattivi. In fondo si interroga il grafo (fatti su un'entità e percorso più corto) e si confrontano le triple con i fatti attesi.
+Il notebook prende un testo italiano di prova di 159 parole, fa estrarre le triple (soggetto, predicato, oggetto) a un LLM locale via Ollama — `qwen3.5:9b` con una GPU NVIDIA, `qwen3.5:2b` senza — le valida con uno schema Pydantic, normalizza le entità e costruisce un grafo NetworkX colorato per tipo di entità (persona, organizzazione, luogo, prodotto, altro) con due grafici Plotly interattivi. In fondo si interroga il grafo (fatti su un'entità e percorso più corto) e si confrontano le triple con i fatti attesi.
 
 ## File
 
@@ -15,4 +15,4 @@ Il notebook prende un testo italiano di prova di 159 parole, fa estrarre le trip
 
 ## Ambiente
 
-Colab o Kaggle con GPU da 16 GB (la run dell'articolo è su Kaggle, due GPU T4: 23 triple in 168,1 s). Senza GPU il notebook ripiega su `qwen3.5:2b`; la variabile d'ambiente `KG_MODEL` permette di forzare un altro modello. La prima cella installa Ollama e le librerie con `uv`.
+Colab o Kaggle con GPU da 16 GB (la run dell'articolo è su Kaggle, due GPU T4: 23 triple in 187,0 s). Senza GPU il notebook ripiega su `qwen3.5:2b`; la variabile d'ambiente `KG_MODEL` permette di forzare un altro modello. La prima cella installa Ollama e le librerie con `uv`.
