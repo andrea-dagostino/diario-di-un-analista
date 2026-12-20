@@ -8,7 +8,10 @@ Notebook, dati e grafici del tutorial «Ontology mapping in Python: allineare le
 - `risultati.csv` — tabella dei metodi (lessicale, embedding, RRF, embedding + LLM).
 - `verifiche_llm.csv` — una riga per ognuna delle 759 occupazioni di valutazione (prima scelta, similarity, verdetto, motivo, token, secondi).
 - `esempi.csv` — gli stessi dati con etichette ESCO italiane.
-- `grafici/valutazione.html`, `grafici/similarita.html` — i due grafici Plotly interattivi.
+- `grafici/valutazione.html`, `grafici/similarita.html` — i grafici Plotly interattivi dei metodi e della somiglianza del top-1.
+- `grafici/grafo-skos.html` — il grafo SKOS ESCO disegnato: `accountant` e le 12 occupazioni più specifiche (`broader` → `narrower`).
+- `grafici/candidati-lessicali.html` — i primi 5 candidati del matching lessicale per tre occupazioni O*NET, in verde quelli nel gold.
+- `grafici/verifica-per-tipo.html` — i verdetti del LLM sulla prima scelta degli embedding, divisi per tipo di corrispondenza del crosswalk.
 
 ## Numeri (run su Kaggle con GPU T4)
 
