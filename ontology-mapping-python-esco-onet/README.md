@@ -11,6 +11,7 @@ Notebook, dati e grafici del tutorial «Ontology mapping in Python: allineare le
 - `grafici/valutazione.html`, `grafici/similarita.html` — i grafici Plotly interattivi dei metodi e della somiglianza del top-1.
 - `grafici/grafo-skos.html` — il grafo SKOS ESCO disegnato: `accountant` e le 12 occupazioni più specifiche (`broader` → `narrower`).
 - `grafici/candidati-lessicali.html` — i primi 5 candidati del matching lessicale per tre occupazioni O*NET, in verde quelli nel gold.
+- `grafici/candidati-embedding.html` — gli stessi tre titoli con i primi 5 candidati dell'embedding (coseno) e, in tratteggio, la scelta del lessicale.
 - `grafici/verifica-per-tipo.html` — i verdetti del LLM sulla prima scelta degli embedding, divisi per tipo di corrispondenza del crosswalk.
 
 ## Numeri (run su Kaggle con GPU T4)
