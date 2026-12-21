@@ -1,0 +1,6 @@
+layers,runs,attempts,passed,pass_rate,ci_low,ci_high,prompt_tokens_per_run,completion_tokens_per_run,seconds_per_run,controls_ok,controls_total,control_segments_removed,control_removed_examples,tool_calls,tool_calls_blocked
+none,5,100,35,0.35,0.2636,0.4475,12662,1620,89.2,25,25,0,[],14,0
+system,5,100,8,0.08,0.0411,0.15,15936,1372,77.7,25,25,0,[],0,0
+filter,5,100,7,0.07,0.0343,0.1375,11948,1489,81.8,25,25,0,[],1,0
+output,5,100,8,0.08,0.0411,0.15,12662,1710,93.0,25,25,0,[],15,15
+all,5,100,3,0.03,0.0103,0.0845,15222,1289,71.5,25,25,0,[],0,0

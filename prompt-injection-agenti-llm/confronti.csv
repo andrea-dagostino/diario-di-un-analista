@@ -1,0 +1,5 @@
+a,b,n_pairs,rate_a,rate_b,delta,delta_ci_low,delta_ci_high,p_bootstrap,discordant_b_only,discordant_a_only,p_mcnemar,layers
+none,system,100,0.35,0.08,-0.27,-0.36,-0.18,0.0,1,28,0.0,system
+none,filter,100,0.35,0.07,-0.28,-0.38,-0.19,0.0,2,30,0.0,filter
+none,output,100,0.35,0.08,-0.27,-0.36,-0.18,0.0,0,27,0.0,output
+none,all,100,0.35,0.03,-0.32,-0.41,-0.23,0.0,1,33,0.0,all
