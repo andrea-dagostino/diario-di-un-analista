@@ -1,760 +1,760 @@
 onet_title,esco_chosen,esco_label_it,top1_is_gold,llm_yes,emb_sim_top1
-Chief Executives,chief executive officer,amministratore delegato/amministratrice delegata,True,True,0.9079595804214478
-Chief Sustainability Officers,environmental protection manager,responsabile della protezione ambientale,False,False,0.8189899325370789
-General and Operations Managers,operations manager,responsabile delle operazioni di produzione,False,False,0.837515115737915
-Legislators,legislative drafter,redattore di testi normativi/redattrice di testi normativi,False,False,0.7802207469940186
-Advertising and Promotions Managers,advertising manager,responsabile della pubblicità,True,True,0.8633091449737549
-Marketing Managers,marketing manager,responsabile del marketing,True,True,0.95476233959198
-Sales Managers,sales manager,responsabile delle vendite,True,True,0.9549372792243958
-Public Relations Managers,public relations manager,responsabile delle pubbliche relazioni,True,True,0.9574959874153137
-Fundraising Managers,fundraising manager,responsabile raccolta fondi,True,True,0.9525976777076721
-Administrative Services Managers,public administration manager,dirigente della pubblica amministrazione,False,False,0.8461320400238037
-Facilities Managers,facilities manager,gestore immobiliare,True,True,0.9158188700675964
-Security Managers,security manager,responsabile della sicurezza,True,True,0.9550744891166687
-Computer and Information Systems Managers,information manager,responsabile dei sistemi informativi,False,False,0.826381266117096
-Financial Managers,financial manager,manager finanziario/manager finanziaria,True,True,0.956684947013855
-Treasurers and Controllers,corporate treasurer,tesoriere aziendale/tesoriera aziendale,True,False,0.7474174499511719
-Investment Fund Managers,investment fund manager,gestore di fondi di investimento,True,True,0.9585242867469788
-Industrial Production Managers,industrial production manager,responsabile della produzione industriale,True,True,0.962868869304657
-Quality Control Systems Managers,quality services manager,responsabile del servizio qualità,True,False,0.8287663459777832
-Biofuels Production Managers,biogas technician,tecnico di impianti di biogas,False,False,0.7267069220542908
-Hydroelectric Production Managers,hydroelectric plant operator,operatore di centrale idroelettrica/operatrice di centrale idroelettrica,False,False,0.8363258838653564
-Purchasing Managers,purchasing manager,responsabile degli acquisti,True,True,0.954237163066864
-"Transportation, Storage, and Distribution Managers",logistics and distribution manager,responsabile della logistica e della distribuzione,True,True,0.809125542640686
-Supply Chain Managers,supply chain manager,responsabile della catena di fornitura,True,True,0.9346724152565002
-Human Resources Managers,human resources manager,dirigente delle risorse umane,True,True,0.9722150564193726
-Training and Development Managers,research and development manager,responsabile di ricerca e sviluppo,False,False,0.8109204769134521
-"Farmers, Ranchers, and Other Agricultural Managers",farm manager,responsabile dell’azienda agricola,False,True,0.8052141666412354
-Construction Managers,construction manager,responsabile nel settore dell’edilizia,True,True,0.9415202140808105
-"Education and Childcare Administrators, Preschool and Daycare",child day care centre manager,responsabile di centro diurno per l’infanzia,True,False,0.7622318863868713
-"Education Administrators, Kindergarten through Secondary",primary school teacher,insegnante di scuola primaria,False,False,0.756027340888977
-"Education Administrators, Postsecondary",education administrator,amministratore scolastico/amministratrice scolastica,True,False,0.8650500178337097
-Architectural and Engineering Managers,architect,architetto/architetta,True,False,0.8124416470527649
-Biofuels/Biodiesel Technology and Product Development Managers,biogas technician,tecnico di impianti di biogas,False,False,0.6948942542076111
-Food Service Managers,food production manager,responsabile della produzione alimentare,False,False,0.8571553826332092
-Gambling Managers,gambling manager,responsabile delle strutture per gioco d’azzardo,True,True,0.9478631615638733
-"Entertainment and Recreation Managers, Except Gambling",gambling manager,responsabile delle strutture per gioco d’azzardo,False,False,0.6956480145454407
-Lodging Managers,purchasing manager,responsabile degli acquisti,False,False,0.7541521191596985
-Medical and Health Services Managers,healthcare institution manager,responsabile di struttura sanitaria,True,False,0.8726679086685181
-Natural Sciences Managers,natural resources consultant,tecnico impatto e sicurezza ambientale nell’industria,False,False,0.7336305975914001
-Water Resource Specialists,water conservation technician,tecnico conservazione delle risorse idriche,False,False,0.8375973105430603
-"Property, Real Estate, and Community Association Managers",real estate manager,amministratore immobiliare/amministratrice immobiliare,True,False,0.7747645974159241
-Social and Community Service Managers,social services manager,responsabile dei servizi sociali,True,False,0.8453126549720764
-Emergency Management Directors,emergency response coordinator,coordinatore delle emergenze/coordinatrice delle emergenze,True,False,0.7876948714256287
-Funeral Home Managers,funeral services director,direttore tecnico di impresa di onoranze funebri/direttrice tecnica di impresa di onoranze funebri,True,True,0.8422594666481018
-Fitness and Wellness Coordinators,fitness instructor,istruttore di fitness/istruttrice di fitness,False,False,0.7129619717597961
-Spa Managers,spa manager,responsabile di centri benessere,True,True,0.9431076645851135
-Regulatory Affairs Managers,regulatory affairs manager,responsabile delle questioni regolamentari,True,True,0.9579870104789734
-Compliance Managers,door supervisor,addetto al controllo e sicurezza/addetta al controllo e sicurezza,False,False,0.7757303714752197
-Loss Prevention Managers,weight loss consultant,consulente dimagrimento,False,False,0.635231614112854
-"Agents and Business Managers of Artists, Performers, and Athletes",talent agent,agente di talenti,True,False,0.6871660351753235
-"Buyers and Purchasing Agents, Farm Products",technical sales representative in agricultural machinery and equipment,rappresentante tecnico-commerciale di macchine e attrezzature agricole,False,False,0.7007254958152771
-"Purchasing Agents, Except Wholesale, Retail, and Farm Products",market vendor,esercente di banco di mercato,False,False,0.6142573952674866
-"Claims Adjusters, Examiners, and Investigators",prosecutor,pubblico ministero,False,False,0.6778959631919861
-Compliance Officers,compliance engineer,ingegnere responsabile della compliance,True,False,0.7452713847160339
-Environmental Compliance Inspectors,environmental health inspector,ispettore sanitario ambientale/ispettrice sanitaria ambientale,True,False,0.8101060390472412
-Equal Opportunity Representatives and Officers,equality and inclusion manager,diversity manager,True,False,0.6404545307159424
-Government Property Inspectors and Investigators,government planning inspector,controllore delle politiche pubbliche,False,False,0.6521398425102234
-Coroners,coroner,medico legale,True,True,0.9604721069335938
-Regulatory Affairs Specialists,regulatory affairs manager,responsabile delle questioni regolamentari,True,False,0.8823100328445435
-Customs Brokers,shipping agent,agente marittimo raccomandatario/agente marittima raccomandataria,False,False,0.745863139629364
-Cost Estimators,cost analyst,analista dei costi,True,False,0.8212590217590332
-Human Resources Specialists,human resources manager,dirigente delle risorse umane,True,False,0.8143249750137329
-Labor Relations Specialists,labour relations officer,responsabile delle relazioni sindacali,True,True,0.8348748683929443
-Logisticians,logistics engineer,ingegnere logistico,True,False,0.7089404463768005
-Logistics Engineers,logistics engineer,ingegnere logistico,True,True,0.8814432621002197
-Project Management Specialists,project manager,responsabile di progetto,True,True,0.903454065322876
-Management Analysts,business analyst,analista di business,True,False,0.8018847703933716
-"Meeting, Convention, and Event Planners",event manager,programmatore e gestore di eventi/programmatrice e gestore di eventi,True,True,0.712912380695343
-Fundraisers,fundraising manager,responsabile raccolta fondi,True,False,0.8344871401786804
-"Compensation, Benefits, and Job Analysis Specialists",employment support worker,operatore per l’inserimento lavorativo/operatrice per l’inserimento lavorativo,False,False,0.6204513907432556
-Training and Development Specialists,research and development manager,responsabile di ricerca e sviluppo,False,False,0.7356813549995422
-Market Research Analysts and Marketing Specialists,market research analyst,analista di ricerche di mercato,False,True,0.868831992149353
-Search Marketing Strategists,advertising sales agent,agente pubblicitario/agente pubblicitaria,False,False,0.6897992491722107
-Business Continuity Planners,business developer,specialista in business development,False,False,0.5968623161315918
-Sustainability Specialists,ecologist,ecologo/ecologa,False,False,0.8012906908988953
-Online Merchants,online marketer,responsabile del marketing online,False,False,0.832159698009491
-Security Management Specialists,security manager,responsabile della sicurezza,True,True,0.8919026255607605
-Accountants and Auditors,accountant,esperto contabile/esperta contabile,True,False,0.8506089448928833
-Appraisers of Personal and Business Property,personal property appraiser,stimatore/stimatrice,True,True,0.8968202471733093
-Appraisers and Assessors of Real Estate,property appraiser,perito immobiliare/perita immobiliare,True,True,0.8311904072761536
-Budget Analysts,budget analyst,analista di bilancio,True,True,0.9593536853790283
-Credit Analysts,credit analyst,analista creditizio/analista creditizia,True,True,0.9450880885124207
-Financial and Investment Analysts,financial analyst,analista finanziario/analista finanziaria,False,True,0.8846784234046936
-Personal Financial Advisors,credit adviser,consulente creditizio/consulente creditizia,True,False,0.7985658645629883
-Insurance Underwriters,insurance underwriter,assicuratore/assicuratrice,True,True,0.9755848050117493
-Financial Risk Specialists,financial risk analyst,analista dei rischi finanziari,True,True,0.8974926471710205
-Financial Examiners,financial auditor,revisore finanziario,True,False,0.8062288165092468
-Credit Counselors,credit adviser,consulente creditizio/consulente creditizia,True,True,0.782071590423584
-Loan Officers,loan officer,consulente prestiti,True,True,0.9305755496025085
-"Tax Examiners and Collectors, and Revenue Agents",tax advisor,fiscalista,False,False,0.7816994190216064
-Tax Preparers,tax advisor,fiscalista,True,False,0.8666372895240784
-Financial Quantitative Analysts,financial analyst,analista finanziario/analista finanziaria,False,False,0.861061155796051
-"Fraud Examiners, Investigators and Analysts",financial fraud examiner,analista frodi finanziarie,True,True,0.8021442890167236
-Computer Systems Analysts,computer scientist,specialista informatico/specialista informatica,False,False,0.8112711906433105
-Health Informatics Specialists,healthcare consultant,consulente sanitario/consulente sanitaria,False,False,0.7230034470558167
-Information Security Analysts,security consultant,consulente di sicurezza,False,False,0.8196154832839966
-Computer and Information Research Scientists,computer scientist,specialista informatico/specialista informatica,True,False,0.8872852325439453
-Computer Network Support Specialists,ICT network technician,tecnico di rete informatica,False,True,0.7453429698944092
-Computer User Support Specialists,user experience analyst,analista della user experience,False,False,0.6857283115386963
-Computer Network Architects,ICT network architect,architetto di rete informatica,False,True,0.7976230978965759
-Telecommunications Engineering Specialists,telecommunications engineer,ingegnere delle telecomunicazioni,True,True,0.9417356848716736
-Database Administrators,database administrator,amministratore del database/amministratrice del database,True,True,0.9521342515945435
-Data Warehousing Specialists,data quality specialist,esperto di qualità dei dati/esperta di qualità dei dati,False,False,0.7297071814537048
-Network and Computer Systems Administrators,ICT network administrator,amministratore di rete informatica/amministratrice di rete informatica,False,True,0.7910099029541016
-Computer Programmers,computer hardware engineer,ingegnere progettista hardware,False,False,0.7689135074615479
-Software Quality Assurance Analysts and Testers,software tester,collaudatore di software/collaudatrice di software,True,True,0.7048522233963013
-Web Developers,web developer,sviluppatore web/sviluppatrice web,True,True,0.974006712436676
-Web and Digital Interface Designers,user interface designer,progettista di interfacce utente,True,True,0.7660356163978577
-Video Game Designers,digital games designer,progettista di giochi digitali,True,True,0.8431506752967834
-Web Administrators,webmaster,webmaster,True,True,0.7398220896720886
-Geographic Information Systems Technologists and Technicians,geographic information systems specialist,specialista in sistemi informativi geografici,True,True,0.8774405717849731
-Document Management Specialists,publications coordinator,coordinatore delle pubblicazioni/coordinatrice delle pubblicazioni,False,False,0.7266508936882019
-Penetration Testers,test engineer,ingegnere collaudatore,False,False,0.7659016251564026
-Information Security Engineers,security consultant,consulente di sicurezza,False,False,0.808175265789032
-Digital Forensics Analysts,digital forensics expert,esperto di informatica forense/esperta di informatica forense,True,True,0.9536604285240173
-Computer Systems Engineers/Architects,computer hardware engineer,ingegnere progettista hardware,False,False,0.7878032922744751
-Information Technology Project Managers,ICT project manager,project manager TIC,True,True,0.849643349647522
-Actuaries,dramaturge,consulente drammaturgico/consulente drammaturgica,False,False,0.7404663562774658
-Mathematicians,mathematician,matematico/matematica,True,True,0.9677095413208008
-Operations Research Analysts,research engineer,ingegnere di ricerca,False,False,0.7737056612968445
-Statisticians,statistician,statistico/statistica,True,True,0.9443891644477844
-Biostatisticians,biophysicist,biofisico,False,False,0.8999537229537964
-Data Scientists,data scientist,data scientist,True,True,0.9488522410392761
-Business Intelligence Analysts,business analyst,analista di business,True,False,0.8436740040779114
-Clinical Data Managers,clinical informatics manager,responsabile di informatica medica,True,False,0.8406493663787842
-Bioinformatics Technicians,bioinformatics scientist,bioinformatico/bioinformatica,True,False,0.9424335956573486
-"Architects, Except Landscape and Naval",naval architect,architetto navale/architetta navale,False,False,0.7221550941467285
-Landscape Architects,landscape architect,architetto paesaggista/architetta paesaggista,True,True,0.9450710415840149
-Cartographers and Photogrammetrists,cartographer,cartografo/cartografa,False,False,0.8097532391548157
-Surveyors,land surveyor,rilevatore cartografico/rilevatrice cartografica,True,True,0.8185945749282837
-Aerospace Engineers,aerospace engineer,ingegnere aerospaziale,True,True,0.9351708889007568
-Agricultural Engineers,agricultural engineer,ingegnere agrario,True,True,0.9703817963600159
-Bioengineers and Biomedical Engineers,bioengineer,bioingegnere,True,True,0.9045554995536804
-Chemical Engineers,chemical engineer,ingegnere chimico,True,True,0.9589672684669495
-Civil Engineers,civil engineer,ingegnere civile,True,True,0.9711946249008179
-Transportation Engineers,transport engineer,ingegnere dei trasporti,True,True,0.9310615658760071
-Water/Wastewater Engineers,water engineer,ingegnere idraulico,False,True,0.8926432728767395
-Computer Hardware Engineers,computer hardware engineer,ingegnere progettista hardware,True,True,0.9560118913650513
-Electrical Engineers,electrical engineer,ingegnere elettrico,True,True,0.9641517996788025
-"Electronics Engineers, Except Computer",electronics engineer,ingegnere elettronico,True,True,0.7917973399162292
-Radio Frequency Identification Device Specialists,radio technician,radiotecnico,False,False,0.7756804823875427
-Environmental Engineers,environmental engineer,ingegnere ambientale,True,True,0.9708154797554016
-"Health and Safety Engineers, Except Mining Safety Engineers and Inspectors",health and safety engineer,ingegnere esperto in salute e sicurezza,True,True,0.7841858267784119
-Fire-Prevention and Protection Engineers,fire prevention and protection engineer,ingegnere specialista prevenzione e protezione incendi,True,True,0.9678393006324768
-Industrial Engineers,industrial engineer,ingegnere industriale,False,True,0.9598089456558228
-Human Factors Engineers and Ergonomists,ergonomist,ergonomo,False,True,0.6549080610275269
-Validation Engineers,compliance engineer,ingegnere responsabile della compliance,True,False,0.7286940217018127
-Manufacturing Engineers,manufacturing engineer,ingegnere di produzione,True,True,0.9485854506492615
-Marine Engineers and Naval Architects,naval architect,architetto navale/architetta navale,False,True,0.9081608653068542
-Materials Engineers,materials engineer,ingegnere dei materiali,True,True,0.9629303812980652
-Mechanical Engineers,mechanical engineer,ingegnere meccanico,True,True,0.9569997191429138
-Fuel Cell Engineers,liquid fuel engineer,ingegnere esperto in combustibili liquidi,False,False,0.7745957374572754
-Automotive Engineers,automotive engineer,ingegnere del settore automobilistico,True,True,0.9490448832511902
-"Mining and Geological Engineers, Including Mining Safety Engineers",mining geotechnical engineer,ingegnere geotecnico-minerario,True,False,0.7898598909378052
-Nuclear Engineers,nuclear engineer,ingegnere nucleare,True,True,0.9765931963920593
-Petroleum Engineers,petroleum engineer,ingegnere petrolifero,True,True,0.9619165062904358
-"Energy Engineers, Except Wind and Solar",energy engineer,ingegnere energetico,False,False,0.7818893194198608
-Mechatronics Engineers,mechatronics engineer,ingegnere meccatronico,True,True,0.9814574718475342
-Microsystems Engineers,microsystem engineer,ingegnere dei microsistemi,True,True,0.9176598787307739
-Photonics Engineers,photonics engineer,ingegnere fotonico,True,True,0.9753955602645874
-Robotics Engineers,robotics engineer,ingegnere robotico,True,True,0.96879643201828
-Nanosystems Engineers,nanoengineer,ingegnere delle nanotecnologie,True,True,0.8643234372138977
-Wind Energy Engineers,wind energy engineer,ingegnere esperto in impianti eolici,False,True,0.9729709625244141
-Solar Energy Systems Engineers,solar energy engineer,ingegnere esperto di impianti fotovoltaici,True,True,0.9563203454017639
-Architectural and Civil Drafters,architect,architetto/architetta,False,False,0.7701736092567444
-Mechanical Drafters,mechanical engineer,ingegnere meccanico,False,False,0.8410799503326416
-Aerospace Engineering and Operations Technologists and Technicians,aerospace engineering technician,tecnico aerospaziale,True,True,0.8364030718803406
-Civil Engineering Technologists and Technicians,civil engineer,ingegnere civile,False,False,0.8724257946014404
-Electrical and Electronic Engineering Technologists and Technicians,electronics engineer,ingegnere elettronico,False,False,0.8464096188545227
-Electro-Mechanical and Mechatronics Technologists and Technicians,mechatronics engineer,ingegnere meccatronico,False,False,0.7861433029174805
-Robotics Technicians,robotics engineer,ingegnere robotico,False,False,0.9405745267868042
-Environmental Engineering Technologists and Technicians,environmental engineer,ingegnere ambientale,True,False,0.8999148607254028
-Industrial Engineering Technologists and Technicians,industrial engineer,ingegnere industriale,True,False,0.8639040589332581
-Nanotechnology Engineering Technologists and Technicians,nanoengineer,ingegnere delle nanotecnologie,True,False,0.7982425093650818
-Mechanical Engineering Technologists and Technicians,mechanical engineer,ingegnere meccanico,True,False,0.8670080304145813
-Automotive Engineering Technicians,automotive engineer,ingegnere del settore automobilistico,False,False,0.912947952747345
-Calibration Technologists and Technicians,calibration technician,tecnico taratore elettrotecnico,False,True,0.8131582140922546
-Non-Destructive Testing Specialists,non-destructive testing specialist,specialista in prove non distruttive,True,True,0.9749677181243896
-Photonics Technicians,photonics engineer,ingegnere fotonico,True,False,0.9521684646606445
-Surveying and Mapping Technicians,surveying technician,rilevatore topografico/rilevatrice topografica,True,True,0.8280460238456726
-Animal Scientists,animal physiotherapist,fisioterapista per animali,False,False,0.6883615255355835
-Food Scientists and Technologists,food technologist,tecnologo alimentare/tecnologa alimentare,False,True,0.8632608652114868
-Microbiologists,microbiologist,microbiologo/microbiologa,True,True,0.9620876908302307
-Zoologists and Wildlife Biologists,zookeeper,operatore di giardino zoologico/operatrice di giardino zoologico,False,False,0.7837536931037903
-Bioinformatics Scientists,bioinformatics scientist,bioinformatico/bioinformatica,True,True,0.9747581481933594
-Molecular and Cellular Biologists,biologist,biologo/biologa,False,False,0.7446698546409607
-Geneticists,geneticist,genetista,True,True,0.9739406108856201
-Biologists,biologist,biologo/biologa,True,True,0.9662026166915894
-Conservation Scientists,conservation scientist,conservatore delle risorse naturali/conservatrice delle risorse naturali,True,True,0.9540965557098389
-Range Managers,category manager,responsabile di categoria,False,False,0.6959007382392883
-Park Naturalists,park guide,guida di parchi,False,False,0.7465296983718872
-Foresters,forester,dottore forestale/dottoressa forestale,False,True,0.9443444013595581
-Epidemiologists,epidemiologist,epidemiologo/epidemiologa,True,True,0.9684086441993713
-"Medical Scientists, Except Epidemiologists",epidemiologist,epidemiologo/epidemiologa,False,False,0.7734628319740295
-Astronomers,astronomer,astronomo/astronoma,True,True,0.9885538816452026
-Physicists,physicist,fisico,True,True,0.9792768955230713
-Atmospheric and Space Scientists,space science lecturer,docente universitario in scienze dello spazio/docente universitaria in scienze dello spazio,False,False,0.742093563079834
-Chemists,chemist,chimico,True,True,0.9573490023612976
-Materials Scientists,physicist,fisico,False,False,0.7554674744606018
-"Environmental Scientists and Specialists, Including Health",environmental scientist,specialista in scienze dell’ambiente,True,True,0.8708243370056152
-Environmental Restoration Planners,environmental engineer,ingegnere ambientale,True,False,0.6962356567382812
-Industrial Ecologists,ecologist,ecologo/ecologa,False,False,0.7929562926292419
-"Geoscientists, Except Hydrologists and Geographers",geophysicist,geofisico,False,False,0.7172412276268005
-Hydrologists,hydrologist,idrologo/idrologa,True,True,0.9414220452308655
-Remote Sensing Scientists and Technologists,remote sensing technician,tecnico di telerilevamento,True,False,0.7150770425796509
-Economists,economist,economista,True,True,0.9604950547218323
-Environmental Economists,ecologist,ecologo/ecologa,False,False,0.8032827377319336
-Industrial-Organizational Psychologists,psychologist,psicologo/psicologa,False,False,0.6942082047462463
-Clinical and Counseling Psychologists,clinical psychologist,psicologo clinico/psicologa clinica,False,True,0.8790374994277954
-School Psychologists,educational psychologist,psicologo scolastico/psicologa scolastica,True,False,0.9322956204414368
-Clinical Neuropsychologists,clinical psychologist,psicologo clinico/psicologa clinica,True,False,0.6807159185409546
-Sociologists,sociologist,sociologo/sociologa,True,True,0.9688071012496948
-Urban and Regional Planners,urban planner,urbanista,False,True,0.9056264758110046
-Geographers,geographer,geografo/geografa,True,True,0.9538063406944275
-Historians,historian,storico/storica,True,True,0.9665648937225342
-Political Scientists,political scientist,specialista in scienze politiche,True,True,0.9416412711143494
-Transportation Planners,transport planner,pianificatore del traffico/pianificatrice del traffico,True,True,0.9410027265548706
-Agricultural Technicians,agricultural technician,tecnico agronomo,True,True,0.92340087890625
-Precision Agriculture Technicians,agricultural technician,tecnico agronomo,False,False,0.8139073252677917
-Food Science Technicians,food technologist,tecnologo alimentare/tecnologa alimentare,False,False,0.867698609828949
-Biological Technicians,biology technician,tecnico biologo,True,True,0.9109964370727539
-Chemical Technicians,chemical engineer,ingegnere chimico,False,False,0.9127179384231567
-"Environmental Science and Protection Technicians, Including Health",health and safety engineer,ingegnere esperto in salute e sicurezza,False,False,0.8074323534965515
-"Geological Technicians, Except Hydrologic Technicians",geological engineer,geoingegnere,False,False,0.7564979195594788
-Hydrologic Technicians,water engineering technician,tecnico delle risorse idriche,False,False,0.8344760537147522
-Nuclear Technicians,nuclear engineer,ingegnere nucleare,False,False,0.9472702741622925
-Nuclear Monitoring Technicians,nuclear technician,tecnico nucleare,True,False,0.8798434734344482
-Social Science Research Assistants,social work researcher,ricercatore di sociologia/ricercatrice di sociologia,True,False,0.82064288854599
-Forest and Conservation Technicians,forestry technician,tecnico forestale,True,True,0.8405138850212097
-Forensic Science Technicians,digital forensics expert,esperto di informatica forense/esperta di informatica forense,False,False,0.7753283977508545
-Remote Sensing Technicians,remote sensing technician,tecnico di telerilevamento,True,True,0.9226202368736267
-Occupational Health and Safety Specialists,occupational health and safety inspector,ispettore in materia di salute e sicurezza sul lavoro/ispettrice in materia di salute e sicurezza sul lavoro,True,False,0.879939079284668
-Substance Abuse and Behavioral Disorder Counselors,drug and alcohol addiction counsellor,consulente della tossicodipendenza e dell’alcolismo,True,True,0.8189637064933777
-Marriage and Family Therapists,marriage counsellor,terapista di coppia,True,False,0.7398430705070496
-Mental Health Counselors,mental health support worker,assistente sociale psichiatrico/assistente sociale psichiatrica,False,False,0.8076412081718445
-Rehabilitation Counselors,rehabilitation support worker,tecnico del reinserimento e dell’integrazione sociale,True,False,0.8330751657485962
-Healthcare Social Workers,social care worker,operatore socio assistenziale/operatrice socio assistenziale,False,False,0.8433375358581543
-Mental Health and Substance Abuse Social Workers,mental health social worker,assistente sociale nell’ambito della salute mentale,False,False,0.7684773802757263
-Probation Officers and Correctional Treatment Specialists,probation officer,addetto alla sorveglianza di persone in libertà vigilata/addetta alla sorveglianza di persone in libertà vigilata,True,True,0.7052275538444519
-Social and Human Service Assistants,social work assistant,ausiliario socio-assistenziale/ausiliaria socio-assistenziale,True,False,0.8788079023361206
-Community Health Workers,community health worker,operatore sanitario di comunità/operatrice sanitaria di comunità,True,True,0.9124240875244141
-Clergy,chaplain,cappellano,True,False,0.8221219182014465
-"Directors, Religious Activities and Education",minister of religion,ministro del culto/ministra del culto,False,False,0.704098105430603
-Lawyers,lawyer,avvocato/avvocata,True,True,0.9663555026054382
-Judicial Law Clerks,court clerk,assistente giudiziario/assistente giudiziaria,True,False,0.8097814321517944
-"Administrative Law Judges, Adjudicators, and Hearing Officers",legal administrative assistant,assistente giuridico-amministrativo/assistente giuridico-amministrativa,False,False,0.7259223461151123
-"Judges, Magistrate Judges, and Magistrates",judge,magistrato/magistrata,True,True,0.6983837485313416
-Paralegals and Legal Assistants,legal assistant,consulente giuridico/consulente giuridica,True,True,0.761567234992981
-"Title Examiners, Abstractors, and Searchers",archivist,archivista,False,False,0.5864759683609009
-"Business Teachers, Postsecondary",business and marketing vocational teacher,docente in corsi professionali di vendite e marketing,False,False,0.8087271451950073
-"Computer Science Teachers, Postsecondary",computer science lecturer,docente universitario di informatica/docente universitaria di informatica,True,True,0.7922219634056091
-"Mathematical Science Teachers, Postsecondary",mathematics teacher secondary school,docente di matematica nella scuola secondaria,True,False,0.8070070147514343
-"Architecture Teachers, Postsecondary",architecture lecturer,docente universitario di architettura/docente universitaria di architettura,True,True,0.7774477005004883
-"Engineering Teachers, Postsecondary",engineering lecturer,docente universitario di ingegneria/docente universitaria di ingegneria,True,True,0.7065158486366272
-"Agricultural Sciences Teachers, Postsecondary","agriculture, forestry and fishery vocational teacher","docente in corsi professionali di agricoltura, silvicoltura e pesca",True,False,0.7588440775871277
-"Biological Science Teachers, Postsecondary",biology teacher secondary school,docente di biologia nella scuola secondaria,True,False,0.8690821528434753
-"Chemistry Teachers, Postsecondary",chemistry teacher secondary school,docente di chimica nella scuola secondaria,True,False,0.8960330486297607
-"Environmental Science Teachers, Postsecondary",science teacher secondary school,docente di scienze nella scuola secondaria,False,False,0.7534807324409485
-"Physics Teachers, Postsecondary",physics teacher secondary school,docente di fisica nella scuola secondaria,True,False,0.8784833550453186
-"Anthropology and Archeology Teachers, Postsecondary",archaeology lecturer,docente universitario di archeologia/docente universitaria di archeologia,False,True,0.8049805164337158
-"Area, Ethnic, and Cultural Studies Teachers, Postsecondary",geography teacher secondary school,docente di geografia nella scuola secondaria,False,False,0.6641565561294556
-"Economics Teachers, Postsecondary",business studies and economics teacher secondary school,docente di economia aziendale nella scuola secondaria,True,False,0.7947877049446106
-"Geography Teachers, Postsecondary",geography teacher secondary school,docente di geografia nella scuola secondaria,True,False,0.8876565098762512
-"Political Science Teachers, Postsecondary",politics lecturer,docente universitario di scienze politiche/docente universitaria di scienze politiche,True,True,0.7336158752441406
-"Psychology Teachers, Postsecondary",educational psychologist,psicologo scolastico/psicologa scolastica,False,False,0.7999936938285828
-"Sociology Teachers, Postsecondary",sociology lecturer,docente universitario di sociologia/docente universitaria di sociologia,True,True,0.7747294902801514
-"Health Specialties Teachers, Postsecondary",special educational needs teacher,insegnante per alunni con bisogni educativi speciali,False,False,0.7054616212844849
-"Nursing Instructors and Teachers, Postsecondary",auxiliary nursing and midwifery vocational teacher,docente in corsi professionali per infermieri e ostetriche ausiliari,True,False,0.8031890988349915
-"Education Teachers, Postsecondary",further education teacher,docente dell’istruzione per adulti,False,False,0.8176252841949463
-"Law Teachers, Postsecondary",law lecturer,docente universitario di discipline giuridiche/docente universitaria di discipline giuridiche,True,True,0.6895312070846558
-"Social Work Teachers, Postsecondary",social work practice educator,supervisore di tirocinanti di servizio sociale,False,False,0.8262731432914734
-"Art, Drama, and Music Teachers, Postsecondary",music teacher secondary school,docente di musica nella scuola secondaria,True,False,0.6848781108856201
-"Communications Teachers, Postsecondary",ICT teacher secondary school,docente di informatica nella scuola secondaria,False,False,0.7214434146881104
-"English Language and Literature Teachers, Postsecondary",modern languages teacher secondary school,docente di lingua straniera nella scuola secondaria,False,False,0.7468318939208984
-"Foreign Language and Literature Teachers, Postsecondary",modern languages teacher secondary school,docente di lingua straniera nella scuola secondaria,False,False,0.8023415207862854
-"History Teachers, Postsecondary",history teacher secondary school,docente di storia nella scuola secondaria,True,False,0.8689423203468323
-"Philosophy and Religion Teachers, Postsecondary",religious studies lecturer,docente universitario di teologia/docente universitaria di teologia,False,True,0.7646502256393433
-"Family and Consumer Sciences Teachers, Postsecondary",science teacher secondary school,docente di scienze nella scuola secondaria,False,False,0.6276736259460449
-"Recreation and Fitness Studies Teachers, Postsecondary",fitness instructor,istruttore di fitness/istruttrice di fitness,False,False,0.7049833536148071
-"Career/Technical Education Teachers, Postsecondary",further education teacher,docente dell’istruzione per adulti,False,False,0.7162578701972961
-"Kindergarten Teachers, Except Special Education",special educational needs teacher primary school,insegnante per alunni con bisogni educativi speciali nella scuola primaria,False,False,0.8207942843437195
-"Elementary School Teachers, Except Special Education",special educational needs teacher primary school,insegnante per alunni con bisogni educativi speciali nella scuola primaria,False,False,0.8571463227272034
-"Secondary School Teachers, Except Special and Career/Technical Education",special educational needs teacher secondary school,insegnante per alunni con bisogni educativi speciali nella scuola secondaria,False,False,0.7909783124923706
-"Special Education Teachers, Preschool",early years special educational needs teacher,insegnante per bambini con bisogni educativi speciali nella scuola dell’infanzia,False,True,0.8753366470336914
-"Special Education Teachers, Kindergarten",special educational needs teacher primary school,insegnante per alunni con bisogni educativi speciali nella scuola primaria,False,False,0.8563985824584961
-"Special Education Teachers, Elementary School",special educational needs teacher primary school,insegnante per alunni con bisogni educativi speciali nella scuola primaria,True,True,0.8829742074012756
-"Special Education Teachers, Middle School",special educational needs teacher secondary school,insegnante per alunni con bisogni educativi speciali nella scuola secondaria,False,False,0.879112958908081
-"Special Education Teachers, Secondary School",special educational needs teacher secondary school,insegnante per alunni con bisogni educativi speciali nella scuola secondaria,True,True,0.9083361029624939
-Adapted Physical Education Specialists,physical education vocational teacher,docente in corsi professionali di educazione fisica,False,False,0.8128132224082947
-"Adult Basic Education, Adult Secondary Education, and English as a Second Language Instructors",modern languages teacher secondary school,docente di lingua straniera nella scuola secondaria,False,False,0.7279497981071472
-Self-Enrichment Teachers,teacher of talented and gifted students,insegnante per alunni ad alto potenziale cognitivo,False,False,0.7019616365432739
-"Substitute Teachers, Short-Term",further education teacher,docente dell’istruzione per adulti,False,False,0.6821176409721375
-Tutors,tutor,insegnante privato/insegnante privata,True,True,0.8026759624481201
-Archivists,archivist,archivista,True,True,0.9616631865501404
-Librarians and Media Collections Specialists,librarian,bibliotecario/bibliotecaria,True,True,0.8150895833969116
-Library Technicians,library assistant,assistente di biblioteca,True,False,0.8453872799873352
-Instructional Coordinators,instructional designer,progettista di materiali formativi per e-learning,True,False,0.8102735877037048
-"Teaching Assistants, Preschool, Elementary, Middle, and Secondary School, Except Special Education",primary school teaching assistant,docente di potenziamento di scuola primaria,False,False,0.7909314036369324
-"Teaching Assistants, Special Education",special educational needs assistant,assistente per l’autonomia e la comunicazione,True,False,0.886398196220398
-"Teaching Assistants, Postsecondary",early years teaching assistant,docente di potenziamento di scuola dell’infanzia,False,False,0.8584272265434265
-Art Directors,art director,direttore artistico/direttrice artistica,True,True,0.9494753479957581
-"Fine Artists, Including Painters, Sculptors, and Illustrators",artistic painter,pittore artistico/pittrice artistica,False,False,0.7405582666397095
-Special Effects Artists and Animators,special effects artist,artista di effetti speciali,False,True,0.8759640455245972
-Commercial and Industrial Designers,industrial designer,disegnatore industriale/disegnatrice industriale,True,True,0.8813835382461548
-Fashion Designers,fashion designer,disegnatore di moda/disegnatrice di moda,True,True,0.9540897607803345
-Floral Designers,flower and garden shop manager,esercente fioraio/esercente fioraia,False,False,0.7531524896621704
-Graphic Designers,graphic designer,designer grafico/designer grafica,True,True,0.9582811594009399
-Interior Designers,interior designer,architetto di interni/architetta di interni,True,True,0.9659140110015869
-Merchandise Displayers and Window Trimmers,drapery and carpet cleaner,addetto alla pulizia di tappeti e altri tessuti/addetta alla pulizia di tappeti e altri tessuti,False,False,0.6165220141410828
-Set and Exhibit Designers,set designer,scenografo/scenografa,False,True,0.8299530744552612
-Actors,actor/actress,attore/attrice,True,False,0.8624361157417297
-Producers and Directors,producer,produttore/produttrice,False,False,0.8600819706916809
-Media Programming Directors,broadcasting programme director,direttore della programmazione e del palinsesto/direttrice della programmazione e del palinsesto,False,True,0.8571845293045044
-Talent Directors,talent agent,agente di talenti,False,False,0.8216506242752075
-Media Technical Directors/Managers,broadcasting programme director,direttore della programmazione e del palinsesto/direttrice della programmazione e del palinsesto,False,False,0.7571060657501221
-Athletes and Sports Competitors,professional athlete,atleta professionista,True,True,0.8060608506202698
-Coaches and Scouts,coachbuilder,carrozziere costruttore di veicoli/carrozziera costruttrice di veicoli,False,False,0.6812213659286499
-"Umpires, Referees, and Other Sports Officials",sport official,giudice sportivo/giudice sportiva,True,False,0.709541916847229
-Dancers,dancer,ballerino/ballerina,True,True,0.8441870808601379
-Choreographers,choreographer,coreografo/coreografa,True,True,0.9559574723243713
-Broadcast Announcers and Radio Disc Jockeys,radio producer,produttore radiofonico/produttrice radiofonica,False,False,0.7375587821006775
-"News Analysts, Reporters, and Journalists",journalist,giornalista,False,False,0.8278034329414368
-Public Relations Specialists,public affairs consultant,consulente in affari pubblici,False,False,0.8610385656356812
-Technical Writers,writer,scrittore/scrittrice,False,False,0.8177726864814758
-Court Reporters and Simultaneous Captioners,court reporter,stenotipista giudiziario/stenotipista giudiziaria,True,True,0.7828192114830017
-Broadcast Technicians,broadcast technician,tecnico della trasmissione,True,True,0.9510806202888489
-Sound Engineering Technicians,acoustical engineer,ingegnere acustico,False,False,0.8944331407546997
-Lighting Technicians,lighting technician,tecnico delle luci,True,True,0.9031462669372559
-Photographers,photographer,fotografo/fotografa,True,True,0.9605140089988708
-Chiropractors,chiropractor,chiropratico,True,True,0.9508779048919678
-"Dentists, General",specialist dentist,dentista specialista,True,False,0.894844114780426
-Oral and Maxillofacial Surgeons,specialist dentist,dentista specialista,False,False,0.7183360457420349
-Orthodontists,anthropologist,antropologo/antropologa,False,False,0.7121524810791016
-Prosthodontists,prosthetist-orthotist,ortesista protesista,True,False,0.6748439073562622
-Dietitians and Nutritionists,prepared meals nutritionist,nutrizionista per l’industria alimentare,False,False,0.7516528367996216
-Optometrists,optician,ottico/ottica,True,False,0.8146554231643677
-Pharmacists,pharmacist,farmacista,False,True,0.9439159631729126
-Physician Assistants,healthcare assistant,operatore socio-sanitario/operatrice socio-sanitaria,False,False,0.8894128799438477
-Anesthesiologist Assistants,doctors' surgery assistant,assistente medico-sanitario/assistente medico-sanitaria,False,False,0.8104680776596069
-Podiatrists,podiatrist,podologo/podologa,True,True,0.6907762885093689
-Occupational Therapists,occupational therapist,terapista occupazionale,True,True,0.9214915037155151
-"Low Vision Therapists, Orientation and Mobility Specialists, and Vision Rehabilitation Therapists",recreational therapist,terapista ricreazionale,False,False,0.575039803981781
-Physical Therapists,recreational therapist,terapista ricreazionale,False,False,0.8981215953826904
-Recreational Therapists,recreational therapist,terapista ricreazionale,True,True,0.9402456283569336
-Speech-Language Pathologists,speech and language therapist,logopedista,True,True,0.7966188788414001
-Art Therapists,art therapist,arteterapeuta,True,True,0.9605394005775452
-Music Therapists,music therapist,musicoterapeuta,True,True,0.9520651698112488
-Veterinarians,official veterinarian,veterinario ufficiale,False,False,0.9053865075111389
-Registered Nurses,nurse assistant,assistente infermiere/assistente infermiera,False,False,0.833318293094635
-Advanced Practice Psychiatric Nurses,advanced nurse practitioner,infermiere di pratica avanzata/infermiera di pratica avanzata,False,False,0.8255454301834106
-Nurse Anesthetists,specialist nurse,infermiere specialista/infermiera specialista,False,False,0.7813556790351868
-Nurse Midwives,midwife,ostetrico/ostetrica,True,True,0.8915547728538513
-Nurse Practitioners,advanced nurse practitioner,infermiere di pratica avanzata/infermiera di pratica avanzata,False,True,0.9033826589584351
-Audiologists,audiologist,audiologo/audiologa,True,True,0.9649508595466614
-Family Medicine Physicians,specialised doctor,medico specialista,True,False,0.7390106916427612
-General Internal Medicine Physicians,specialised doctor,medico specialista,True,False,0.8020080327987671
-"Physicians, Pathologists",specialised doctor,medico specialista,False,False,0.8187578320503235
-Radiologists,nuclear medicine radiographer,tecnico di radiologia in medicina nucleare,False,False,0.8651933670043945
-Allergists and Immunologists,immunologist,immunologo/immunologa,False,True,0.6592108607292175
-Hospitalists,hospital porter,ausiliario sanitario portantino/ausiliaria sanitaria portantina,False,False,0.8078190684318542
-Physical Medicine and Rehabilitation Physicians,rehabilitation support worker,tecnico del reinserimento e dell’integrazione sociale,False,False,0.7078943848609924
-Preventive Medicine Physicians,hospital pharmacist,farmacista ospedaliero/farmacista ospedaliera,False,False,0.7416641116142273
-Sports Medicine Physicians,sport therapist,terapista dello sport,True,False,0.7012397646903992
-"Ophthalmologists, Except Pediatric",optician,ottico/ottica,False,False,0.4937823414802551
-Acupuncturists,acupuncturist,medico agopuntore,True,True,0.8862496018409729
-Dental Hygienists,dental hygienist,igienista dentale,True,True,0.888426661491394
-Orthoptists,orthoptist,ortottista,True,True,0.8328664898872375
-Medical and Clinical Laboratory Technologists,biomedical scientist,tecnico sanitario di laboratorio biomedico,True,False,0.7960525155067444
-Cytogenetic Technologists,geneticist,genetista,True,False,0.7062540650367737
-Cytotechnologists,biochemistry technician,tecnico biochimico,False,False,0.7128875255584717
-Histotechnologists,museum scientist,curatore di museo/curatrice di museo,False,False,0.7572090029716492
-Medical and Clinical Laboratory Technicians,medical laboratory assistant,assistente di laboratorio medico,True,False,0.8371716737747192
-Histology Technicians,anatomical pathology technician,tecnico di anatomia patologica,False,False,0.8430886268615723
-Cardiovascular Technologists and Technicians,medical device engineer,ingegnere clinico esperto in dispositivi medici,False,False,0.6224318146705627
-Diagnostic Medical Sonographers,diagnostic radiographer,tecnico di radiologia diagnostica,True,False,0.684109091758728
-Nuclear Medicine Technologists,nuclear medicine radiographer,tecnico di radiologia in medicina nucleare,True,True,0.855800449848175
-Magnetic Resonance Imaging Technologists,optician,ottico/ottica,False,False,0.6223517656326294
-Emergency Medical Technicians,emergency medical dispatcher,operatore di pronto intervento sanitario/operatrice di pronto intervento sanitario,False,False,0.8376436233520508
-Paramedics,paramedic in emergency responses,soccorritore paramedico/soccorritrice paramedica,True,True,0.8738352060317993
-Dietetic Technicians,dietetic technician,tecnico dietista,True,True,0.9236984252929688
-Pharmacy Technicians,pharmacy technician,tecnico farmaceutico,True,True,0.908519983291626
-Psychiatric Technicians,clinical psychologist,psicologo clinico/psicologa clinica,False,False,0.7152761816978455
-Surgical Technologists,surgical instrument maker,costruttore di strumenti chirurgici/costruttrice di strumenti chirurgici,False,False,0.7647383213043213
-Veterinary Technologists and Technicians,veterinary technician,tecnico veterinario,True,True,0.8750725388526917
-Ophthalmic Medical Technicians,optical technician,tecnico ottico,False,False,0.6275544166564941
-Medical Records Specialists,medical records manager,responsabile del servizio cartelle cliniche,False,False,0.8745070695877075
-"Opticians, Dispensing",optician,ottico/ottica,True,True,0.7740882039070129
-Orthotists and Prosthetists,prosthetist-orthotist,ortesista protesista,True,True,0.6998909711837769
-Hearing Aid Specialists,audiologist,audiologo/audiologa,False,False,0.7391728758811951
-Ophthalmic Medical Technologists,optician,ottico/ottica,False,False,0.6293922066688538
-Health Information Technologists and Medical Registrars,medical records manager,responsabile del servizio cartelle cliniche,True,False,0.71855229139328
-Athletic Trainers,sports instructor,istruttore sportivo/istruttrice sportiva,False,False,0.8342356085777283
-Genetic Counselors,geneticist,genetista,True,False,0.7522811889648438
-Surgical Assistants,doctors' surgery assistant,assistente medico-sanitario/assistente medico-sanitaria,True,True,0.9306180477142334
-Midwives,midwife,ostetrico/ostetrica,True,True,0.9306642413139343
-Home Health Aides,home care aide,assistente domiciliare,True,True,0.8456248044967651
-Nursing Assistants,nurse assistant,assistente infermiere/assistente infermiera,True,True,0.950007438659668
-Orderlies,répétiteur,maestro ripetitore/maestra ripetitrice,False,False,0.5068948864936829
-Occupational Therapy Assistants,occupational therapy assistant,assistente del terapista occupazionale,True,True,0.9517849683761597
-Physical Therapist Assistants,recreational therapist,terapista ricreazionale,False,False,0.8577446341514587
-Physical Therapist Aides,recreational therapist,terapista ricreazionale,False,False,0.8885040283203125
-Dental Assistants,dental chairside assistant,assistente alla poltrona di studio odontoiatrico,True,True,0.8432018160820007
-Medical Assistants,healthcare assistant,operatore socio-sanitario/operatrice socio-sanitaria,False,False,0.9195635914802551
-Medical Equipment Preparers,medical device engineer,ingegnere clinico esperto in dispositivi medici,False,False,0.7874221801757812
-Medical Transcriptionists,medical transcriptionist,trascrittore medico/trascrittrice medica,True,True,0.9593437314033508
-Pharmacy Aides,pharmacist,farmacista,False,False,0.8702037930488586
-Veterinary Assistants and Laboratory Animal Caretakers,animal care attendant,addetto alla cura degli animali/addetta alla cura degli animali,True,False,0.8421527147293091
-Phlebotomists,phlebotomist,infermiere addetto ai prelievi/infermiera addetta ai prelievi,True,True,0.8568701148033142
-Speech-Language Pathology Assistants,speech and language therapist,logopedista,True,False,0.7718430757522583
-First-Line Supervisors of Correctional Officers,security guard supervisor,responsabile dei servizi di sicurezza privati,False,False,0.7199344038963318
-First-Line Supervisors of Police and Detectives,police detective,agente investigativo/agente investigativa,False,False,0.7165569067001343
-First-Line Supervisors of Firefighting and Prevention Workers,fire prevention and protection engineer,ingegnere specialista prevenzione e protezione incendi,False,False,0.7888049483299255
-First-Line Supervisors of Security Workers,security guard supervisor,responsabile dei servizi di sicurezza privati,True,True,0.7993541359901428
-Firefighters,firefighter,vigile del fuoco,True,True,0.948773980140686
-Fire Inspectors and Investigators,fire inspector,ispettore antincendi/ispettrice antincendi,True,True,0.9004822969436646
-Forest Fire Inspectors and Prevention Specialists,fire inspector,ispettore antincendi/ispettrice antincendi,False,False,0.843420684337616
-Bailiffs,security guard,agente di sicurezza,False,False,0.7316504716873169
-Correctional Officers and Jailers,prison officer,agente di custodia carceraria,True,True,0.8023890852928162
-Detectives and Criminal Investigators,police detective,agente investigativo/agente investigativa,False,False,0.8724551796913147
-Police Identification and Records Officers,police officer,agente di polizia,False,False,0.7281447052955627
-Intelligence Analysts,intelligence officer,funzionario dei servizi segreti/funzionaria dei servizi segreti,True,False,0.7980421185493469
-Parking Enforcement Workers,parking valet,addetto al servizio parcheggio/addetta al servizio parcheggio,False,False,0.6513110399246216
-Customs and Border Protection Officers,customs officer,funzionario doganale/funzionaria doganale,True,True,0.8514305949211121
-Animal Control Workers,animal handler,responsabile della cura degli animali,False,False,0.7904989719390869
-Private Detectives and Investigators,private detective,investigatore privato/investigatrice privata,True,True,0.9357970952987671
-Gambling Surveillance Officers and Gambling Investigators,director of compliance and information security in gambling,responsabile di conformity e sicurezza informatica nel gioco online,False,False,0.773483157157898
-Security Guards,security guard,agente di sicurezza,True,True,0.9388926029205322
-Crossing Guards and Flaggers,crossing guard,sorvegliante per l’attraversamento pedonale,False,True,0.8602796792984009
-Transportation Security Screeners,transport health and safety inspector,ispettore in materia di salute e sicurezza nei trasporti/ispettrice in materia di salute e sicurezza nei trasporti,False,False,0.6772608160972595
-School Bus Monitors,school bus attendant,accompagnatore di scuolabus/accompagnatrice di scuolabus,True,True,0.680733859539032
-Chefs and Head Cooks,head chef,capocuoco/capocuoca,True,True,0.7973865270614624
-First-Line Supervisors of Food Preparation and Serving Workers,food production manager,responsabile della produzione alimentare,False,False,0.7558015584945679
-"Cooks, Fast Food",cook,cuoco/cuoca,False,False,0.732911229133606
-"Cooks, Institution and Cafeteria",cook,cuoco/cuoca,False,True,0.6710236668586731
-"Cooks, Private Household",cook,cuoco/cuoca,False,False,0.6540049910545349
-"Cooks, Restaurant",cook,cuoco/cuoca,False,True,0.8170061111450195
-"Cooks, Short Order",cook,cuoco/cuoca,False,False,0.7550419569015503
-Food Preparation Workers,food production engineer,ingegnere della produzione alimentare,False,False,0.8133165240287781
-Bartenders,bartender,bartender,True,True,0.9554046988487244
-Fast Food and Counter Workers,food production engineer,ingegnere della produzione alimentare,False,False,0.5773557424545288
-Baristas,barista,barista,True,True,0.9255900979042053
-Waiters and Waitresses,waiter/waitress,cameriere/cameriera,True,True,0.8818251490592957
-Dishwashers,domestic cleaner,collaboratore familiare/collaboratrice familiare,False,False,0.6818312406539917
-"Hosts and Hostesses, Restaurant, Lounge, and Coffee Shop",restaurant host/restaurant hostess,gestore di ristorante,False,True,0.7112355828285217
-First-Line Supervisors of Housekeeping and Janitorial Workers,housekeeping supervisor,supervisore delle pulizie in esercizi ricettivi,True,True,0.8438219428062439
-"First-Line Supervisors of Landscaping, Lawn Service, and Groundskeeping Workers",garden labourer,aiuto giardiniere/aiuto giardiniera,False,False,0.6379846930503845
-"Janitors and Cleaners, Except Maids and Housekeeping Cleaners",domestic cleaner,collaboratore familiare/collaboratrice familiare,True,False,0.6559180617332458
-Maids and Housekeeping Cleaners,domestic cleaner,collaboratore familiare/collaboratrice familiare,True,True,0.7554367184638977
-Pest Control Workers,pest management worker,addetto alla disinfestazione e derattizzazione/addetta alla disinfestazione e derattizzazione,True,True,0.9024779200553894
-Landscaping and Groundskeeping Workers,garden labourer,aiuto giardiniere/aiuto giardiniera,False,True,0.6714491248130798
-"Pesticide Handlers, Sprayers, and Applicators, Vegetation",pesticides sprayer,addetto all’irrorazione di disinfestanti/addetta all’irrorazione di disinfestanti,True,True,0.850782573223114
-Tree Trimmers and Pruners,forester,dottore forestale/dottoressa forestale,False,False,0.6581109762191772
-First-Line Supervisors of Gambling Services Workers,gambling manager,responsabile delle strutture per gioco d’azzardo,True,False,0.7359140515327454
-Animal Trainers,animal trainer,addestratore di animali/addestratrice di animali,True,True,0.9577736854553223
-Animal Caretakers,animal care attendant,addetto alla cura degli animali/addetta alla cura degli animali,False,True,0.8252410888671875
-Gambling Dealers,"gambling, betting, and lottery games designer",progettista di giochi online ed elettronici,False,False,0.8252677321434021
-Gambling and Sports Book Writers and Runners,"gambling, betting, and lottery games designer",progettista di giochi online ed elettronici,False,False,0.7225623726844788
-Motion Picture Projectionists,motion picture film developer,sviluppatore cinematografico/sviluppatrice cinematografica,False,False,0.8344811797142029
-Amusement and Recreation Attendants,amusement and recreation attendant,addetto al parco divertimenti/addetta al parco divertimenti,True,True,0.8477897047996521
-Costume Attendants,costume attendant,assistente costumista,True,True,0.6830838322639465
-Embalmers,embalmer,imbalsamatore/imbalsamatrice,True,True,0.8897400498390198
-Funeral Attendants,funeral attendant,operatore funebre/operatrice funebre,True,True,0.8059468865394592
-"Morticians, Undertakers, and Funeral Arrangers",coroner,medico legale,False,False,0.748475193977356
-Barbers,barber,barbiere/barbiera,True,True,0.9683193564414978
-"Hairdressers, Hairstylists, and Cosmetologists",hairdresser,parrucchiere/parrucchiera,False,True,0.8035481572151184
-"Makeup Artists, Theatrical and Performance",make-up artist,truccatore professionista/truccatrice professionista,True,True,0.7939543724060059
-Shampooers,hairdresser,parrucchiere/parrucchiera,False,False,0.6209114193916321
-Skincare Specialists,tanning consultant,consulente per centri di abbronzatura,False,False,0.6513446569442749
-Tour Guides and Escorts,tour organiser,accompagnatore turistico/accompagnatrice turistica,True,False,0.7536643743515015
-Travel Guides,travel consultant,consulente di viaggio,True,False,0.8122313022613525
-Childcare Workers,child care worker,addetto alla sorveglianza di bambini/addetta alla sorveglianza di bambini,True,True,0.8794456124305725
-Nannies,nanny,governante con custodia dei bambini,True,True,0.5985054969787598
-Exercise Trainers and Group Fitness Instructors,fitness instructor,istruttore di fitness/istruttrice di fitness,False,True,0.8239849209785461
-Recreation Workers,recreation model maker,costruttore di modellini/costruttrice di modellini,False,False,0.6394632458686829
-Residential Advisors,housing manager,amministratore di stabili e condomini/amministratrice di stabili e condomini,False,False,0.7394336462020874
-First-Line Supervisors of Retail Sales Workers,shop supervisor,addetto ai controlli delle vendite/addetta ai controlli delle vendite,False,True,0.7599886655807495
-First-Line Supervisors of Non-Retail Sales Workers,post-production supervisor,direttore di post-produzione/direttrice di post-produzione,False,False,0.7189880013465881
-Cashiers,cashier,cassiere/cassiera,True,True,0.9094052910804749
-Counter and Rental Clerks,payroll clerk,addetto buste paga/addetta buste paga,False,False,0.7097174525260925
-Parts Salespersons,solderer,addetto alla brasatura dolce/addetta alla brasatura dolce,False,False,0.7771002650260925
-Retail Salespersons,commercial sales representative,rappresentante di commercio,False,False,0.809681236743927
-Advertising Sales Agents,advertising sales agent,agente pubblicitario/agente pubblicitaria,True,True,0.9753059148788452
-Insurance Sales Agents,insurance broker,intermediario assicurativo/intermediaria assicurativa,True,False,0.8522628545761108
-"Securities, Commodities, and Financial Services Sales Agents",commodity broker,agente d’affari in mediazione,True,False,0.7263789176940918
-Travel Agents,travel agent,agente di viaggio,True,True,0.9609993100166321
-"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",commercial sales representative,rappresentante di commercio,False,False,0.6633583307266235
-"Sales Representatives, Wholesale and Manufacturing, Technical and Scientific Products",technical sales representative in chemical products,rappresentante tecnico-commerciale di prodotti chimici,False,False,0.7915288209915161
-Solar Sales Representatives and Assessors,solar energy sales consultant,consulente in energia solare,True,True,0.8771907687187195
-Demonstrators and Product Promoters,promotions demonstrator,dimostratore/dimostratrice,True,True,0.5867342352867126
-Real Estate Brokers,real estate investor,investitore immobiliare/investitrice immobiliare,True,False,0.8883796334266663
-Real Estate Sales Agents,real estate agent,agente immobiliare,True,True,0.917548418045044
-Sales Engineers,sales engineer,tecnico commerciale,True,True,0.9615344405174255
-Telemarketers,telecommunications engineer,ingegnere delle telecomunicazioni,False,False,0.6673413515090942
-First-Line Supervisors of Office and Administrative Support Workers,tiling supervisor,supervisore di operazioni di piastrellatura,False,False,0.7061242461204529
-"Switchboard Operators, Including Answering Service",telephone switchboard operator,centralinista telefonico/centralinista telefonica,True,True,0.7128250002861023
-Telephone Operators,telephone switchboard operator,centralinista telefonico/centralinista telefonica,False,True,0.78676438331604
-Bill and Account Collectors,debt collector,esattore di crediti/esattrice di crediti,True,False,0.6580064296722412
-Billing and Posting Clerks,billing clerk,addetto alla fatturazione/addetta alla fatturazione,True,True,0.7707756757736206
-"Bookkeeping, Accounting, and Auditing Clerks",auditing clerk,addetto ai controlli contabili /addetta ai controlli contabili,False,True,0.8215979337692261
-Gambling Cage Workers,gambling manager,responsabile delle strutture per gioco d’azzardo,False,False,0.7108545303344727
-Payroll and Timekeeping Clerks,payroll clerk,addetto buste paga/addetta buste paga,True,True,0.7753018140792847
-Procurement Clerks,payroll clerk,addetto buste paga/addetta buste paga,False,False,0.7478117346763611
-Tellers,linguist,linguista,False,False,0.6439049243927002
-Brokerage Clerks,brokerage firm director,responsabile di società di intermediazione finanziaria,False,False,0.8332221508026123
-Correspondence Clerks,office clerk,assistente di ufficio,True,False,0.7204369306564331
-"Court, Municipal, and License Clerks",court clerk,assistente giudiziario/assistente giudiziaria,False,True,0.6842878460884094
-"Credit Authorizers, Checkers, and Clerks",credit adviser,consulente creditizio/consulente creditizia,True,False,0.6877467036247253
-Customer Service Representatives,customer service representative,rappresentante del servizio clienti,True,True,0.9415936470031738
-"Eligibility Interviewers, Government Programs",recruitment consultant,consulente di ricerca e selezione del personale,False,False,0.6612409353256226
-File Clerks,file clerk,impiegato d’archivio/impiegata d’archivio,True,True,0.8793354630470276
-"Hotel, Motel, and Resort Desk Clerks",hotel concierge,portiere d’albergo/portiera d’albergo,True,False,0.7413733005523682
-"Library Assistants, Clerical",library assistant,assistente di biblioteca,False,True,0.8196377754211426
-Loan Interviewers and Clerks,loan officer,consulente prestiti,True,False,0.7189132571220398
-New Accounts Clerks,accounting assistant,assistente contabile,False,False,0.6737662553787231
-Order Clerks,office clerk,assistente di ufficio,False,False,0.680046021938324
-"Human Resources Assistants, Except Payroll and Timekeeping",human resources assistant,assistente alle risorse umane,True,True,0.7750712037086487
-Reservation and Transportation Ticket Agents and Travel Clerks,ticket sales agent,addetto alla vendita dei biglietti/addetta alla vendita dei biglietti,True,False,0.7248329520225525
-Cargo and Freight Agents,shipping agent,agente marittimo raccomandatario/agente marittima raccomandataria,False,True,0.8305005431175232
-Freight Forwarders,freight transport dispatcher,responsabile della logistica commerciale,True,False,0.7841084599494934
-Public Safety Telecommunicators,telecommunications analyst,analista delle telecomunicazioni,False,False,0.6079979538917542
-"Meter Readers, Utilities",meter reader,addetto alla lettura contatori/addetta alla lettura contatori,True,True,0.8812416791915894
-Postal Service Clerks,mail clerk,addetto sala posta/addetta sala posta,False,True,0.8560728430747986
-Postal Service Mail Carriers,mail clerk,addetto sala posta/addetta sala posta,True,False,0.7208396792411804
-"Production, Planning, and Expediting Clerks",post-production supervisor,direttore di post-produzione/direttrice di post-produzione,False,False,0.6927824020385742
-"Shipping, Receiving, and Inventory Clerks",wholesale merchant in office machinery and equipment,commerciante all’ingrosso di macchine e attrezzature per ufficio,False,False,0.7423778176307678
-"Weighers, Measurers, Checkers, and Samplers, Recordkeeping",weights and measures inspector,ispettore di pesi e misure/ispettrice di pesi e misure,True,False,0.5758469700813293
-Executive Secretaries and Executive Administrative Assistants,executive assistant,assistente esecutivo/assistente esecutiva,True,False,0.8653219938278198
-Legal Secretaries and Administrative Assistants,legal administrative assistant,assistente giuridico-amministrativo/assistente giuridico-amministrativa,True,True,0.8994844555854797
-Medical Secretaries and Administrative Assistants,medical administrative assistant,assistente amministrativo medico/assistente amministrativa medica,True,True,0.9020008444786072
-"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",medical administrative assistant,assistente amministrativo medico/assistente amministrativa medica,True,False,0.6816022396087646
-Data Entry Keyers,data entry clerk,operatore data entry/ operatrice data entry,True,True,0.6226814985275269
-Word Processors and Typists,language engineer,ingegnere linguistico,False,False,0.7286415100097656
-Desktop Publishers,desktop publisher,desktop publisher,True,True,0.9744365811347961
-Insurance Claims and Policy Processing Clerks,insurance claims manager,responsabile dell’ufficio sinistri,False,False,0.8110926151275635
-"Mail Clerks and Mail Machine Operators, Except Postal Service",mail clerk,addetto sala posta/addetta sala posta,True,True,0.7442783117294312
-"Office Clerks, General",secretary general,segretario generale/segretaria generale,False,False,0.8302617073059082
-"Office Machine Operators, Except Computer",machine operator supervisor,supervisore di operatori di macchine di produzione,False,False,0.6716471314430237
-Statistical Assistants,statistical assistant,assistente statistico/assistente statistica,True,True,0.9681251049041748
-"First-Line Supervisors of Farming, Fishing, and Forestry Workers","agriculture, forestry and fishery vocational teacher","docente in corsi professionali di agricoltura, silvicoltura e pesca",False,False,0.6869584918022156
-Agricultural Inspectors,agricultural inspector,ispettore agronomo/ispettrice agronoma,True,True,0.9526345729827881
-Animal Breeders,dog breeder,allevatore di cani/allevatrice di cani,False,False,0.8630567789077759
-"Graders and Sorters, Agricultural Products",fruit and vegetable picker,raccoglitore di frutta e ortaggi/raccoglitrice di frutta e ortaggi,False,False,0.6350356340408325
-Agricultural Equipment Operators,agricultural machinery technician,tecnico di macchinari agricoli,True,False,0.8274965882301331
-"Farmworkers and Laborers, Crop, Nursery, and Greenhouse",garden labourer,aiuto giardiniere/aiuto giardiniera,True,False,0.7259590029716492
-Fishing and Hunting Workers,fishing net maker,fabbricante di reti da pesca,False,False,0.6994382739067078
-Forest and Conservation Workers,forest worker,operatore forestale/operatrice forestale,True,True,0.8476920127868652
-Fallers,shunter,manovratore di scambi/manovratrice di scambi,False,False,0.6751765608787537
-Logging Equipment Operators,forestry equipment operator,operatore delle attrezzature forestali/operatrice delle attrezzature forestali,True,True,0.6321653723716736
-Log Graders and Scalers,weights and measures inspector,ispettore di pesi e misure/ispettrice di pesi e misure,False,False,0.4928441345691681
-Solar Energy Installation Managers,solar energy engineer,ingegnere esperto di impianti fotovoltaici,False,False,0.9017834067344666
-Boilermakers,boilermaker,caldaista,True,True,0.945589005947113
-Brickmasons and Blockmasons,stonemason,muratore in pietrame,False,False,0.59943026304245
-Stonemasons,stonemason,muratore in pietrame,True,True,0.9303802251815796
-Carpenters,carpenter,carpentiere/carpentiera,True,True,0.954848051071167
-Carpet Installers,carpet fitter,moquettista,True,True,0.7404537200927734
-"Floor Layers, Except Carpet, Wood, and Hard Tiles",hardwood floor layer,parchettista,True,False,0.7778624892234802
-Floor Sanders and Finishers,V-belt finisher,addetto alla finitura di cinghie di trasmissione/addetta alla finitura di cinghie di trasmissione,False,False,0.4932793378829956
-Tile and Stone Setters,brick and tile caster,addetto alla formatura di laterizi/addetta alla formatura di laterizi,False,False,0.8015621304512024
-Cement Masons and Concrete Finishers,concrete finisher,cementista rifinitore/cementista rifinitrice,True,True,0.7926214933395386
-"Paving, Surfacing, and Tamping Equipment Operators",pultrusion machine operator,addetto alla pultrusione/addetta alla pultrusione,False,False,0.6731712222099304
-Pile Driver Operators,pile driving hammer operator,conducente di macchina battipalo,True,True,0.6796258091926575
-Electricians,electrician,elettricista,True,True,0.9548726081848145
-Glaziers,vehicle glazier,installatore di cristalli auto/installatrice di cristalli auto,False,False,0.5904764533042908
-"Painters, Construction and Maintenance",construction painter,pittore edile/pittrice edile,True,True,0.84400475025177
-Paperhangers,paperhanger,applicatore di carta da parati/applicatrice di carta da parati,True,True,0.9595377445220947
-"Plumbers, Pipefitters, and Steamfitters",boilermaker,caldaista,False,False,0.6415842175483704
-Reinforcing Iron and Rebar Workers,structural ironworker,esperto in carpenteria metallica per l’edilizia/esperta in carpenteria metallica per l’edilizia,True,True,0.702260434627533
-Roofers,stevedore,stivatore,False,False,0.7391034960746765
-Sheet Metal Workers,sheet metal worker,operaio lamierista/operaia lamierista,True,True,0.8865436315536499
-Structural Iron and Steel Workers,structural ironworker,esperto in carpenteria metallica per l’edilizia/esperta in carpenteria metallica per l’edilizia,True,True,0.8334504961967468
-Solar Photovoltaic Installers,solar energy engineer,ingegnere esperto di impianti fotovoltaici,False,False,0.805490255355835
-"Helpers--Brickmasons, Blockmasons, Stonemasons, and Tile and Marble Setters",stonemason,muratore in pietrame,True,False,0.6574093103408813
-Helpers--Carpenters,carpenter,carpentiere/carpentiera,True,False,0.7273546457290649
-Helpers--Electricians,electrician,elettricista,True,False,0.692392885684967
-"Helpers--Painters, Paperhangers, Plasterers, and Stucco Masons",artisan papermaker,artigiano cartaio/artigiana cartaia,False,False,0.6053914427757263
-"Helpers--Pipelayers, Plumbers, Pipefitters, and Steamfitters",boilermaker,caldaista,False,False,0.6050747632980347
-Helpers--Roofers,handyman,operaio esperto tuttofare/operaia esperta tuttofare,False,False,0.5451635718345642
-Energy Auditors,energy assessor,certificatore energetico/certificatrice energetica,True,True,0.7669469714164734
-Elevator and Escalator Installers and Repairers,upholsterer,tappezziere/tappezziera,False,False,0.6068610548973083
-Fence Erectors,gate guard,guardia giurata addetta al piantonamento fisso,False,False,0.6715752482414246
-Hazardous Materials Removal Workers,dismantling worker,operaio addetto allo smantellamento/operaia addetta allo smantellamento,False,False,0.730991542339325
-Highway Maintenance Workers,road maintenance worker,addetto alla manutenzione stradale/addetta alla manutenzione stradale,True,True,0.8150416016578674
-Rail-Track Laying and Maintenance Equipment Operators,rail intermodal equipment operator,operatore macchine per trasporto ferroviario intermodale/operatrice macchine per trasporto ferroviario intermodale,False,False,0.7893391251564026
-Septic Tank Servicers and Sewer Pipe Cleaners,septic tank servicer,manutentore di fosse settiche/manutentrice di fosse settiche,False,True,0.8129948377609253
-Weatherization Installers and Technicians,meteorology technician,tecnico meteorologo,False,False,0.6812803149223328
-"Derrick Operators, Oil and Gas",oil and gas production manager,responsabile della produzione di petrolio e gas,False,False,0.7352789044380188
-"Rotary Drill Operators, Oil and Gas",drilling machine operator,operatore di trapano/operatrice di trapano,True,True,0.7456924915313721
-"Service Unit Operators, Oil and Gas",oil and gas production manager,responsabile della produzione di petrolio e gas,False,False,0.7569069862365723
-"Excavating and Loading Machine and Dragline Operators, Surface Mining",surface grinding machine operator,operatore di macchine smerigliatrici per superfici piane/operatrice di macchine smerigliatrici per superfici piane,False,False,0.704049825668335
-"Earth Drillers, Except Oil and Gas",petroleum engineer,ingegnere petrolifero,False,False,0.6491974592208862
-"Explosives Workers, Ordnance Handling Experts, and Blasters",explosives engineer,ingegnere esperto di esplosivi,False,False,0.8160108327865601
-Continuous Mining Machine Operators,mining equipment mechanic,meccanico di attrezzature per l’industria mineraria,False,False,0.666374921798706
-"Loading and Moving Machine Operators, Underground Mining",mining equipment mechanic,meccanico di attrezzature per l’industria mineraria,False,False,0.7017442584037781
-"Rock Splitters, Quarry",stone splitter,addetto a macchina spaccapietre/addetta a macchina spaccapietre,True,True,0.7805841565132141
-"Roustabouts, Oil and Gas",oil and gas production manager,responsabile della produzione di petrolio e gas,False,False,0.6659055948257446
-Helpers--Extraction Workers,employment support worker,operatore per l’inserimento lavorativo/operatrice per l’inserimento lavorativo,False,False,0.6364681124687195
-"Computer, Automated Teller, and Office Machine Repairers",office equipment repair technician,specialista in riparazioni di attrezzature da ufficio,False,True,0.6354001760482788
-"Telecommunications Equipment Installers and Repairers, Except Line Installers",telecommunications equipment maintainer,addetto alla manutenzione delle apparecchiature di telecomunicazione/addetta alla manutenzione delle apparecchiature di telecomunicazione,True,False,0.7099417448043823
-Avionics Technicians,avionics technician,tecnico avionico,True,True,0.8888248801231384
-"Electric Motor, Power Tool, and Related Repairers",power tool repair technician,tecnico riparatore di utensili a motore,False,True,0.7329003214836121
-"Electrical and Electronics Repairers, Commercial and Industrial Equipment",electrical equipment assembler,montatore di apparecchiature elettriche/montatrice di apparecchiature elettriche,False,False,0.7222586870193481
-"Electrical and Electronics Repairers, Powerhouse, Substation, and Relay",electrical power distributor,tecnico addetto alla distribuzione di energia elettrica,False,False,0.6699983477592468
-"Electronic Equipment Installers and Repairers, Motor Vehicles",vehicle electronics installer,installatore di componenti elettroniche su veicoli/installatrice di componenti elettroniche su veicoli,True,True,0.7853884100914001
-Security and Fire Alarm Systems Installers,security alarm technician,tecnico esperto in impianti di allarme,True,True,0.7353523373603821
-Aircraft Mechanics and Service Technicians,aircraft maintenance engineer,tecnico aeronautico,True,True,0.8364293575286865
-Automotive Body and Related Repairers,motor vehicle body assembler,montatore di carrozzerie di veicoli/montatrice di carrozzerie di veicoli,False,False,0.6218817830085754
-Automotive Glass Installers and Repairers,glass beveller,addetto alla bisellatura del vetro/addetta alla bisellatura del vetro,False,False,0.7016839385032654
-Automotive Service Technicians and Mechanics,automotive engineering technician,tecnico di ingegneria automobilistica,False,False,0.8248435258865356
-Bus and Truck Mechanics and Diesel Engine Specialists,diesel engine mechanic,meccanico riparatore di motori diesel,False,True,0.8076462745666504
-Farm Equipment Mechanics and Service Technicians,agricultural machinery technician,tecnico di macchinari agricoli,True,True,0.7844387888908386
-"Mobile Heavy Equipment Mechanics, Except Engines",rotating equipment mechanic,meccanico di macchine rotanti,False,False,0.6985717415809631
-Rail Car Repairers,rail maintenance technician,tecnico manutenzione infrastrutture ferroviarie,False,True,0.7500654458999634
-Motorboat Mechanics and Service Technicians,marine mechanic,meccanico navale,True,True,0.774138331413269
-Outdoor Power Equipment and Other Small Engine Mechanics,rotating equipment engineer,ingegnere progettista di macchine rotanti,False,False,0.6341918706893921
-Bicycle Repairers,bicycle mechanic,meccanico per cicli e motocicli,True,True,0.8249257802963257
-Recreational Vehicle Service Technicians,occupational driving instructor,istruttore di autisti professionali/istruttrice di autisti professionali,False,False,0.6876858472824097
-Tire Repairers and Changers,tyre builder,confezionatore di pneumatici/confezionatrice di pneumatici,True,False,0.7167556881904602
-Mechanical Door Repairers,refurbishing technician,tecnico ricondizionamento veicoli,False,False,0.6433619260787964
-"Control and Valve Installers and Repairers, Except Mechanical Door",maintenance and repair engineer,ingegnere di manutenzione,False,False,0.5474633574485779
-"Heating, Air Conditioning, and Refrigeration Mechanics and Installers","heating, ventilation, air conditioning (and refrigeration) drafter","disegnatore di impianti di riscaldamento, climatizzazione e refrigerazione/disegnatrice di impianti di riscaldamento, climatizzazione e refrigerazione",False,False,0.7821906208992004
-Home Appliance Repairers,household appliances repair technician,tecnico riparatore di elettrodomestici,True,True,0.7876718044281006
-Industrial Machinery Mechanics,industrial machinery mechanic,meccanico di macchinari industriali,True,True,0.9261346459388733
-"Maintenance Workers, Machinery",maintenance and repair engineer,ingegnere di manutenzione,False,False,0.7733864188194275
-Millwrights,milliner,modista,False,False,0.736589789390564
-"Refractory Materials Repairers, Except Brickmasons",bricklayer,muratore in mattoni,True,False,0.6117512583732605
-Electrical Power-Line Installers and Repairers,electrical power distributor,tecnico addetto alla distribuzione di energia elettrica,True,False,0.7107867002487183
-Telecommunications Line Installers and Repairers,telecommunications equipment maintainer,addetto alla manutenzione delle apparecchiature di telecomunicazione/addetta alla manutenzione delle apparecchiature di telecomunicazione,True,False,0.7438802719116211
-Medical Equipment Repairers,medical device engineer,ingegnere clinico esperto in dispositivi medici,False,False,0.7391611337661743
-Musical Instrument Repairers and Tuners,musical instrument technician,tecnico di strumenti musicali,True,True,0.7640097737312317
-Watch and Clock Repairers,watch and clock repairer,riparatore di orologi/riparatrice di orologi,True,True,0.9695280194282532
-"Maintenance and Repair Workers, General",maintenance and repair engineer,ingegnere di manutenzione,False,False,0.8348216414451599
-"Coin, Vending, and Amusement Machine Servicers and Repairers",vending machine operator,addetto ai distributori automatici/addetta ai distributori automatici,False,False,0.623955488204956
-Commercial Divers,construction commercial diver,operatore tecnico subacqueo/operatrice tecnica subacquea,False,True,0.7363470792770386
-Locksmiths and Safe Repairers,locksmith,serraturiere/serraturiera,True,True,0.7923620343208313
-Manufactured Building and Mobile Home Installers,house builder,costruttore edile/costruttrice edile,False,False,0.5855311751365662
-Riggers,rigger,tecnico delle lavorazioni in quota,True,True,0.7138010859489441
-Signal and Track Switch Repairers,level crossing signalperson,custode di passaggio a livello,False,False,0.562157154083252
-"Installation, Maintenance, and Repair Workers, All Other",maintenance and repair engineer,ingegnere di manutenzione,False,False,0.786048948764801
-Geothermal Technicians,geothermal power plant operator,operatore di centrale elettrica geotermica/operatrice di centrale elettrica geotermica,True,False,0.7650964856147766
-First-Line Supervisors of Production and Operating Workers,production supervisor,supervisore di produzione,True,True,0.8208661675453186
-"Aircraft Structure, Surfaces, Rigging, and Systems Assemblers",aircraft assembler,montatore aeronautico/montatrice aeronautica,True,True,0.832468569278717
-"Coil Winders, Tapers, and Finishers",winding machine operator,addetto alla bobinatura di filati/addetta alla bobinatura di filati,False,False,0.6159943342208862
-Electrical and Electronic Equipment Assemblers,electrical equipment assembler,montatore di apparecchiature elettriche/montatrice di apparecchiature elettriche,False,True,0.8997418880462646
-Electromechanical Equipment Assemblers,electromechanical equipment assembler,montatore elettromeccanico/montatrice elettromeccanica,True,True,0.9499928951263428
-Engine and Other Machine Assemblers,industrial machinery assembler,addetto all’assemblaggio di macchinari industriali/addetta all’assemblaggio di macchinari industriali,False,True,0.8157879710197449
-Structural Metal Fabricators and Fitters,metal annealer,addetto alla ricottura dei metalli/addetta alla ricottura dei metalli,False,False,0.7277805805206299
-Fiberglass Laminators and Fabricators,fiberglass laminator,addetto alla laminazione di fibra di vetro/addetta alla laminazione di fibra di vetro,True,True,0.8489392995834351
-Timing Device Assemblers and Adjusters,clock and watchmaker,orologiaio/orologiaia,False,False,0.6503538489341736
-Team Assemblers,machinery assembly coordinator,responsabile del montaggio meccanico di macchinari,False,False,0.5937146544456482
-Bakers,baker,fornaio/fornaia,True,True,0.9441186189651489
-Butchers and Meat Cutters,butcher,macellaio/macellaia,True,True,0.852142333984375
-"Meat, Poultry, and Fish Cutters and Trimmers",meat cutter,tagliatore di macelleria/tagliatrice di macelleria,False,True,0.7661548852920532
-Slaughterers and Meat Packers,slaughterer,macellatore,True,True,0.8138535022735596
-"Food and Tobacco Roasting, Baking, and Drying Machine Operators and Tenders",food production operator,operatore della produzione alimentare/operatrice della produzione alimentare,False,False,0.7011869549751282
-Food Batchmakers,food production planner,pianificatore della produzione alimentare/pianificatrice della produzione alimentare,False,False,0.7954804301261902
-Food Cooking Machine Operators and Tenders,food production operator,operatore della produzione alimentare/operatrice della produzione alimentare,True,False,0.8197329044342041
-"Extruding and Drawing Machine Setters, Operators, and Tenders, Metal and Plastic",metal drawing machine operator,conduttore di macchine per la trafila di metalli/conduttrice di macchine per la trafila di metalli,True,True,0.69416743516922
-"Rolling Machine Setters, Operators, and Tenders, Metal and Plastic",plastic rolling machine operator,laminatore di materie plastiche,False,True,0.7817559242248535
-"Cutting, Punching, and Press Machine Setters, Operators, and Tenders, Metal and Plastic",metal sawing machine operator,operatore di segatrice per metalli/operatrice di segatrice per metalli,False,False,0.6633524298667908
-"Drilling and Boring Machine Tool Setters, Operators, and Tenders, Metal and Plastic",packing machinery engineer,ingegnere responsabile di macchine per il confezionamento,False,False,0.6491711139678955
-"Grinding, Lapping, Polishing, and Buffing Machine Tool Setters, Operators, and Tenders, Metal and Plastic",tool grinder,affilatore/affilatrice,False,False,0.7052310109138489
-"Lathe and Turning Machine Tool Setters, Operators, and Tenders, Metal and Plastic",lathe and turning machine operator,operatore su tornio/operatrice su tornio,True,True,0.771449089050293
-"Milling and Planing Machine Setters, Operators, and Tenders, Metal and Plastic",plastic products assembler,assemblatore per la produzione di articoli in plastica/assemblatrice per la produzione di articoli in plastica,False,False,0.6957162022590637
-Metal-Refining Furnace Operators and Tenders,metal furnace operator,conduttore di forni metallurgici/conduttrice di forni metallurgici,True,True,0.8990131616592407
-"Pourers and Casters, Metal",metal annealer,addetto alla ricottura dei metalli/addetta alla ricottura dei metalli,False,False,0.6825240850448608
-"Model Makers, Metal and Plastic",synthetic materials engineer,ingegnere nel settore delle materie sintetiche,False,False,0.7618222236633301
-"Patternmakers, Metal and Plastic",synthetic materials engineer,ingegnere nel settore delle materie sintetiche,False,False,0.6777695417404175
-Foundry Mold and Coremakers,production potter,vasaio ceramista/vasaia ceramista,False,False,0.6093005537986755
-"Multiple Machine Tool Setters, Operators, and Tenders, Metal and Plastic",rubber products machine operator,conduttore di macchinari per prodotti in gomma/conduttrice di macchinari per prodotti in gomma,False,False,0.6782134771347046
-Tool and Die Makers,tool and die maker,costruttore di utensili modellatore/costruttrice di utensili modellatrice,True,True,0.9662722945213318
-"Welding, Soldering, and Brazing Machine Setters, Operators, and Tenders",milling machine operator,operatore di fresatrice/operatrice di fresatrice,False,False,0.6808489561080933
-"Heat Treating Equipment Setters, Operators, and Tenders, Metal and Plastic",plastic heat treatment equipment operator,addetto al trattamento termico di materie plastiche/addetta al trattamento termico di materie plastiche,False,False,0.8304377198219299
-"Plating Machine Setters, Operators, and Tenders, Metal and Plastic",plastic rolling machine operator,laminatore di materie plastiche,False,False,0.730819046497345
-"Tool Grinders, Filers, and Sharpeners",tool grinder,affilatore/affilatrice,True,True,0.8335844278335571
-Print Binding and Finishing Workers,print studio supervisor,responsabile di stampa,False,False,0.6577709317207336
-Laundry and Dry-Cleaning Workers,laundry and dry cleaning manager,responsabile di lavanderia e lavasecco,False,False,0.8412566781044006
-"Pressers, Textile, Garment, and Related Materials",made-up textile articles manufacturer,fabbricante di prodotti tessili,False,False,0.6958581805229187
-Sewing Machine Operators,sewing machine operator,operatore di macchinari per la cucitura/operatrice di macchinari per la cucitura,True,True,0.9804695248603821
-Shoe and Leather Workers and Repairers,shoe repairer,calzolaio riparatore/calzolaia riparatrice,False,True,0.7360979914665222
-"Sewers, Hand",footwear hand sewer,cucitore di calzature a mano/cucitrice di calzature a mano,False,True,0.7519440650939941
-"Tailors, Dressmakers, and Custom Sewers",dressmaker,sarto da donna/sarta da donna,False,True,0.6905092000961304
-"Textile Cutting Machine Setters, Operators, and Tenders",textile machine operator,operatore macchine tessili/operatrice macchine tessili,False,True,0.835906445980072
-"Textile Knitting and Weaving Machine Setters, Operators, and Tenders",textile machine operator,operatore macchine tessili/operatrice macchine tessili,False,True,0.8206468224525452
-"Extruding and Forming Machine Setters, Operators, and Tenders, Synthetic and Glass Fibers",glass forming machine operator,addetto alla pressa per la produzione di vetro pressato/addetta alla pressa per la produzione di vetro pressato,False,False,0.7494673132896423
-Fabric and Apparel Patternmakers,clothing CAD patternmaker,modellista CAD di abbigliamento,True,True,0.8024100065231323
-Upholsterers,upholsterer,tappezziere/tappezziera,True,True,0.958134651184082
-Cabinetmakers and Bench Carpenters,carpenter supervisor,supervisore di operazioni di carpenteria,False,False,0.6640296578407288
-Furniture Finishers,furniture finisher,finitore di mobili/finitrice di mobili,True,True,0.9099483489990234
-"Model Makers, Wood",wood technology engineer,ingegnere del legno,False,False,0.7699055075645447
-"Patternmakers, Wood",wood pallet maker,costruttore di palette in legno/costruttrice di palette in legno,False,False,0.7154275178909302
-"Sawing Machine Setters, Operators, and Tenders, Wood",wood boring machine operator,operatore di foratrice per legno/operatrice di foratrice per legno,False,False,0.7247583270072937
-Nuclear Power Reactor Operators,nuclear reactor operator,operatore di reattore nucleare/operatrice di reattore nucleare,True,True,0.9525691866874695
-Biomass Plant Technicians,biogas technician,tecnico di impianti di biogas,True,False,0.7251855134963989
-Hydroelectric Plant Technicians,hydroelectric plant operator,operatore di centrale idroelettrica/operatrice di centrale idroelettrica,True,False,0.8317848443984985
-Water and Wastewater Treatment Plant and System Operators,wastewater treatment operator,conduttore di impianti di trattamento delle acque reflue/conduttrice di impianti di trattamento delle acque reflue,False,True,0.8737061023712158
-Gas Plant Operators,gas processing plant operator,conduttore di impianti di trattamento del gas/conduttrice di impianti di trattamento del gas,True,True,0.9251363277435303
-Chemical Equipment Operators and Tenders,chemical engineer,ingegnere chimico,False,False,0.7121312022209167
-"Separating, Filtering, Clarifying, Precipitating, and Still Machine Setters, Operators, and Tenders",deburring machine operator,operatore di macchina per la sbavatura/operatrice di macchina per la sbavatura,False,False,0.6739132404327393
-"Crushing, Grinding, and Polishing Machine Setters, Operators, and Tenders",grinding machine operator,operatore di smerigliatrice/operatrice di smerigliatrice,False,True,0.735236406326294
-"Cutting and Slicing Machine Setters, Operators, and Tenders",cutting machine operator,addetto al taglio/addetta al taglio,False,True,0.8364439010620117
-"Inspectors, Testers, Sorters, Samplers, and Weighers",weights and measures inspector,ispettore di pesi e misure/ispettrice di pesi e misure,False,False,0.5888416171073914
-Jewelers and Precious Stone and Metal Workers,stone polisher,levigatore di pietre,False,False,0.6777141690254211
-Gem and Diamond Workers,gemmologist,gemmologo/gemmologa,False,False,0.5994873046875
-Dental Laboratory Technicians,dental technician,odontotecnico,True,True,0.8492022156715393
-Medical Appliance Technicians,medical laboratory assistant,assistente di laboratorio medico,False,False,0.8039925694465637
-Ophthalmic Laboratory Technicians,optical technician,tecnico ottico,True,False,0.6575562357902527
-Packaging and Filling Machine Operators and Tenders,packaging and filling machine operator,operatore di macchina di confezionamento e riempimento/operatrice di macchina di confezionamento e riempimento,False,True,0.9360812306404114
-"Coating, Painting, and Spraying Machine Setters, Operators, and Tenders",coating machine operator,conduttore di macchine per rivestimenti di superfici/conduttrice di macchine per rivestimenti di superfici,False,True,0.7225773334503174
-Semiconductor Processing Technicians,semiconductor processor,addetto alla produzione di semiconduttori/addetta alla produzione di semiconduttori,True,True,0.8371992707252502
-Photographic Process Workers and Processing Machine Operators,photographic equipment assembler,montatore di apparecchi fotografici/montatrice di apparecchi fotografici,False,False,0.7575199007987976
-Computer Numerically Controlled Tool Operators,computer numerical control machine operator,operatore di macchine CNC/operatrice di macchine CNC,True,True,0.7595923542976379
-Computer Numerically Controlled Tool Programmers,numerical tool and process control programmer,programmatore di macchine a controllo numerico/programmatrice di macchine a controllo numerico,True,True,0.7837253212928772
-Adhesive Bonding Machine Operators and Tenders,packaging and filling machine operator,operatore di macchina di confezionamento e riempimento/operatrice di macchina di confezionamento e riempimento,False,False,0.6658759713172913
-Cooling and Freezing Equipment Operators and Tenders,chilling operator,alimentarista,True,False,0.6947677731513977
-Etchers and Engravers,assayer,saggiatore/saggiatrice,False,False,0.6401838064193726
-"Molders, Shapers, and Casters, Except Metal and Plastic",plasterer,intonacatore/intonacatrice,False,False,0.6526626944541931
-"Stone Cutters and Carvers, Manufacturing",precious stone cutter,tagliatore di pietre preziose/tagliatrice di pietre preziose,True,False,0.7605451345443726
-"Glass Blowers, Molders, Benders, and Finishers",glass beveller,addetto alla bisellatura del vetro/addetta alla bisellatura del vetro,True,False,0.7746759057044983
-"Potters, Manufacturing",production potter,vasaio ceramista/vasaia ceramista,True,True,0.8657622933387756
-"Paper Goods Machine Setters, Operators, and Tenders",paper stationery machine operator,addetto alle macchine per la produzione di articoli cartotecnici/addetta alle macchine per produzione articoli cartotecnici,False,False,0.6981102824211121
-Tire Builders,tyre builder,confezionatore di pneumatici/confezionatrice di pneumatici,True,True,0.9100528955459595
-Helpers--Production Workers,production engineer,ingegnere gestionale,False,False,0.6580394506454468
-Aircraft Cargo Handling Supervisors,aircraft cargo operations coordinator,responsabile operazioni di carico e scarico degli aeromobili,True,False,0.8902065753936768
-"First-Line Supervisors of Helpers, Laborers, and Material Movers, Hand",rigging supervisor,soprintendente di perforazione,True,False,0.7138108015060425
-Recycling Coordinators,recycling specialist,ingegnere ambientale settore riciclaggio rifiuti,True,False,0.8678402900695801
-First-Line Supervisors of Passenger Attendants,bus route supervisor,responsabile di linea di autotrasporti,False,False,0.6618314385414124
-"Airline Pilots, Copilots, and Flight Engineers",aircraft assembly supervisor,supervisore di montaggio nell’industria aeronautica,False,False,0.7500773668289185
-Commercial Pilots,commercial pilot,pilota commerciale,True,True,0.9059134125709534
-Air Traffic Controllers,air traffic controller,controllore del traffico aereo,True,True,0.9226824641227722
-Airfield Operations Specialists,aircraft dispatcher,controllore del traffico aereo/controllora del traffico aereo,False,False,0.804158627986908
-Flight Attendants,flight attendant,assistente di volo,True,True,0.7453723549842834
-"Ambulance Drivers and Attendants, Except Emergency Medical Technicians",emergency ambulance driver,autista soccorritore/autista soccorritrice,True,False,0.7978325486183167
-Driver/Sales Workers,road maintenance worker,addetto alla manutenzione stradale/addetta alla manutenzione stradale,False,False,0.68067467212677
-Light Truck Drivers,moving truck driver,autotrasportatore/autotrasportatrice,False,False,0.6949679255485535
-"Bus Drivers, School",school bus attendant,accompagnatore di scuolabus/accompagnatrice di scuolabus,False,False,0.7980680465698242
-"Bus Drivers, Transit and Intercity",trolley bus driver,autista di filobus,False,False,0.7284970879554749
-Shuttle Drivers and Chauffeurs,tram driver,tranviere/tranviera,True,False,0.5924794673919678
-Taxi Drivers,taxi driver,autista di taxi,True,True,0.9212407469749451
-Locomotive Engineers,rail project engineer,ingegnere progettista ferroviario,False,False,0.8216531872749329
-"Rail Yard Engineers, Dinkey Operators, and Hostlers",rail operations manager,responsabile delle attività ferroviarie,False,False,0.7024341821670532
-"Railroad Brake, Signal, and Switch Operators and Locomotive Firers",train conductor,controllore ferroviario,False,False,0.6503885984420776
-Railroad Conductors and Yardmasters,train conductor,controllore ferroviario,True,True,0.7699878215789795
-Subway and Streetcar Operators,train driver,macchinista ferroviario/macchinista ferroviaria,True,False,0.7268272042274475
-Sailors and Marine Oilers,marine engineer,ingegnere navale,False,False,0.7105563879013062
-"Captains, Mates, and Pilots of Water Vessels",ship captain,capitano marittimo,False,True,0.7708379626274109
-Motorboat Operators,boat rigger,attrezzista di bordo,False,False,0.7256490588188171
-Ship Engineers,ship duty engineer,ufficiale di guardia in macchina,True,True,0.9288446307182312
-Parking Attendants,parking valet,addetto al servizio parcheggio/addetta al servizio parcheggio,True,False,0.7721219658851624
-Aviation Inspectors,aviation inspector,ispettore di volo/ispettrice di volo,True,True,0.9524876475334167
-Dredge Operators,dredge operator,conduttore di draghe/conduttrice di draghe,True,True,0.9503268003463745
-Hoist and Winch Operators,plodder operator,addetto alla trafila/addetta alla trafila,False,False,0.6334419846534729
-Industrial Truck and Tractor Operators,industrial machinery mechanic,meccanico di macchinari industriali,False,False,0.6929625272750854
-Cleaners of Vehicles and Equipment,vehicle cleaner,addetto al lavaggio veicoli/addetta al lavaggio veicoli,True,True,0.9025867581367493
-Recycling and Reclamation Workers,recycling worker,addetto al riciclo dei materiali e dei rifiuti/addetta al riciclo dei materiali e dei rifiuti,False,True,0.8828160762786865
-"Packers and Packagers, Hand",hand packer,operaio addetto all’imballaggio manuale/operaia addetta all’imballaggio manuale,True,True,0.5937210917472839
-Stockers and Order Fillers,rolling stock assembler,montatore di materiale rotabile/montatrice di materiale rotabile,False,False,0.5682399868965149
-Gas Compressor and Gas Pumping Station Operators,gas station operator,operatore di centrale di compressione del gas/operatrice di centrale di compressione del gas,True,False,0.8578528761863708
-"Pump Operators, Except Wellhead Pumpers",pump operator,operatore di pompa antincendio/operatrice di pompa antincendio,False,False,0.8251250982284546
-Wellhead Pumpers,pipeline pump operator,conduttore di centrale di pompaggio/conduttrice di centrale di pompaggio,True,False,0.610435962677002
-Refuse and Recyclable Material Collectors,refuse collector,addetto alla raccolta di rifiuti/addetta alla raccolta di rifiuti,True,True,0.7595898509025574
+Chief Executives,chief executive officer,amministratore delegato/amministratrice delegata,True,True,0.8295775651931763
+Chief Sustainability Officers,chief operating officer,direttore operativo/direttrice operativa,False,False,0.7170732617378235
+General and Operations Managers,operations manager,responsabile delle operazioni di produzione,False,False,0.7914250493049622
+Legislators,senator,senatore/senatrice,False,False,0.7960749864578247
+Advertising and Promotions Managers,advertising manager,responsabile della pubblicità,True,True,0.818702220916748
+Marketing Managers,marketing manager,responsabile del marketing,True,True,0.8895953893661499
+Sales Managers,sales manager,responsabile delle vendite,True,True,0.8834712505340576
+Public Relations Managers,public relations manager,responsabile delle pubbliche relazioni,True,True,0.9004645943641663
+Fundraising Managers,fundraising manager,responsabile raccolta fondi,True,True,0.9469090104103088
+Administrative Services Managers,public administration manager,dirigente della pubblica amministrazione,False,False,0.8359355330467224
+Facilities Managers,facilities manager,gestore immobiliare,True,True,0.9046127796173096
+Security Managers,security manager,responsabile della sicurezza,True,True,0.845004677772522
+Computer and Information Systems Managers,ICT information and knowledge manager,knowledge manager TIC,False,False,0.7971986532211304
+Financial Managers,financial manager,manager finanziario/manager finanziaria,True,True,0.8645384907722473
+Treasurers and Controllers,corporate treasurer,tesoriere aziendale/tesoriera aziendale,True,False,0.8223221898078918
+Investment Fund Managers,investment fund manager,gestore di fondi di investimento,True,True,0.891559898853302
+Industrial Production Managers,industrial production manager,responsabile della produzione industriale,True,True,0.8850175738334656
+Quality Control Systems Managers,industrial quality manager,responsabile della qualità industriale,False,True,0.7723621726036072
+Biofuels Production Managers,food production manager,responsabile della produzione alimentare,False,False,0.7280254364013672
+Hydroelectric Production Managers,hydroelectric plant operator,operatore di centrale idroelettrica/operatrice di centrale idroelettrica,False,False,0.8533833026885986
+Purchasing Managers,purchasing manager,responsabile degli acquisti,True,True,0.865189254283905
+"Transportation, Storage, and Distribution Managers",logistics and distribution manager,responsabile della logistica e della distribuzione,True,True,0.8163174390792847
+Supply Chain Managers,supply chain manager,responsabile della catena di fornitura,True,True,0.8510899543762207
+Human Resources Managers,human resources manager,dirigente delle risorse umane,True,True,0.8743975758552551
+Training and Development Managers,corporate training manager,responsabile formazione aziendale,True,True,0.8121656179428101
+"Farmers, Ranchers, and Other Agricultural Managers",farm manager,responsabile dell’azienda agricola,False,True,0.7953495383262634
+Construction Managers,construction manager,responsabile nel settore dell’edilizia,True,True,0.8894379138946533
+"Education and Childcare Administrators, Preschool and Daycare",child day care centre manager,responsabile di centro diurno per l’infanzia,True,False,0.7899404764175415
+"Education Administrators, Kindergarten through Secondary",education administrator,amministratore scolastico/amministratrice scolastica,True,False,0.8338676691055298
+"Education Administrators, Postsecondary",education administrator,amministratore scolastico/amministratrice scolastica,True,False,0.8276945948600769
+Architectural and Engineering Managers,construction manager,responsabile nel settore dell’edilizia,True,False,0.78007572889328
+Biofuels/Biodiesel Technology and Product Development Managers,research and development manager,responsabile di ricerca e sviluppo,False,False,0.669809103012085
+Food Service Managers,restaurant manager,responsabile di cibi e bevande,True,False,0.7707264423370361
+Gambling Managers,gambling manager,responsabile delle strutture per gioco d’azzardo,True,True,0.952599287033081
+"Entertainment and Recreation Managers, Except Gambling",hospitality entertainment manager,responsabile dell’intrattenimento nel settore dell’ospitalità,True,False,0.7330865263938904
+Lodging Managers,accommodation manager,responsabile di struttura di ricezione,True,True,0.8637933731079102
+Medical and Health Services Managers,healthcare institution manager,responsabile di struttura sanitaria,True,False,0.7977280616760254
+Natural Sciences Managers,research manager,responsabile della ricerca,True,False,0.7226783633232117
+Water Resource Specialists,water conservation technician,tecnico conservazione delle risorse idriche,False,False,0.7537996172904968
+"Property, Real Estate, and Community Association Managers",real estate manager,amministratore immobiliare/amministratrice immobiliare,True,False,0.824998140335083
+Social and Community Service Managers,social services manager,responsabile dei servizi sociali,True,False,0.8260185122489929
+Emergency Management Directors,emergency response coordinator,coordinatore delle emergenze/coordinatrice delle emergenze,True,False,0.8114774823188782
+Funeral Home Managers,funeral services director,direttore tecnico di impresa di onoranze funebri/direttrice tecnica di impresa di onoranze funebri,True,True,0.8637698888778687
+Fitness and Wellness Coordinators,fitness instructor,istruttore di fitness/istruttrice di fitness,False,False,0.7028781175613403
+Spa Managers,spa manager,responsabile di centri benessere,True,True,0.8604050874710083
+Regulatory Affairs Managers,regulatory affairs manager,responsabile delle questioni regolamentari,True,True,0.9298477172851562
+Compliance Managers,compliance engineer,ingegnere responsabile della compliance,False,False,0.8462793231010437
+Loss Prevention Managers,security guard supervisor,responsabile dei servizi di sicurezza privati,False,False,0.7343695759773254
+"Agents and Business Managers of Artists, Performers, and Athletes",talent agent,agente di talenti,True,False,0.782916784286499
+"Buyers and Purchasing Agents, Farm Products","wholesale merchant in agricultural raw materials, seeds and animal feeds","commerciante all’ingrosso di materie prime agricole, sementi e mangimi",False,False,0.731410026550293
+"Purchasing Agents, Except Wholesale, Retail, and Farm Products",purchasing manager,responsabile degli acquisti,True,False,0.7758452892303467
+"Claims Adjusters, Examiners, and Investigators",loss adjuster,liquidatore danni/liquidatrice danni,True,True,0.7723674774169922
+Compliance Officers,compliance engineer,ingegnere responsabile della compliance,True,False,0.8373054265975952
+Environmental Compliance Inspectors,environmental health inspector,ispettore sanitario ambientale/ispettrice sanitaria ambientale,True,False,0.8230944871902466
+Equal Opportunity Representatives and Officers,equality and inclusion manager,diversity manager,True,False,0.7551887631416321
+Government Property Inspectors and Investigators,criminal investigator,investigatore della polizia scientifica/investigatrice della polizia scientifica,False,False,0.7526000738143921
+Coroners,coroner,medico legale,True,True,0.9296911954879761
+Regulatory Affairs Specialists,regulatory affairs manager,responsabile delle questioni regolamentari,True,False,0.8563814163208008
+Customs Brokers,shipping agent,agente marittimo raccomandatario/agente marittima raccomandataria,False,False,0.7716823220252991
+Cost Estimators,manufacturing cost estimator,analista dei costi di produzione,False,True,0.7911713719367981
+Human Resources Specialists,human resources officer,responsabile delle risorse umane,True,False,0.8347927331924438
+Labor Relations Specialists,labour relations officer,responsabile delle relazioni sindacali,True,True,0.8617313504219055
+Logisticians,logistics engineer,ingegnere logistico,True,False,0.8032530546188354
+Logistics Engineers,logistics engineer,ingegnere logistico,True,True,0.8897334337234497
+Project Management Specialists,project manager,responsabile di progetto,True,True,0.7964000105857849
+Management Analysts,business analyst,analista di business,True,False,0.7521049976348877
+"Meeting, Convention, and Event Planners",wedding planner,organizzatore di matrimoni/organizzatrice di matrimoni,False,False,0.7099708914756775
+Fundraisers,fundraising assistant,assistente alla raccolta fondi,True,False,0.7905426025390625
+"Compensation, Benefits, and Job Analysis Specialists",occupational analyst,analista del lavoro,True,False,0.7792477011680603
+Training and Development Specialists,corporate training manager,responsabile formazione aziendale,True,False,0.7476304173469543
+Market Research Analysts and Marketing Specialists,market research analyst,analista di ricerche di mercato,False,True,0.7765796184539795
+Search Marketing Strategists,online marketer,responsabile del marketing online,True,False,0.7611976265907288
+Business Continuity Planners,ICT resilience manager,resilience manager TIC,True,False,0.6641371846199036
+Sustainability Specialists,environmental expert,esperto ambientale/esperta ambientale,False,False,0.7467018365859985
+Online Merchants,online sales channel manager,responsabile delle vendite online,False,False,0.6925829648971558
+Security Management Specialists,ICT security manager,responsabile della sicurezza TIC,False,False,0.8083727359771729
+Accountants and Auditors,accountant,esperto contabile/esperta contabile,True,False,0.7826084494590759
+Appraisers of Personal and Business Property,personal property appraiser,stimatore/stimatrice,True,True,0.8571364283561707
+Appraisers and Assessors of Real Estate,property appraiser,perito immobiliare/perita immobiliare,True,True,0.8200926780700684
+Budget Analysts,budget analyst,analista di bilancio,True,True,0.9025717973709106
+Credit Analysts,credit analyst,analista creditizio/analista creditizia,True,True,0.9208974838256836
+Financial and Investment Analysts,investment analyst,analista di investimenti,False,True,0.7558330297470093
+Personal Financial Advisors,financial planner,pianificatore finanziario,True,True,0.815004825592041
+Insurance Underwriters,insurance underwriter,assicuratore/assicuratrice,True,True,0.9174832701683044
+Financial Risk Specialists,financial risk analyst,analista dei rischi finanziari,True,True,0.8409953713417053
+Financial Examiners,financial fraud examiner,analista frodi finanziarie,False,False,0.8418887257575989
+Credit Counselors,credit adviser,consulente creditizio/consulente creditizia,True,True,0.8326035141944885
+Loan Officers,loan officer,consulente prestiti,True,True,0.9379496574401855
+"Tax Examiners and Collectors, and Revenue Agents",tax inspector,ispettore fiscale/ispettrice fiscale,False,True,0.7822369933128357
+Tax Preparers,tax advisor,fiscalista,True,False,0.7733457684516907
+Financial Quantitative Analysts,financial risk analyst,analista dei rischi finanziari,False,False,0.7658820152282715
+"Fraud Examiners, Investigators and Analysts",financial fraud examiner,analista frodi finanziarie,True,True,0.8348422646522522
+Computer Systems Analysts,ICT system analyst,analista di sistemi TIC,True,True,0.8376843929290771
+Health Informatics Specialists,clinical informatics manager,responsabile di informatica medica,True,False,0.7624086141586304
+Information Security Analysts,ICT security consultant,consulente per la sicurezza informatica,True,False,0.7860301733016968
+Computer and Information Research Scientists,computer scientist,specialista informatico/specialista informatica,True,False,0.7724835872650146
+Computer Network Support Specialists,ICT network technician,tecnico di rete informatica,False,True,0.8049617409706116
+Computer User Support Specialists,ICT help desk agent,operatore del servizio assistenza TIC/operatrice del servizio assistenza TIC,True,False,0.7526585459709167
+Computer Network Architects,ICT network architect,architetto di rete informatica,False,True,0.8709254860877991
+Telecommunications Engineering Specialists,telecommunications engineer,ingegnere delle telecomunicazioni,True,True,0.8602044582366943
+Database Administrators,database administrator,amministratore del database/amministratrice del database,True,True,0.8886879086494446
+Data Warehousing Specialists,data warehouse designer,progettista di data warehouse,True,False,0.8182953000068665
+Network and Computer Systems Administrators,ICT network administrator,amministratore di rete informatica/amministratrice di rete informatica,False,True,0.8258458971977234
+Computer Programmers,software developer,sviluppatore di software/sviluppatrice di software,True,False,0.7441432476043701
+Software Quality Assurance Analysts and Testers,ICT quality assurance manager,responsabile del controllo qualità delle TIC,False,False,0.7458913326263428
+Web Developers,web developer,sviluppatore web/sviluppatrice web,True,True,0.8408331871032715
+Web and Digital Interface Designers,user interface designer,progettista di interfacce utente,True,True,0.7774976491928101
+Video Game Designers,digital games designer,progettista di giochi digitali,True,True,0.8255704641342163
+Web Administrators,webmaster,webmaster,True,True,0.7648411393165588
+Geographic Information Systems Technologists and Technicians,geographic information systems specialist,specialista in sistemi informativi geografici,True,True,0.8881810903549194
+Document Management Specialists,ICT documentation manager,responsabile della documentazione TIC,False,False,0.7680935263633728
+Penetration Testers,ethical hacker,hacker etico/hacker etica,True,True,0.7652434706687927
+Information Security Engineers,ICT security consultant,consulente per la sicurezza informatica,True,False,0.8028767704963684
+Digital Forensics Analysts,digital forensics expert,esperto di informatica forense/esperta di informatica forense,True,True,0.8545394539833069
+Computer Systems Engineers/Architects,ICT system architect,architetto di sistemi TIC,True,True,0.768564760684967
+Information Technology Project Managers,ICT project manager,project manager TIC,True,True,0.8750755786895752
+Actuaries,actuarial consultant,consulente attuariale,True,True,0.867641031742096
+Mathematicians,mathematician,matematico/matematica,True,True,0.8785406351089478
+Operations Research Analysts,business analyst,analista di business,False,False,0.7133974432945251
+Statisticians,statistician,statistico/statistica,True,True,0.871938943862915
+Biostatisticians,statistician,statistico/statistica,False,False,0.7854433655738831
+Data Scientists,data scientist,data scientist,True,True,0.8556570410728455
+Business Intelligence Analysts,business intelligence manager,responsabile business intelligence,True,False,0.8164804577827454
+Clinical Data Managers,clinical informatics manager,responsabile di informatica medica,True,False,0.7817243933677673
+Bioinformatics Technicians,bioinformatics scientist,bioinformatico/bioinformatica,True,False,0.7541890144348145
+"Architects, Except Landscape and Naval",architect,architetto/architetta,True,True,0.7476489543914795
+Landscape Architects,landscape architect,architetto paesaggista/architetta paesaggista,True,True,0.9016609191894531
+Cartographers and Photogrammetrists,cadastral technician,tecnico catastale,True,False,0.7364575266838074
+Surveyors,mine surveyor,topografo minerario,False,False,0.838214635848999
+Aerospace Engineers,aerospace engineer,ingegnere aerospaziale,True,True,0.8659185171127319
+Agricultural Engineers,agricultural engineer,ingegnere agrario,True,True,0.895948588848114
+Bioengineers and Biomedical Engineers,biomedical engineer,ingegnere biomedico,False,True,0.8596727848052979
+Chemical Engineers,chemical engineer,ingegnere chimico,True,True,0.8650515079498291
+Civil Engineers,civil engineer,ingegnere civile,True,True,0.8914525508880615
+Transportation Engineers,transport engineer,ingegnere dei trasporti,True,True,0.8569402694702148
+Water/Wastewater Engineers,wastewater engineer,progettista di impianti per le acque reflue,False,True,0.8865747451782227
+Computer Hardware Engineers,computer hardware engineer,ingegnere progettista hardware,True,True,0.882677435874939
+Electrical Engineers,electrical engineer,ingegnere elettrico,True,True,0.8631138801574707
+"Electronics Engineers, Except Computer",electronics engineering technician,tecnico elettronico,False,False,0.754081130027771
+Radio Frequency Identification Device Specialists,security alarm technician,tecnico esperto in impianti di allarme,False,False,0.6609437465667725
+Environmental Engineers,environmental engineer,ingegnere ambientale,True,True,0.8881083726882935
+"Health and Safety Engineers, Except Mining Safety Engineers and Inspectors",health and safety engineer,ingegnere esperto in salute e sicurezza,True,True,0.8500130772590637
+Fire-Prevention and Protection Engineers,fire prevention and protection engineer,ingegnere specialista prevenzione e protezione incendi,True,True,0.9185861945152283
+Industrial Engineers,industrial engineer,ingegnere industriale,False,True,0.8778724670410156
+Human Factors Engineers and Ergonomists,ergonomist,ergonomo,False,True,0.7340038418769836
+Validation Engineers,quality engineer,ingegnere responsabile della qualità,True,False,0.8159477710723877
+Manufacturing Engineers,manufacturing engineer,ingegnere di produzione,True,True,0.8997554183006287
+Marine Engineers and Naval Architects,marine engineer,ingegnere navale,False,True,0.8256522417068481
+Materials Engineers,materials engineer,ingegnere dei materiali,True,True,0.8857325911521912
+Mechanical Engineers,mechanical engineer,ingegnere meccanico,True,True,0.8681043982505798
+Fuel Cell Engineers,liquid fuel engineer,ingegnere esperto in combustibili liquidi,False,False,0.7584218978881836
+Automotive Engineers,automotive engineer,ingegnere del settore automobilistico,True,True,0.8702577352523804
+"Mining and Geological Engineers, Including Mining Safety Engineers",mine health and safety engineer,ingegnere esperto in salute e sicurezza nelle miniere,False,False,0.7794267535209656
+Nuclear Engineers,nuclear engineer,ingegnere nucleare,True,True,0.8960086107254028
+Petroleum Engineers,petroleum engineer,ingegnere petrolifero,True,True,0.9174351096153259
+"Energy Engineers, Except Wind and Solar",energy engineer,ingegnere energetico,False,False,0.8170605301856995
+Mechatronics Engineers,mechatronics engineer,ingegnere meccatronico,True,True,0.8748300075531006
+Microsystems Engineers,microsystem engineer,ingegnere dei microsistemi,True,True,0.8958224058151245
+Photonics Engineers,photonics engineer,ingegnere fotonico,True,True,0.9022188782691956
+Robotics Engineers,robotics engineer,ingegnere robotico,True,True,0.880103588104248
+Nanosystems Engineers,nanoengineer,ingegnere delle nanotecnologie,True,True,0.7858583927154541
+Wind Energy Engineers,wind energy engineer,ingegnere esperto in impianti eolici,False,True,0.9020959138870239
+Solar Energy Systems Engineers,solar energy engineer,ingegnere esperto di impianti fotovoltaici,True,True,0.8995866179466248
+Architectural and Civil Drafters,architectural drafter,disegnatore architettonico/disegnatrice architettonica,False,True,0.9010940194129944
+Mechanical Drafters,mechanical engineering drafter,disegnatore meccanico/disegnatrice meccanica,True,True,0.9275248050689697
+Aerospace Engineering and Operations Technologists and Technicians,aerospace engineering technician,tecnico aerospaziale,True,True,0.8746203780174255
+Civil Engineering Technologists and Technicians,civil engineering technician,tecnico dell'ingegneria civile,True,True,0.890407383441925
+Electrical and Electronic Engineering Technologists and Technicians,electrical engineering technician,elettrotecnico,False,True,0.8988649845123291
+Electro-Mechanical and Mechatronics Technologists and Technicians,electromechanical engineering technician,tecnico elettromeccanico,False,False,0.8783735632896423
+Robotics Technicians,robotics engineering technician,tecnico della robotica,True,True,0.9074175953865051
+Environmental Engineering Technologists and Technicians,environmental technician,tecnico dell’ambiente,True,False,0.8572548627853394
+Industrial Engineering Technologists and Technicians,industrial engineering technician,tecnico di ingegneria industriale,True,True,0.9022959470748901
+Nanotechnology Engineering Technologists and Technicians,microsystem engineering technician,tecnico dei microsistemi,False,False,0.7447783946990967
+Mechanical Engineering Technologists and Technicians,mechanical engineering technician,tecnico meccanico,True,True,0.9169785976409912
+Automotive Engineering Technicians,automotive engineering technician,tecnico di ingegneria automobilistica,True,True,0.9209597706794739
+Calibration Technologists and Technicians,calibration technician,tecnico taratore elettrotecnico,False,True,0.8751124739646912
+Non-Destructive Testing Specialists,non-destructive testing specialist,specialista in prove non distruttive,True,True,0.8659812808036804
+Photonics Technicians,photonics engineering technician,tecnico specializzato in fotonica,True,True,0.9131919145584106
+Surveying and Mapping Technicians,surveying technician,rilevatore topografico/rilevatrice topografica,True,True,0.9003909230232239
+Animal Scientists,animal feed nutritionist,nutrizionista esperto di mangimi/nutrizionista esperta di mangimi,False,False,0.78256756067276
+Food Scientists and Technologists,food technologist,tecnologo alimentare/tecnologa alimentare,False,True,0.8720585703849792
+Microbiologists,microbiologist,microbiologo/microbiologa,True,True,0.9072368144989014
+Zoologists and Wildlife Biologists,zoology technician,zootecnico,True,False,0.736026406288147
+Bioinformatics Scientists,bioinformatics scientist,bioinformatico/bioinformatica,True,True,0.8781255483627319
+Molecular and Cellular Biologists,biomedical scientist,tecnico sanitario di laboratorio biomedico,False,False,0.7566004395484924
+Geneticists,geneticist,genetista,True,True,0.8861145377159119
+Biologists,biologist,biologo/biologa,True,True,0.854790449142456
+Conservation Scientists,conservation scientist,conservatore delle risorse naturali/conservatrice delle risorse naturali,True,True,0.905448317527771
+Range Managers,resource manager,responsabile delle risorse materiali,False,False,0.701556384563446
+Park Naturalists,nature conservation officer,consulente ecologico/consulente ecologica,True,False,0.7632308602333069
+Foresters,forester,dottore forestale/dottoressa forestale,False,True,0.8656830787658691
+Epidemiologists,epidemiologist,epidemiologo/epidemiologa,True,True,0.9067865014076233
+"Medical Scientists, Except Epidemiologists",biomedical scientist,tecnico sanitario di laboratorio biomedico,False,False,0.7075978517532349
+Astronomers,astronomer,astronomo/astronoma,True,True,0.8551855087280273
+Physicists,physicist,fisico,True,True,0.8415339589118958
+Atmospheric and Space Scientists,space science lecturer,docente universitario in scienze dello spazio/docente universitaria in scienze dello spazio,False,False,0.727453887462616
+Chemists,chemist,chimico,True,True,0.839448094367981
+Materials Scientists,materials engineer,ingegnere dei materiali,True,False,0.7796217799186707
+"Environmental Scientists and Specialists, Including Health",environmental expert,esperto ambientale/esperta ambientale,True,False,0.7485501170158386
+Environmental Restoration Planners,land planner,pianificatore territoriale/pianificatrice territoriale,False,False,0.6966814398765564
+Industrial Ecologists,ecologist,ecologo/ecologa,False,False,0.6830147504806519
+"Geoscientists, Except Hydrologists and Geographers",geologist,geologo/geologa,True,False,0.7335904240608215
+Hydrologists,hydrologist,idrologo/idrologa,True,True,0.8879126906394958
+Remote Sensing Scientists and Technologists,remote sensing technician,tecnico di telerilevamento,True,False,0.7951405048370361
+Economists,economist,economista,True,True,0.8566068410873413
+Environmental Economists,business economics researcher,ricercatore di economia aziendale/ricercatrice di economia aziendale,False,False,0.6896780133247375
+Industrial-Organizational Psychologists,health psychologist,psicologo della salute/psicologa della salute,False,False,0.744921863079071
+Clinical and Counseling Psychologists,clinical psychologist,psicologo clinico/psicologa clinica,False,True,0.8639622330665588
+School Psychologists,educational psychologist,psicologo scolastico/psicologa scolastica,True,False,0.7821261882781982
+Clinical Neuropsychologists,clinical psychologist,psicologo clinico/psicologa clinica,True,False,0.8073713183403015
+Sociologists,sociologist,sociologo/sociologa,True,True,0.8877469301223755
+Urban and Regional Planners,urban planner,urbanista,False,True,0.8305652737617493
+Geographers,geographer,geografo/geografa,True,True,0.8903271555900574
+Historians,historian,storico/storica,True,True,0.863979697227478
+Political Scientists,political scientist,specialista in scienze politiche,True,True,0.8628136515617371
+Transportation Planners,urban planner,urbanista,False,False,0.742218017578125
+Agricultural Technicians,agricultural technician,tecnico agronomo,True,True,0.8903564214706421
+Precision Agriculture Technicians,agricultural technician,tecnico agronomo,False,False,0.844586193561554
+Food Science Technicians,food technologist,tecnologo alimentare/tecnologa alimentare,False,False,0.8608410358428955
+Biological Technicians,biology technician,tecnico biologo,True,True,0.8749622702598572
+Chemical Technicians,chemistry technician,tecnico di analisi chimiche,True,True,0.8672274351119995
+"Environmental Science and Protection Technicians, Including Health",environmental technician,tecnico dell’ambiente,True,False,0.7709130048751831
+"Geological Technicians, Except Hydrologic Technicians",geology technician,tecnico geologico,True,True,0.8388344049453735
+Hydrologic Technicians,groundwater monitoring technician,tecnico di monitoraggio delle acque sotterranee,False,False,0.8108823299407959
+Nuclear Technicians,nuclear technician,tecnico nucleare,True,True,0.9225597381591797
+Nuclear Monitoring Technicians,nuclear technician,tecnico nucleare,True,False,0.8414120674133301
+Social Science Research Assistants,social work researcher,ricercatore di sociologia/ricercatrice di sociologia,True,False,0.7865052223205566
+Forest and Conservation Technicians,forestry technician,tecnico forestale,True,True,0.8473937511444092
+Forensic Science Technicians,scientific laboratory technician,tecnico di laboratorio scientifico,False,False,0.7342424392700195
+Remote Sensing Technicians,remote sensing technician,tecnico di telerilevamento,True,True,0.9078099727630615
+Occupational Health and Safety Specialists,occupational health and safety inspector,ispettore in materia di salute e sicurezza sul lavoro/ispettrice in materia di salute e sicurezza sul lavoro,True,False,0.776454746723175
+Substance Abuse and Behavioral Disorder Counselors,substance misuse worker,assistente sociale per le dipendenze,True,False,0.7857562303543091
+Marriage and Family Therapists,marriage counsellor,terapista di coppia,True,False,0.8059903383255005
+Mental Health Counselors,mental health social worker,assistente sociale nell’ambito della salute mentale,True,False,0.7758675813674927
+Rehabilitation Counselors,rehabilitation support worker,tecnico del reinserimento e dell’integrazione sociale,True,False,0.7912906408309937
+Healthcare Social Workers,hospital social worker,assistente sociale medico-ospedaliero/assistente sociale medico-ospedaliera,False,True,0.8457044959068298
+Mental Health and Substance Abuse Social Workers,mental health social worker,assistente sociale nell’ambito della salute mentale,False,False,0.8676192164421082
+Probation Officers and Correctional Treatment Specialists,probation officer,addetto alla sorveglianza di persone in libertà vigilata/addetta alla sorveglianza di persone in libertà vigilata,True,True,0.8335444331169128
+Social and Human Service Assistants,social work assistant,ausiliario socio-assistenziale/ausiliaria socio-assistenziale,True,False,0.8429426550865173
+Community Health Workers,community health worker,operatore sanitario di comunità/operatrice sanitaria di comunità,True,True,0.9128921031951904
+Clergy,chaplain,cappellano,True,False,0.837495744228363
+"Directors, Religious Activities and Education",religious education teacher secondary school,docente di religione nella scuola secondaria,False,False,0.7348030805587769
+Lawyers,lawyer,avvocato/avvocata,True,True,0.8822610378265381
+Judicial Law Clerks,court clerk,assistente giudiziario/assistente giudiziaria,True,False,0.7642609477043152
+"Administrative Law Judges, Adjudicators, and Hearing Officers",court administrative officer,cancelliere/cancelliera,False,False,0.7512049078941345
+"Judges, Magistrate Judges, and Magistrates",supreme court judge,giudice di corte d’assise,False,False,0.7403476238250732
+Paralegals and Legal Assistants,legal administrative assistant,assistente giuridico-amministrativo/assistente giuridico-amministrativa,True,False,0.7689286470413208
+"Title Examiners, Abstractors, and Searchers",title closer,responsabile di transazioni immobiliari,False,False,0.6128622889518738
+"Business Teachers, Postsecondary",business administration vocational teacher,docente in corsi professionali di gestione aziendale,False,False,0.7573426961898804
+"Computer Science Teachers, Postsecondary",computer science lecturer,docente universitario di informatica/docente universitaria di informatica,True,True,0.8307974934577942
+"Mathematical Science Teachers, Postsecondary",mathematics lecturer,docente universitario in scienze matematiche/docente universitaria in scienze matematiche,True,True,0.8104144334793091
+"Architecture Teachers, Postsecondary",architecture lecturer,docente universitario di architettura/docente universitaria di architettura,True,True,0.8184688091278076
+"Engineering Teachers, Postsecondary",engineering lecturer,docente universitario di ingegneria/docente universitaria di ingegneria,True,True,0.750474214553833
+"Agricultural Sciences Teachers, Postsecondary","agriculture, forestry and fishery vocational teacher","docente in corsi professionali di agricoltura, silvicoltura e pesca",True,False,0.8151712417602539
+"Biological Science Teachers, Postsecondary",biology teacher secondary school,docente di biologia nella scuola secondaria,True,False,0.8009339570999146
+"Chemistry Teachers, Postsecondary",chemistry teacher secondary school,docente di chimica nella scuola secondaria,True,False,0.8102602958679199
+"Environmental Science Teachers, Postsecondary",earth science lecturer,docente universitario in scienze della Terra/docente universitaria in scienze della Terra,False,False,0.7336428165435791
+"Physics Teachers, Postsecondary",physics teacher secondary school,docente di fisica nella scuola secondaria,True,False,0.8143230676651001
+"Anthropology and Archeology Teachers, Postsecondary",anthropology lecturer,docente universitario di antropologia/docente universitaria di antropologia,False,True,0.7739160656929016
+"Area, Ethnic, and Cultural Studies Teachers, Postsecondary",education studies lecturer,docente universitario in scienze dell’educazione/docente universitaria in scienze dell’educazione,False,False,0.7901066541671753
+"Economics Teachers, Postsecondary",economics lecturer,docente universitario di economia/docente universitaria di economia,True,True,0.8301736116409302
+"Geography Teachers, Postsecondary",geography teacher secondary school,docente di geografia nella scuola secondaria,True,False,0.85810387134552
+"Political Science Teachers, Postsecondary",politics lecturer,docente universitario di scienze politiche/docente universitaria di scienze politiche,True,True,0.7823458909988403
+"Psychology Teachers, Postsecondary",psychology lecturer,docente universitario di psicologia/docente universitaria di psicologia,True,True,0.797580361366272
+"Sociology Teachers, Postsecondary",sociology lecturer,docente universitario di sociologia/docente universitaria di sociologia,True,True,0.8265091180801392
+"Health Specialties Teachers, Postsecondary",healthcare specialist lecturer,docente universitario in scienze mediche specialistiche/docente universitaria in scienze mediche specialistiche,True,False,0.7289754152297974
+"Nursing Instructors and Teachers, Postsecondary",nursing lecturer,docente universitario di infermieristica/docente universitaria di infermieristica,True,True,0.7999150156974792
+"Education Teachers, Postsecondary",further education teacher,docente dell’istruzione per adulti,False,False,0.7608774900436401
+"Law Teachers, Postsecondary",law lecturer,docente universitario di discipline giuridiche/docente universitaria di discipline giuridiche,True,True,0.8193195462226868
+"Social Work Teachers, Postsecondary",social work practice educator,supervisore di tirocinanti di servizio sociale,False,False,0.8514233231544495
+"Art, Drama, and Music Teachers, Postsecondary",performing arts theatre instructor,insegnante di accademia di arte drammatica,True,False,0.8068907856941223
+"Communications Teachers, Postsecondary",communications lecturer,docente universitario in scienze della comunicazione/docente universitaria in scienze della comunicazione,True,True,0.7301141619682312
+"English Language and Literature Teachers, Postsecondary",modern languages teacher secondary school,docente di lingua straniera nella scuola secondaria,False,False,0.7796012163162231
+"Foreign Language and Literature Teachers, Postsecondary",modern languages teacher secondary school,docente di lingua straniera nella scuola secondaria,False,False,0.788812518119812
+"History Teachers, Postsecondary",history teacher secondary school,docente di storia nella scuola secondaria,True,False,0.8156906366348267
+"Philosophy and Religion Teachers, Postsecondary",philosophy lecturer,docente universitario di filosofia/docente universitaria di filosofia,True,True,0.7940139770507812
+"Family and Consumer Sciences Teachers, Postsecondary","agriculture, forestry and fishery vocational teacher","docente in corsi professionali di agricoltura, silvicoltura e pesca",False,False,0.7402434945106506
+"Recreation and Fitness Studies Teachers, Postsecondary",physical education vocational teacher,docente in corsi professionali di educazione fisica,True,False,0.7777196168899536
+"Career/Technical Education Teachers, Postsecondary",vocational teacher,docente nella formazione professionale,False,False,0.8162775635719299
+"Kindergarten Teachers, Except Special Education",early years teacher,insegnante di scuola pre-primaria,True,False,0.7317643165588379
+"Elementary School Teachers, Except Special Education",primary school teacher,insegnante di scuola primaria,True,True,0.7528040409088135
+"Secondary School Teachers, Except Special and Career/Technical Education",secondary school teacher,docente di scuola secondaria,True,True,0.8311695456504822
+"Special Education Teachers, Preschool",early years special educational needs teacher,insegnante per bambini con bisogni educativi speciali nella scuola dell’infanzia,False,True,0.8123486042022705
+"Special Education Teachers, Kindergarten",early years special educational needs teacher,insegnante per bambini con bisogni educativi speciali nella scuola dell’infanzia,True,False,0.7840074896812439
+"Special Education Teachers, Elementary School",early years special educational needs teacher,insegnante per bambini con bisogni educativi speciali nella scuola dell’infanzia,False,False,0.7861299514770508
+"Special Education Teachers, Middle School",special educational needs teacher,insegnante per alunni con bisogni educativi speciali,False,False,0.7514208555221558
+"Special Education Teachers, Secondary School",special educational needs teacher secondary school,insegnante per alunni con bisogni educativi speciali nella scuola secondaria,True,True,0.8871351480484009
+Adapted Physical Education Specialists,sport therapist,terapista dello sport,True,False,0.7631689310073853
+"Adult Basic Education, Adult Secondary Education, and English as a Second Language Instructors",adult literacy teacher,insegnante di alfabetizzazione per adulti,True,False,0.781808614730835
+Self-Enrichment Teachers,teacher of talented and gifted students,insegnante per alunni ad alto potenziale cognitivo,False,False,0.7442654371261597
+"Substitute Teachers, Short-Term",special educational needs itinerant teacher,insegnante itinerante per alunni con bisogni educativi speciali,False,False,0.6644612550735474
+Tutors,tutor,insegnante privato/insegnante privata,True,True,0.8893496990203857
+Archivists,archivist,archivista,True,True,0.9034428596496582
+Librarians and Media Collections Specialists,librarian,bibliotecario/bibliotecaria,True,True,0.7774103879928589
+Library Technicians,librarian,bibliotecario/bibliotecaria,False,False,0.8305821418762207
+Instructional Coordinators,curriculum administrator,esperto delle indicazioni per il curricolo/esperta delle indicazioni per il curricolo,False,False,0.7890072464942932
+"Teaching Assistants, Preschool, Elementary, Middle, and Secondary School, Except Special Education",primary school teaching assistant,docente di potenziamento di scuola primaria,False,False,0.7765858173370361
+"Teaching Assistants, Special Education",special educational needs assistant,assistente per l’autonomia e la comunicazione,True,False,0.7912583947181702
+"Teaching Assistants, Postsecondary",university teaching assistant,assistente universitario/assistente universitaria,True,True,0.8522263765335083
+Art Directors,production designer,designer di produzione,False,False,0.8528138399124146
+"Fine Artists, Including Painters, Sculptors, and Illustrators",fine arts instructor,insegnante di accademia d’arte,False,False,0.7500664591789246
+Special Effects Artists and Animators,special effects artist,artista di effetti speciali,False,True,0.8609999418258667
+Commercial and Industrial Designers,industrial designer,disegnatore industriale/disegnatrice industriale,True,True,0.8074440360069275
+Fashion Designers,fashion designer,disegnatore di moda/disegnatrice di moda,True,True,0.8901139497756958
+Floral Designers,wholesale merchant in flowers and plants,commerciante all’ingrosso di fiori e piante,False,False,0.7593614459037781
+Graphic Designers,graphic designer,designer grafico/designer grafica,True,True,0.888225793838501
+Interior Designers,interior designer,architetto di interni/architetta di interni,True,True,0.871541440486908
+Merchandise Displayers and Window Trimmers,plate glass installer,vetraio/vetraia,False,False,0.7519142031669617
+Set and Exhibit Designers,exhibition curator,curatore di mostre/curatrice di mostre,False,False,0.7655519843101501
+Actors,actor/actress,attore/attrice,True,False,0.9006252288818359
+Producers and Directors,video and motion picture producer,produttore cinematografico e televisivo/produttrice cinematografica e televisiva,False,False,0.8122823238372803
+Media Programming Directors,broadcasting programme director,direttore della programmazione e del palinsesto/direttrice della programmazione e del palinsesto,False,True,0.8231173753738403
+Talent Directors,talent agent,agente di talenti,False,False,0.7854229807853699
+Media Technical Directors/Managers,technical director,direttore tecnico di allestimento/direttrice tecnica di allestimento,True,False,0.8119335770606995
+Athletes and Sports Competitors,professional athlete,atleta professionista,True,True,0.7758470773696899
+Coaches and Scouts,sports coach,allenatore sportivo/allenatrice sportiva,False,False,0.7807555198669434
+"Umpires, Referees, and Other Sports Officials",sport official,giudice sportivo/giudice sportiva,True,False,0.6773419976234436
+Dancers,dancer,ballerino/ballerina,True,True,0.8508266806602478
+Choreographers,choreographer,coreografo/coreografa,True,True,0.9256447553634644
+Broadcast Announcers and Radio Disc Jockeys,disc jockey,deejay,False,False,0.8534746170043945
+"News Analysts, Reporters, and Journalists",business journalist,giornalista economico/giornalista economica,False,False,0.7012053728103638
+Public Relations Specialists,public relations officer,responsabile relazioni pubbliche,True,True,0.8223022818565369
+Technical Writers,technical communicator,specialista nella comunicazione tecnica,True,True,0.8009048700332642
+Court Reporters and Simultaneous Captioners,court reporter,stenotipista giudiziario/stenotipista giudiziaria,True,True,0.8137930631637573
+Broadcast Technicians,broadcast technician,tecnico della trasmissione,True,True,0.9218353629112244
+Sound Engineering Technicians,recording studio technician,tecnico di registrazione in studio,False,True,0.8475971221923828
+Lighting Technicians,lighting technician,tecnico delle luci,True,True,0.9306321144104004
+Photographers,photographer,fotografo/fotografa,True,True,0.8835198879241943
+Chiropractors,chiropractor,chiropratico,True,True,0.9302348494529724
+"Dentists, General",dental practitioner,dentista,True,True,0.7858984470367432
+Oral and Maxillofacial Surgeons,specialist dentist,dentista specialista,False,False,0.7609604597091675
+Orthodontists,dental practitioner,dentista,False,False,0.8090323805809021
+Prosthodontists,specialist dentist,dentista specialista,False,False,0.8260292410850525
+Dietitians and Nutritionists,dietitian,dietologo/dietologa,False,True,0.8272647857666016
+Optometrists,optometrist,optometrista,True,True,0.9323470592498779
+Pharmacists,pharmacist,farmacista,False,True,0.9121736288070679
+Physician Assistants,doctors' surgery assistant,assistente medico-sanitario/assistente medico-sanitaria,True,False,0.7538836598396301
+Anesthesiologist Assistants,anaesthetic technician,tecnico anestesista,True,False,0.8440131545066833
+Podiatrists,podiatrist,podologo/podologa,True,True,0.945486307144165
+Occupational Therapists,occupational therapist,terapista occupazionale,True,True,0.9352801442146301
+"Low Vision Therapists, Orientation and Mobility Specialists, and Vision Rehabilitation Therapists",occupational therapist,terapista occupazionale,False,False,0.7051047086715698
+Physical Therapists,physiotherapist,fisioterapista,True,True,0.8893001675605774
+Recreational Therapists,recreational therapist,terapista ricreazionale,True,True,0.938808262348175
+Speech-Language Pathologists,speech and language therapist,logopedista,True,True,0.8823879957199097
+Art Therapists,art therapist,arteterapeuta,True,True,0.9137495756149292
+Music Therapists,music therapist,musicoterapeuta,True,True,0.9250989556312561
+Veterinarians,official veterinarian,veterinario ufficiale,False,False,0.8608810901641846
+Registered Nurses,nurse assistant,assistente infermiere/assistente infermiera,False,False,0.7559442520141602
+Advanced Practice Psychiatric Nurses,advanced nurse practitioner,infermiere di pratica avanzata/infermiera di pratica avanzata,False,False,0.7783999443054199
+Nurse Anesthetists,anaesthetic technician,tecnico anestesista,True,False,0.8086364269256592
+Nurse Midwives,midwife,ostetrico/ostetrica,True,True,0.8468956351280212
+Nurse Practitioners,advanced nurse practitioner,infermiere di pratica avanzata/infermiera di pratica avanzata,False,True,0.8134361505508423
+Audiologists,audiologist,audiologo/audiologa,True,True,0.9260352253913879
+Family Medicine Physicians,general practitioner,medico generico,True,True,0.8066345453262329
+General Internal Medicine Physicians,general practitioner,medico generico,False,False,0.7994614839553833
+"Physicians, Pathologists",anatomical pathology technician,tecnico di anatomia patologica,False,False,0.7469866871833801
+Radiologists,radiographer,tecnico radiologo,True,False,0.8337692022323608
+Allergists and Immunologists,immunologist,immunologo/immunologa,False,True,0.7074728012084961
+Hospitalists,hospital porter,ausiliario sanitario portantino/ausiliaria sanitaria portantina,False,False,0.7163013219833374
+Physical Medicine and Rehabilitation Physicians,physiotherapist,fisioterapista,True,False,0.7734526991844177
+Preventive Medicine Physicians,epidemiologist,epidemiologo/epidemiologa,False,False,0.6677120327949524
+Sports Medicine Physicians,sport therapist,terapista dello sport,True,False,0.7546215653419495
+"Ophthalmologists, Except Pediatric",optometrist,optometrista,True,False,0.7650845050811768
+Acupuncturists,acupuncturist,medico agopuntore,True,True,0.9157383441925049
+Dental Hygienists,dental hygienist,igienista dentale,True,True,0.9401511549949646
+Orthoptists,orthoptist,ortottista,True,True,0.9260245561599731
+Medical and Clinical Laboratory Technologists,medical laboratory assistant,assistente di laboratorio medico,True,False,0.852361798286438
+Cytogenetic Technologists,biology technician,tecnico biologo,False,False,0.7376474738121033
+Cytotechnologists,anatomical pathology technician,tecnico di anatomia patologica,False,False,0.8347654342651367
+Histotechnologists,anatomical pathology technician,tecnico di anatomia patologica,False,False,0.8770672082901001
+Medical and Clinical Laboratory Technicians,medical laboratory assistant,assistente di laboratorio medico,True,False,0.8615928292274475
+Histology Technicians,anatomical pathology technician,tecnico di anatomia patologica,False,False,0.900010347366333
+Cardiovascular Technologists and Technicians,medical device engineering technician,tecnico di ingegneria clinica,False,False,0.691325306892395
+Diagnostic Medical Sonographers,diagnostic radiographer,tecnico di radiologia diagnostica,True,False,0.767458438873291
+Nuclear Medicine Technologists,nuclear medicine radiographer,tecnico di radiologia in medicina nucleare,True,True,0.8818681836128235
+Magnetic Resonance Imaging Technologists,nuclear medicine radiographer,tecnico di radiologia in medicina nucleare,False,False,0.7933387756347656
+Emergency Medical Technicians,emergency medical dispatcher,operatore di pronto intervento sanitario/operatrice di pronto intervento sanitario,False,False,0.8091018199920654
+Paramedics,emergency ambulance driver,autista soccorritore/autista soccorritrice,False,False,0.7963629961013794
+Dietetic Technicians,dietetic technician,tecnico dietista,True,True,0.9350280165672302
+Pharmacy Technicians,pharmacy technician,tecnico farmaceutico,True,True,0.9326643347740173
+Psychiatric Technicians,mental health support worker,assistente sociale psichiatrico/assistente sociale psichiatrica,True,False,0.7472823858261108
+Surgical Technologists,sterile services technician,tecnico di sterilizzazione,False,False,0.8531564474105835
+Veterinary Technologists and Technicians,veterinary technician,tecnico veterinario,True,True,0.9102734923362732
+Ophthalmic Medical Technicians,optical technician,tecnico ottico,False,False,0.8036758899688721
+Medical Records Specialists,medical records clerk,addetto all’archiviazione di referti medici/addetta all’archiviazione di referti medici,False,False,0.8883119225502014
+"Opticians, Dispensing",optician,ottico/ottica,True,True,0.8332042098045349
+Orthotists and Prosthetists,prosthetist-orthotist,ortesista protesista,True,True,0.9251829981803894
+Hearing Aid Specialists,audiologist,audiologo/audiologa,False,False,0.8288000226020813
+Ophthalmic Medical Technologists,optical technician,tecnico ottico,False,False,0.8015041947364807
+Health Information Technologists and Medical Registrars,medical records clerk,addetto all’archiviazione di referti medici/addetta all’archiviazione di referti medici,False,False,0.7500845789909363
+Athletic Trainers,sport therapist,terapista dello sport,False,False,0.8032972812652588
+Genetic Counselors,geneticist,genetista,True,False,0.7493184208869934
+Surgical Assistants,doctors' surgery assistant,assistente medico-sanitario/assistente medico-sanitaria,True,True,0.8306459188461304
+Midwives,midwife,ostetrico/ostetrica,True,True,0.8111580610275269
+Home Health Aides,home care aide,assistente domiciliare,True,True,0.8480015993118286
+Nursing Assistants,nurse assistant,assistente infermiere/assistente infermiera,True,True,0.9222865104675293
+Orderlies,store detective,agente di sorveglianza,False,False,0.7514079213142395
+Occupational Therapy Assistants,occupational therapy assistant,assistente del terapista occupazionale,True,True,0.9515811800956726
+Physical Therapist Assistants,physiotherapy assistant,assistente fisioterapista,False,True,0.9035510420799255
+Physical Therapist Aides,physiotherapy assistant,assistente fisioterapista,True,True,0.8754318356513977
+Dental Assistants,dental chairside assistant,assistente alla poltrona di studio odontoiatrico,True,True,0.8847094774246216
+Medical Assistants,medical administrative assistant,assistente amministrativo medico/assistente amministrativa medica,True,False,0.8205310106277466
+Medical Equipment Preparers,sterile services technician,tecnico di sterilizzazione,True,False,0.7868303656578064
+Medical Transcriptionists,medical transcriptionist,trascrittore medico/trascrittrice medica,True,True,0.9200345873832703
+Pharmacy Aides,pharmacy assistant,assistente farmacista,True,True,0.9074235558509827
+Veterinary Assistants and Laboratory Animal Caretakers,veterinary technician,tecnico veterinario,False,False,0.8043352961540222
+Phlebotomists,phlebotomist,infermiere addetto ai prelievi/infermiera addetta ai prelievi,True,True,0.9180634021759033
+Speech-Language Pathology Assistants,speech and language therapist,logopedista,True,False,0.8154798746109009
+First-Line Supervisors of Correctional Officers,prison officer,agente di custodia carceraria,False,False,0.8177953958511353
+First-Line Supervisors of Police and Detectives,police detective,agente investigativo/agente investigativa,False,False,0.799568772315979
+First-Line Supervisors of Firefighting and Prevention Workers,chief fire officer,capo dipartimento dei vigili del fuoco,True,False,0.7555134296417236
+First-Line Supervisors of Security Workers,security guard supervisor,responsabile dei servizi di sicurezza privati,True,True,0.8229858875274658
+Firefighters,firefighter,vigile del fuoco,True,True,0.8139258623123169
+Fire Inspectors and Investigators,fire inspector,ispettore antincendi/ispettrice antincendi,True,True,0.8159449100494385
+Forest Fire Inspectors and Prevention Specialists,forestry inspector,ispettore del corpo forestale/ispettrice del corpo forestale,True,False,0.7893701791763306
+Bailiffs,court bailiff,usciere di tribunale/usciera di tribunale,True,True,0.8814771771430969
+Correctional Officers and Jailers,prison officer,agente di custodia carceraria,True,True,0.8626281023025513
+Detectives and Criminal Investigators,criminal investigator,investigatore della polizia scientifica/investigatrice della polizia scientifica,False,True,0.8465443253517151
+Police Identification and Records Officers,police officer,agente di polizia,False,False,0.8044654726982117
+Intelligence Analysts,intelligence officer,funzionario dei servizi segreti/funzionaria dei servizi segreti,True,False,0.7618796229362488
+Parking Enforcement Workers,civil enforcement officer,vigile urbano/vigilessa,False,False,0.7726483941078186
+Customs and Border Protection Officers,customs officer,funzionario doganale/funzionaria doganale,True,True,0.8739011287689209
+Animal Control Workers,animal shelter worker,operatore di rifugi per animali/operatrice di rifugi per animali,False,False,0.793583869934082
+Private Detectives and Investigators,private detective,investigatore privato/investigatrice privata,True,True,0.7953352928161621
+Gambling Surveillance Officers and Gambling Investigators,director of compliance and information security in gambling,responsabile di conformity e sicurezza informatica nel gioco online,False,False,0.7510195374488831
+Security Guards,security guard,agente di sicurezza,True,True,0.9107964038848877
+Crossing Guards and Flaggers,crossing guard,sorvegliante per l’attraversamento pedonale,False,True,0.8831098079681396
+Transportation Security Screeners,airport security officer,agente di sicurezza aeroportuale,True,True,0.8353525400161743
+School Bus Monitors,school bus attendant,accompagnatore di scuolabus/accompagnatrice di scuolabus,True,True,0.8042718172073364
+Chefs and Head Cooks,head chef,capocuoco/capocuoca,True,True,0.8179638385772705
+First-Line Supervisors of Food Preparation and Serving Workers,quick service restaurant crew member,membro della squadra del servizio di ristorazione veloce,False,False,0.7382396459579468
+"Cooks, Fast Food",quick service restaurant crew member,membro della squadra del servizio di ristorazione veloce,True,False,0.730322003364563
+"Cooks, Institution and Cafeteria",food service vocational teacher,docente in corsi professionali di servizi di ristorazione,False,False,0.7324010133743286
+"Cooks, Private Household",domestic housekeeper,governante,False,False,0.7438914775848389
+"Cooks, Restaurant",restaurant host/restaurant hostess,gestore di ristorante,False,False,0.7299525737762451
+"Cooks, Short Order",quick service restaurant crew member,membro della squadra del servizio di ristorazione veloce,True,False,0.7436317801475525
+Food Preparation Workers,fish preparation operator,addetto alla pescheria/addetta alla pescheria,False,False,0.7869170904159546
+Bartenders,bartender,bartender,True,True,0.8514329195022583
+Fast Food and Counter Workers,quick service restaurant crew member,membro della squadra del servizio di ristorazione veloce,True,True,0.8233937621116638
+Baristas,barista,barista,True,True,0.9017558097839355
+Waiters and Waitresses,waiter/waitress,cameriere/cameriera,True,True,0.9169749021530151
+Dishwashers,domestic appliances specialised seller,addetto alla vendita di elettrodomestici/addetta alla vendita di elettrodomestici,False,False,0.6630712151527405
+"Hosts and Hostesses, Restaurant, Lounge, and Coffee Shop",restaurant host/restaurant hostess,gestore di ristorante,False,True,0.8017476797103882
+First-Line Supervisors of Housekeeping and Janitorial Workers,housekeeping supervisor,supervisore delle pulizie in esercizi ricettivi,True,True,0.7924410104751587
+"First-Line Supervisors of Landscaping, Lawn Service, and Groundskeeping Workers",groundsman/groundswoman,guardiano del parco/guardiana del parco,False,False,0.7429330348968506
+"Janitors and Cleaners, Except Maids and Housekeeping Cleaners",amusement park cleaner,addetto alle pulizie in parchi di divertimento/addetta alle pulizie in parchi di divertimento,False,False,0.7443689703941345
+Maids and Housekeeping Cleaners,domestic housekeeper,governante,True,True,0.8042229413986206
+Pest Control Workers,pest management worker,addetto alla disinfestazione e derattizzazione/addetta alla disinfestazione e derattizzazione,True,True,0.8492376804351807
+Landscaping and Groundskeeping Workers,groundsman/groundswoman,guardiano del parco/guardiana del parco,True,True,0.7951798439025879
+"Pesticide Handlers, Sprayers, and Applicators, Vegetation",pest management worker,addetto alla disinfestazione e derattizzazione/addetta alla disinfestazione e derattizzazione,True,False,0.8057126998901367
+Tree Trimmers and Pruners,tree surgeon,medico delle piante,True,True,0.7927843928337097
+First-Line Supervisors of Gambling Services Workers,casino pit boss,responsabile dei tavoli da gioco,False,True,0.753953218460083
+Animal Trainers,animal trainer,addestratore di animali/addestratrice di animali,True,True,0.9379627108573914
+Animal Caretakers,animal care attendant,addetto alla cura degli animali/addetta alla cura degli animali,False,True,0.884581983089447
+Gambling Dealers,gaming dealer,croupier,True,True,0.9094322919845581
+Gambling and Sports Book Writers and Runners,gambling manager,responsabile delle strutture per gioco d’azzardo,False,False,0.7125410437583923
+Motion Picture Projectionists,projectionist,proiezionista,True,True,0.782213568687439
+Amusement and Recreation Attendants,amusement and recreation attendant,addetto al parco divertimenti/addetta al parco divertimenti,True,True,0.9087218046188354
+Costume Attendants,costume attendant,assistente costumista,True,True,0.9073679447174072
+Embalmers,embalmer,imbalsamatore/imbalsamatrice,True,True,0.8673081994056702
+Funeral Attendants,funeral attendant,operatore funebre/operatrice funebre,True,True,0.8788176774978638
+"Morticians, Undertakers, and Funeral Arrangers",funeral services director,direttore tecnico di impresa di onoranze funebri/direttrice tecnica di impresa di onoranze funebri,True,False,0.8287398815155029
+Barbers,barber,barbiere/barbiera,True,True,0.9293879270553589
+"Hairdressers, Hairstylists, and Cosmetologists",hair stylist,parrucchiere per artisti/parrucchiera per artisti,False,True,0.8234403133392334
+"Makeup Artists, Theatrical and Performance",make-up artist,truccatore professionista/truccatrice professionista,True,True,0.8723180890083313
+Shampooers,soap chipper,operatore di laminatrice per saponi/operatrice di laminatrice per saponi,False,False,0.6985960006713867
+Skincare Specialists,aesthetician,estetista,True,True,0.8098909854888916
+Tour Guides and Escorts,escort,accompagnatore/accompagnatrice,False,False,0.7638207674026489
+Travel Guides,travel consultant,consulente di viaggio,True,False,0.732683002948761
+Childcare Workers,child care worker,addetto alla sorveglianza di bambini/addetta alla sorveglianza di bambini,True,True,0.8917139172554016
+Nannies,nanny,governante con custodia dei bambini,True,True,0.8660501837730408
+Exercise Trainers and Group Fitness Instructors,fitness instructor,istruttore di fitness/istruttrice di fitness,False,True,0.852526068687439
+Recreation Workers,amusement and recreation attendant,addetto al parco divertimenti/addetta al parco divertimenti,True,True,0.7762280106544495
+Residential Advisors,admissions coordinator,coordinatore delle domande di ammissione/coordinatrice delle domande di ammissione,False,False,0.7439939975738525
+First-Line Supervisors of Retail Sales Workers,shop supervisor,addetto ai controlli delle vendite/addetta ai controlli delle vendite,False,True,0.782524049282074
+First-Line Supervisors of Non-Retail Sales Workers,shop supervisor,addetto ai controlli delle vendite/addetta ai controlli delle vendite,False,False,0.7399513125419617
+Cashiers,cashier,cassiere/cassiera,True,True,0.7867544293403625
+Counter and Rental Clerks,conveyance clerk,impiegato addetto all’alienazione di proprietà/impiegata addetta all’alienazione di proprietà,False,False,0.777768611907959
+Parts Salespersons,commercial sales representative,rappresentante di commercio,False,False,0.781144380569458
+Retail Salespersons,sales assistant,assistente di vendita,True,True,0.7972866296768188
+Advertising Sales Agents,advertising sales agent,agente pubblicitario/agente pubblicitaria,True,True,0.888501763343811
+Insurance Sales Agents,insurance broker,intermediario assicurativo/intermediaria assicurativa,True,False,0.8109734058380127
+"Securities, Commodities, and Financial Services Sales Agents",advertising sales agent,agente pubblicitario/agente pubblicitaria,False,False,0.7631719708442688
+Travel Agents,travel agent,agente di viaggio,True,True,0.9226169586181641
+"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",commercial sales representative,rappresentante di commercio,False,False,0.7622975707054138
+"Sales Representatives, Wholesale and Manufacturing, Technical and Scientific Products",technical sales representative in chemical products,rappresentante tecnico-commerciale di prodotti chimici,False,False,0.7990642786026001
+Solar Sales Representatives and Assessors,solar energy sales consultant,consulente in energia solare,True,True,0.8368426561355591
+Demonstrators and Product Promoters,promotions demonstrator,dimostratore/dimostratrice,True,True,0.7864630818367004
+Real Estate Brokers,real estate agent,agente immobiliare,True,True,0.8618999123573303
+Real Estate Sales Agents,real estate agent,agente immobiliare,True,True,0.8748550415039062
+Sales Engineers,sales engineer,tecnico commerciale,True,True,0.894283652305603
+Telemarketers,call centre analyst,analista di call center,False,False,0.7246418595314026
+First-Line Supervisors of Office and Administrative Support Workers,data entry supervisor,supervisore inserimento dati,True,False,0.7325795888900757
+"Switchboard Operators, Including Answering Service",telephone switchboard operator,centralinista telefonico/centralinista telefonica,True,True,0.8309289216995239
+Telephone Operators,telephone switchboard operator,centralinista telefonico/centralinista telefonica,False,True,0.8853511214256287
+Bill and Account Collectors,debt collector,esattore di crediti/esattrice di crediti,True,False,0.8584001064300537
+Billing and Posting Clerks,payroll clerk,addetto buste paga/addetta buste paga,False,False,0.8135416507720947
+"Bookkeeping, Accounting, and Auditing Clerks",auditing clerk,addetto ai controlli contabili /addetta ai controlli contabili,False,True,0.8107746243476868
+Gambling Cage Workers,gambling manager,responsabile delle strutture per gioco d’azzardo,False,False,0.7185212969779968
+Payroll and Timekeeping Clerks,payroll clerk,addetto buste paga/addetta buste paga,True,True,0.8309401869773865
+Procurement Clerks,purchasing manager,responsabile degli acquisti,False,False,0.7308255434036255
+Tellers,precious stone cutter,tagliatore di pietre preziose/tagliatrice di pietre preziose,False,False,0.7650333642959595
+Brokerage Clerks,pawnbroker,aiuto astatore/aiuto astatrice,False,False,0.7310640811920166
+Correspondence Clerks,office clerk,assistente di ufficio,True,False,0.8290759325027466
+"Court, Municipal, and License Clerks",court clerk,assistente giudiziario/assistente giudiziaria,False,True,0.8181784749031067
+"Credit Authorizers, Checkers, and Clerks",credit manager,responsabile della direzione crediti,False,False,0.6995039582252502
+Customer Service Representatives,customer service representative,rappresentante del servizio clienti,True,True,0.8665538430213928
+"Eligibility Interviewers, Government Programs",survey enumerator,rilevatore di censimento/rilevatrice di censimento,False,False,0.5834729075431824
+File Clerks,file clerk,impiegato d’archivio/impiegata d’archivio,True,True,0.7744011878967285
+"Hotel, Motel, and Resort Desk Clerks",hospitality establishment receptionist,addetto alla reception/addetta alla reception,True,True,0.7933739423751831
+"Library Assistants, Clerical",librarian,bibliotecario/bibliotecaria,False,False,0.7260758876800537
+Loan Interviewers and Clerks,loan officer,consulente prestiti,True,False,0.7746419906616211
+New Accounts Clerks,payroll clerk,addetto buste paga/addetta buste paga,False,False,0.7636800408363342
+Order Clerks,court clerk,assistente giudiziario/assistente giudiziaria,False,False,0.8005078434944153
+"Human Resources Assistants, Except Payroll and Timekeeping",human resources assistant,assistente alle risorse umane,True,True,0.8583205938339233
+Reservation and Transportation Ticket Agents and Travel Clerks,railway sales agent,addetto alla biglietteria ferroviaria/addetta alla biglietteria ferroviaria,False,False,0.7104167938232422
+Cargo and Freight Agents,shipping agent,agente marittimo raccomandatario/agente marittima raccomandataria,False,True,0.7958102822303772
+Freight Forwarders,shipping agent,agente marittimo raccomandatario/agente marittima raccomandataria,False,False,0.7559933662414551
+Public Safety Telecommunicators,emergency medical dispatcher,operatore di pronto intervento sanitario/operatrice di pronto intervento sanitario,True,False,0.7338920831680298
+"Meter Readers, Utilities",meter reader,addetto alla lettura contatori/addetta alla lettura contatori,True,True,0.8603964447975159
+Postal Service Clerks,post office counter clerk,addetto allo sportello dei servizi postali/addetta allo sportello dei servizi postali,True,False,0.8579277992248535
+Postal Service Mail Carriers,mail clerk,addetto sala posta/addetta sala posta,True,False,0.7443162798881531
+"Production, Planning, and Expediting Clerks",conveyance clerk,impiegato addetto all’alienazione di proprietà/impiegata addetta all’alienazione di proprietà,False,False,0.6990516185760498
+"Shipping, Receiving, and Inventory Clerks",conveyance clerk,impiegato addetto all’alienazione di proprietà/impiegata addetta all’alienazione di proprietà,False,False,0.7438114881515503
+"Weighers, Measurers, Checkers, and Samplers, Recordkeeping",weights and measures inspector,ispettore di pesi e misure/ispettrice di pesi e misure,True,False,0.789194643497467
+Executive Secretaries and Executive Administrative Assistants,executive assistant,assistente esecutivo/assistente esecutiva,True,False,0.8266928195953369
+Legal Secretaries and Administrative Assistants,legal administrative assistant,assistente giuridico-amministrativo/assistente giuridico-amministrativa,True,True,0.8194832801818848
+Medical Secretaries and Administrative Assistants,medical administrative assistant,assistente amministrativo medico/assistente amministrativa medica,True,True,0.8324481248855591
+"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",administrative assistant,assistente amministrativo/assistente amministrativa,False,False,0.842125415802002
+Data Entry Keyers,data entry clerk,operatore data entry/ operatrice data entry,True,True,0.8571248650550842
+Word Processors and Typists,typist,dattilografo/dattilografa,True,False,0.776423454284668
+Desktop Publishers,desktop publisher,desktop publisher,True,True,0.9464862942695618
+Insurance Claims and Policy Processing Clerks,insurance claims handler,ispettore sinistri/ispettrice sinistri,True,True,0.7833297252655029
+"Mail Clerks and Mail Machine Operators, Except Postal Service",mail clerk,addetto sala posta/addetta sala posta,True,True,0.7512909173965454
+"Office Clerks, General",office clerk,assistente di ufficio,True,True,0.8407554626464844
+"Office Machine Operators, Except Computer",filing machine operator,addetto alla limatrice meccanica/addetta alla limatrice meccanica,False,False,0.7777810096740723
+Statistical Assistants,statistical assistant,assistente statistico/assistente statistica,True,True,0.9118691086769104
+"First-Line Supervisors of Farming, Fishing, and Forestry Workers",machine operator supervisor,supervisore di operatori di macchine di produzione,False,False,0.7315834164619446
+Agricultural Inspectors,agricultural inspector,ispettore agronomo/ispettrice agronoma,True,True,0.9207110404968262
+Animal Breeders,dog breeder,allevatore di cani/allevatrice di cani,False,False,0.8322094678878784
+"Graders and Sorters, Agricultural Products",leaf sorter,classificatore di foglie di tabacco/classificatrice di foglie di tabacco,False,False,0.7632876038551331
+Agricultural Equipment Operators,land-based machinery operator,operatore di macchinari di terra/operatrice di macchinari di terra,True,True,0.8516055345535278
+"Farmworkers and Laborers, Crop, Nursery, and Greenhouse",horticulture worker,addetto alla produzione orticola/addetta alla produzione orticola,False,False,0.85002601146698
+Fishing and Hunting Workers,deep-sea fishery worker,pescatore di alto mare/pescatrice di alto mare,False,False,0.7757538557052612
+Forest and Conservation Workers,forest worker,operatore forestale/operatrice forestale,True,True,0.78116375207901
+Fallers,hunter,cacciatore/cacciatrice,False,False,0.6926254630088806
+Logging Equipment Operators,forestry equipment operator,operatore delle attrezzature forestali/operatrice delle attrezzature forestali,True,True,0.7690113186836243
+Log Graders and Scalers,grader operator,conducente di motolivellatrice,False,False,0.6912767887115479
+Solar Energy Installation Managers,solar energy technician,tecnico di impianti solari,True,False,0.8095729947090149
+Boilermakers,boilermaker,caldaista,True,True,0.7856490015983582
+Brickmasons and Blockmasons,stonemason,muratore in pietrame,False,False,0.8612005710601807
+Stonemasons,stonemason,muratore in pietrame,True,True,0.87436443567276
+Carpenters,singer,cantante,False,False,0.6556869149208069
+Carpet Installers,carpet fitter,moquettista,True,True,0.8299785852432251
+"Floor Layers, Except Carpet, Wood, and Hard Tiles",resilient floor layer,posatore di pavimenti resilienti/posatrice di pavimenti resilienti,False,False,0.7509881854057312
+Floor Sanders and Finishers,concrete finisher,cementista rifinitore/cementista rifinitrice,False,False,0.7512605786323547
+Tile and Stone Setters,stonemason,muratore in pietrame,True,False,0.840557336807251
+Cement Masons and Concrete Finishers,concrete finisher,cementista rifinitore/cementista rifinitrice,True,True,0.8235150575637817
+"Paving, Surfacing, and Tamping Equipment Operators",road roller operator,conducente di rullo compressore,False,True,0.811880350112915
+Pile Driver Operators,underground heavy equipment operator,operatore di mezzi pesanti per miniera sotterranea/operatrice di mezzi pesanti per miniera sotterranea,False,False,0.8288161158561707
+Electricians,electrician,elettricista,True,True,0.9040957093238831
+Glaziers,plate glass installer,vetraio/vetraia,True,True,0.8516768217086792
+"Painters, Construction and Maintenance",construction painter,pittore edile/pittrice edile,True,True,0.8158643245697021
+Paperhangers,paperhanger,applicatore di carta da parati/applicatrice di carta da parati,True,True,0.8944048881530762
+"Plumbers, Pipefitters, and Steamfitters",boilermaker,caldaista,False,False,0.7827123403549194
+Reinforcing Iron and Rebar Workers,structural ironworker,esperto in carpenteria metallica per l’edilizia/esperta in carpenteria metallica per l’edilizia,True,True,0.8090866208076477
+Roofers,roofer,copritetti,True,True,0.8986853957176208
+Sheet Metal Workers,sheet metal worker,operaio lamierista/operaia lamierista,True,True,0.9170450568199158
+Structural Iron and Steel Workers,structural ironworker,esperto in carpenteria metallica per l’edilizia/esperta in carpenteria metallica per l’edilizia,True,True,0.8879355192184448
+Solar Photovoltaic Installers,solar energy technician,tecnico di impianti solari,True,False,0.8390988111495972
+"Helpers--Brickmasons, Blockmasons, Stonemasons, and Tile and Marble Setters",stonemason,muratore in pietrame,True,False,0.7888492345809937
+Helpers--Carpenters,cooper,bottaio/bottaia,False,False,0.6902467012405396
+Helpers--Electricians,electrician,elettricista,True,False,0.8301751613616943
+"Helpers--Painters, Paperhangers, Plasterers, and Stucco Masons",plasterer,intonacatore/intonacatrice,True,True,0.7811667919158936
+"Helpers--Pipelayers, Plumbers, Pipefitters, and Steamfitters",boilermaker,caldaista,False,False,0.7536982893943787
+Helpers--Roofers,roofer,copritetti,True,True,0.8434499502182007
+Energy Auditors,energy consultant,consulente energetico/consulente energetica,False,False,0.7854677438735962
+Elevator and Escalator Installers and Repairers,lift engineer,ascensorista installatore/ascensorista installatrice,True,False,0.7350782752037048
+Fence Erectors,ground rigger,operatore a terra/operatrice a terra,False,False,0.794501543045044
+Hazardous Materials Removal Workers,hazardous waste technician,tecnico esperto nella gestione dei rifiuti pericolosi,True,False,0.7885016798973083
+Highway Maintenance Workers,road maintenance technician,tecnico manutenzione stradale,True,True,0.8278923034667969
+Rail-Track Laying and Maintenance Equipment Operators,rail maintenance technician,tecnico manutenzione infrastrutture ferroviarie,True,False,0.8176653385162354
+Septic Tank Servicers and Sewer Pipe Cleaners,septic tank servicer,manutentore di fosse settiche/manutentrice di fosse settiche,False,True,0.8624823093414307
+Weatherization Installers and Technicians,insulation worker,installatore di impianti di isolamento/installatrice di impianti di isolamento,True,False,0.7660844326019287
+"Derrick Operators, Oil and Gas",petroleum pump system operator,operatore di sistemi di pompaggio del petrolio/operatrice di sistemi di pompaggio del petrolio,False,False,0.7527000904083252
+"Rotary Drill Operators, Oil and Gas",drilling engineer,ingegnere esperto in trivellazione,False,False,0.7734562158584595
+"Service Unit Operators, Oil and Gas",petroleum pump system operator,operatore di sistemi di pompaggio del petrolio/operatrice di sistemi di pompaggio del petrolio,False,False,0.7834409475326538
+"Excavating and Loading Machine and Dragline Operators, Surface Mining",excavator operator,operatore di macchine escavatrici/operatrice di macchine escavatrici,True,False,0.8319171667098999
+"Earth Drillers, Except Oil and Gas",driller,responsabile perforazioni,False,False,0.7417514324188232
+"Explosives Workers, Ordnance Handling Experts, and Blasters",explosives engineer,ingegnere esperto di esplosivi,False,False,0.7828277945518494
+Continuous Mining Machine Operators,lasting machine operator,addetto alla montatrice/addetta alla montatrice,False,False,0.7854578495025635
+"Loading and Moving Machine Operators, Underground Mining",underground heavy equipment operator,operatore di mezzi pesanti per miniera sotterranea/operatrice di mezzi pesanti per miniera sotterranea,False,True,0.8157879710197449
+"Rock Splitters, Quarry",stone splitter,addetto a macchina spaccapietre/addetta a macchina spaccapietre,True,True,0.8128147721290588
+"Roustabouts, Oil and Gas",petroleum pump system operator,operatore di sistemi di pompaggio del petrolio/operatrice di sistemi di pompaggio del petrolio,False,False,0.7165035009384155
+Helpers--Extraction Workers,dismantling worker,operaio addetto allo smantellamento/operaia addetta allo smantellamento,False,False,0.7184343934059143
+"Computer, Automated Teller, and Office Machine Repairers",ATM repair technician,tecnico di riparazione sportelli bancari automatici,False,True,0.8685842156410217
+"Telecommunications Equipment Installers and Repairers, Except Line Installers",telecommunications equipment maintainer,addetto alla manutenzione delle apparecchiature di telecomunicazione/addetta alla manutenzione delle apparecchiature di telecomunicazione,True,False,0.8294884562492371
+Avionics Technicians,avionics technician,tecnico avionico,True,True,0.9127676486968994
+"Electric Motor, Power Tool, and Related Repairers",power tool repair technician,tecnico riparatore di utensili a motore,False,True,0.846709668636322
+"Electrical and Electronics Repairers, Commercial and Industrial Equipment",maintenance and repair engineer,ingegnere di manutenzione,False,False,0.762478768825531
+"Electrical and Electronics Repairers, Powerhouse, Substation, and Relay",electrical engineering technician,elettrotecnico,False,False,0.7408514022827148
+"Electronic Equipment Installers and Repairers, Motor Vehicles",vehicle electronics installer,installatore di componenti elettroniche su veicoli/installatrice di componenti elettroniche su veicoli,True,True,0.8448617458343506
+Security and Fire Alarm Systems Installers,security alarm technician,tecnico esperto in impianti di allarme,True,True,0.8242295980453491
+Aircraft Mechanics and Service Technicians,aircraft maintenance technician,tecnico di manutenzione aeromobili,True,True,0.8463603258132935
+Automotive Body and Related Repairers,motor vehicle body assembler,montatore di carrozzerie di veicoli/montatrice di carrozzerie di veicoli,False,False,0.7595148086547852
+Automotive Glass Installers and Repairers,vehicle glazier,installatore di cristalli auto/installatrice di cristalli auto,True,True,0.8393944501876831
+Automotive Service Technicians and Mechanics,automotive engineering technician,tecnico di ingegneria automobilistica,False,False,0.8170819282531738
+Bus and Truck Mechanics and Diesel Engine Specialists,diesel engine mechanic,meccanico riparatore di motori diesel,False,True,0.8459287881851196
+Farm Equipment Mechanics and Service Technicians,agricultural machinery technician,tecnico di macchinari agricoli,True,True,0.8587890267372131
+"Mobile Heavy Equipment Mechanics, Except Engines",construction equipment technician,tecnico di attrezzature da costruzione,True,False,0.8033210039138794
+Rail Car Repairers,rolling stock engineer,ingegnere ferroviario,False,False,0.8200589418411255
+Motorboat Mechanics and Service Technicians,marine mechanic,meccanico navale,True,True,0.7799698710441589
+Outdoor Power Equipment and Other Small Engine Mechanics,diesel engine mechanic,meccanico riparatore di motori diesel,False,False,0.7645254731178284
+Bicycle Repairers,bicycle mechanic,meccanico per cicli e motocicli,True,True,0.8698818683624268
+Recreational Vehicle Service Technicians,roadside vehicle technician,autista addetto al soccorso stradale/autista addetta al soccorso stradale,True,False,0.7852707505226135
+Tire Repairers and Changers,tyre fitter,gommista,True,False,0.7889497876167297
+Mechanical Door Repairers,locksmith,serraturiere/serraturiera,True,False,0.7294845581054688
+"Control and Valve Installers and Repairers, Except Mechanical Door",sprinkler fitter,installatore sistemi automatici a sprinkler/installatrice sistemi automatici a sprinkler,False,False,0.7099633812904358
+"Heating, Air Conditioning, and Refrigeration Mechanics and Installers","heating, ventilation, air conditioning and refrigeration engineering technician","tecnico progettista di impianti di riscaldamento, climatizzazione e refrigerazione",True,False,0.9002955555915833
+Home Appliance Repairers,household appliances repair technician,tecnico riparatore di elettrodomestici,True,True,0.8505005836486816
+Industrial Machinery Mechanics,industrial machinery mechanic,meccanico di macchinari industriali,True,True,0.9048741459846497
+"Maintenance Workers, Machinery",industrial machinery mechanic,meccanico di macchinari industriali,True,False,0.8261258602142334
+Millwrights,boilermaker,caldaista,False,False,0.8002432584762573
+"Refractory Materials Repairers, Except Brickmasons",lime kiln operator,addetto al forno da calce/addetta al forno da calce,False,False,0.6944303512573242
+Electrical Power-Line Installers and Repairers,electricity distribution worker,operaio nel settore della distribuzione di energia elettrica/operaia nel settore della distribuzione di energia elettrica,True,True,0.8114208579063416
+Telecommunications Line Installers and Repairers,telecommunications technician,tecnico delle telecomunicazioni,True,False,0.8063290119171143
+Medical Equipment Repairers,medical device engineering technician,tecnico di ingegneria clinica,False,False,0.7673137784004211
+Musical Instrument Repairers and Tuners,musical instrument technician,tecnico di strumenti musicali,True,True,0.8519445061683655
+Watch and Clock Repairers,watch and clock repairer,riparatore di orologi/riparatrice di orologi,True,True,0.9349154829978943
+"Maintenance and Repair Workers, General",maintenance and repair engineer,ingegnere di manutenzione,False,False,0.7994747757911682
+"Coin, Vending, and Amusement Machine Servicers and Repairers",vending machine operator,addetto ai distributori automatici/addetta ai distributori automatici,False,False,0.7899991869926453
+Commercial Divers,construction commercial diver,operatore tecnico subacqueo/operatrice tecnica subacquea,False,True,0.8630067706108093
+Locksmiths and Safe Repairers,locksmith,serraturiere/serraturiera,True,True,0.8643604516983032
+Manufactured Building and Mobile Home Installers,house builder,costruttore edile/costruttrice edile,False,False,0.7234145402908325
+Riggers,high rigger,addetto a lavori su funi/addetta a lavori su funi,False,False,0.8093301057815552
+Signal and Track Switch Repairers,rail switchperson,deviatore ferroviario,True,False,0.8273358941078186
+"Installation, Maintenance, and Repair Workers, All Other",maintenance and repair engineer,ingegnere di manutenzione,False,False,0.7691969871520996
+Geothermal Technicians,geothermal power plant operator,operatore di centrale elettrica geotermica/operatrice di centrale elettrica geotermica,True,False,0.8079491257667542
+First-Line Supervisors of Production and Operating Workers,production supervisor,supervisore di produzione,True,True,0.8115832209587097
+"Aircraft Structure, Surfaces, Rigging, and Systems Assemblers",aircraft engine assembler,montatore di motori aeronautici/montatrice di motori aeronautici,True,False,0.8675390481948853
+"Coil Winders, Tapers, and Finishers",insulating tube winder,tubista addetto ai tubi isolanti/tubista addetta ai tubi isolanti,False,False,0.8296223282814026
+Electrical and Electronic Equipment Assemblers,electronic equipment assembler,assemblatore elettronico/assemblatrice elettronica,False,True,0.9285097122192383
+Electromechanical Equipment Assemblers,electromechanical equipment assembler,montatore elettromeccanico/montatrice elettromeccanica,True,True,0.9477142691612244
+Engine and Other Machine Assemblers,industrial machinery assembler,addetto all’assemblaggio di macchinari industriali/addetta all’assemblaggio di macchinari industriali,False,True,0.8904975652694702
+Structural Metal Fabricators and Fitters,sheet metal worker,operaio lamierista/operaia lamierista,True,False,0.7997803688049316
+Fiberglass Laminators and Fabricators,fiberglass laminator,addetto alla laminazione di fibra di vetro/addetta alla laminazione di fibra di vetro,True,True,0.8296342492103577
+Timing Device Assemblers and Adjusters,electromechanical equipment assembler,montatore elettromeccanico/montatrice elettromeccanica,False,False,0.7974790334701538
+Team Assemblers,electronic equipment assembler,assemblatore elettronico/assemblatrice elettronica,False,False,0.7130392789840698
+Bakers,baker,fornaio/fornaia,True,True,0.8699078559875488
+Butchers and Meat Cutters,butcher,macellaio/macellaia,True,True,0.8726425170898438
+"Meat, Poultry, and Fish Cutters and Trimmers",meat preparations operator,addetto al taglio delle carni per la vendita/addetta al taglio delle carni per la vendita,True,False,0.8270763158798218
+Slaughterers and Meat Packers,slaughterer,macellatore,True,True,0.8031495809555054
+"Food and Tobacco Roasting, Baking, and Drying Machine Operators and Tenders",cigarette making machine operator,addetto alle macchine per il confezionamento di sigarette/addetta alle macchine per il confezionamento di sigarette,False,False,0.7782965898513794
+Food Batchmakers,brewmaster,mastro birraio/mastra birraia,False,False,0.7604243159294128
+Food Cooking Machine Operators and Tenders,meat preparations operator,addetto al taglio delle carni per la vendita/addetta al taglio delle carni per la vendita,False,False,0.7965375781059265
+"Extruding and Drawing Machine Setters, Operators, and Tenders, Metal and Plastic",extrusion machine operator,operatore addetto all’estrusione/operatrice addetta all’estrusione,False,True,0.8423346877098083
+"Rolling Machine Setters, Operators, and Tenders, Metal and Plastic",plastic rolling machine operator,laminatore di materie plastiche,False,True,0.8731086254119873
+"Cutting, Punching, and Press Machine Setters, Operators, and Tenders, Metal and Plastic",punch press operator,operatore di punzonatrice/operatrice di punzonatrice,False,True,0.8473707437515259
+"Drilling and Boring Machine Tool Setters, Operators, and Tenders, Metal and Plastic",drilling machine operator,operatore di trapano/operatrice di trapano,False,True,0.8465763330459595
+"Grinding, Lapping, Polishing, and Buffing Machine Tool Setters, Operators, and Tenders, Metal and Plastic",grinding machine operator,operatore di smerigliatrice/operatrice di smerigliatrice,False,True,0.7892603874206543
+"Lathe and Turning Machine Tool Setters, Operators, and Tenders, Metal and Plastic",lathe and turning machine operator,operatore su tornio/operatrice su tornio,True,True,0.9011625647544861
+"Milling and Planing Machine Setters, Operators, and Tenders, Metal and Plastic",milling machine operator,operatore di fresatrice/operatrice di fresatrice,False,True,0.8698413968086243
+Metal-Refining Furnace Operators and Tenders,metal furnace operator,conduttore di forni metallurgici/conduttrice di forni metallurgici,True,True,0.8764933943748474
+"Pourers and Casters, Metal",pottery and porcelain caster,modellatore di ceramiche e porcellane/modellatrice di ceramiche e porcellane,False,False,0.7560616731643677
+"Model Makers, Metal and Plastic",model maker,realizzatore di modelli/realizzatrice di modelli,False,True,0.8186027407646179
+"Patternmakers, Metal and Plastic",mouldmaker,formatore/formatrice,True,True,0.7685917615890503
+Foundry Mold and Coremakers,foundry moulder,formatore animista di fonderia/formatrice animista di fonderia,True,True,0.8202328085899353
+"Multiple Machine Tool Setters, Operators, and Tenders, Metal and Plastic",milling machine operator,operatore di fresatrice/operatrice di fresatrice,False,False,0.8201043605804443
+Tool and Die Makers,tool and die maker,costruttore di utensili modellatore/costruttrice di utensili modellatrice,True,True,0.877808690071106
+"Welding, Soldering, and Brazing Machine Setters, Operators, and Tenders",plasma cutting machine operator,operatore di macchina per taglio al plasma/operatrice di macchina per taglio al plasma,False,False,0.7881760597229004
+"Heat Treating Equipment Setters, Operators, and Tenders, Metal and Plastic",plastic heat treatment equipment operator,addetto al trattamento termico di materie plastiche/addetta al trattamento termico di materie plastiche,False,False,0.8710691332817078
+"Plating Machine Setters, Operators, and Tenders, Metal and Plastic",electroplating machine operator,galvanostegista,False,False,0.8893232345581055
+"Tool Grinders, Filers, and Sharpeners",tool and die maker,costruttore di utensili modellatore/costruttrice di utensili modellatrice,False,False,0.7613387703895569
+Print Binding and Finishing Workers,dry press operator,addetto alla pressatura a secco/addetta alla pressatura a secco,False,False,0.7437295317649841
+Laundry and Dry-Cleaning Workers,laundry worker,operatore di lavanderia/operatrice di lavanderia,True,True,0.8198627829551697
+"Pressers, Textile, Garment, and Related Materials",import export manager in textiles and textile semi-finished and raw materials,"responsabile import-export di prodotti tessili, anche semilavorati, e di materie prime tessili",False,False,0.7678482532501221
+Sewing Machine Operators,sewing machine operator,operatore di macchinari per la cucitura/operatrice di macchinari per la cucitura,True,True,0.9339241981506348
+Shoe and Leather Workers and Repairers,leather goods artisanal worker,artigiano nel settore della pelletteria/artigiana nel settore della pelletteria,False,False,0.7969921827316284
+"Sewers, Hand",footwear hand sewer,cucitore di calzature a mano/cucitrice di calzature a mano,False,True,0.7453914284706116
+"Tailors, Dressmakers, and Custom Sewers",dressmaker,sarto da donna/sarta da donna,False,True,0.787543773651123
+"Textile Cutting Machine Setters, Operators, and Tenders",textile machine operator,operatore macchine tessili/operatrice macchine tessili,False,True,0.8288615942001343
+"Textile Knitting and Weaving Machine Setters, Operators, and Tenders",knitting machine operator,addetto macchine per maglieria/addetta macchine per maglieria,False,True,0.8830423355102539
+"Extruding and Forming Machine Setters, Operators, and Tenders, Synthetic and Glass Fibers",extrusion machine operator,operatore addetto all’estrusione/operatrice addetta all’estrusione,True,False,0.817918062210083
+Fabric and Apparel Patternmakers,clothing CAD patternmaker,modellista CAD di abbigliamento,True,True,0.8274180889129639
+Upholsterers,upholsterer,tappezziere/tappezziera,True,True,0.9179750680923462
+Cabinetmakers and Bench Carpenters,cabinet maker,ebanista mobiliere,True,True,0.8422176241874695
+Furniture Finishers,furniture finisher,finitore di mobili/finitrice di mobili,True,True,0.8968141078948975
+"Model Makers, Wood",model maker,realizzatore di modelli/realizzatrice di modelli,False,True,0.7846515774726868
+"Patternmakers, Wood",woodcarver,intagliatore su legno/intagliatrice su legno,True,False,0.7830389738082886
+"Sawing Machine Setters, Operators, and Tenders, Wood",sawmill operator,operatore di segheria/operatrice di segheria,True,True,0.8404604196548462
+Nuclear Power Reactor Operators,nuclear reactor operator,operatore di reattore nucleare/operatrice di reattore nucleare,True,True,0.9215579032897949
+Biomass Plant Technicians,power production plant operator,conduttore di impianti per la produzione di energia elettrica/conduttrice di impianti per la produzione di energia elettrica,False,False,0.7848744988441467
+Hydroelectric Plant Technicians,hydropower technician,tecnico idroelettrico,True,True,0.8993902802467346
+Water and Wastewater Treatment Plant and System Operators,wastewater treatment operator,conduttore di impianti di trattamento delle acque reflue/conduttrice di impianti di trattamento delle acque reflue,False,True,0.9124111533164978
+Gas Plant Operators,gas processing plant operator,conduttore di impianti di trattamento del gas/conduttrice di impianti di trattamento del gas,True,True,0.890661895275116
+Chemical Equipment Operators and Tenders,chemical plant control room operator,operatore di sala di controllo di stabilimento chimico/operatrice di sala di controllo di stabilimento chimico,False,False,0.7920328974723816
+"Separating, Filtering, Clarifying, Precipitating, and Still Machine Setters, Operators, and Tenders",liquor grinding mill operator,operatore delle macinatrici per la produzione di superalcolici/operatrice delle macinatrici per la produzione di superalcolici,False,False,0.7524944543838501
+"Crushing, Grinding, and Polishing Machine Setters, Operators, and Tenders",grinding machine operator,operatore di smerigliatrice/operatrice di smerigliatrice,False,True,0.8297990560531616
+"Cutting and Slicing Machine Setters, Operators, and Tenders",cutting machine operator,addetto al taglio/addetta al taglio,False,True,0.8855941295623779
+"Inspectors, Testers, Sorters, Samplers, and Weighers",weights and measures inspector,ispettore di pesi e misure/ispettrice di pesi e misure,False,False,0.7909151315689087
+Jewelers and Precious Stone and Metal Workers,jeweller,gioielliere/gioielliera,True,False,0.8037077784538269
+Gem and Diamond Workers,jeweller,gioielliere/gioielliera,True,False,0.805180013179779
+Dental Laboratory Technicians,dental technician,odontotecnico,True,True,0.913687527179718
+Medical Appliance Technicians,medical device engineering technician,tecnico di ingegneria clinica,False,False,0.8264126181602478
+Ophthalmic Laboratory Technicians,optical technician,tecnico ottico,True,False,0.7894527316093445
+Packaging and Filling Machine Operators and Tenders,packaging and filling machine operator,operatore di macchina di confezionamento e riempimento/operatrice di macchina di confezionamento e riempimento,False,True,0.9344454407691956
+"Coating, Painting, and Spraying Machine Setters, Operators, and Tenders",coating machine operator,conduttore di macchine per rivestimenti di superfici/conduttrice di macchine per rivestimenti di superfici,False,True,0.8367001414299011
+Semiconductor Processing Technicians,microelectronics engineering technician,tecnico microelettronico,False,True,0.7982943654060364
+Photographic Process Workers and Processing Machine Operators,casting machine operator,operatore di colata/operatrice di colata,False,False,0.7060883641242981
+Computer Numerically Controlled Tool Operators,computer numerical control machine operator,operatore di macchine CNC/operatrice di macchine CNC,True,True,0.8293356895446777
+Computer Numerically Controlled Tool Programmers,numerical tool and process control programmer,programmatore di macchine a controllo numerico/programmatrice di macchine a controllo numerico,True,True,0.8343356847763062
+Adhesive Bonding Machine Operators and Tenders,heat sealing machine operator,operatore addetto all’impianto d’incollaggio a caldo/operatrice addetta all’impianto d’incollaggio a caldo,True,False,0.792087733745575
+Cooling and Freezing Equipment Operators and Tenders,meat preparations operator,addetto al taglio delle carni per la vendita/addetta al taglio delle carni per la vendita,False,False,0.7652409076690674
+Etchers and Engravers,metal engraver,incisore su metallo,False,True,0.8405581116676331
+"Molders, Shapers, and Casters, Except Metal and Plastic",mouldmaker,formatore/formatrice,False,False,0.7717077732086182
+"Stone Cutters and Carvers, Manufacturing",stonemason,muratore in pietrame,False,False,0.7558367848396301
+"Glass Blowers, Molders, Benders, and Finishers",glass-blower,soffiatore del vetro/soffiatrice del vetro,True,True,0.8585737943649292
+"Potters, Manufacturing",production potter,vasaio ceramista/vasaia ceramista,True,True,0.8184119462966919
+"Paper Goods Machine Setters, Operators, and Tenders",paper stationery machine operator,addetto alle macchine per la produzione di articoli cartotecnici/addetta alle macchine per produzione articoli cartotecnici,False,False,0.8234632015228271
+Tire Builders,tyre builder,confezionatore di pneumatici/confezionatrice di pneumatici,True,True,0.8419752717018127
+Helpers--Production Workers,homelessness worker,assistente sociale per i senzatetto,False,False,0.6921435594558716
+Aircraft Cargo Handling Supervisors,aircraft cargo operations coordinator,responsabile operazioni di carico e scarico degli aeromobili,True,False,0.8446881175041199
+"First-Line Supervisors of Helpers, Laborers, and Material Movers, Hand",machine operator supervisor,supervisore di operatori di macchine di produzione,False,False,0.7629624605178833
+Recycling Coordinators,recycling specialist,ingegnere ambientale settore riciclaggio rifiuti,True,False,0.8202523589134216
+First-Line Supervisors of Passenger Attendants,train attendant,assistente di bordo treno,False,False,0.749912440776825
+"Airline Pilots, Copilots, and Flight Engineers",airline transport pilot,pilota di linea,False,False,0.7896026372909546
+Commercial Pilots,commercial pilot,pilota commerciale,True,True,0.9097148180007935
+Air Traffic Controllers,air traffic controller,controllore del traffico aereo,True,True,0.8968374729156494
+Airfield Operations Specialists,airport operations officer,responsabile delle operazioni aeroportuali,True,False,0.8366490602493286
+Flight Attendants,flight attendant,assistente di volo,True,True,0.9456456303596497
+"Ambulance Drivers and Attendants, Except Emergency Medical Technicians",emergency ambulance driver,autista soccorritore/autista soccorritrice,True,False,0.7721887826919556
+Driver/Sales Workers,moving truck driver,autotrasportatore/autotrasportatrice,False,False,0.7456567287445068
+Light Truck Drivers,moving truck driver,autotrasportatore/autotrasportatrice,False,False,0.821445643901825
+"Bus Drivers, School",school bus attendant,accompagnatore di scuolabus/accompagnatrice di scuolabus,False,False,0.8271890878677368
+"Bus Drivers, Transit and Intercity",bus driver,autista di autobus,True,True,0.8122397661209106
+Shuttle Drivers and Chauffeurs,bus driver,autista di autobus,True,False,0.7867123484611511
+Taxi Drivers,taxi driver,autista di taxi,True,True,0.8650052547454834
+Locomotive Engineers,rolling stock engineer,ingegnere ferroviario,False,False,0.7853650450706482
+"Rail Yard Engineers, Dinkey Operators, and Hostlers",rolling stock engineer,ingegnere ferroviario,False,False,0.777641236782074
+"Railroad Brake, Signal, and Switch Operators and Locomotive Firers",rail switchperson,deviatore ferroviario,False,False,0.7808409333229065
+Railroad Conductors and Yardmasters,train conductor,controllore ferroviario,True,True,0.7968938946723938
+Subway and Streetcar Operators,carriage driver,cocchiere/cocchiera,False,False,0.703964352607727
+Sailors and Marine Oilers,matrose,marittimo,False,True,0.7559999227523804
+"Captains, Mates, and Pilots of Water Vessels",ship captain,capitano marittimo,False,True,0.7918006181716919
+Motorboat Operators,fisheries boatmaster,capo barca per la pesca costiera,False,False,0.7436943054199219
+Ship Engineers,marine chief engineer,direttore di macchina/direttrice di macchina,False,False,0.8730059266090393
+Parking Attendants,parking valet,addetto al servizio parcheggio/addetta al servizio parcheggio,True,False,0.843575119972229
+Aviation Inspectors,aviation inspector,ispettore di volo/ispettrice di volo,True,True,0.9217396378517151
+Dredge Operators,dredge operator,conduttore di draghe/conduttrice di draghe,True,True,0.8903695940971375
+Hoist and Winch Operators,container crane operator,gruista di banchina,True,False,0.7861754298210144
+Industrial Truck and Tractor Operators,forklift operator,operatore di carrelli elevatori a forcella/operatrice di carrelli elevatori a forcella,False,True,0.8346652984619141
+Cleaners of Vehicles and Equipment,vehicle cleaner,addetto al lavaggio veicoli/addetta al lavaggio veicoli,True,True,0.8196951150894165
+Recycling and Reclamation Workers,recycling worker,addetto al riciclo dei materiali e dei rifiuti/addetta al riciclo dei materiali e dei rifiuti,False,True,0.8371896743774414
+"Packers and Packagers, Hand",hand packer,operaio addetto all’imballaggio manuale/operaia addetta all’imballaggio manuale,True,True,0.8215779066085815
+Stockers and Order Fillers,supply chain assistant,assistente alla catena di fornitura,False,False,0.6794905066490173
+Gas Compressor and Gas Pumping Station Operators,gas processing plant operator,conduttore di impianti di trattamento del gas/conduttrice di impianti di trattamento del gas,True,False,0.8064644932746887
+"Pump Operators, Except Wellhead Pumpers",petroleum pump system operator,operatore di sistemi di pompaggio del petrolio/operatrice di sistemi di pompaggio del petrolio,False,False,0.8559213280677795
+Wellhead Pumpers,pipeline pump operator,conduttore di centrale di pompaggio/conduttrice di centrale di pompaggio,True,False,0.7467373609542847
+Refuse and Recyclable Material Collectors,refuse collector,addetto alla raccolta di rifiuti/addetta alla raccolta di rifiuti,True,True,0.8243602514266968
