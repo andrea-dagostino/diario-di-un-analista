@@ -10,6 +10,7 @@ Ogni articolo ha la sua cartella, con lo stesso nome dello slug dell'articolo su
 |---|---|---|
 | Serie temporali con scikit-learn: previsioni senza leakage | [serie-temporali-scikit-learn/](serie-temporali-scikit-learn/) | https://www.diariodiunanalista.it/posts/serie-temporali-scikit-learn/ (in uscita il 22/12/2026) |
 | Knowledge graph in Python: estrarre entità e relazioni da testi con un LLM locale | [knowledge-graph-python-llm-locale/](knowledge-graph-python-llm-locale/) | https://www.diariodiunanalista.it/posts/knowledge-graph-python-llm-locale/ (in uscita il 12/1/2027) |
+| Algoritmi e strutture dati per la data science in Python - Parte 2 | [algoritmi-e-strutture-dati-per-la-data-science-in-python-parte-2/](algoritmi-e-strutture-dati-per-la-data-science-in-python-parte-2/) | https://www.diariodiunanalista.it/posts/algoritmi-e-strutture-dati-per-la-data-science-in-python-parte-2/ (in uscita il 9/2/2027) |
 
 ## Licenza
 

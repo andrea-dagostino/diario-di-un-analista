@@ -1,0 +1,5 @@
+grafo,V,E,visitati,distanza_max,bfs_us,dfs_us
+blog (link interni),108,200,87,6,17.8,20.8
+"sintetico V=1,000",1000,2000,805,18,148.7,176.2
+"sintetico V=10,000",10000,20000,7875,25,1880.7,2227.7
+"sintetico V=100,000",100000,200000,79875,32,41445.4,40860.3

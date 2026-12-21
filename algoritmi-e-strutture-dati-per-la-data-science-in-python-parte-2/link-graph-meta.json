@@ -1,0 +1,719 @@
+{
+ "exported_at": "2026-12-21",
+ "source": "Ghost Admin API, /ghost/api/admin/posts/?filter=status:published&formats=html",
+ "V": 108,
+ "E": 200,
+ "nodes_isolated": [
+  "come-da-analista-ho-sviluppato-uno-strumento-per-generare-nft",
+  "compressione-di-modelli-transformer-guida-completa-a-pruning-quantizzazione-e-distillazione",
+  "estrazione-keyword-un-benchmark-di-7-algoritmi-in-python",
+  "introduzione-ai-sistemi-di-raccomandazione-content-based",
+  "introduzione-al-reinforcement-learning",
+  "introduzione-indicatori-poset",
+  "le-migliori-risorse-per-imparare-python-online",
+  "news-digest-60-anthropic-e-openai-competono-con-claude-opus-5-5-e-gpt-6",
+  "news-digest-61-google-rilascia-gemini-4-argon-modello-frontier-per-coding-e-cybersecurity",
+  "news-digest-62-mistral-rilascia-large-4-modello-open-da-1-trilione-di-parametri",
+  "news-digest-63-openai-lancia-gpt-6-1-terra-modello-veloce-per-visual-reasoning-e-computer-use",
+  "news-digest-64-llm-leggono-e-scrivono-pesi-neurali-nasce-il-weight-space-programming",
+  "news-digest-65-google-lancia-gemini-4-hydrogen-per-workflow-agentici-veloci",
+  "news-digest-66-openai-rilascia-gpt-6-3-astra-nuovo-modello-multimodale-flagship",
+  "perche-il-tuo-progetto-di-machine-learning-potrebbe-fallire",
+  "quali-sfide-ostacolano-il-tuo-successo-nel-machine-learning",
+  "vulnerabilita-lavorativa-e-ia"
+ ],
+ "top_out": [
+  [
+   9,
+   "serie-temporali-scikit-learn"
+  ],
+  [
+   9,
+   "il-piu-grande-ostacolo-nel-machine-learning-overfitting"
+  ],
+  [
+   7,
+   "ollama-tool-calling-python"
+  ],
+  [
+   6,
+   "unire-apprendimento-supervisionato-e-non"
+  ],
+  [
+   6,
+   "perche-avere-un-grosso-numero-di-feature-puo-peggiorare-il-tuo-modello"
+  ]
+ ],
+ "top_in": [
+  [
+   14,
+   "il-piu-grande-ostacolo-nel-machine-learning-overfitting"
+  ],
+  [
+   12,
+   "cosa-e-il-machine-learning"
+  ],
+  [
+   11,
+   "cosa-e-la-cross-validazione-nel-machine-learning"
+  ],
+  [
+   8,
+   "costruire-il-proprio-dataset-da-zero-vantaggi-approccio-e-strumenti"
+  ],
+  [
+   7,
+   "come-impostare-un-ambiente-di-sviluppo-per-il-data-science-e-machine-learning"
+  ]
+ ],
+ "posts": [
+  {
+   "slug": "generazione-dati-sintetici-ollama",
+   "title": "Generazione di dati sintetici con Ollama: un server MCP che tiene i dati privati sul tuo computer",
+   "published_at": "2026-12-21T09:00:00.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/generazione-dati-sintetici-ollama/"
+  },
+  {
+   "slug": "news-digest-66-openai-rilascia-gpt-6-3-astra-nuovo-modello-multimodale-flagship",
+   "title": "📰 News Digest # 66: OpenAI rilascia GPT-6.3 Astra, nuovo modello multimodale flagship",
+   "published_at": "2026-12-19T11:00:00.000Z",
+   "url": "https://www.diariodiunanalista.it/newsletter/news-digest-66-openai-rilascia-gpt-6-3-astra-nuovo-modello-multimodale-flagship/"
+  },
+  {
+   "slug": "knowledge-graph-python-llm-locale",
+   "title": "Knowledge graph in Python: estrarre entità e relazioni da testi con un LLM locale",
+   "published_at": "2026-12-19T00:48:16.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/knowledge-graph-python-llm-locale/"
+  },
+  {
+   "slug": "serie-temporali-scikit-learn",
+   "title": "Serie temporali con scikit-learn: previsioni senza leakage",
+   "published_at": "2026-12-16T21:44:29.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/serie-temporali-scikit-learn/"
+  },
+  {
+   "slug": "agente-coding-python",
+   "title": "Il loop di un agente di coding in Python: modello, strumenti e permessi",
+   "published_at": "2026-12-14T23:20:58.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/agente-coding-python/"
+  },
+  {
+   "slug": "ollama-tool-calling-python",
+   "title": "Agente locale con Ollama: tool calling in Python",
+   "published_at": "2026-12-14T17:11:30.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/ollama-tool-calling-python/"
+  },
+  {
+   "slug": "news-digest-65-google-lancia-gemini-4-hydrogen-per-workflow-agentici-veloci",
+   "title": "📰 News Digest # 65: Google lancia Gemini 4 Hydrogen per workflow agentici veloci",
+   "published_at": "2026-11-14T22:56:21.000Z",
+   "url": "https://www.diariodiunanalista.it/newsletter/news-digest-65-google-lancia-gemini-4-hydrogen-per-workflow-agentici-veloci/"
+  },
+  {
+   "slug": "news-digest-64-llm-leggono-e-scrivono-pesi-neurali-nasce-il-weight-space-programming",
+   "title": "📰 News Digest # 64: LLM leggono e scrivono pesi neurali: nasce il \"Weight Space Programming\"",
+   "published_at": "2026-11-07T10:04:07.000Z",
+   "url": "https://www.diariodiunanalista.it/newsletter/news-digest-64-llm-leggono-e-scrivono-pesi-neurali-nasce-il-weight-space-programming/"
+  },
+  {
+   "slug": "news-digest-63-openai-lancia-gpt-6-1-terra-modello-veloce-per-visual-reasoning-e-computer-use",
+   "title": "📰 News Digest # 63: OpenAI lancia GPT-6.1 Terra, modello veloce per visual reasoning e computer use",
+   "published_at": "2026-10-30T09:27:44.000Z",
+   "url": "https://www.diariodiunanalista.it/newsletter/news-digest-63-openai-lancia-gpt-6-1-terra-modello-veloce-per-visual-reasoning-e-computer-use/"
+  },
+  {
+   "slug": "modelli-decisionali-ai-cosa-sono-e-come-funzionano",
+   "title": "Modelli decisionali AI: cosa sono e come funzionano",
+   "published_at": "2026-10-10T21:05:52.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/modelli-decisionali-ai-cosa-sono-e-come-funzionano/"
+  },
+  {
+   "slug": "news-digest-62-mistral-rilascia-large-4-modello-open-da-1-trilione-di-parametri",
+   "title": "📰 News Digest # 62: Mistral rilascia Large 4, modello open da 1 trilione di parametri",
+   "published_at": "2026-10-09T08:00:39.000Z",
+   "url": "https://www.diariodiunanalista.it/newsletter/news-digest-62-mistral-rilascia-large-4-modello-open-da-1-trilione-di-parametri/"
+  },
+  {
+   "slug": "news-digest-61-google-rilascia-gemini-4-argon-modello-frontier-per-coding-e-cybersecurity",
+   "title": "📰 News Digest # 61: Google rilascia Gemini 4 Argon, modello frontier per coding e cybersecurity",
+   "published_at": "2026-10-03T08:00:43.000Z",
+   "url": "https://www.diariodiunanalista.it/newsletter/news-digest-61-google-rilascia-gemini-4-argon-modello-frontier-per-coding-e-cybersecurity/"
+  },
+  {
+   "slug": "news-digest-60-anthropic-e-openai-competono-con-claude-opus-5-5-e-gpt-6",
+   "title": "📰 News Digest # 60: Anthropic e OpenAI competono con Claude Opus 5.5 e GPT-6",
+   "published_at": "2026-09-26T09:37:41.000Z",
+   "url": "https://www.diariodiunanalista.it/newsletter/news-digest-60-anthropic-e-openai-competono-con-claude-opus-5-5-e-gpt-6/"
+  },
+  {
+   "slug": "dovresti-iniziare-ad-usare-pi-agent",
+   "title": "Dovresti iniziare ad usare Pi Agent",
+   "published_at": "2026-09-14T10:43:23.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/dovresti-iniziare-ad-usare-pi-agent/"
+  },
+  {
+   "slug": "compressione-di-modelli-transformer-guida-completa-a-pruning-quantizzazione-e-distillazione",
+   "title": "Compressione di modelli Transformer: guida completa a pruning, quantizzazione e distillazione",
+   "published_at": "2025-10-08T10:00:11.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/compressione-di-modelli-transformer-guida-completa-a-pruning-quantizzazione-e-distillazione/"
+  },
+  {
+   "slug": "object-detection-ultralytics-yolov8-python",
+   "title": "Introduzione alla Object Detection con Ultralytics",
+   "published_at": "2025-10-05T09:49:18.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/object-detection-ultralytics-yolov8-python/"
+  },
+  {
+   "slug": "addestramento-efficiente-di-modelli-di-deep-learning-in-pytorch",
+   "title": "Addestramento efficiente di modelli di deep learning in PyTorch",
+   "published_at": "2025-09-27T20:45:13.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/addestramento-efficiente-di-modelli-di-deep-learning-in-pytorch/"
+  },
+  {
+   "slug": "graph-neural-network-con-gnnexplainer",
+   "title": "Analisi SEO con Graph Neural Network: modellare la struttura di un sito come un grafo",
+   "published_at": "2025-07-12T16:17:25.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/graph-neural-network-con-gnnexplainer/"
+  },
+  {
+   "slug": "reti-dinamiche-e-link-prediction-come-analizzare-e-modellare-levoluzione-delle-reti",
+   "title": "Reti dinamiche e link prediction: come analizzare e modellare l’evoluzione delle reti",
+   "published_at": "2025-07-06T10:44:50.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/reti-dinamiche-e-link-prediction-come-analizzare-e-modellare-levoluzione-delle-reti/"
+  },
+  {
+   "slug": "introduzione-alla-network-analysis-in-python-pulizia-analisi-e-visualizzazione-di-reti-di-grafi",
+   "title": "Introduzione alla Network Analysis in Python: Pulizia, Analisi e Visualizzazione di reti di grafi",
+   "published_at": "2025-07-04T15:30:36.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/introduzione-alla-network-analysis-in-python-pulizia-analisi-e-visualizzazione-di-reti-di-grafi/"
+  },
+  {
+   "slug": "introduzione-indicatori-poset",
+   "title": "Come creare indicatori POSET in Python",
+   "published_at": "2025-06-28T09:01:00.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/introduzione-indicatori-poset/"
+  },
+  {
+   "slug": "sistemi-di-raccomandazione-con-matrix-factorization",
+   "title": "Sistemi di Raccomandazione con Matrix Factorization",
+   "published_at": "2025-03-14T08:00:53.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/sistemi-di-raccomandazione-con-matrix-factorization/"
+  },
+  {
+   "slug": "introduzione-ai-sistemi-di-raccomandazione-content-based",
+   "title": "Introduzione ai sistemi di raccomandazione content-based",
+   "published_at": "2025-03-09T20:39:17.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/introduzione-ai-sistemi-di-raccomandazione-content-based/"
+  },
+  {
+   "slug": "confronto-tra-modelli-per-lanalisi-delle-serie-temporali-storiche-economiche",
+   "title": "Confronto tra modelli per l'analisi delle serie temporali storiche economiche",
+   "published_at": "2025-02-01T17:52:48.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/confronto-tra-modelli-per-lanalisi-delle-serie-temporali-storiche-economiche/"
+  },
+  {
+   "slug": "introduzione-agli-autoencoder",
+   "title": "Introduzione agli autoencoder",
+   "published_at": "2025-01-12T19:38:31.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/introduzione-agli-autoencoder/"
+  },
+  {
+   "slug": "unire-apprendimento-supervisionato-e-non",
+   "title": "Come integrare apprendimento supervisionato e non supervisionato nel Machine Learning",
+   "published_at": "2024-12-07T16:25:48.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/unire-apprendimento-supervisionato-e-non/"
+  },
+  {
+   "slug": "introduzione-al-reinforcement-learning",
+   "title": "Introduzione al Reinforcement Learning",
+   "published_at": "2024-11-28T10:57:57.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/introduzione-al-reinforcement-learning/"
+  },
+  {
+   "slug": "guida-dati-sintetici",
+   "title": "Dati sintetici: superare le limitazioni dei dataset reali nel machine learning",
+   "published_at": "2024-11-20T09:00:13.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/guida-dati-sintetici/"
+  },
+  {
+   "slug": "guida-alla-gestione-dei-dati-mancanti-nella-data-science",
+   "title": "Guida alla gestione dei dati mancanti nella data science",
+   "published_at": "2024-11-15T22:18:20.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/guida-alla-gestione-dei-dati-mancanti-nella-data-science/"
+  },
+  {
+   "slug": "architettura-reti-cnn",
+   "title": "Guida alle architetture delle reti neurali convolutive più famose",
+   "published_at": "2024-11-09T17:39:26.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/architettura-reti-cnn/"
+  },
+  {
+   "slug": "backpropagation-come-apprendono-le-reti-neurali",
+   "title": "Backpropagation: come apprendono le reti neurali",
+   "published_at": "2024-11-02T21:09:07.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/backpropagation-come-apprendono-le-reti-neurali/"
+  },
+  {
+   "slug": "come-usare-llm-per-la-data-visualization",
+   "title": "Come usare LLM per la data visualization",
+   "published_at": "2024-10-25T17:12:21.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/come-usare-llm-per-la-data-visualization/"
+  },
+  {
+   "slug": "tecniche-di-feature-engineering-per-variabili-numeriche-in-python",
+   "title": "Tecniche di feature engineering per variabili numeriche in Python",
+   "published_at": "2024-09-16T22:49:41.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/tecniche-di-feature-engineering-per-variabili-numeriche-in-python/"
+  },
+  {
+   "slug": "tuning-degli-iperparametri-con-optuna-in-python",
+   "title": "Tuning degli iperparametri con Optuna in Python",
+   "published_at": "2024-07-21T15:56:41.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/tuning-degli-iperparametri-con-optuna-in-python/"
+  },
+  {
+   "slug": "guidare-la-risposta-di-un-llm-per-output-strutturato",
+   "title": "Guidare la risposta di un LLM per output strutturato",
+   "published_at": "2024-06-19T17:54:50.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/guidare-la-risposta-di-un-llm-per-output-strutturato/"
+  },
+  {
+   "slug": "algoritmi-e-strutture-dati-per-la-data-science-in-python-parte-1",
+   "title": "Algoritmi e strutture dati per la data science in Python - Parte 1",
+   "published_at": "2024-04-21T20:24:05.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/algoritmi-e-strutture-dati-per-la-data-science-in-python-parte-1/"
+  },
+  {
+   "slug": "estrarre-qualsiasi-entita-da-testo-con-gliner",
+   "title": "Estrarre qualsiasi entità da testo con GLiNER",
+   "published_at": "2024-03-19T23:18:54.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/estrarre-qualsiasi-entita-da-testo-con-gliner/"
+  },
+  {
+   "slug": "llm-in-locale-usare-ollama-in-python",
+   "title": "Come usare LLM in locale con Ollama e Python",
+   "published_at": "2024-03-13T21:45:41.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/llm-in-locale-usare-ollama-in-python/"
+  },
+  {
+   "slug": "gpt-mappe-mentali-rag",
+   "title": "Oltre la RAG: GPT-4 e database vettoriali per la creazione di mappe mentali",
+   "published_at": "2024-02-23T16:30:28.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/gpt-mappe-mentali-rag/"
+  },
+  {
+   "slug": "come-approcciare-i-problemi-di-machine-learning",
+   "title": "Come Approcciare i Problemi di Machine Learning",
+   "published_at": "2024-01-23T20:29:33.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/come-approcciare-i-problemi-di-machine-learning/"
+  },
+  {
+   "slug": "quali-sfide-ostacolano-il-tuo-successo-nel-machine-learning",
+   "title": "Quali Sfide Ostacolano il Tuo Successo nel Machine Learning?",
+   "published_at": "2024-01-14T16:15:42.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/quali-sfide-ostacolano-il-tuo-successo-nel-machine-learning/"
+  },
+  {
+   "slug": "prompt-injection-negli-llm",
+   "title": "Prompt Injection: una Sfida Irrisolta negli LLM",
+   "published_at": "2024-01-04T23:37:25.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/prompt-injection-negli-llm/"
+  },
+  {
+   "slug": "cosa-e-chatgpt",
+   "title": "Cosa è ChatGPT - Approfondimento Tecnico e Consigli all'Utilizzo",
+   "published_at": "2023-12-14T21:50:51.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/cosa-e-chatgpt/"
+  },
+  {
+   "slug": "chatbot-python-langchain-rag",
+   "title": "Creare un Chatbot in Python con LangChain e RAG",
+   "published_at": "2023-11-25T22:42:15.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/chatbot-python-langchain-rag/"
+  },
+  {
+   "slug": "intro-ai-generativa",
+   "title": "Introduzione alla IA Generativa e alle sue Applicazioni",
+   "published_at": "2023-11-12T22:28:00.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/intro-ai-generativa/"
+  },
+  {
+   "slug": "guida-prompt-engineering",
+   "title": "Prompt Engineering: una guida all'interrogazione efficace degli LLM",
+   "published_at": "2023-10-26T18:12:57.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/guida-prompt-engineering/"
+  },
+  {
+   "slug": "algoritmi-di-machine-learning-guida-introduttiva-per-comprendere-i-principi-e-le-applicazioni",
+   "title": "Algoritmi di Machine Learning: Guida introduttiva per comprendere i principi e le applicazioni",
+   "published_at": "2023-09-30T21:37:05.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/algoritmi-di-machine-learning-guida-introduttiva-per-comprendere-i-principi-e-le-applicazioni/"
+  },
+  {
+   "slug": "algoritmi-di-clustering-guida-completa-alla-comprensione-e-allapplicazione",
+   "title": "Guida Introduttiva agli Algoritmi di Clustering",
+   "published_at": "2023-09-10T09:00:30.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/algoritmi-di-clustering-guida-completa-alla-comprensione-e-allapplicazione/"
+  },
+  {
+   "slug": "introduzione-alla-pca-in-python-con-sklearn-pandas-e-matplotlib",
+   "title": "Introduzione alla PCA in Python con Sklearn, Pandas e Matplotlib",
+   "published_at": "2023-09-04T23:01:48.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/introduzione-alla-pca-in-python-con-sklearn-pandas-e-matplotlib/"
+  },
+  {
+   "slug": "servire-modelli-di-machine-learning-con-fastapi",
+   "title": "Servire modelli di machine learning con FastAPI",
+   "published_at": "2023-08-16T00:27:38.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/servire-modelli-di-machine-learning-con-fastapi/"
+  },
+  {
+   "slug": "introduzione-al-clustering-non-supervisionato-con-k-means",
+   "title": "Introduzione al clustering non supervisionato con K-Means",
+   "published_at": "2023-08-06T17:20:06.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/introduzione-al-clustering-non-supervisionato-con-k-means/"
+  },
+  {
+   "slug": "cosa-e-data-leakage",
+   "title": "Data Leakage: cosa è e perché fa fallire i nostri sistemi predittivi",
+   "published_at": "2023-07-28T17:58:46.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/cosa-e-data-leakage/"
+  },
+  {
+   "slug": "rete-convolutiva-su-mnist",
+   "title": "Deep Learning e MNIST: Come utilizzare una rete neurale convolutiva per il riconoscimento di immagini",
+   "published_at": "2023-07-24T13:53:57.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/rete-convolutiva-su-mnist/"
+  },
+  {
+   "slug": "5-strumenti-per-avanzare-nella-carriera-di-data-scientist",
+   "title": "5 strumenti per avanzare nella carriera di data scientist",
+   "published_at": "2023-07-22T16:43:23.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/5-strumenti-per-avanzare-nella-carriera-di-data-scientist/"
+  },
+  {
+   "slug": "quando-e-quando-non-utilizzare-il-machine-learning-nella-tua-strategia-aziendale",
+   "title": "Quando e quando non utilizzare il machine learning nella tua strategia aziendale",
+   "published_at": "2023-07-04T21:58:39.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/quando-e-quando-non-utilizzare-il-machine-learning-nella-tua-strategia-aziendale/"
+  },
+  {
+   "slug": "guida-alla-gestione-delle-variabili-categoriali",
+   "title": "Guida alla gestione delle variabili categoriali",
+   "published_at": "2023-06-14T23:22:03.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/guida-alla-gestione-delle-variabili-categoriali/"
+  },
+  {
+   "slug": "valutare-il-livello-di-competenza-linguistica-col-machine-learning",
+   "title": "Valutare il livello di competenza linguistica col machine learning",
+   "published_at": "2023-06-03T15:17:32.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/valutare-il-livello-di-competenza-linguistica-col-machine-learning/"
+  },
+  {
+   "slug": "introduzione-al-campionamento-statistico-e-al-ricampionamento",
+   "title": "Introduzione al campionamento statistico e al ricampionamento",
+   "published_at": "2023-05-03T22:19:15.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/introduzione-al-campionamento-statistico-e-al-ricampionamento/"
+  },
+  {
+   "slug": "come-identificare-anomalie-nei-tuoi-dati",
+   "title": "Come identificare anomalie nei dati (outliers)",
+   "published_at": "2023-04-25T15:32:38.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/come-identificare-anomalie-nei-tuoi-dati/"
+  },
+  {
+   "slug": "rappresentazioni-vettoriali-per-il-machine-learning",
+   "title": "Rappresentazioni vettoriali per il Machine Learning",
+   "published_at": "2023-04-21T10:00:07.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/rappresentazioni-vettoriali-per-il-machine-learning/"
+  },
+  {
+   "slug": "cosa-e-la-grid-search-e-come-applicarla-in-python-con-sklearn",
+   "title": "Cosa è la grid search e come applicarla in Python con Sklearn",
+   "published_at": "2023-04-19T10:00:29.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/cosa-e-la-grid-search-e-come-applicarla-in-python-con-sklearn/"
+  },
+  {
+   "slug": "come-preparare-i-tuoi-dati-per-il-machine-learning",
+   "title": "Come preparare i dati per il machine learning",
+   "published_at": "2023-04-17T10:00:00.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/come-preparare-i-tuoi-dati-per-il-machine-learning/"
+  },
+  {
+   "slug": "vulnerabilita-lavorativa-e-ia",
+   "title": "La vulnerabilità lavorativa nell'era dell'IA",
+   "published_at": "2023-04-14T17:23:52.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/vulnerabilita-lavorativa-e-ia/"
+  },
+  {
+   "slug": "introduzione-a-pytorch-dal-training-loop-alla-predizione",
+   "title": "Introduzione a PyTorch: dal training loop alla predizione",
+   "published_at": "2023-03-26T15:07:57.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/introduzione-a-pytorch-dal-training-loop-alla-predizione/"
+  },
+  {
+   "slug": "il-compromesso-bias-varianza-nel-machine-learning",
+   "title": "Il compromesso Bias-Varianza nel Machine Learning",
+   "published_at": "2023-03-04T11:00:00.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/il-compromesso-bias-varianza-nel-machine-learning/"
+  },
+  {
+   "slug": "regolarizzazione-l1-vs-l2-nel-machine-learning-differenze",
+   "title": "Regolarizzazione L1 vs L2 nel Machine Learning: differenze, vantaggi e come applicarle in Python",
+   "published_at": "2023-02-22T12:03:13.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/regolarizzazione-l1-vs-l2-nel-machine-learning-differenze/"
+  },
+  {
+   "slug": "addestrare-un-modello-word2vec-da-zero",
+   "title": "Addestrare un modello Word2Vec da zero con Gensim",
+   "published_at": "2023-01-30T11:45:28.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/addestrare-un-modello-word2vec-da-zero/"
+  },
+  {
+   "slug": "benchmark-di-modelli-di-machine-learning",
+   "title": "Benchmark di modelli di machine learning con cross-validazione e visualizzazione in Python",
+   "published_at": "2023-01-21T13:15:09.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/benchmark-di-modelli-di-machine-learning/"
+  },
+  {
+   "slug": "migliorare-i-propri-modelli-di-dati-con-pydantic",
+   "title": "Migliorare i propri modelli di dati con Pydantic",
+   "published_at": "2023-01-06T16:29:29.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/migliorare-i-propri-modelli-di-dati-con-pydantic/"
+  },
+  {
+   "slug": "tecniche-di-data-visualization-dal-grafico-allo-storytelling",
+   "title": "Tecniche di data visualization: dal grafico allo storytelling",
+   "published_at": "2023-01-02T22:02:27.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/tecniche-di-data-visualization-dal-grafico-allo-storytelling/"
+  },
+  {
+   "slug": "recensione-storytelling-with-data",
+   "title": "Recensione: Storytelling With Data",
+   "published_at": "2022-12-23T19:50:52.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/recensione-storytelling-with-data/"
+  },
+  {
+   "slug": "come-partizionare-i-dati-di-training-in-k-fold",
+   "title": "Come ripartire i dati per la cross-validazione K-fold",
+   "published_at": "2022-12-17T14:29:31.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/come-partizionare-i-dati-di-training-in-k-fold/"
+  },
+  {
+   "slug": "bag-of-words-cosa-e-e-come-funziona",
+   "title": "Modello Bag of Words: cosa è e come funziona",
+   "published_at": "2022-12-05T00:03:14.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/bag-of-words-cosa-e-e-come-funziona/"
+  },
+  {
+   "slug": "introduzione-a-tensorflow-2-0-api-e-modello-sequenziale-di-deep-learning",
+   "title": "Introduzione a Tensorflow 2.0 - API e modello sequenziale di deep learning",
+   "published_at": "2022-11-20T17:10:01.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/introduzione-a-tensorflow-2-0-api-e-modello-sequenziale-di-deep-learning/"
+  },
+  {
+   "slug": "data-science-data-engineering-data-analytics-ma-qual-e-la-differenza",
+   "title": "Data science, data engineering, data analytics...ma c'è davvero differenza?",
+   "published_at": "2022-11-05T15:15:18.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/data-science-data-engineering-data-analytics-ma-qual-e-la-differenza/"
+  },
+  {
+   "slug": "perche-avere-un-grosso-numero-di-feature-puo-peggiorare-il-tuo-modello",
+   "title": "Perché avere un grosso numero di feature può peggiorare il tuo modello",
+   "published_at": "2022-10-20T22:38:17.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/perche-avere-un-grosso-numero-di-feature-puo-peggiorare-il-tuo-modello/"
+  },
+  {
+   "slug": "tagging-di-contenuti-con-la-logica-fuzzy-in-python",
+   "title": "Tagging di contenuti con la logica fuzzy in Python",
+   "published_at": "2022-10-15T09:24:28.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/tagging-di-contenuti-con-la-logica-fuzzy-in-python/"
+  },
+  {
+   "slug": "come-calcolare-la-similarita-tra-testi-di-un-sito-web-con-tf-idf-in-python",
+   "title": "Come calcolare la similarità tra testi di un sito web con TF-IDF in Python",
+   "published_at": "2022-10-03T15:17:00.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/come-calcolare-la-similarita-tra-testi-di-un-sito-web-con-tf-idf-in-python/"
+  },
+  {
+   "slug": "machine-learning-vs-deep-learning",
+   "title": "Machine Learning vs Deep Learning: quali sono le differenze?",
+   "published_at": "2022-09-14T22:38:00.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/machine-learning-vs-deep-learning/"
+  },
+  {
+   "slug": "cosa-e-la-cross-validazione-nel-machine-learning",
+   "title": "Cosa è la cross-validazione nel machine learning",
+   "published_at": "2022-08-27T13:39:00.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/cosa-e-la-cross-validazione-nel-machine-learning/"
+  },
+  {
+   "slug": "il-piu-grande-ostacolo-nel-machine-learning-overfitting",
+   "title": "Il più grande ostacolo nel machine learning: l’overfitting",
+   "published_at": "2022-08-21T22:56:00.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/il-piu-grande-ostacolo-nel-machine-learning-overfitting/"
+  },
+  {
+   "slug": "valutazione-delle-performance-di-un-modello-di-classificazione",
+   "title": "Valutazione delle performance di un modello di classificazione binaria",
+   "published_at": "2022-08-17T22:56:00.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/valutazione-delle-performance-di-un-modello-di-classificazione/"
+  },
+  {
+   "slug": "clustering-di-serie-temporali-per-la-previsione-del-mercato-azionario-in-python-parte-1",
+   "title": "Clustering di serie temporali per la previsione del mercato azionario in Python - Parte 1",
+   "published_at": "2022-08-01T23:10:00.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/clustering-di-serie-temporali-per-la-previsione-del-mercato-azionario-in-python-parte-1/"
+  },
+  {
+   "slug": "come-prendere-appunti-nella-data-science",
+   "title": "Come prendere appunti nella Data Science",
+   "published_at": "2022-07-10T22:56:00.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/come-prendere-appunti-nella-data-science/"
+  },
+  {
+   "slug": "analisi-esplorativa-dei-dati-con-python-e-pandas",
+   "title": "Analisi esplorativa dei dati con Python e Pandas",
+   "published_at": "2022-06-30T22:56:00.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/analisi-esplorativa-dei-dati-con-python-e-pandas/"
+  },
+  {
+   "slug": "previsione-delle-serie-temporali-con-lstm-in-tensorflow",
+   "title": "Previsione delle serie temporali con LSTM in Tensorflow",
+   "published_at": "2022-06-17T22:56:00.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/previsione-delle-serie-temporali-con-lstm-in-tensorflow/"
+  },
+  {
+   "slug": "le-migliori-risorse-per-imparare-python-online",
+   "title": "Le migliori risorse per imparare Python online",
+   "published_at": "2022-06-14T22:56:00.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/le-migliori-risorse-per-imparare-python-online/"
+  },
+  {
+   "slug": "come-tokenizzare-e-fare-padding-di-sequenze-in-tensorflow",
+   "title": "Come tokenizzare e fare padding di sequenze in Tensorflow",
+   "published_at": "2022-06-05T22:56:00.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/come-tokenizzare-e-fare-padding-di-sequenze-in-tensorflow/"
+  },
+  {
+   "slug": "classificazione-binaria-di-immagini-con-tensorflow",
+   "title": "Classificazione binaria di immagini con TensorFlow",
+   "published_at": "2022-05-12T23:10:00.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/classificazione-binaria-di-immagini-con-tensorflow/"
+  },
+  {
+   "slug": "early-stopping-in-tensorflow",
+   "title": "Early Stopping in TensorFlow - impedire l'overfitting di una rete neurale",
+   "published_at": "2022-05-06T22:56:00.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/early-stopping-in-tensorflow/"
+  },
+  {
+   "slug": "come-scraperare-un-blog-e-raccogliere-i-suoi-articoli",
+   "title": "Come scraperare un blog e raccogliere i suoi articoli in Python",
+   "published_at": "2022-05-01T22:56:00.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/come-scraperare-un-blog-e-raccogliere-i-suoi-articoli/"
+  },
+  {
+   "slug": "come-impostare-un-ambiente-di-sviluppo-per-il-data-science-e-machine-learning",
+   "title": "Come impostare un ambiente di sviluppo per il machine learning",
+   "published_at": "2022-04-21T22:56:00.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/come-impostare-un-ambiente-di-sviluppo-per-il-data-science-e-machine-learning/"
+  },
+  {
+   "slug": "cosa-e-il-machine-learning",
+   "title": "Cos'è il Machine Learning? Definizione ed Esempi Pratici",
+   "published_at": "2022-03-30T22:56:00.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/cosa-e-il-machine-learning/"
+  },
+  {
+   "slug": "come-da-analista-ho-sviluppato-uno-strumento-per-generare-nft",
+   "title": "Come da analista ho sviluppato uno strumento per generare NFT",
+   "published_at": "2022-03-28T22:56:00.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/come-da-analista-ho-sviluppato-uno-strumento-per-generare-nft/"
+  },
+  {
+   "slug": "costruire-il-proprio-dataset-da-zero-vantaggi-approccio-e-strumenti",
+   "title": "Costruire il proprio dataset: vantaggi, approccio e strumenti",
+   "published_at": "2022-01-16T23:56:00.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/costruire-il-proprio-dataset-da-zero-vantaggi-approccio-e-strumenti/"
+  },
+  {
+   "slug": "valutazione-delle-prestazioni-di-un-modello-di-regressione",
+   "title": "Valutazione delle performance di un modello di regressione",
+   "published_at": "2022-01-07T23:56:00.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/valutazione-delle-prestazioni-di-un-modello-di-regressione/"
+  },
+  {
+   "slug": "introduzione-alle-reti-neurali-pesi-bias-e-attivazione",
+   "title": "Introduzione alle reti neurali - pesi, bias e attivazione",
+   "published_at": "2021-12-20T23:56:00.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/introduzione-alle-reti-neurali-pesi-bias-e-attivazione/"
+  },
+  {
+   "slug": "preparazione-dei-dati-per-nlp-con-deep-learning",
+   "title": "Convertire testi in tensori per il Deep Learning",
+   "published_at": "2021-12-14T23:56:00.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/preparazione-dei-dati-per-nlp-con-deep-learning/"
+  },
+  {
+   "slug": "personalizzare-le-pipeline-di-sklearn-transformermixin",
+   "title": "Personalizzare le Pipeline di Sklearn con BaseEstimator e TransformerMixin",
+   "published_at": "2021-12-12T23:56:00.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/personalizzare-le-pipeline-di-sklearn-transformermixin/"
+  },
+  {
+   "slug": "perche-il-tuo-progetto-di-machine-learning-potrebbe-fallire",
+   "title": "Perché il tuo progetto di machine learning potrebbe fallire",
+   "published_at": "2021-12-07T23:56:00.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/perche-il-tuo-progetto-di-machine-learning-potrebbe-fallire/"
+  },
+  {
+   "slug": "6-cose-da-fare-prima-di-addestrare-il-tuo-modello",
+   "title": "6 linee guida per addestrare correttamente il tuo modello",
+   "published_at": "2021-12-02T23:56:00.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/6-cose-da-fare-prima-di-addestrare-il-tuo-modello/"
+  },
+  {
+   "slug": "selezione-delle-feature-con-boruta",
+   "title": "Selezione delle feature con Boruta",
+   "published_at": "2021-11-28T23:56:00.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/selezione-delle-feature-con-boruta/"
+  },
+  {
+   "slug": "estrazione-keyword-un-benchmark-di-7-algoritmi-in-python",
+   "title": "Estrazione keyword - un benchmark di 7 algoritmi in Python",
+   "published_at": "2021-11-24T23:56:00.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/estrazione-keyword-un-benchmark-di-7-algoritmi-in-python/"
+  },
+  {
+   "slug": "come-funziona-un-modello-di-autocorrezione",
+   "title": "Come funziona un modello di autocorrezione?",
+   "published_at": "2021-10-10T22:56:00.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/come-funziona-un-modello-di-autocorrezione/"
+  },
+  {
+   "slug": "un-paradigma-per-la-selezione-del-modello",
+   "title": "Selezione del modello con Sklearn",
+   "published_at": "2021-09-30T22:56:00.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/un-paradigma-per-la-selezione-del-modello/"
+  },
+  {
+   "slug": "pipeline-scikit-learn",
+   "title": "Come usare le Pipeline di Sklearn per ottimizzare la tua analisi",
+   "published_at": "2021-09-30T22:56:00.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/pipeline-scikit-learn/"
+  },
+  {
+   "slug": "come-strutturare-un-progetto-di-machine-learning",
+   "title": "Come strutturare un progetto di machine learning",
+   "published_at": "2021-09-30T22:56:00.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/come-strutturare-un-progetto-di-machine-learning/"
+  },
+  {
+   "slug": "raggruppamento-testuale-con-tf-idf",
+   "title": "Raggruppamento (clustering) di testi con TF-IDF",
+   "published_at": "2021-09-30T22:55:00.000Z",
+   "url": "https://www.diariodiunanalista.it/posts/raggruppamento-testuale-con-tf-idf/"
+  }
+ ]
+}
