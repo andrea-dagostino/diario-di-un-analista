@@ -1,0 +1,7 @@
+method,split,n,top1,recall@10,top1_correct,n_gold_top10
+Qwen3-Embedding-4B base,val,152,0.6513,0.9342,99,142
+Qwen3-Embedding-4B base,test,152,0.6184,0.9013,94,137
+Qwen3-Embedding-4B base,full,759,0.5995,0.8946,455,679
+LoRA OnlineContrastiveLoss [k4-lr2e-5],val,152,0.6842,0.9474,104,144
+LoRA OnlineContrastiveLoss [k4-lr2e-5],test,152,0.6645,0.9013,101,137
+LoRA OnlineContrastiveLoss [k4-lr2e-5],full,759,0.639,0.9157,485,695

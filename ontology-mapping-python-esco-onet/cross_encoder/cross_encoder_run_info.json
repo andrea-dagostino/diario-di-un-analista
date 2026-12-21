@@ -5,6 +5,10 @@
  "params_millions": 22.7,
  "device": "cuda",
  "torch": "2.11.0+cu130",
+ "losses": {
+  "BCE": "BCEWithLogitsLoss",
+  "contrastiva": "MultipleNegativesRankingLoss(num_negatives=4, scale=10.0, activation_fn=Sigmoid)"
+ },
  "split": {
   "seed": 42,
   "train_occupations": 455,
@@ -14,7 +18,7 @@
   "val_pairs": 373,
   "test_pairs": 383
  },
- "sweep": [
+ "sweep_bce": [
   {
    "config": {
     "name": "A hard4-rand1-lr2e-5",
@@ -26,7 +30,7 @@
    "train_pairs": 3409,
    "best_epoch": 2,
    "val_top1": 0.6053,
-   "seconds": 14.0
+   "seconds": 14.6
   },
   {
    "config": {
@@ -39,7 +43,7 @@
    "train_pairs": 5229,
    "best_epoch": 2,
    "val_top1": 0.6118,
-   "seconds": 20.6
+   "seconds": 21.7
   },
   {
    "config": {
@@ -52,7 +56,7 @@
    "train_pairs": 3409,
    "best_epoch": 1,
    "val_top1": 0.6118,
-   "seconds": 13.9
+   "seconds": 14.9
   },
   {
    "config": {
@@ -65,15 +69,76 @@
    "train_pairs": 10257,
    "best_epoch": 1,
    "val_top1": 0.6118,
-   "seconds": 59.9
+   "seconds": 62.0
   }
  ],
- "selected": {
+ "sweep_contrastive": [
+  {
+   "config": {
+    "name": "E hard4-lr2e-5",
+    "n_hard": 4,
+    "lr": 2e-05,
+    "epochs": 4,
+    "in_batch": 4
+   },
+   "groups": 1134,
+   "best_epoch": 4,
+   "val_top1": 0.6053,
+   "seconds": 33.4
+  },
+  {
+   "config": {
+    "name": "F hard8-lr2e-5",
+    "n_hard": 8,
+    "lr": 2e-05,
+    "epochs": 4,
+    "in_batch": 4
+   },
+   "groups": 1134,
+   "best_epoch": 3,
+   "val_top1": 0.5921,
+   "seconds": 47.1
+  },
+  {
+   "config": {
+    "name": "G hard4-lr5e-5",
+    "n_hard": 4,
+    "lr": 5e-05,
+    "epochs": 4,
+    "in_batch": 4
+   },
+   "groups": 1134,
+   "best_epoch": 2,
+   "val_top1": 0.6053,
+   "seconds": 33.2
+  },
+  {
+   "config": {
+    "name": "H hard8-lr5e-5",
+    "n_hard": 8,
+    "lr": 5e-05,
+    "epochs": 4,
+    "in_batch": 4
+   },
+   "groups": 1134,
+   "best_epoch": 2,
+   "val_top1": 0.5987,
+   "seconds": 47.3
+  }
+ ],
+ "selected_bce": {
   "config": "C hard4-rand1-lr5e-5",
   "best_epoch": 1,
   "val_top1": 0.6118,
   "train_pairs": 3409,
-  "seconds_total_sweep": 108.4
+  "seconds_total_sweep": 113.2
+ },
+ "selected_contrastive": {
+  "config": "G hard4-lr5e-5",
+  "best_epoch": 2,
+  "val_top1": 0.6053,
+  "groups": 1134,
+  "seconds_total_sweep": 161.0
  },
  "candidates": {
   "k": 10,
@@ -82,8 +147,16 @@
  "test_top1": {
   "bi_encoder": 0.6184,
   "ce_zero_shot": 0.5329,
-  "ce_trained": 0.5461,
-  "ce_trained_answerable": 0.6058
+  "ce_bce": 0.5461,
+  "ce_bce_answerable": 0.6058,
+  "ce_contrastive": 0.5592,
+  "ce_contrastive_answerable": 0.6204
+ },
+ "val_top1": {
+  "bi_encoder": 0.6513,
+  "ce_zero_shot": 0.5855,
+  "ce_bce": 0.6118,
+  "ce_contrastive": 0.6053
  },
  "llm_test": {
   "coverage": 0.4605,

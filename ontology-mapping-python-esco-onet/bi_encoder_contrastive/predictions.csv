@@ -1,0 +1,153 @@
+onet_code,onet_title,gold_in_top10,base_top1_esco,base_score,base_in_gold,ft_top1_esco,ft_score,ft_in_gold
+11-1011.03,Chief Sustainability Officers,True,chief operating officer,0.7171,False,corporate social responsibility manager,0.7589,True
+11-2021.00,Marketing Managers,True,marketing manager,0.8896,True,marketing manager,0.9166,True
+11-3013.00,Facilities Managers,True,facilities manager,0.9046,True,facilities manager,0.9316,True
+11-3031.03,Investment Fund Managers,True,investment fund manager,0.8916,True,investment fund manager,0.9223,True
+11-9051.00,Food Service Managers,True,restaurant manager,0.7707,True,food service vocational teacher,0.8304,False
+11-9072.00,"Entertainment and Recreation Managers, Except Gambling",True,hospitality entertainment manager,0.7331,True,amusement and recreation attendant,0.7893,False
+11-9141.00,"Property, Real Estate, and Community Association Managers",True,real estate manager,0.825,True,real estate manager,0.876,True
+11-9161.00,Emergency Management Directors,True,emergency response coordinator,0.8115,True,emergency response coordinator,0.8703,True
+11-9171.00,Funeral Home Managers,True,funeral services director,0.8638,True,funeral services director,0.9155,True
+13-1021.00,"Buyers and Purchasing Agents, Farm Products",False,"wholesale merchant in agricultural raw materials, seeds and animal feeds",0.7314,False,"wholesale merchant in agricultural raw materials, seeds and animal feeds",0.8056,False
+13-1041.00,Compliance Officers,True,compliance engineer,0.8373,True,compliance engineer,0.8964,True
+13-1041.07,Regulatory Affairs Specialists,True,regulatory affairs manager,0.8564,True,regulatory affairs manager,0.9085,True
+13-1081.01,Logistics Engineers,True,logistics engineer,0.8897,True,logistics engineer,0.9254,True
+13-1111.00,Management Analysts,True,business analyst,0.7521,True,business analyst,0.7934,True
+13-1151.00,Training and Development Specialists,True,corporate training manager,0.7476,True,corporate training manager,0.815,True
+13-2011.00,Accountants and Auditors,True,accountant,0.7826,True,accountant,0.8334,True
+13-2051.00,Financial and Investment Analysts,True,investment analyst,0.7558,False,investment analyst,0.8214,False
+13-2072.00,Loan Officers,True,loan officer,0.938,True,loan officer,0.9505,True
+15-1244.00,Network and Computer Systems Administrators,True,ICT network administrator,0.8259,False,ICT network administrator,0.8619,False
+15-1254.00,Web Developers,True,web developer,0.8408,True,web developer,0.8918,True
+15-1255.00,Web and Digital Interface Designers,True,user interface designer,0.7775,True,user interface designer,0.8139,True
+15-1299.04,Penetration Testers,True,ethical hacker,0.7652,True,ethical hacker,0.8147,True
+15-1299.06,Digital Forensics Analysts,True,digital forensics expert,0.8545,True,digital forensics expert,0.9246,True
+15-1299.08,Computer Systems Engineers/Architects,True,ICT system architect,0.7686,True,computer hardware engineer,0.8102,False
+15-2021.00,Mathematicians,True,mathematician,0.8785,True,mathematician,0.9021,True
+15-2051.01,Business Intelligence Analysts,True,business intelligence manager,0.8165,True,business intelligence manager,0.8929,True
+15-2051.02,Clinical Data Managers,True,clinical informatics manager,0.7817,True,clinical informatics manager,0.8226,True
+17-2071.00,Electrical Engineers,True,electrical engineer,0.8631,True,electrical engineer,0.8985,True
+17-2111.00,"Health and Safety Engineers, Except Mining Safety Engineers and Inspectors",True,health and safety engineer,0.85,True,health and safety engineer,0.9004,True
+17-3023.00,Electrical and Electronic Engineering Technologists and Technicians,True,electrical engineering technician,0.8989,False,electrical engineering technician,0.9238,False
+17-3025.00,Environmental Engineering Technologists and Technicians,True,environmental technician,0.8573,True,environmental engineer,0.9025,True
+17-3029.08,Photonics Technicians,True,photonics engineering technician,0.9132,True,photonics engineering technician,0.9373,True
+19-1023.00,Zoologists and Wildlife Biologists,True,zoology technician,0.736,True,zoology technician,0.7964,True
+19-1031.00,Conservation Scientists,True,conservation scientist,0.9054,True,conservation scientist,0.9308,True
+19-1031.02,Range Managers,False,resource manager,0.7016,False,resource manager,0.7532,False
+19-1031.03,Park Naturalists,True,nature conservation officer,0.7632,True,nature conservation officer,0.8138,True
+19-1032.00,Foresters,True,forester,0.8657,False,forester,0.8955,False
+19-2021.00,Atmospheric and Space Scientists,True,space science lecturer,0.7275,False,space science lecturer,0.7751,False
+19-3092.00,Geographers,True,geographer,0.8903,True,geographer,0.9205,True
+19-4042.00,"Environmental Science and Protection Technicians, Including Health",True,environmental technician,0.7709,True,environmental technician,0.8305,True
+19-4071.00,Forest and Conservation Technicians,True,forestry technician,0.8474,True,forestry technician,0.8848,True
+25-1072.00,"Nursing Instructors and Teachers, Postsecondary",True,nursing lecturer,0.7999,True,nursing lecturer,0.8689,True
+25-1081.00,"Education Teachers, Postsecondary",True,further education teacher,0.7609,False,education studies lecturer,0.7989,True
+25-1123.00,"English Language and Literature Teachers, Postsecondary",True,modern languages teacher secondary school,0.7796,False,modern languages teacher secondary school,0.8026,False
+25-1126.00,"Philosophy and Religion Teachers, Postsecondary",True,philosophy lecturer,0.794,True,philosophy lecturer,0.8561,True
+25-1193.00,"Recreation and Fitness Studies Teachers, Postsecondary",True,physical education vocational teacher,0.7777,True,physical education vocational teacher,0.8198,True
+25-2012.00,"Kindergarten Teachers, Except Special Education",True,early years teacher,0.7318,True,early years teacher,0.7707,True
+25-2058.00,"Special Education Teachers, Secondary School",True,special educational needs teacher secondary school,0.8871,True,special educational needs teacher secondary school,0.9137,True
+25-2059.01,Adapted Physical Education Specialists,True,sport therapist,0.7632,True,sport therapist,0.7857,True
+25-3031.00,"Substitute Teachers, Short-Term",True,special educational needs itinerant teacher,0.6645,False,secondary school teaching assistant,0.6999,True
+25-9042.00,"Teaching Assistants, Preschool, Elementary, Middle, and Secondary School, Except Special Education",False,primary school teaching assistant,0.7766,False,primary school teaching assistant,0.8193,False
+27-1013.00,"Fine Artists, Including Painters, Sculptors, and Illustrators",True,fine arts instructor,0.7501,False,artistic painter,0.825,False
+27-1014.00,Special Effects Artists and Animators,False,special effects artist,0.861,False,special effects artist,0.9138,False
+27-1022.00,Fashion Designers,True,fashion designer,0.8901,True,fashion designer,0.9126,True
+27-2012.03,Media Programming Directors,False,broadcasting programme director,0.8231,False,broadcasting programme director,0.8421,False
+27-2012.05,Media Technical Directors/Managers,True,technical director,0.8119,True,technical director,0.8395,True
+27-2021.00,Athletes and Sports Competitors,True,professional athlete,0.7758,True,sport official,0.8177,False
+27-2031.00,Dancers,True,dancer,0.8508,True,dancer,0.8902,True
+29-1021.00,"Dentists, General",True,dental practitioner,0.7859,True,dental practitioner,0.8387,True
+29-1024.00,Prosthodontists,True,specialist dentist,0.826,False,dental practitioner,0.8451,False
+29-1031.00,Dietitians and Nutritionists,True,dietitian,0.8273,False,dietitian,0.8657,False
+29-1122.00,Occupational Therapists,True,occupational therapist,0.9353,True,occupational therapist,0.9482,True
+29-1125.00,Recreational Therapists,True,recreational therapist,0.9388,True,recreational therapist,0.9544,True
+29-1141.00,Registered Nurses,True,nurse assistant,0.7559,False,nurse assistant,0.786,False
+29-1151.00,Nurse Anesthetists,True,anaesthetic technician,0.8086,True,anaesthetic technician,0.8357,True
+29-1229.04,Physical Medicine and Rehabilitation Physicians,True,physiotherapist,0.7734,True,physiotherapist,0.8165,True
+29-1292.00,Dental Hygienists,True,dental hygienist,0.9402,True,dental hygienist,0.9543,True
+29-2011.00,Medical and Clinical Laboratory Technologists,True,medical laboratory assistant,0.8524,True,medical laboratory assistant,0.8884,True
+29-2011.04,Histotechnologists,False,anatomical pathology technician,0.8771,False,anatomical pathology technician,0.8855,False
+29-2012.00,Medical and Clinical Laboratory Technicians,True,medical laboratory assistant,0.8616,True,medical laboratory assistant,0.8995,True
+29-2031.00,Cardiovascular Technologists and Technicians,True,medical device engineering technician,0.6913,False,clinical perfusion scientist,0.7375,True
+29-2035.00,Magnetic Resonance Imaging Technologists,True,nuclear medicine radiographer,0.7933,False,nuclear medicine radiographer,0.7946,False
+29-2072.00,Medical Records Specialists,True,medical records clerk,0.8883,False,medical records clerk,0.9305,False
+29-2081.00,"Opticians, Dispensing",True,optician,0.8332,True,optician,0.8854,True
+29-2091.00,Orthotists and Prosthetists,True,prosthetist-orthotist,0.9252,True,prosthetist-orthotist,0.9337,True
+31-1132.00,Orderlies,False,store detective,0.7514,False,store detective,0.7629,False
+31-9094.00,Medical Transcriptionists,True,medical transcriptionist,0.92,True,medical transcriptionist,0.9439,True
+33-1021.00,First-Line Supervisors of Firefighting and Prevention Workers,True,chief fire officer,0.7555,True,fire commissioner,0.8277,True
+33-3012.00,Correctional Officers and Jailers,True,prison officer,0.8626,True,prison officer,0.8941,True
+35-2012.00,"Cooks, Institution and Cafeteria",True,food service vocational teacher,0.7324,False,private chef,0.7993,True
+35-3011.00,Bartenders,True,bartender,0.8514,True,bartender,0.8939,True
+35-3031.00,Waiters and Waitresses,True,waiter/waitress,0.917,True,waiter/waitress,0.9369,True
+35-9031.00,"Hosts and Hostesses, Restaurant, Lounge, and Coffee Shop",True,restaurant host/restaurant hostess,0.8018,False,restaurant host/restaurant hostess,0.8511,False
+37-3013.00,Tree Trimmers and Pruners,True,tree surgeon,0.7928,True,tree surgeon,0.8542,True
+39-1013.00,First-Line Supervisors of Gambling Services Workers,True,casino pit boss,0.754,False,gambling manager,0.8457,True
+39-2011.00,Animal Trainers,True,animal trainer,0.938,True,animal trainer,0.9519,True
+39-2021.00,Animal Caretakers,False,animal care attendant,0.8846,False,animal care attendant,0.9199,False
+41-1012.00,First-Line Supervisors of Non-Retail Sales Workers,True,shop supervisor,0.7399,False,shop supervisor,0.8018,False
+41-3041.00,Travel Agents,True,travel agent,0.9226,True,travel agent,0.9414,True
+41-3091.00,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",False,commercial sales representative,0.7623,False,commercial sales representative,0.8068,False
+41-9031.00,Sales Engineers,True,sales engineer,0.8943,True,sales engineer,0.9095,True
+41-9041.00,Telemarketers,True,call centre analyst,0.7246,False,call centre analyst,0.7799,False
+43-3061.00,Procurement Clerks,False,purchasing manager,0.7308,False,purchasing manager,0.8136,False
+43-4011.00,Brokerage Clerks,True,pawnbroker,0.7311,False,stock broker,0.8496,False
+43-4021.00,Correspondence Clerks,True,office clerk,0.8291,True,mail clerk,0.856,False
+43-4031.00,"Court, Municipal, and License Clerks",True,court clerk,0.8182,False,court clerk,0.8551,False
+43-4071.00,File Clerks,True,file clerk,0.7744,True,file clerk,0.8455,True
+43-5031.00,Public Safety Telecommunicators,True,emergency medical dispatcher,0.7339,True,emergency medical dispatcher,0.7706,True
+43-6011.00,Executive Secretaries and Executive Administrative Assistants,True,executive assistant,0.8267,True,executive assistant,0.8767,True
+43-6012.00,Legal Secretaries and Administrative Assistants,True,legal administrative assistant,0.8195,True,legal administrative assistant,0.8673,True
+43-6014.00,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",True,administrative assistant,0.8421,False,administrative assistant,0.8813,False
+43-9021.00,Data Entry Keyers,True,data entry clerk,0.8571,True,data entry clerk,0.9,True
+43-9051.00,"Mail Clerks and Mail Machine Operators, Except Postal Service",True,mail clerk,0.7513,True,mail clerk,0.849,True
+43-9061.00,"Office Clerks, General",True,office clerk,0.8408,True,office clerk,0.8947,True
+43-9071.00,"Office Machine Operators, Except Computer",False,filing machine operator,0.7778,False,filing machine operator,0.8265,False
+45-2041.00,"Graders and Sorters, Agricultural Products",False,leaf sorter,0.7633,False,leaf sorter,0.8146,False
+45-3031.00,Fishing and Hunting Workers,False,deep-sea fishery worker,0.7758,False,fisheries boatman,0.8502,False
+45-4023.00,Log Graders and Scalers,True,grader operator,0.6913,False,lumber grader,0.7694,True
+47-1011.03,Solar Energy Installation Managers,True,solar energy technician,0.8096,True,solar energy technician,0.8801,True
+47-2041.00,Carpet Installers,True,carpet fitter,0.83,True,carpet fitter,0.8848,True
+47-2043.00,Floor Sanders and Finishers,True,concrete finisher,0.7513,False,concrete finisher,0.7845,False
+47-4099.03,Weatherization Installers and Technicians,True,insulation worker,0.7661,True,insulation worker,0.8051,True
+47-5013.00,"Service Unit Operators, Oil and Gas",False,petroleum pump system operator,0.7834,False,petroleum pump system operator,0.8112,False
+47-5041.00,Continuous Mining Machine Operators,True,lasting machine operator,0.7855,False,chain making machine operator,0.791,False
+49-2091.00,Avionics Technicians,True,avionics technician,0.9128,True,avionics technician,0.9363,True
+49-2094.00,"Electrical and Electronics Repairers, Commercial and Industrial Equipment",True,maintenance and repair engineer,0.7625,False,industrial electrician,0.81,False
+49-2098.00,Security and Fire Alarm Systems Installers,True,security alarm technician,0.8242,True,security alarm technician,0.872,True
+49-3042.00,"Mobile Heavy Equipment Mechanics, Except Engines",True,construction equipment technician,0.8033,True,construction equipment technician,0.854,True
+49-3051.00,Motorboat Mechanics and Service Technicians,True,marine mechanic,0.78,True,marine mechanic,0.8163,True
+49-3093.00,Tire Repairers and Changers,True,tyre fitter,0.7889,True,tyre fitter,0.8494,True
+49-9012.00,"Control and Valve Installers and Repairers, Except Mechanical Door",False,sprinkler fitter,0.71,False,sprinkler fitter,0.742,False
+49-9021.00,"Heating, Air Conditioning, and Refrigeration Mechanics and Installers",True,"heating, ventilation, air conditioning and refrigeration engineering technician",0.9003,True,"heating, ventilation, air conditioning and refrigeration engineering technician",0.9271,True
+49-9043.00,"Maintenance Workers, Machinery",True,industrial machinery mechanic,0.8261,True,industrial machinery mechanic,0.8513,True
+49-9044.00,Millwrights,True,boilermaker,0.8002,False,lift engineer,0.8111,False
+49-9064.00,Watch and Clock Repairers,True,watch and clock repairer,0.9349,True,watch and clock repairer,0.9581,True
+49-9096.00,Riggers,True,high rigger,0.8093,False,rigger,0.8455,True
+49-9099.01,Geothermal Technicians,True,geothermal power plant operator,0.808,True,geothermal power plant operator,0.8718,True
+51-2011.00,"Aircraft Structure, Surfaces, Rigging, and Systems Assemblers",True,aircraft engine assembler,0.8675,True,aircraft assembler,0.8788,True
+51-2022.00,Electrical and Electronic Equipment Assemblers,True,electronic equipment assembler,0.9285,False,electronic equipment assembler,0.9392,False
+51-3011.00,Bakers,True,baker,0.8699,True,baker,0.909,True
+51-3021.00,Butchers and Meat Cutters,True,butcher,0.8726,True,butcher,0.9106,True
+51-3022.00,"Meat, Poultry, and Fish Cutters and Trimmers",True,meat preparations operator,0.8271,True,meat preparations operator,0.8846,True
+51-3023.00,Slaughterers and Meat Packers,True,slaughterer,0.8031,True,slaughterer,0.8701,True
+51-3093.00,Food Cooking Machine Operators and Tenders,True,meat preparations operator,0.7965,False,meat preparations operator,0.818,False
+51-4122.00,"Welding, Soldering, and Brazing Machine Setters, Operators, and Tenders",True,plasma cutting machine operator,0.7882,False,welder,0.8367,True
+51-4194.00,"Tool Grinders, Filers, and Sharpeners",True,tool and die maker,0.7613,False,tool grinder,0.8435,True
+51-5113.00,Print Binding and Finishing Workers,True,dry press operator,0.7437,False,dry press operator,0.821,False
+51-6021.00,"Pressers, Textile, Garment, and Related Materials",True,import export manager in textiles and textile semi-finished and raw materials,0.7678,False,printing textile technician,0.8212,False
+51-7031.00,"Model Makers, Wood",True,model maker,0.7847,False,model maker,0.847,False
+51-7041.00,"Sawing Machine Setters, Operators, and Tenders, Wood",True,sawmill operator,0.8405,True,sawmill operator,0.8899,True
+51-8092.00,Gas Plant Operators,True,gas processing plant operator,0.8907,True,gas processing plant operator,0.9008,True
+51-9081.00,Dental Laboratory Technicians,True,dental technician,0.9137,True,dental technician,0.9345,True
+51-9124.00,"Coating, Painting, and Spraying Machine Setters, Operators, and Tenders",True,coating machine operator,0.8367,False,coating machine operator,0.8773,False
+51-9162.00,Computer Numerically Controlled Tool Programmers,True,numerical tool and process control programmer,0.8343,True,computer numerical control machine operator,0.8877,True
+51-9198.00,Helpers--Production Workers,True,homelessness worker,0.6921,False,factory hand,0.7729,True
+53-1042.00,"First-Line Supervisors of Helpers, Laborers, and Material Movers, Hand",True,machine operator supervisor,0.763,False,machine operator supervisor,0.7856,False
+53-2022.00,Airfield Operations Specialists,True,airport operations officer,0.8366,True,airport operations officer,0.8756,True
+53-3031.00,Driver/Sales Workers,True,moving truck driver,0.7457,False,bus driver,0.796,False
+53-4011.00,Locomotive Engineers,True,rolling stock engineer,0.7854,False,rolling stock engineer,0.8216,False
+53-5031.00,Ship Engineers,True,marine chief engineer,0.873,False,marine engineer,0.9043,True
+53-7041.00,Hoist and Winch Operators,True,container crane operator,0.7862,True,container crane operator,0.8048,True
+53-7064.00,"Packers and Packagers, Hand",True,hand packer,0.8216,True,hand packer,0.8803,True
