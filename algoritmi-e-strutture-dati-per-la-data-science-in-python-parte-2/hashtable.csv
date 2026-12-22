@@ -1,4 +1,4 @@
 struttura,bucket,occupati,catena_piu_lunga,us_per_1000_ricerche
-"HashTable (char_hash, resize)",4096,1466,4,666.1
-"HashTable (length_hash, resize)",4096,1,3000,22698.5
-dict Python,-,-,-,24.9
+"HashTable (char_hash, resize)",4096,1466,4,648.9
+"HashTable (length_hash, resize)",4096,1,3000,23165.5
+dict Python,-,-,-,25.1

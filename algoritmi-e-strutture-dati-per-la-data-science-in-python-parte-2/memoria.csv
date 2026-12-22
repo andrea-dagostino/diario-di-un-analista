@@ -1,0 +1,3 @@
+n,lista_non_ordinata_mb,lista_ordinata_mb,dict_mb
+100000,0.8,1.2,10.6
+1000000,8.0,12.0,85.3
