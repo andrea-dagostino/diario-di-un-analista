@@ -1,8 +1,17 @@
 {
-  "generato": "2026-12-22T19:04:47+01:00",
+  "generato": "2026-12-22T19:08:29+01:00",
   "fuso": "Europe/Rome",
   "giorno": "martedì 22 dicembre",
   "eventi": [
+    {
+      "ts": 1797962903,
+      "ora": "19:08",
+      "agente": "d",
+      "agente_nome": "Designer",
+      "classe": "d",
+      "pezzo": "Pagina Redazione",
+      "azione": "versione 16"
+    },
     {
       "ts": 1797962679,
       "ora": "19:04",
@@ -963,7 +972,7 @@
       "chiave": "d",
       "nome": "Designer",
       "classe": "d",
-      "ultima_ts": 1797962495
+      "ultima_ts": 1797962903
     }
   ],
   "pezzi": [
