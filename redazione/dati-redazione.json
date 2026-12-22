@@ -1,11 +1,20 @@
 {
-  "generato": "2026-12-22T22:56:48+01:00",
+  "generato": "2026-12-22T22:57:25+01:00",
   "fuso": "Europe/Rome",
   "giorno": "martedì 22 dicembre",
   "eventi": [
     {
-      "ts": 1797976607,
-      "ora": "22:56",
+      "ts": 1797976643,
+      "ora": "22:57",
+      "agente": "rv",
+      "agente_nome": "Revisore",
+      "classe": "rv",
+      "pezzo": "Prompt injection",
+      "azione": "giro 11"
+    },
+    {
+      "ts": 1797976625,
+      "ora": "22:57",
       "agente": "ml",
       "agente_nome": "ML Engineer",
       "classe": "ml",
@@ -1188,13 +1197,13 @@
       "chiave": "ml",
       "nome": "ML Engineer",
       "classe": "ml",
-      "ultima_ts": 1797976607
+      "ultima_ts": 1797976625
     },
     {
       "chiave": "rv",
       "nome": "Revisore",
       "classe": "rv",
-      "ultima_ts": 1797976330
+      "ultima_ts": 1797976643
     },
     {
       "chiave": "rt",
