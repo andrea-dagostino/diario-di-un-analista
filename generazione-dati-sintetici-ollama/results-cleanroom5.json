@@ -1,0 +1,167 @@
+{
+ "model": "qwen3.5:9b",
+ "root": "/kaggle/working/private-synth",
+ "project": "/kaggle/working/clean-room",
+ "steps": [
+  {
+   "tool": "describe_seeds",
+   "arguments": {
+    "seeds_path": "seeds.csv"
+   },
+   "is_error": false,
+   "result": "{\"rows\":10,\"labels\":{\"consegna_carta\":5,\"cambio_pin\":5},\"words\":{\"median\":6.5,\"max\":10},\"rows_with_personal_data\":0}",
+   "elapsed_s": 4.85
+  },
+  {
+   "tool": "generate_synthetic",
+   "arguments": {
+    "seeds_path": "seeds.csv",
+    "output_path": "synthetic.csv",
+    "per_label": 20
+   },
+   "is_error": false,
+   "result": "{\"output\":\"synthetic.csv\",\"requested\":40,\"kept\":40,\"by_label\":{\"cambio_pin\":20,\"consegna_carta\":20},\"rejected\":{},\"seed_overlap_4gram\":{\"mean\":0.002,\"p95\":0.0,\"max\":0.091},\"model\":\"qwen3.5:9b\",\"model_calls\":4,\"local_tokens\":{\"prompt\":742,\"output\":727},\"seconds\":184.2}",
+   "elapsed_s": 185.57
+  },
+  {
+   "tool": "audit_synthetic",
+   "arguments": {
+    "seeds_path": "seeds.csv",
+    "synthetic_path": "synthetic.csv"
+   },
+   "is_error": false,
+   "result": "{\"rows\":40,\"by_label\":{\"cambio_pin\":20,\"consegna_carta\":20},\"balance_min_over_max\":1.0,\"labels_without_seeds\":[],\"seed_labels_missing\":[],\"issues\":{\"personal_data\":0,\"seed_names_or_codes\":0,\"copies_8_words_from_seed\":0,\"near_duplicates\":0},\"seed_overlap_4gram\":{\"mean\":0.002,\"p95\":0.0,\"max\":0.091}}",
+   "elapsed_s": 1.26
+  }
+ ],
+ "clean_room_calls": [
+  {
+   "tool": "generate_synthetic",
+   "model": "qwen3.5:9b",
+   "prompt_tokens": 182,
+   "output_tokens": 171,
+   "seconds": 166.37
+  },
+  {
+   "tool": "generate_synthetic",
+   "model": "qwen3.5:9b",
+   "prompt_tokens": 182,
+   "output_tokens": 187,
+   "seconds": 5.92
+  },
+  {
+   "tool": "generate_synthetic",
+   "model": "qwen3.5:9b",
+   "prompt_tokens": 189,
+   "output_tokens": 182,
+   "seconds": 5.8
+  },
+  {
+   "tool": "generate_synthetic",
+   "model": "qwen3.5:9b",
+   "prompt_tokens": 189,
+   "output_tokens": 187,
+   "seconds": 6.07
+  }
+ ],
+ "synthetic_rows": 40,
+ "synthetic_by_label": {
+  "cambio_pin": 20,
+  "consegna_carta": 20
+ },
+ "written_in_root": true,
+ "written_in_project": false,
+ "one_seed": {
+  "labels": [
+   "cambio_pin",
+   "consegna_carta"
+  ],
+  "seeds_per_label": {
+   "consegna_carta": 1,
+   "cambio_pin": 1
+  },
+  "result": "{\"output\":\"synthetic_one.csv\",\"requested\":4,\"kept\":4,\"by_label\":{\"cambio_pin\":2,\"consegna_carta\":2},\"rejected\":{},\"seed_overlap_4gram\":{\"mean\":0.0,\"p95\":0.0,\"max\":0.0},\"model\":\"qwen3.5:9b\",\"model_calls\":3,\"local_tokens\":{\"prompt\":424,\"output\":110},\"seconds\":4.2}",
+  "is_error": false,
+  "elapsed_s": 5.5,
+  "calls": [
+   {
+    "tool": "generate_synthetic",
+    "model": "qwen3.5:9b",
+    "prompt_tokens": 141,
+    "output_tokens": 29,
+    "seconds": 1.22
+   },
+   {
+    "tool": "generate_synthetic",
+    "model": "qwen3.5:9b",
+    "prompt_tokens": 141,
+    "output_tokens": 30,
+    "seconds": 1.21
+   },
+   {
+    "tool": "generate_synthetic",
+    "model": "qwen3.5:9b",
+    "prompt_tokens": 142,
+    "output_tokens": 51,
+    "seconds": 1.78
+   }
+  ],
+  "rows": 4
+ },
+ "eight_seeds": {
+  "labels": [
+   "cambio_pin",
+   "consegna_carta"
+  ],
+  "seeds_per_label": {
+   "consegna_carta": 8,
+   "cambio_pin": 8
+  },
+  "result": "{\"output\":\"synthetic_eight.csv\",\"requested\":4,\"kept\":4,\"by_label\":{\"cambio_pin\":2,\"consegna_carta\":2},\"rejected\":{},\"seed_overlap_4gram\":{\"mean\":0.036,\"p95\":0.143,\"max\":0.143},\"model\":\"qwen3.5:9b\",\"model_calls\":2,\"local_tokens\":{\"prompt\":369,\"output\":84},\"seconds\":3.2}",
+  "is_error": false,
+  "elapsed_s": 4.45,
+  "calls": [
+   {
+    "tool": "generate_synthetic",
+    "model": "qwen3.5:9b",
+    "prompt_tokens": 180,
+    "output_tokens": 42,
+    "seconds": 1.56
+   },
+   {
+    "tool": "generate_synthetic",
+    "model": "qwen3.5:9b",
+    "prompt_tokens": 189,
+    "output_tokens": 42,
+    "seconds": 1.59
+   }
+  ],
+  "rows": 4
+ },
+ "sample_rows": [
+  {
+   "text": "Qual è la procedura per aggiornare il codice segreto?",
+   "label": "cambio_pin"
+  },
+  {
+   "text": "Devo andare in filiale per sostituire il PIN?",
+   "label": "cambio_pin"
+  },
+  {
+   "text": "Come faccio a reimpostare il PIN sblocco telefono?",
+   "label": "cambio_pin"
+  },
+  {
+   "text": "La busta con il documento non è giunta alla mia indirizzo.",
+   "label": "consegna_carta"
+  },
+  {
+   "text": "Quando mi aspettavo di ricevere il pacco, ma finora nulla.",
+   "label": "consegna_carta"
+  },
+  {
+   "text": "Avete ricevuto la mia richiesta di spedire la documentazione?",
+   "label": "consegna_carta"
+  }
+ ]
+}

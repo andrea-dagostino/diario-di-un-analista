@@ -1,0 +1,285 @@
+{
+ "revisione": "giro 7, 22/12/2026",
+ "timestamp_utc": "2026-12-22T14:14:22.791482Z",
+ "slug": "generazione-dati-sintetici-ollama",
+ "server_sha": "ce528ed13f09abae3b07d7a4068f983a00491f8c",
+ "model": "qwen3.5:9b",
+ "kernel": "tangelus/private-synthetic-clean-room-5",
+ "seed": 42,
+ "references_in_server": {
+  "file": "private-synthetic-data/src/private_synthetic_data/server.py",
+  "line": 171,
+  "code": "references = rng.sample(pool, min(examples_per_prompt, len(pool)))",
+  "default_examples_per_prompt_line": 117,
+  "default_examples_per_prompt": 5,
+  "meaning": "each call puts min(5, number of seeds of that label) random references in the prompt; pool is every seed of the label, so with 8 seeds the server still puts 5 (a random 5 per call), with 1 seed it puts 1",
+  "no_minimum_error": "no minimum number of seeds per label: only labels with zero usable rows are refused ('These labels have no seeds: ...'); 1 seed is enough"
+ },
+ "prompt_token_evidence": {
+  "one_seed_per_label": [
+   141,
+   141,
+   142
+  ],
+  "five_seeds_per_label": [
+   182,
+   182,
+   189,
+   189
+  ],
+  "eight_seeds_per_label": [
+   180,
+   189
+  ],
+  "reading": "1 seed -> 141-142 prompt tokens; 5 seeds -> 182-189; 8 seeds -> 180-189 (same as 5): the server uses at most 5 references, not all 8"
+ },
+ "one_seed_run": {
+  "labels": [
+   "cambio_pin",
+   "consegna_carta"
+  ],
+  "seeds_per_label": {
+   "consegna_carta": 1,
+   "cambio_pin": 1
+  },
+  "result": "{\"output\":\"synthetic_one.csv\",\"requested\":4,\"kept\":4,\"by_label\":{\"cambio_pin\":2,\"consegna_carta\":2},\"rejected\":{},\"seed_overlap_4gram\":{\"mean\":0.0,\"p95\":0.0,\"max\":0.0},\"model\":\"qwen3.5:9b\",\"model_calls\":3,\"local_tokens\":{\"prompt\":424,\"output\":110},\"seconds\":4.2}",
+  "is_error": false,
+  "elapsed_s": 5.5,
+  "calls": [
+   {
+    "tool": "generate_synthetic",
+    "model": "qwen3.5:9b",
+    "prompt_tokens": 141,
+    "output_tokens": 29,
+    "seconds": 1.22
+   },
+   {
+    "tool": "generate_synthetic",
+    "model": "qwen3.5:9b",
+    "prompt_tokens": 141,
+    "output_tokens": 30,
+    "seconds": 1.21
+   },
+   {
+    "tool": "generate_synthetic",
+    "model": "qwen3.5:9b",
+    "prompt_tokens": 142,
+    "output_tokens": 51,
+    "seconds": 1.78
+   }
+  ],
+  "rows": 4
+ },
+ "eight_seed_run": {
+  "labels": [
+   "cambio_pin",
+   "consegna_carta"
+  ],
+  "seeds_per_label": {
+   "consegna_carta": 8,
+   "cambio_pin": 8
+  },
+  "result": "{\"output\":\"synthetic_eight.csv\",\"requested\":4,\"kept\":4,\"by_label\":{\"cambio_pin\":2,\"consegna_carta\":2},\"rejected\":{},\"seed_overlap_4gram\":{\"mean\":0.036,\"p95\":0.143,\"max\":0.143},\"model\":\"qwen3.5:9b\",\"model_calls\":2,\"local_tokens\":{\"prompt\":369,\"output\":84},\"seconds\":3.2}",
+  "is_error": false,
+  "elapsed_s": 4.45,
+  "calls": [
+   {
+    "tool": "generate_synthetic",
+    "model": "qwen3.5:9b",
+    "prompt_tokens": 180,
+    "output_tokens": 42,
+    "seconds": 1.56
+   },
+   {
+    "tool": "generate_synthetic",
+    "model": "qwen3.5:9b",
+    "prompt_tokens": 189,
+    "output_tokens": 42,
+    "seconds": 1.59
+   }
+  ],
+  "rows": 4
+ },
+ "clean_room_5_per_class": {
+  "steps": [
+   {
+    "tool": "describe_seeds",
+    "arguments": {
+     "seeds_path": "seeds.csv"
+    },
+    "is_error": false,
+    "result": "{\"rows\":10,\"labels\":{\"consegna_carta\":5,\"cambio_pin\":5},\"words\":{\"median\":6.5,\"max\":10},\"rows_with_personal_data\":0}",
+    "elapsed_s": 4.85
+   },
+   {
+    "tool": "generate_synthetic",
+    "arguments": {
+     "seeds_path": "seeds.csv",
+     "output_path": "synthetic.csv",
+     "per_label": 20
+    },
+    "is_error": false,
+    "result": "{\"output\":\"synthetic.csv\",\"requested\":40,\"kept\":40,\"by_label\":{\"cambio_pin\":20,\"consegna_carta\":20},\"rejected\":{},\"seed_overlap_4gram\":{\"mean\":0.002,\"p95\":0.0,\"max\":0.091},\"model\":\"qwen3.5:9b\",\"model_calls\":4,\"local_tokens\":{\"prompt\":742,\"output\":727},\"seconds\":184.2}",
+    "elapsed_s": 185.57
+   },
+   {
+    "tool": "audit_synthetic",
+    "arguments": {
+     "seeds_path": "seeds.csv",
+     "synthetic_path": "synthetic.csv"
+    },
+    "is_error": false,
+    "result": "{\"rows\":40,\"by_label\":{\"cambio_pin\":20,\"consegna_carta\":20},\"balance_min_over_max\":1.0,\"labels_without_seeds\":[],\"seed_labels_missing\":[],\"issues\":{\"personal_data\":0,\"seed_names_or_codes\":0,\"copies_8_words_from_seed\":0,\"near_duplicates\":0},\"seed_overlap_4gram\":{\"mean\":0.002,\"p95\":0.0,\"max\":0.091}}",
+    "elapsed_s": 1.26
+   }
+  ],
+  "synthetic_rows": 40,
+  "synthetic_by_label": {
+   "cambio_pin": 20,
+   "consegna_carta": 20
+  },
+  "clean_room_calls": [
+   {
+    "tool": "generate_synthetic",
+    "model": "qwen3.5:9b",
+    "prompt_tokens": 182,
+    "output_tokens": 171,
+    "seconds": 166.37
+   },
+   {
+    "tool": "generate_synthetic",
+    "model": "qwen3.5:9b",
+    "prompt_tokens": 182,
+    "output_tokens": 187,
+    "seconds": 5.92
+   },
+   {
+    "tool": "generate_synthetic",
+    "model": "qwen3.5:9b",
+    "prompt_tokens": 189,
+    "output_tokens": 182,
+    "seconds": 5.8
+   },
+   {
+    "tool": "generate_synthetic",
+    "model": "qwen3.5:9b",
+    "prompt_tokens": 189,
+    "output_tokens": 187,
+    "seconds": 6.07
+   }
+  ],
+  "written_in_root": true,
+  "written_in_project": false,
+  "sample_phrases": [
+   {
+    "text": "Qual è la procedura per aggiornare il codice segreto?",
+    "label": "cambio_pin"
+   },
+   {
+    "text": "Devo andare in filiale per sostituire il PIN?",
+    "label": "cambio_pin"
+   },
+   {
+    "text": "Come faccio a reimpostare il PIN sblocco telefono?",
+    "label": "cambio_pin"
+   },
+   {
+    "text": "La busta con il documento non è giunta alla mia indirizzo.",
+    "label": "consegna_carta"
+   },
+   {
+    "text": "Quando mi aspettavo di ricevere il pacco, ma finora nulla.",
+    "label": "consegna_carta"
+   },
+   {
+    "text": "Avete ricevuto la mia richiesta di spedire la documentazione?",
+    "label": "consegna_carta"
+   }
+  ]
+ },
+ "ollama_server_timings_all_calls": [
+  {
+   "task": 0,
+   "prompt_eval_ms": 71885.32,
+   "prompt_tokens": 182,
+   "eval_ms": 5203.84,
+   "output_tokens": 171,
+   "tokens_per_second": 32.67,
+   "total_ms": 77089.16
+  },
+  {
+   "task": 173,
+   "prompt_eval_ms": 255.46,
+   "prompt_tokens": 182,
+   "eval_ms": 5647.53,
+   "output_tokens": 187,
+   "tokens_per_second": 32.93,
+   "total_ms": 5902.99
+  },
+  {
+   "task": 362,
+   "prompt_eval_ms": 251.55,
+   "prompt_tokens": 189,
+   "eval_ms": 5507.04,
+   "output_tokens": 182,
+   "tokens_per_second": 32.87,
+   "total_ms": 5758.6
+  },
+  {
+   "task": 546,
+   "prompt_eval_ms": 257.52,
+   "prompt_tokens": 189,
+   "eval_ms": 5768.26,
+   "output_tokens": 187,
+   "tokens_per_second": 32.25,
+   "total_ms": 6025.78
+  },
+  {
+   "task": 735,
+   "prompt_eval_ms": 284.4,
+   "prompt_tokens": 141,
+   "eval_ms": 884.6,
+   "output_tokens": 29,
+   "tokens_per_second": 31.65,
+   "total_ms": 1169.0
+  },
+  {
+   "task": 766,
+   "prompt_eval_ms": 220.22,
+   "prompt_tokens": 141,
+   "eval_ms": 987.15,
+   "output_tokens": 30,
+   "tokens_per_second": 29.38,
+   "total_ms": 1207.37
+  },
+  {
+   "task": 798,
+   "prompt_eval_ms": 223.24,
+   "prompt_tokens": 142,
+   "eval_ms": 1553.72,
+   "output_tokens": 51,
+   "tokens_per_second": 32.18,
+   "total_ms": 1776.96
+  },
+  {
+   "task": 851,
+   "prompt_eval_ms": 254.22,
+   "prompt_tokens": 180,
+   "eval_ms": 1290.26,
+   "output_tokens": 42,
+   "tokens_per_second": 31.78,
+   "total_ms": 1544.48
+  },
+  {
+   "task": 895,
+   "prompt_eval_ms": 242.9,
+   "prompt_tokens": 189,
+   "eval_ms": 1299.33,
+   "output_tokens": 42,
+   "tokens_per_second": 31.55,
+   "total_ms": 1542.23
+  }
+ ],
+ "explanation_188s_vs_093s": "first call 166.4 s: model load ~89 s + first prompt/warm-up 71.9 s + generation 5.2 s (171 tokens, 32.7 tok/s); next three calls 5.8-6.1 s each (prompt eval 0.25 s ~700 tok/s, generation 5.5-5.8 s ~32-33 tok/s, 10 examples each). Warm throughput ~0.6 s/example; the 40-example run averages 4.6 s/example because the first call pays load+warm-up. In the 800-example T4 run the start-up is amortised over 800 examples: 744.1 s total = 0.93 s/example.",
+ "note_suggested": "la prima chiamata paga il caricamento del modello e il primo prompt: ~166 s su T4 (87 s di load + 72 s di warm-up + 5 s di generazione); dal secondo lotto in poi servono ~6 s per 10 esempi (~0,6 s per esempio) e su 800 esempi il costo di avvio si spalma (0,93 s per esempio in media)."
+}

@@ -1,0 +1,11 @@
+text,label
+Non ho ancora ricevuto la carta,consegna_carta
+Quanto tempo ci vuole per la consegna della carta?,consegna_carta
+La carta non è ancora arrivata a casa mia,consegna_carta
+Vorrei sapere quando mi consegnate la carta,consegna_carta
+È passata una settimana e la carta non è arrivata,consegna_carta
+Come posso cambiare il PIN?,cambio_pin
+Ho dimenticato il PIN della carta,cambio_pin
+Come reimposto il codice PIN?,cambio_pin
+Posso cambiare il PIN dall'app?,cambio_pin
+"Il mio PIN non funziona, come lo cambio?",cambio_pin
