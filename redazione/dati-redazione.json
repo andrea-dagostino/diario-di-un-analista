@@ -1,11 +1,38 @@
 {
-  "generato": "2026-12-22T17:42:47+01:00",
+  "generato": "2026-12-22T17:48:47+01:00",
   "fuso": "Europe/Rome",
   "giorno": "martedì 22 dicembre",
   "eventi": [
     {
-      "ts": 1797957764,
-      "ora": "17:42",
+      "ts": 1797958127,
+      "ora": "17:48",
+      "agente": "sc",
+      "agente_nome": "Scrittore",
+      "classe": "sc",
+      "pezzo": "Prompt injection",
+      "azione": "giro 12"
+    },
+    {
+      "ts": 1797958077,
+      "ora": "17:47",
+      "agente": "rv",
+      "agente_nome": "Revisore",
+      "classe": "rv",
+      "pezzo": "Prompt injection",
+      "azione": "giro 7"
+    },
+    {
+      "ts": 1797957866,
+      "ora": "17:44",
+      "agente": "sc",
+      "agente_nome": "Scrittore",
+      "classe": "sc",
+      "pezzo": "Prompt injection",
+      "azione": "giro 11"
+    },
+    {
+      "ts": 1797957846,
+      "ora": "17:44",
       "agente": "ml",
       "agente_nome": "ML Engineer",
       "classe": "ml",
@@ -840,19 +867,19 @@
       "chiave": "sc",
       "nome": "Scrittore",
       "classe": "sc",
-      "ultima_ts": 1797957540
+      "ultima_ts": 1797958127
     },
     {
       "chiave": "ml",
       "nome": "ML Engineer",
       "classe": "ml",
-      "ultima_ts": 1797957764
+      "ultima_ts": 1797957846
     },
     {
       "chiave": "rv",
       "nome": "Revisore",
       "classe": "rv",
-      "ultima_ts": 1797954778
+      "ultima_ts": 1797958077
     },
     {
       "chiave": "rt",
