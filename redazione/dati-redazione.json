@@ -1,8 +1,26 @@
 {
-  "generato": "2026-12-22T17:19:03+01:00",
+  "generato": "2026-12-22T17:24:47+01:00",
   "fuso": "Europe/Rome",
   "giorno": "martedì 22 dicembre",
   "eventi": [
+    {
+      "ts": 1797956687,
+      "ora": "17:24",
+      "agente": "ml",
+      "agente_nome": "ML Engineer",
+      "classe": "ml",
+      "pezzo": "Prompt injection",
+      "azione": "run v6b"
+    },
+    {
+      "ts": 1797956530,
+      "ora": "17:22",
+      "agente": "ml",
+      "agente_nome": "ML Engineer",
+      "classe": "ml",
+      "pezzo": "Prompt injection",
+      "azione": "run Kaggle · probe"
+    },
     {
       "ts": 1797956238,
       "ora": "17:17",
@@ -11,15 +29,6 @@
       "classe": "d",
       "pezzo": "Pagina Redazione",
       "azione": "versione 13"
-    },
-    {
-      "ts": 1797955919,
-      "ora": "17:11",
-      "agente": "ml",
-      "agente_nome": "ML Engineer",
-      "classe": "ml",
-      "pezzo": "Prompt injection",
-      "azione": "run v6b"
     },
     {
       "ts": 1797955794,
@@ -263,15 +272,6 @@
       "classe": "ml",
       "pezzo": "Prompt injection",
       "azione": "run v3"
-    },
-    {
-      "ts": 1797943255,
-      "ora": "13:40",
-      "agente": "ml",
-      "agente_nome": "ML Engineer",
-      "classe": "ml",
-      "pezzo": "Prompt injection",
-      "azione": "run Kaggle · probe"
     },
     {
       "ts": 1797942203,
@@ -792,7 +792,7 @@
       "chiave": "ml",
       "nome": "ML Engineer",
       "classe": "ml",
-      "ultima_ts": 1797955919
+      "ultima_ts": 1797956687
     },
     {
       "chiave": "rv",
