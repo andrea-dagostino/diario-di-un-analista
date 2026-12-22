@@ -1,8 +1,17 @@
 {
-  "generato": "2026-12-22T19:14:05+01:00",
+  "generato": "2026-12-22T19:14:41+01:00",
   "fuso": "Europe/Rome",
   "giorno": "martedì 22 dicembre",
   "eventi": [
+    {
+      "ts": 1797963266,
+      "ora": "19:14",
+      "agente": "r",
+      "agente_nome": "Regia",
+      "classe": "r",
+      "pezzo": "Pagina Redazione",
+      "azione": "fix pezzo 4"
+    },
     {
       "ts": 1797963226,
       "ora": "19:13",
@@ -945,7 +954,7 @@
       "chiave": "r",
       "nome": "Regia",
       "classe": "r",
-      "ultima_ts": 1797962061
+      "ultima_ts": 1797963266
     },
     {
       "chiave": "s",
@@ -1035,10 +1044,10 @@
     },
     {
       "id": "dati-sintetici-ollama",
-      "data": "mar 22 dic 2026",
+      "data": "entro gio 24 dic 12:00",
       "titolo": "Generazione dati sintetici con Ollama via server MCP",
-      "stato": "In uscita",
-      "gate": "via-libera",
+      "stato": "Pronto",
+      "gate": "in-attesa",
       "stadi": {
         "regia": "fatto",
         "stratega": "fatto",
