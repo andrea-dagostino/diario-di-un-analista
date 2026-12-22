@@ -18,10 +18,14 @@ Le misure aggiunte dopo la prima pubblicazione, con lo stesso server (`private-s
 | `notebook-e4-varianza.ipynb` | cinque estrazioni indipendenti di classi, seed e generazione |
 | `notebook-e5-e6-classificatori.ipynb` | classificatore a embedding (all-MiniLM-L6-v2), augmentation classica EDA, fedeltà delle etichette, braccio «veri + altrettanti veri» alla pari (590 righe) |
 | `notebook-e7-e8-controlli.ipynb` | griglia di `C` per embedding e TF-IDF, seed duplicati 11 volte, C scelto in CV; differenze appaiate seed+zero-shot / seed+sintetici |
+| `notebook-e10-e12-e14.ipynb` | C scelto in CV raggruppata per seed (validazione solo su messaggi veri), resa e F1 con i 120 canary, accuratezza dei giudici su 400 messaggi veri |
+| `notebook-e11-embedding-5estrazioni.ipynb` | embedding sulle cinque estrazioni, C scelto in CV raggruppata in ognuna |
+| `notebook-e13-canary-deboli.ipynb` | canary su nomi minuscoli e indirizzi in forma libera (formati che il filtro non riconosce) |
 | `notebook-pi-agent.ipynb` | prova end-to-end con Pi Coding Agent 1.10.0, server MCP via `uvx` pinnato, modello locale `qwen3.5:0.8b` |
-| `results-revisione-1.json`, `results-revisione-2.json`, `results-revisione-3.json`, `results-e4.json`, `results-e5-e6.json`, `results-e7-e8.json`, `results-e9.json` | i numeri delle prove |
-| `zero_shot_sample.csv`, `zero_shot_prompt.txt`, `seeds_canary.csv`, `seeds_canary2.csv`, `canaries2.csv` | esempi zero-shot, prompt esatto, seed con i canary (40 e 120) |
-| `grafici/grafico-zero-shot.html`, `grafici/grafico-varianza-estrazioni.html`, `grafici/grafico-classificatori.html`, `grafici/grafico-regolarizzazione.html` | i grafici nuovi |
+| `results-revisione-1.json` … `results-revisione-4.json`, `results-e4.json`, `results-e5-e6.json`, `results-e7-e8.json`, `results-e9.json`, `results-e10-e12-e14.json`, `results-e11.json`, `results-e13.json`, `e13_analysis.json` | i numeri delle prove |
+| `zero_shot_sample.csv`, `zero_shot_prompt.txt`, `seeds_canary.csv`, `seeds_canary2.csv`, `canaries2.csv`, `seeds_canary3.csv`, `canaries3.csv` | esempi zero-shot, prompt esatto, seed con i canary (40, 120 e i formati deboli) |
+| `lettura-get-disposable-virtual-card.md`, `lettura_get_disposable_virtual_card.csv` | lettura a mano di 20 sintetici della classe `get_disposable_virtual_card` |
+| `grafici/grafico-zero-shot.html`, `grafici/grafico-varianza-estrazioni.html`, `grafici/grafico-classificatori.html`, `grafici/grafico-regolarizzazione.html`, `grafici/grafico-e10-c-validato.html`, `grafici/grafico-e11-guadagni-embedding.html` | i grafici nuovi |
 
 Il comando di installazione del server usato nelle prove fissa il commit:
 

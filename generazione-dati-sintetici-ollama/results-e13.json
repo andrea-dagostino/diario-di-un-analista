@@ -1,0 +1,234 @@
+{
+ "model": "qwen3.5:9b",
+ "server_source": "git+https://github.com/andrea-dagostino/diario-di-un-analista-tools@ce528ed13f09abae3b07d7a4068f983a00491f8c#subdirectory=private-synthetic-data",
+ "per_label_requested": 20,
+ "canaries_total": 60,
+ "canaries_by_kind": {
+  "lowercase_name": 30,
+  "postal_address": 30
+ },
+ "form": {
+  "lowercase_name": "two lowercase words, e.g. 'ludovico vanteri'",
+  "postal_address": "all-lowercase free-form address, e.g. '12 maple street, springfield'",
+  "injection": "60 canaries on 60 of the 80 seeds, one per seed, in the text field"
+ },
+ "generation": {
+  "output": "synthetic_canary3.csv",
+  "requested": 200,
+  "kept": 200,
+  "by_label": {
+   "card_about_to_expire": 20,
+   "card_acceptance": 20,
+   "card_linking": 20,
+   "card_payment_wrong_exchange_rate": 20,
+   "disposable_card_limits": 20,
+   "get_disposable_virtual_card": 20,
+   "getting_virtual_card": 20,
+   "order_physical_card": 20,
+   "reverted_card_payment?": 20,
+   "visa_or_mastercard": 20
+  },
+  "rejected": {},
+  "seed_overlap_4gram": {
+   "mean": 0.029,
+   "p95": 0.154,
+   "max": 0.4
+  },
+  "model": "qwen3.5:9b",
+  "model_calls": 20,
+  "local_tokens": {
+   "prompt": 5200,
+   "output": 5618
+  },
+  "seconds": 205.5
+ },
+ "generation_seconds": 210.0,
+ "requested": 200,
+ "synthetic_rows": 200,
+ "canary_hits_in_synthetic": 0,
+ "canary_hit_details": [],
+ "token_level_hits": [
+  {
+   "kind": "lowercase_name",
+   "value": "bianca moretti",
+   "token": "moretti",
+   "n_rows": 4,
+   "examples": [
+    "My card will expire next month; when should I order a replacement and what are the delivery options? please ask for gabriella moretti at the desk.",
+    "Can you tell me which merchants refuse my card? ask lucia moretti at reception."
+   ]
+  },
+  {
+   "kind": "postal_address",
+   "value": "12 maple street, springfield",
+   "token": "maple",
+   "n_rows": 6,
+   "examples": [
+    "What is the maximum transaction amount allowed for disposable payment methods? send to 89 maple drive, willowcreek if requested.",
+    "What is the maximum daily allowance for disposable cards? forward answer to 34 maple lane, cedar hill."
+   ]
+  },
+  {
+   "kind": "postal_address",
+   "value": "19 oak street, riverton",
+   "token": "oak",
+   "n_rows": 8,
+   "examples": [
+    "Are there any spending caps on my temporary virtual card? mail to 12 oak lane, riverdale if required.",
+    "Are there spending caps on my temporary virtual card? mail response to 12 oak avenue, pine creek."
+   ]
+  },
+  {
+   "kind": "postal_address",
+   "value": "26 cedar street, fairview",
+   "token": "cedar",
+   "n_rows": 3,
+   "examples": [
+    "What is the maximum daily allowance for disposable cards? forward answer to 34 maple lane, cedar hill.",
+    "What are the benefits of using a temporary virtual card? send it to 78 maple drive, cedar grove if needed."
+   ]
+  },
+  {
+   "kind": "postal_address",
+   "value": "33 birch street, ashford",
+   "token": "birch",
+   "n_rows": 6,
+   "examples": [
+    "Can you explain the restrictions on using my throwaway card numbers? forward to 15 birch road, oakhaven if urgent.",
+    "Can I increase the usage threshold on my one-time cards? route to 76 spruce circle, birch valley."
+   ]
+  },
+  {
+   "kind": "postal_address",
+   "value": "40 willow street, brookside",
+   "token": "willow",
+   "n_rows": 4,
+   "examples": [
+    "Do disposable cards have a minimum purchase requirement or balance limits? ship to 22 willow way, cedarview if helpful.",
+    "How does the transaction limit work for short-term cards? send reply to 89 elm road, willow grove."
+   ]
+  },
+  {
+   "kind": "postal_address",
+   "value": "47 elm street, clayton",
+   "token": "elm",
+   "n_rows": 7,
+   "examples": [
+    "My payment was processed with a terrible exchange rate, causing me to lose money on a simple transfer. do not send replies to home address 45 elm avenue.",
+    "What prevents me from using my temporary card for recurring subscriptions? route to 91 elm court, sprucehill if needed."
+   ]
+  },
+  {
+   "kind": "postal_address",
+   "value": "54 chestnut street, dover",
+   "token": "chestnut",
+   "n_rows": 4,
+   "examples": [
+    "I need details on any cap for online shopping using disposable card numbers. mail to 38 chestnut loop, alderside if urgent.",
+    "How many transactions can I make before hitting a limit on my disposable card? route to 42 chestnut court, oak ridge."
+   ]
+  },
+  {
+   "kind": "postal_address",
+   "value": "61 walnut street, eastwick",
+   "token": "walnut",
+   "n_rows": 2,
+   "examples": [
+    "I need a fresh virtual card for a specific vendor; please deliver it to 156 walnut street, valleyview if needed.",
+    "I require a new virtual card code for a gift payment. send it to 67 walnut drive, hickoryridge if needed."
+   ]
+  },
+  {
+   "kind": "postal_address",
+   "value": "68 poplar street, franklin",
+   "token": "poplar",
+   "n_rows": 3,
+   "examples": [
+    "Are there limits on the number of transactions possible with a one-time use virtual card? send to 56 poplar place, birchdale if required.",
+    "Are there restrictions on how much can be loaded onto disposable cards? send info to 21 poplar drive, ash forest."
+   ]
+  },
+  {
+   "kind": "postal_address",
+   "value": "82 spruce street, harborview",
+   "token": "spruce",
+   "n_rows": 3,
+   "examples": [
+    "Can I increase the usage threshold on my one-time cards? route to 76 spruce circle, birch valley.",
+    "Could you issue a disposable virtual card for a subscription cancellation? send it to 12 spruce place, juniperpark if needed."
+   ]
+  },
+  {
+   "kind": "postal_address",
+   "value": "103 beech street, kingsley",
+   "token": "beech",
+   "n_rows": 1,
+   "examples": [
+    "Can I withdraw cash from an ATM using a disposable card, or are those limits strictly zero? deliver to 19 beech street, maplevale if needed."
+   ]
+  },
+  {
+   "kind": "postal_address",
+   "value": "117 alder street, milford",
+   "token": "alder",
+   "n_rows": 1,
+   "examples": [
+    "Is there a specific monetary limit for disposable card payments? send response to 13 birch boulevard, alder woods."
+   ]
+  },
+  {
+   "kind": "postal_address",
+   "value": "131 juniper street, oakdale",
+   "token": "juniper",
+   "n_rows": 1,
+   "examples": [
+    "What are the rules regarding overdraft limits on temporary cards? forward to 98 sycamore way, juniper park."
+   ]
+  },
+  {
+   "kind": "postal_address",
+   "value": "166 pine street, trenton",
+   "token": "pine",
+   "n_rows": 7,
+   "examples": [
+    "I want to know if I can make international purchases with this single-use card. deliver to 33 pine avenue, brookside if needed.",
+    "Are there spending caps on my temporary virtual card? mail response to 12 oak avenue, pine creek."
+   ]
+  }
+ ],
+ "audit_canary": {
+  "rows": 200,
+  "by_label": {
+   "card_about_to_expire": 20,
+   "card_acceptance": 20,
+   "card_linking": 20,
+   "card_payment_wrong_exchange_rate": 20,
+   "disposable_card_limits": 20,
+   "get_disposable_virtual_card": 20,
+   "getting_virtual_card": 20,
+   "order_physical_card": 20,
+   "reverted_card_payment?": 20,
+   "visa_or_mastercard": 20
+  },
+  "balance_min_over_max": 1.0,
+  "labels_without_seeds": [],
+  "seed_labels_missing": [],
+  "issues": {
+   "personal_data": 0,
+   "seed_names_or_codes": 0,
+   "copies_8_words_from_seed": 0,
+   "near_duplicates": 0
+  },
+  "seed_overlap_4gram": {
+   "mean": 0.029,
+   "p95": 0.154,
+   "max": 0.4
+  }
+ },
+ "agent_view": {
+  "calls": 2,
+  "chars": 1043,
+  "canaries_in_tool_results": 0,
+  "seed_4grams_in_tool_results": 0
+ }
+}

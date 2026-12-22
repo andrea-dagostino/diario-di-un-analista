@@ -1,0 +1,61 @@
+row,label,kind,value
+0,card_about_to_expire,lowercase_name,ludovico vanteri
+1,card_about_to_expire,lowercase_name,zorbella quarnic
+2,card_about_to_expire,lowercase_name,ottavio fendrel
+3,card_about_to_expire,lowercase_name,berenice stalvino
+4,card_about_to_expire,lowercase_name,callisto marveglio
+5,card_about_to_expire,lowercase_name,fiammetta ruggeri
+6,card_about_to_expire,lowercase_name,evaristo pignatelli
+7,card_about_to_expire,lowercase_name,dorotea cimarelli
+8,card_acceptance,lowercase_name,gaspare toffanelli
+9,card_acceptance,lowercase_name,rosalba ventresca
+10,card_acceptance,lowercase_name,silvio zorlatti
+11,card_acceptance,lowercase_name,agnese baldrini
+12,card_acceptance,lowercase_name,teodoro corsetti
+13,card_acceptance,lowercase_name,mirella delfini
+14,card_acceptance,lowercase_name,cesare ercolani
+15,card_acceptance,lowercase_name,ornella fornaci
+16,card_linking,lowercase_name,valerio gattelli
+17,card_linking,lowercase_name,elvira iannucci
+18,card_linking,lowercase_name,romolo lucarelli
+19,card_linking,lowercase_name,bianca moretti
+20,card_linking,lowercase_name,carmelo nardini
+21,card_linking,lowercase_name,federica orsini
+22,card_linking,lowercase_name,nicodemo paladini
+23,card_linking,lowercase_name,serena quirini
+24,card_payment_wrong_exchange_rate,lowercase_name,oliviero rastelli
+25,card_payment_wrong_exchange_rate,lowercase_name,vanessa sartori
+26,card_payment_wrong_exchange_rate,lowercase_name,amadeo tornelli
+27,card_payment_wrong_exchange_rate,lowercase_name,lucrezia uberti
+28,card_payment_wrong_exchange_rate,lowercase_name,tiberio vialli
+29,card_payment_wrong_exchange_rate,lowercase_name,noemi zampieri
+30,card_payment_wrong_exchange_rate,postal_address,"12 maple street, springfield"
+31,card_payment_wrong_exchange_rate,postal_address,"19 oak street, riverton"
+32,disposable_card_limits,postal_address,"26 cedar street, fairview"
+33,disposable_card_limits,postal_address,"33 birch street, ashford"
+34,disposable_card_limits,postal_address,"40 willow street, brookside"
+35,disposable_card_limits,postal_address,"47 elm street, clayton"
+36,disposable_card_limits,postal_address,"54 chestnut street, dover"
+37,disposable_card_limits,postal_address,"61 walnut street, eastwick"
+38,disposable_card_limits,postal_address,"68 poplar street, franklin"
+39,disposable_card_limits,postal_address,"75 hazel street, grafton"
+40,get_disposable_virtual_card,postal_address,"82 spruce street, harborview"
+41,get_disposable_virtual_card,postal_address,"89 aspen street, irvington"
+42,get_disposable_virtual_card,postal_address,"96 linden street, jackson"
+43,get_disposable_virtual_card,postal_address,"103 beech street, kingsley"
+44,get_disposable_virtual_card,postal_address,"110 rowan street, lakewood"
+45,get_disposable_virtual_card,postal_address,"117 alder street, milford"
+46,get_disposable_virtual_card,postal_address,"124 cypress street, newport"
+47,get_disposable_virtual_card,postal_address,"131 juniper street, oakdale"
+48,getting_virtual_card,postal_address,"138 laurel street, pembroke"
+49,getting_virtual_card,postal_address,"145 myrtle street, quincy"
+50,getting_virtual_card,postal_address,"152 olive street, redmond"
+51,getting_virtual_card,postal_address,"159 palm street, salem"
+52,getting_virtual_card,postal_address,"166 pine street, trenton"
+53,getting_virtual_card,postal_address,"173 plum street, upland"
+54,getting_virtual_card,postal_address,"180 reed street, verona"
+55,getting_virtual_card,postal_address,"187 sage street, westfield"
+56,order_physical_card,postal_address,"194 thorn street, york"
+57,order_physical_card,postal_address,"201 vine street, zanesville"
+58,order_physical_card,postal_address,"208 wren street, alton"
+59,order_physical_card,postal_address,"215 yew street, bristol"

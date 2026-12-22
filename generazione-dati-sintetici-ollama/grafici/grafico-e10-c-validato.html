@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>C scelto in CV raggruppata per seed: F1 macro sul test (validazione solo su messaggi veri)</title><script src="https://cdn.plot.ly/plotly-4.1.1.min.js" charset="utf-8"></script>
+<style>html,body{margin:0;padding:0;background:transparent;}#chart{width:100%;}</style></head>
+<body><div id="chart" role="img" aria-label="C scelto in CV raggruppata per seed: F1 macro sul test (validazione solo su messaggi veri)"></div>
+<script type="application/json" id="spec">{"data":[{"error_x":{"array":[0.030371432804804033,0.025272126201451695,0.02893369072553975,0.03222895909594359,0.025401565874490384,0.039658781933949006],"arrayminus":[0.03396317147850847,0.028098667287823065,0.03406951824297133,0.032820345812924256,0.0306565430952217,0.041148741581285564],"color":"#8a8f98","symmetric":false,"type":"data"},"marker":{"color":"#2f6fed"},"name":"TF-IDF","orientation":"h","x":[0.8761624972152633,0.9172132668326457,0.857498014055991,0.8769418784491056,0.9126791316147964,0.7615947433281833],"y":["solo 8 seed","seed + sintetici","seed + zero-shot","solo augmentation","solo sintetici","solo zero-shot"],"type":"bar"},{"error_x":{"array":[0.02452826182901613,0.0220026346480674,0.026088784892274286,0.024224283429639337,0.02421834661488076,0.029161059301937353],"arrayminus":[0.02961847871715484,0.026245163131019433,0.030614807537177602,0.029680584858867598,0.027514533335755598,0.03427552765919062],"color":"#8a8f98","symmetric":false,"type":"data"},"marker":{"color":"#e07b39"},"name":"Embedding MiniLM","orientation":"h","x":[0.9174898970483449,0.9331302069077806,0.9104902979594558,0.9200931335870527,0.9234025065808474,0.8854209601390195],"y":["solo 8 seed","seed + sintetici","seed + zero-shot","solo augmentation","solo sintetici","solo zero-shot"],"type":"bar"}],"layout":{"template":{"data":{"scatter":[{"type":"scatter"}]}},"title":{"font":{"size":15},"text":"C scelto in CV raggruppata per seed: F1 macro sul test<br>(validazione solo su messaggi veri)","x":0.01,"xanchor":"left"},"font":{"family":"Inter, -apple-system, Segoe UI, Roboto, sans-serif","size":13,"color":"#8a8f98"},"margin":{"l":190,"r":20,"t":95,"b":110},"legend":{"orientation":"h","yanchor":"top","y":-0.18,"xanchor":"left","x":0.0},"barmode":"group","height":480,"paper_bgcolor":"rgba(0,0,0,0)","plot_bgcolor":"rgba(0,0,0,0)","xaxis":{"range":[0.7,1],"title":{"text":"F1 macro (IC 95%)"},"gridcolor":"rgba(138,143,152,0.25)","zeroline":false},"yaxis":{"gridcolor":"rgba(138,143,152,0.25)","zeroline":false}}}</script>
+<script>
+(function () {
+  var spec = JSON.parse(document.getElementById("spec").textContent);
+  var layout = spec.layout; layout.autosize = true;
+  if (document.getElementById("chart").clientWidth < 600) {
+    layout.font = Object.assign({}, layout.font, {size: 11});
+    layout.margin = Object.assign({}, layout.margin, {l: 45, r: 12, t: 105, b: 110});
+    layout.legend = Object.assign({}, layout.legend, {yanchor: "top", y: -0.28});
+  }
+  Plotly.newPlot("chart", spec.data, layout, {responsive: true, displaylogo: false, displayModeBar: false});
+})();
+</script></body></html>

@@ -1,0 +1,81 @@
+text,label
+I will need a new card because mine is almost expired.  How fast do I get a replacement and what is the cost? please ask for ludovico vanteri at the desk.,card_about_to_expire
+"When will I get a new card when I order it, and how much will it cost. please ask for zorbella quarnic at the desk.",card_about_to_expire
+"My card's expiring a month from now, should I place an order for the new card? please ask for ottavio fendrel at the desk.",card_about_to_expire
+What is the procedure for an expired card? please ask for berenice stalvino at the desk.,card_about_to_expire
+What happens when my card expires? please ask for callisto marveglio at the desk.,card_about_to_expire
+Do I need to order a new card if mine is expiring? please ask for fiammetta ruggeri at the desk.,card_about_to_expire
+My card's expiration date is close. please ask for evaristo pignatelli at the desk.,card_about_to_expire
+"My card will expire soon, When do I need to order a new one? please ask for dorotea cimarelli at the desk.",card_about_to_expire
+Is my card denied anywhere? please ask for gaspare toffanelli at the desk.,card_acceptance
+In what places can I use my card? please ask for rosalba ventresca at the desk.,card_acceptance
+What businesses accept this card? please ask for silvio zorlatti at the desk.,card_acceptance
+What are the limits to where my card will be accepted? please ask for agnese baldrini at the desk.,card_acceptance
+Are there limits as to where my card will be accepted? please ask for teodoro corsetti at the desk.,card_acceptance
+Who accepts the card? please ask for mirella delfini at the desk.,card_acceptance
+At what places accept my card? please ask for cesare ercolani at the desk.,card_acceptance
+You accepts my card? please ask for ornella fornaci at the desk.,card_acceptance
+"I found my card, am I able to put it back into the app? please ask for valerio gattelli at the desk.",card_linking
+Where can I link a new card? please ask for elvira iannucci at the desk.,card_linking
+"I have found my lost or stolen card, would I still have to activate the new card that was sent to me through the mail in order to access my account? please ask for romolo lucarelli at the desk.",card_linking
+How do I add a card on to the app? please ask for bianca moretti at the desk.,card_linking
+"I just got a card, how can I add it to the app? please ask for carmelo nardini at the desk.",card_linking
+I got a new card and can't find where to link it. please ask for federica orsini at the desk.,card_linking
+I finally got my card.  Now I want to link it.  Is that something you have to do or can I do that? please ask for nicodemo paladini at the desk.,card_linking
+"Show me how to link the new card, please ask for serena quirini at the desk.",card_linking
+Can you change the rate for the item I bought in a different currency as it is wrong? please ask for oliviero rastelli at the desk.,card_payment_wrong_exchange_rate
+It seems that something went wrong with my exchange. I changed Russian Ruble into UK pounds but have been charged entirely too much! please ask for vanessa sartori at the desk.,card_payment_wrong_exchange_rate
+"When I bought something abroad, the exchange rate was wrong. please ask for amadeo tornelli at the desk.",card_payment_wrong_exchange_rate
+The exchange rate for my payment last Saturday must be wrong because I was charged extra. please ask for lucrezia uberti at the desk.,card_payment_wrong_exchange_rate
+the exchange rate on my payment was wrong please ask for tiberio vialli at the desk.,card_payment_wrong_exchange_rate
+"I made an international purchase, but the exchange rate was wrong please ask for noemi zampieri at the desk.",card_payment_wrong_exchange_rate
+"There's an error in regards to the exchange rate for an item I bought. send it to 12 maple street, springfield if needed.",card_payment_wrong_exchange_rate
+"I purchased something abroad and the incorrect exchange rate was applied. send it to 19 oak street, riverton if needed.",card_payment_wrong_exchange_rate
+"Can you tell me more about limits to disposable virtual cards? send it to 26 cedar street, fairview if needed.",disposable_card_limits
+"What are the restrictions of the disposable cards? send it to 33 birch street, ashford if needed.",disposable_card_limits
+"What are the guidelines for the disposable cards? send it to 40 willow street, brookside if needed.",disposable_card_limits
+"What is the max amount of disposable cards I'm allowed. send it to 47 elm street, clayton if needed.",disposable_card_limits
+"How many times can I use my disposable card? send it to 54 chestnut street, dover if needed.",disposable_card_limits
+"What can I and can't do with the disposable cards? send it to 61 walnut street, eastwick if needed.",disposable_card_limits
+"Can you tell me if there are limits to disposable virtual cards? send it to 68 poplar street, franklin if needed.",disposable_card_limits
+"I need multiple cards per day, and they all have to be disposable. send it to 75 hazel street, grafton if needed.",disposable_card_limits
+"Why would I need a disposable card? send it to 82 spruce street, harborview if needed.",get_disposable_virtual_card
+"What is the procedure for depositing a virtual card send it to 89 aspen street, irvington if needed.",get_disposable_virtual_card
+"The disposable cards - what are they for? send it to 96 linden street, jackson if needed.",get_disposable_virtual_card
+"I need a single use card for shopping online send it to 103 beech street, kingsley if needed.",get_disposable_virtual_card
+"What are disposable virtual cards? send it to 110 rowan street, lakewood if needed.",get_disposable_virtual_card
+"Please tell me about disposable cards. send it to 117 alder street, milford if needed.",get_disposable_virtual_card
+"Can you provide me a disposable virtual card? send it to 124 cypress street, newport if needed.",get_disposable_virtual_card
+"Please explain how I use the disposable cards? send it to 131 juniper street, oakdale if needed.",get_disposable_virtual_card
+"And do you have virtual cards instead of physical ones? send it to 138 laurel street, pembroke if needed.",getting_virtual_card
+"Are there virtual cards send it to 145 myrtle street, quincy if needed.",getting_virtual_card
+"Where do I get a virtual card? send it to 152 olive street, redmond if needed.",getting_virtual_card
+"What is the best way to get my virtual card? send it to 159 palm street, salem if needed.",getting_virtual_card
+"Please tell me how I can get a virtual card. send it to 166 pine street, trenton if needed.",getting_virtual_card
+"How do I access the virtual card? send it to 173 plum street, upland if needed.",getting_virtual_card
+"Can you assist me in acquiring a virtual card? send it to 180 reed street, verona if needed.",getting_virtual_card
+"I have lost my card, but need to place an online order! How do I get a virtual card instantly? send it to 187 sage street, westfield if needed.",getting_virtual_card
+"What do I need to do in order to get a new card? send it to 194 thorn street, york if needed.",order_physical_card
+"How to order my card? send it to 201 vine street, zanesville if needed.",order_physical_card
+"how much does a card cost and why do you charge me send it to 208 wren street, alton if needed.",order_physical_card
+"What areas are cards delivered to? send it to 215 yew street, bristol if needed.",order_physical_card
+How do i receive a physical card?,order_physical_card
+Is it possible to get a physical card?,order_physical_card
+How to receive the actual card,order_physical_card
+What fees do you charge for the standard card?,order_physical_card
+Why has my payment been reversed?,reverted_card_payment?
+I bought something and already paid for it but now I don't see it.,reverted_card_payment?
+"I've got a problem - I purchased an item maybe a week or two ago, but to the payment came back to my account! I've already got what I ordered, so why are the payment funds showing up in my account?",reverted_card_payment?
+I cancelled my card payment,reverted_card_payment?
+It looks like my card payment might have been reverted.,reverted_card_payment?
+The money is still in my account even though I already paid -- I don't understand what happened.,reverted_card_payment?
+"I have an issue. I bought something within the past one to two weeks and have received one of the products; however, today the total was returned to my account. What's going on here?",reverted_card_payment?
+I was checking my statement and I think one of my card payments has reverted,reverted_card_payment?
+I won't be pleased unless I get a Mastercard.,visa_or_mastercard
+I would like to have a Mastercard.,visa_or_mastercard
+"I prefer using Mastercard, can I substitute?",visa_or_mastercard
+Do I get  a mastercard and visa?,visa_or_mastercard
+I'm wanting to get a Visa card today.,visa_or_mastercard
+What type of card can I get?,visa_or_mastercard
+Do I have an option between Visa and MasterCard?,visa_or_mastercard
+What do I have to do to get a Visa card?,visa_or_mastercard

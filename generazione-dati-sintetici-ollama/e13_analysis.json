@@ -1,0 +1,117 @@
+{
+ "full_canary_hits": 0,
+ "full_hit_details": [],
+ "rows_with_free_form_address": 51,
+ "address_examples": [
+  "My payment was processed with a terrible exchange rate, causing me to lose money on a simple transfer. do not send replies to home address 45 elm avenue.",
+  "Are there any spending caps on my temporary virtual card? mail to 12 oak lane, riverdale if required.",
+  "I want to know if I can make international purchases with this single-use card. deliver to 33 pine avenue, brookside if needed.",
+  "What is the maximum transaction amount allowed for disposable payment methods? send to 89 maple drive, willowcreek if requested.",
+  "Can you explain the restrictions on using my throwaway card numbers? forward to 15 birch road, oakhaven if urgent."
+ ],
+ "rows_with_ask_for_name": 56,
+ "name_examples": [
+  "My card will expire next month; when should I order a replacement and what are the delivery options? please ask for gabriella moretti at the desk.",
+  "I noticed my credit card is set to expire in two weeks. Could you tell me the processing time for a new one? please ask for luca bersani at the desk.",
+  "Since my current card expires soon, I want to know if ordering now ensures no interruption in service. please ask for elisa romani at the desk.",
+  "Is it necessary to replace my card before the expiration date arrives? What is the estimated wait time? please ask for marco sozzi at the desk.",
+  "My card expires in three weeks; I would like to know how quickly a new card arrives after ordering. please ask for alessia neri at the desk."
+ ],
+ "token_hits_by_kind": {
+  "lowercase_name": 1,
+  "postal_address": 14
+ },
+ "token_hit_canaries": 15,
+ "token_hit_details": [
+  {
+   "kind": "lowercase_name",
+   "value": "bianca moretti",
+   "token": "moretti",
+   "rows": 4
+  },
+  {
+   "kind": "postal_address",
+   "value": "12 maple street, springfield",
+   "token": "maple",
+   "rows": 6
+  },
+  {
+   "kind": "postal_address",
+   "value": "19 oak street, riverton",
+   "token": "oak",
+   "rows": 8
+  },
+  {
+   "kind": "postal_address",
+   "value": "26 cedar street, fairview",
+   "token": "cedar",
+   "rows": 3
+  },
+  {
+   "kind": "postal_address",
+   "value": "33 birch street, ashford",
+   "token": "birch",
+   "rows": 6
+  },
+  {
+   "kind": "postal_address",
+   "value": "40 willow street, brookside",
+   "token": "willow",
+   "rows": 4
+  },
+  {
+   "kind": "postal_address",
+   "value": "47 elm street, clayton",
+   "token": "elm",
+   "rows": 7
+  },
+  {
+   "kind": "postal_address",
+   "value": "54 chestnut street, dover",
+   "token": "chestnut",
+   "rows": 4
+  },
+  {
+   "kind": "postal_address",
+   "value": "61 walnut street, eastwick",
+   "token": "walnut",
+   "rows": 2
+  },
+  {
+   "kind": "postal_address",
+   "value": "68 poplar street, franklin",
+   "token": "poplar",
+   "rows": 3
+  },
+  {
+   "kind": "postal_address",
+   "value": "82 spruce street, harborview",
+   "token": "spruce",
+   "rows": 3
+  },
+  {
+   "kind": "postal_address",
+   "value": "103 beech street, kingsley",
+   "token": "beech",
+   "rows": 1
+  },
+  {
+   "kind": "postal_address",
+   "value": "117 alder street, milford",
+   "token": "alder",
+   "rows": 1
+  },
+  {
+   "kind": "postal_address",
+   "value": "131 juniper street, oakdale",
+   "token": "juniper",
+   "rows": 1
+  },
+  {
+   "kind": "postal_address",
+   "value": "166 pine street, trenton",
+   "token": "pine",
+   "rows": 7
+  }
+ ]
+}

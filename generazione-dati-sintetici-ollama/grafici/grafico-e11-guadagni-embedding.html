@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Embedding, 5 estrazioni: guadagno medio vs soli seed (C scelto in CV, barre = deviazione standard)</title><script src="https://cdn.plot.ly/plotly-4.1.1.min.js" charset="utf-8"></script>
+<style>html,body{margin:0;padding:0;background:transparent;}#chart{width:100%;}</style></head>
+<body><div id="chart" role="img" aria-label="Embedding, 5 estrazioni: guadagno medio vs soli seed (C scelto in CV, barre = deviazione standard)"></div>
+<script type="application/json" id="spec">{"data":[{"error_x":{"array":[0.019833945045555402,0.032340626283817,0.04301009785496322,0.008274565885775017,0.00617143423346536,0.001136133105295119,0.02052299072686906],"color":"#8a8f98","type":"data"},"hovertemplate":"%{y}<br>guadagno medio %{x:+.3f}<extra><\/extra>","marker":{"color":["#2f6fed","#8a8f98","#8a8f98","#e07b39","#e07b39","#8a8f98","#8a8f98"]},"orientation":"h","text":["-0.010","-0.042","-0.105","+0.001","+0.003","+0.001","-0.028"],"textposition":"outside","x":[-0.009685753297866317,-0.04215332967974002,-0.10526186494648664,0.001006723259665865,0.002530774505098998,0.0005080941709855625,-0.02799397611414143],"y":["seed + sintetici","seed + zero-shot","solo zero-shot","solo augmentation","seed + augmentation","seed duplicati ×11","solo sintetici"],"type":"bar"}],"layout":{"template":{"data":{"scatter":[{"type":"scatter"}]}},"shapes":[{"line":{"color":"#8a8f98","width":1},"type":"line","x0":0,"x1":0,"xref":"x","y0":0,"y1":1,"yref":"y domain"}],"title":{"font":{"size":15},"text":"Embedding, 5 estrazioni: guadagno medio vs soli seed<br>(C scelto in CV, barre = deviazione standard)","x":0.01,"xanchor":"left"},"font":{"family":"Inter, -apple-system, Segoe UI, Roboto, sans-serif","size":13,"color":"#8a8f98"},"margin":{"l":190,"r":30,"t":95,"b":60},"height":460,"paper_bgcolor":"rgba(0,0,0,0)","plot_bgcolor":"rgba(0,0,0,0)","showlegend":false,"xaxis":{"title":{"text":"F1 macro (braccio) − F1 macro (solo seed)"},"gridcolor":"rgba(138,143,152,0.25)","zeroline":false},"yaxis":{"gridcolor":"rgba(138,143,152,0.25)","zeroline":false}}}</script>
+<script>
+(function () {
+  var spec = JSON.parse(document.getElementById("spec").textContent);
+  var layout = spec.layout; layout.autosize = true;
+  if (document.getElementById("chart").clientWidth < 600) {
+    layout.font = Object.assign({}, layout.font, {size: 11});
+    layout.margin = Object.assign({}, layout.margin, {l: 45, r: 12, t: 105, b: 110});
+    layout.legend = Object.assign({}, layout.legend, {yanchor: "top", y: -0.28});
+  }
+  Plotly.newPlot("chart", spec.data, layout, {responsive: true, displaylogo: false, displayModeBar: false});
+})();
+</script></body></html>
