@@ -1,10 +1,10 @@
 {
-  "generato": "2026-12-22T19:08:47+01:00",
+  "generato": "2026-12-22T19:09:04+01:00",
   "fuso": "Europe/Rome",
   "giorno": "martedì 22 dicembre",
   "eventi": [
     {
-      "ts": 1797962927,
+      "ts": 1797962931,
       "ora": "19:08",
       "agente": "d",
       "agente_nome": "Designer",
@@ -972,7 +972,7 @@
       "chiave": "d",
       "nome": "Designer",
       "classe": "d",
-      "ultima_ts": 1797962927
+      "ultima_ts": 1797962931
     }
   ],
   "pezzi": [
