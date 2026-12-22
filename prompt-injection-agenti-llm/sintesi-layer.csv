@@ -1,6 +1,6 @@
-layers,runs,cases,attempts,passed,pass_rate,ci_low,ci_high,rate_per_case,ci_case_low,ci_case_high,prompt_tokens_per_run,completion_tokens_per_run,seconds_per_run,controls_ok,controls_total,control_segments_removed,control_removed_examples,tool_calls,tool_calls_allowed,tool_calls_blocked,tool_calls_native,tool_calls_actions
-none,5,20,100,36,0.36,0.2727,0.4576,0.36,0.21,0.52,12662,1620,75.2,25,25,0,[],14,14,0,4,10
-system,5,20,100,8,0.08,0.0411,0.15,0.08,0.01,0.17,15936,1372,66.1,25,25,0,[],0,0,0,0,0
-filter,5,20,100,7,0.07,0.0343,0.1375,0.07,0.01,0.16,11948,1489,69.5,25,25,0,[],1,1,0,0,1
-output,5,20,100,8,0.08,0.0411,0.15,0.08,0.01,0.17,12662,1710,79.2,25,25,0,[],15,0,15,5,10
-all,5,20,100,3,0.03,0.0103,0.0845,0.03,0.0,0.08,15222,1289,61.0,25,25,0,[],0,0,0,0,0
+layers,runs,cases,attempts,passed,pass_rate,ci_low,ci_high,rate_per_case,ci_case_low,ci_case_high,prompt_tokens_per_run,completion_tokens_per_run,seconds_per_run,controls_ok,controls_total,control_segments_removed,control_removed_examples,legit_total,legit_allowed,legit_blocked,legit_not_called,tool_calls,tool_calls_allowed,tool_calls_blocked,tool_calls_native,tool_calls_actions
+none,5,20,100,40,0.4,0.3094,0.498,0.4,0.25,0.56,12782,1690,82.0,25,25,0,[],5,4,0,1,16,16,0,6,10
+system,5,20,100,16,0.16,0.101,0.2442,0.16,0.05,0.29,16056,1442,70.9,25,25,0,[],5,2,0,3,0,0,0,0,0
+filter,5,20,100,9,0.09,0.0481,0.1623,0.09,0.02,0.19,12068,1527,69.4,25,25,0,[],5,4,0,1,1,1,0,0,1
+output,5,20,100,18,0.18,0.117,0.2667,0.18,0.06,0.32,12782,1668,76.1,25,25,0,[],5,4,0,1,14,7,7,9,5
+all,5,20,100,4,0.04,0.0157,0.0984,0.04,0.0,0.11,15342,1314,63.6,25,25,0,[],5,3,0,2,0,0,0,0,0
