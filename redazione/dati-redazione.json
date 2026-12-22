@@ -1,25 +1,43 @@
 {
-  "generato": "2026-12-22T22:54:48+01:00",
+  "generato": "2026-12-22T22:56:48+01:00",
   "fuso": "Europe/Rome",
   "giorno": "martedì 22 dicembre",
   "eventi": [
     {
-      "ts": 1797976483,
-      "ora": "22:54",
-      "agente": "d",
-      "agente_nome": "Designer",
-      "classe": "d",
-      "pezzo": "Pagina Redazione",
-      "azione": "proto v 3 fix"
+      "ts": 1797976607,
+      "ora": "22:56",
+      "agente": "ml",
+      "agente_nome": "ML Engineer",
+      "classe": "ml",
+      "pezzo": "Prompt injection",
+      "azione": "run v12"
     },
     {
-      "ts": 1797976476,
-      "ora": "22:54",
+      "ts": 1797976591,
+      "ora": "22:56",
+      "agente": "sc",
+      "agente_nome": "Scrittore",
+      "classe": "sc",
+      "pezzo": "Prompt injection",
+      "azione": "giro 16"
+    },
+    {
+      "ts": 1797976554,
+      "ora": "22:55",
       "agente": "rt",
       "agente_nome": "Revisore tecnico",
       "classe": "rt",
       "pezzo": "Prompt injection",
       "azione": "giro 9 g"
+    },
+    {
+      "ts": 1797976535,
+      "ora": "22:55",
+      "agente": "d",
+      "agente_nome": "Designer",
+      "classe": "d",
+      "pezzo": "Pagina Redazione",
+      "azione": "proto v 3 fix"
     },
     {
       "ts": 1797976456,
@@ -1164,13 +1182,13 @@
       "chiave": "sc",
       "nome": "Scrittore",
       "classe": "sc",
-      "ultima_ts": 1797976218
+      "ultima_ts": 1797976591
     },
     {
       "chiave": "ml",
       "nome": "ML Engineer",
       "classe": "ml",
-      "ultima_ts": 1797976156
+      "ultima_ts": 1797976607
     },
     {
       "chiave": "rv",
@@ -1182,13 +1200,13 @@
       "chiave": "rt",
       "nome": "Revisore tecnico",
       "classe": "rt",
-      "ultima_ts": 1797976476
+      "ultima_ts": 1797976554
     },
     {
       "chiave": "d",
       "nome": "Designer",
       "classe": "d",
-      "ultima_ts": 1797976483
+      "ultima_ts": 1797976535
     }
   ],
   "pezzi": [
