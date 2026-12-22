@@ -1,16 +1,25 @@
 {
-  "generato": "2026-12-22T19:23:12+01:00",
+  "generato": "2026-12-22T19:23:46+01:00",
   "fuso": "Europe/Rome",
   "giorno": "martedì 22 dicembre",
   "eventi": [
     {
-      "ts": 1797963788,
+      "ts": 1797963824,
       "ora": "19:23",
       "agente": "d",
       "agente_nome": "Designer",
       "classe": "d",
       "pezzo": "Pagina Redazione",
       "azione": "proto stato"
+    },
+    {
+      "ts": 1797963800,
+      "ora": "19:23",
+      "agente": "ml",
+      "agente_nome": "ML Engineer",
+      "classe": "ml",
+      "pezzo": "Prompt injection",
+      "azione": "run v9"
     },
     {
       "ts": 1797963266,
@@ -20,15 +29,6 @@
       "classe": "r",
       "pezzo": "Pagina Redazione",
       "azione": "fix pezzo 4"
-    },
-    {
-      "ts": 1797963226,
-      "ora": "19:13",
-      "agente": "ml",
-      "agente_nome": "ML Engineer",
-      "classe": "ml",
-      "pezzo": "Prompt injection",
-      "azione": "run v9"
     },
     {
       "ts": 1797963173,
@@ -981,7 +981,7 @@
       "chiave": "ml",
       "nome": "ML Engineer",
       "classe": "ml",
-      "ultima_ts": 1797963226
+      "ultima_ts": 1797963800
     },
     {
       "chiave": "rv",
@@ -999,7 +999,7 @@
       "chiave": "d",
       "nome": "Designer",
       "classe": "d",
-      "ultima_ts": 1797963788
+      "ultima_ts": 1797963824
     }
   ],
   "pezzi": [
