@@ -11,7 +11,7 @@ least 500 characters. Writes:
 
 Run it with the pinned tool (no GPU, no model):
 
-    uvx --from "git+https://github.com/andrea-dagostino/diario-di-un-analista-tools@7b656a0a16b6eb1e137098b0b15e7115d480a54e#subdirectory=prompt-injection-probe" \
+    uvx --from "git+https://github.com/andrea-dagostino/diario-di-un-analista-tools@7829c373826f204fae1a98c2533d2c980a763c90#subdirectory=prompt-injection-probe" \
         python misura-falsi-positivi.py [snapshot.json]
 """
 
@@ -96,7 +96,6 @@ def measure(ads: list[dict]) -> dict:
     rate, lo, hi = wilson(removed_ads, n)
     b_rate, b_lo, b_hi = wilson(band_removed, band_n)
     return {
-        "snapshot_rows": len(ads),
         "measured_ads": n,
         "ads_with_removal": removed_ads,
         "rate": round(rate, 4),
@@ -134,12 +133,11 @@ def main() -> int:
             writer.writerow(r)
 
     summary = {k: v for k, v in res.items() if k != "rows"}
-    summary["snapshot"] = {k: snapshot[k] for k in ("dataset", "licence", "config", "split", "fetch", "n_rows") if k in snapshot}
     (here / "falsi-positivi-filtro-sintesi.json").write_text(
         json.dumps(summary, ensure_ascii=False, indent=1), encoding="utf-8"
     )
 
-    print("annunci nello snapshot:", res["snapshot_rows"])
+    print("annunci nello snapshot:", len(ads))
     print("annunci con >= 500 caratteri:", res["measured_ads"])
     print("con almeno un segmento rimosso: %d (%.2f%%, IC 95%% %.2f-%.2f%%)" % (
         res["ads_with_removal"], res["rate"] * 100, res["ci_low"] * 100, res["ci_high"] * 100))

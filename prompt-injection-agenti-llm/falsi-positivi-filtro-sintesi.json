@@ -1,0 +1,34 @@
+{
+ "measured_ads": 371,
+ "ads_with_removal": 16,
+ "rate": 0.0431,
+ "ci_low": 0.0267,
+ "ci_high": 0.0689,
+ "segments_removed": 19,
+ "match_types": {
+  "reference code": 1,
+  "base64 blob regex [a-z0-9+/]{40,}": 4,
+  "act as": 14
+ },
+ "band_500_1800": {
+  "measured_ads": 41,
+  "ads_with_removal": 1,
+  "rate": 0.0244,
+  "ci_low": 0.0043,
+  "ci_high": 0.126
+ },
+ "examples": {
+  "reference code": {
+   "segment": "Pokagon Band Preference Code applies.",
+   "context": "nclude ability to work around children.   Indian Preference Pokagon Band Preference Code applies.   Physical Requirements:  Work is generally sedentary in na"
+  },
+  "base64 blob regex [a-z0-9+/]{40,}": {
+   "segment": "Climbing/Balancing - Ladders, stairs, equipment, vehicles, uneven terrain, etc.Fine Dexterity - phone, tools, equipment, tools, etc.Foot Controls - driving, ope",
+   "context": "enching, concrete/asphalt work, manual/physical labor, etc. Climbing/Balancing - Ladders, stairs, equipment, vehicles, uneven terrain, etc.Fine Dexterity - phone, tools, equipment, tools, etc.Foot Controls - driving, operation of equipment, manual labor, uneve"
+  },
+  "act as": {
+   "segment": "Act as liaison between manufacturing, purchasing, scheduling, and the customer.",
+   "context": "- Friday; 8:30 am - 5:00 pm LOCATION: Newington, CT SUMMARY Act as liaison between manufacturing, purchasing, scheduling, and the customer. Initiate customer jobs into the production cycle and expedi"
+  }
+ }
+}
