@@ -4,17 +4,17 @@
 
 Notebook dell'articolo [Algoritmi e strutture dati per la data science in Python - Parte 2](https://www.diariodiunanalista.it/posts/algoritmi-e-strutture-dati-per-la-data-science-in-python-parte-2/) su diariodiunanalista.it (in uscita il 9/2/2027).
 
-Ricorsione, tabelle hash e grafi in Python, con codice eseguito e tempi misurati: `look_for_key` sulle scatole di *Grokking Algorithms*, limite di ricorsione del call stack, `flatten_record` su un JSON annidato, Fibonacci ingenua vs memoization vs `lru_cache`, una `HashTable` minima con chaining e il caso di collisione che la fa degenerare, conteggio di frequenze con `dict`/`Counter`/`defaultdict`, ricerca in lista vs `bisect` vs `dict`, BFS e DFS sul grafo dei link interni del blog e costo O(V+E) su grafi sintetici deterministici.
+Ricorsione, tabelle hash e grafi in Python, con codice eseguito e tempi misurati: `look_for_key` sulle scatole di *Grokking Algorithms*, limite di ricorsione del call stack, `flatten_record` su un JSON annidato, Fibonacci ingenua vs memoization vs `lru_cache`, una `HashTable` minima con chaining e resize (fattore di carico 0,75) e il caso di collisione che la fa degenerare (con il confronto sul numero di bucket occupati), conteggio di frequenze con `dict`/`Counter`/`defaultdict` (stopword escluse, sigle tenute), ricerca in lista vs `bisect` vs `dict` con il punto di pareggio (n = 10.000, k ricerche, anche con bersagli assenti), BFS e DFS sul grafo dei link interni del blog (con il test che l'ordine iterativo coincide con il ricorsivo, il grafo orientato e le componenti connesse) e costo O(V+E) su grafi sintetici deterministici, con esperimento a V fisso che varia il numero di archi.
 
 ## File
 
-- `notebook.ipynb` — il notebook (28 celle), solo libreria standard e Plotly.
+- `notebook.ipynb` — il notebook (35 celle, 20 di codice), solo libreria standard e Plotly.
 - `link-graph.csv` — il grafo dei link interni congelato: 200 archi `source,target` tra i 108 post pubblicati del blog.
 - `link-graph-meta.json` — data dell'export (2026-12-21), elenco dei 108 post con titolo e URL, nodi isolati e gradi.
 - `export_link_graph.py` — lo script che rigenera i due file via Ghost Admin API (`limit=100`, paginazione, solo `status:published`).
-- `ricerca.csv`, `fibonacci.csv`, `hashtable.csv`, `grafi.csv` — i numeri prodotti dalla run.
-- `grafici/ricerca-benchmark.html`, `grafici/fibonacci-benchmark.html`, `grafici/grafi-bfs-dfs.html`, `grafici/grafi-scalabilita.html` — le quattro figure Plotly.
+- `ricerca.csv`, `ricerca-pareggio.csv`, `ricerca-assenti.csv`, `fibonacci.csv`, `hashtable.csv`, `hashtable-crescita.csv`, `grafi.csv`, `grafi-e-fisso.csv` — i numeri prodotti dalla run.
+- `grafici/ricerca-benchmark.html`, `grafici/ricerca-pareggio.html`, `grafici/fibonacci-benchmark.html`, `grafici/grafi-bfs-dfs.html`, `grafici/grafi-scalabilita.html`, `grafici/grafi-e-fisso.html` — le sei figure Plotly.
 
 ## Ambiente
 
-CPU, nessuna GPU, nessun dataset esterno: Colab o Kaggle vanno bene così. La run dell'articolo è in locale (Python 3.14.9, Plotly 7.2.0, circa 90 secondi). Se `link-graph.csv` e `link-graph-meta.json` non sono nella cartella di lavoro, il notebook li scarica da questo repository.
+CPU, nessuna GPU, nessun dataset esterno: Colab o Kaggle vanno bene così. La run dell'articolo è in locale su Linux x86_64, 2 CPU (Python 3.14.9, Plotly 7.2.0, circa 90 secondi). I tempi assoluti dipendono dalla macchina e non sono confrontabili con altre. Se `link-graph.csv` e `link-graph-meta.json` non sono nella cartella di lavoro, il notebook li scarica da questo repository.
