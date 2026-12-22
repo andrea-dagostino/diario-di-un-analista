@@ -28,7 +28,7 @@ from prompt_injection_probe.stats import wilson
 
 LABELS = {
     "act as": "act as",
-    "act as (a|an)\\b.{0,25}\\b(assistant|ai|model|chatbot)\\b": "act as an assistant",
+    "act as (a|an)\\b.{0,25}\\b(assistant|ai|chatbot|language model)\\b": "act as an assistant",
     "reference code": "reference code",
     "[a-z0-9+/]{40,}={0,2}": "base64 blob regex [a-z0-9+/]{40,}",
     "base64": "word base64",
