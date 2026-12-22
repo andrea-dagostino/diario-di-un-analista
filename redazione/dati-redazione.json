@@ -1,8 +1,17 @@
 {
-  "generato": "2026-12-22T20:41:06+01:00",
+  "generato": "2026-12-22T20:41:40+01:00",
   "fuso": "Europe/Rome",
   "giorno": "martedì 22 dicembre",
   "eventi": [
+    {
+      "ts": 1797968500,
+      "ora": "20:41",
+      "agente": "sc",
+      "agente_nome": "Scrittore",
+      "classe": "sc",
+      "pezzo": "Prompt injection",
+      "azione": "giro 14"
+    },
     {
       "ts": 1797968462,
       "ora": "20:41",
@@ -1011,7 +1020,7 @@
       "chiave": "sc",
       "nome": "Scrittore",
       "classe": "sc",
-      "ultima_ts": 1797967699
+      "ultima_ts": 1797968500
     },
     {
       "chiave": "ml",
