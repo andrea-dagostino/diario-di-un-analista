@@ -1,0 +1,121 @@
+{
+ "revisione": "giro 6 post pubblicazione, 22/12/2026",
+ "slug": "generazione-dati-sintetici-ollama",
+ "claude_mcp_add": {
+  "cli_help_verified": "claude mcp add --help from @anthropic-ai/claude-code 2.1.355 via local npm install in scratch HOME",
+  "help_syntax": "Usage: claude mcp add [options] <name> <commandOrUrl> [args...]; -e, --env <env...>; -t, --transport <transport> (default stdio); -- separates Claude options from command",
+  "docs_url": "https://code.claude.com/docs/en/mcp#option-3-add-a-local-stdio-server",
+  "docs_note": "--env accepts multiple KEY=value pairs; if the server name comes directly after --env the CLI reads the name as another pair and rejects it, so place at least one other option (e.g. --transport stdio) between --env and the server name",
+  "command_verified": "claude mcp add --env PRIVATE_SYNTH_ROOT=\"$HOME/private-synth\" --transport stdio private-synthetic-data -- uvx --from \"git+https://github.com/andrea-dagostino/diario-di-un-analista-tools@ce528ed13f09abae3b07d7a4068f983a00491f8c#subdirectory=private-synthetic-data\" private-synthetic-data",
+  "test_result": "exit 0; claude mcp get shows Status: Connected and Environment PRIVATE_SYNTH_ROOT set"
+ },
+ "clean_room": {
+  "model": "qwen3.5:9b",
+  "root": "/kaggle/working/private-synth",
+  "project": "/kaggle/working/clean-room",
+  "steps": [
+   {
+    "tool": "describe_seeds",
+    "arguments": {
+     "seeds_path": "seeds.csv"
+    },
+    "is_error": false,
+    "result": "{\"rows\":4,\"labels\":{\"consegna_carta\":2,\"cambio_pin\":2},\"words\":{\"median\":6.0,\"max\":9},\"rows_with_personal_data\":0}",
+    "elapsed_s": 4.53
+   },
+   {
+    "tool": "generate_synthetic",
+    "arguments": {
+     "seeds_path": "seeds.csv",
+     "output_path": "synthetic.csv",
+     "per_label": 20
+    },
+    "is_error": false,
+    "result": "{\"output\":\"synthetic.csv\",\"requested\":40,\"kept\":40,\"by_label\":{\"cambio_pin\":20,\"consegna_carta\":20},\"rejected\":{},\"seed_overlap_4gram\":{\"mean\":0.003,\"p95\":0.0,\"max\":0.125},\"model\":\"qwen3.5:9b\",\"model_calls\":4,\"local_tokens\":{\"prompt\":612,\"output\":712},\"seconds\":188.6}",
+    "elapsed_s": 189.86
+   },
+   {
+    "tool": "audit_synthetic",
+    "arguments": {
+     "seeds_path": "seeds.csv",
+     "synthetic_path": "synthetic.csv"
+    },
+    "is_error": false,
+    "result": "{\"rows\":40,\"by_label\":{\"cambio_pin\":20,\"consegna_carta\":20},\"balance_min_over_max\":1.0,\"labels_without_seeds\":[],\"seed_labels_missing\":[],\"issues\":{\"personal_data\":0,\"seed_names_or_codes\":0,\"copies_8_words_from_seed\":0,\"near_duplicates\":0},\"seed_overlap_4gram\":{\"mean\":0.003,\"p95\":0.0,\"max\":0.125}}",
+    "elapsed_s": 1.26
+   }
+  ],
+  "synthetic_rows": 40,
+  "synthetic_by_label": {
+   "cambio_pin": 20,
+   "consegna_carta": 20
+  },
+  "written_in_root": true,
+  "written_in_project": false
+ },
+ "seeds_format_test": {
+  "file": "text,label + 2 data rows from feedback (3 lines total)",
+  "describe_seeds_output": "{\"rows\":2,\"labels\":{\"consegna_carta\":1,\"cambio_pin\":1},\"words\":{\"median\":5.0,\"max\":6},\"rows_with_personal_data\":0}"
+ },
+ "errors_exact": {
+  "ollama_off": "Error executing tool generate_synthetic: Ollama is not answering on http://127.0.0.1:11434. Start it with: ollama serve",
+  "model_missing": "Model qwen3.5:9b is not installed. Pull it with: ollama pull qwen3.5:9b",
+  "agent_timeout": "MCP request timed out after 60000ms"
+ },
+ "hardware": {
+  "qwen3.5_9b": "6.6GB-7.6GB tag; details 7.6GB total: model Q4_K_M 5.6GB (8.95B params), projector BF16 922MB, context 256K",
+  "qwen3.5_0.8b": "1.2GB-1.3GB tag; local manifest total 1.3GB",
+  "times_measured": {
+   "t4_9b_800_examples": "744.1 s (12.4 min), 0.93 s/example (published run)",
+   "t4_9b_200_canary_examples": "205.5 s (E13)",
+   "kaggle_cpu_08b_15_examples_pi": "87.7 s (6 calls, 420 output tokens, round 1)",
+   "kaggle_cpu_08b_40_examples_cleanroom": "104.6 s (8 calls, 1030 output tokens, this round)",
+   "laptop_9b": "not measured",
+   "t4_9b_40_examples_cleanroom": "188.6 s (4 calls, 712 output tokens)"
+  }
+ },
+ "clean_room_cpu_08b": {
+  "model": "qwen3.5:0.8b",
+  "root": "/kaggle/working/private-synth",
+  "project": "/kaggle/working/clean-room",
+  "steps": [
+   {
+    "tool": "describe_seeds",
+    "arguments": {
+     "seeds_path": "seeds.csv"
+    },
+    "is_error": false,
+    "result": "{\"rows\":4,\"labels\":{\"consegna_carta\":2,\"cambio_pin\":2},\"words\":{\"median\":6.0,\"max\":9},\"rows_with_personal_data\":0}",
+    "elapsed_s": 7.01
+   },
+   {
+    "tool": "generate_synthetic",
+    "arguments": {
+     "seeds_path": "seeds.csv",
+     "output_path": "synthetic.csv",
+     "per_label": 20
+    },
+    "is_error": false,
+    "result": "{\"output\":\"synthetic.csv\",\"requested\":40,\"kept\":40,\"by_label\":{\"cambio_pin\":20,\"consegna_carta\":20},\"rejected\":{},\"seed_overlap_4gram\":{\"mean\":0.002,\"p95\":0.0,\"max\":0.083},\"model\":\"qwen3.5:0.8b\",\"model_calls\":8,\"local_tokens\":{\"prompt\":1220,\"output\":1030},\"seconds\":104.6}",
+    "elapsed_s": 105.85
+   },
+   {
+    "tool": "audit_synthetic",
+    "arguments": {
+     "seeds_path": "seeds.csv",
+     "synthetic_path": "synthetic.csv"
+    },
+    "is_error": false,
+    "result": "{\"rows\":40,\"by_label\":{\"cambio_pin\":20,\"consegna_carta\":20},\"balance_min_over_max\":1.0,\"labels_without_seeds\":[],\"seed_labels_missing\":[],\"issues\":{\"personal_data\":0,\"seed_names_or_codes\":0,\"copies_8_words_from_seed\":0,\"near_duplicates\":0},\"seed_overlap_4gram\":{\"mean\":0.002,\"p95\":0.0,\"max\":0.083}}",
+    "elapsed_s": 1.25
+   }
+  ],
+  "synthetic_rows": 40,
+  "synthetic_by_label": {
+   "cambio_pin": 20,
+   "consegna_carta": 20
+  },
+  "written_in_root": true,
+  "written_in_project": false
+ }
+}
