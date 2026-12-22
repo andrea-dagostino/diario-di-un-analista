@@ -1,0 +1,41 @@
+riga,text,label,giudizio
+1,Qual è la procedura per aggiornare il codice segreto?,cambio_pin,borderline
+2,Devo andare in filiale per sostituire il PIN?,cambio_pin,corretto
+3,Come faccio a reimpostare il PIN sblocco telefono?,cambio_pin,fuori tema
+4,"Ho smarrito il mio numero di accesso, come lo riacquisto?",cambio_pin,borderline
+5,Posso modificare il PIN corrente dalla schermata principale?,cambio_pin,corretto
+6,"Il sistema mi chiede spesso il vecchio codice, come lo cambio?",cambio_pin,borderline
+7,C'è un modo rapido per generare un nuovo PIN online?,cambio_pin,corretto
+8,Come attivo la modifica del PIN dopo aver ricevuto la tessera?,cambio_pin,corretto
+9,"Il mio PIN è stato bloccato, devo ricrearlo subito?",cambio_pin,corretto
+10,Dove trovo l'opzione per cambiare la password personale?,cambio_pin,borderline
+11,Ho perso la password della carta e devo generarne una nuova.,cambio_pin,corretto
+12,Come faccio a sostituire il codice di accesso al bancomat?,cambio_pin,corretto
+13,Voglio bloccare la mia attuale PIN e impostarne un'altra.,cambio_pin,corretto
+14,Posso richiedere la modifica del PIN direttamente in filiale?,cambio_pin,corretto
+15,"La mia password personalizzata è scaduta, come rinnovo?",cambio_pin,borderline
+16,Qual è la procedura per cambiare il codice di sblocco della carta prepagata?,cambio_pin,corretto
+17,Devo andare all'agenzia per fare una nuova impostazione del PIN?,cambio_pin,corretto
+18,Come blocco temporaneamente la vecchia PIN e ne scelgo una diversa?,cambio_pin,corretto
+19,"Non ricordo il mio codice di 4 cifre, come lo resetto online?",cambio_pin,corretto
+20,Voglio aggiornare il PIN della mia carta principale a un numero più sicuro.,cambio_pin,corretto
+21,La busta con il documento non è giunta alla mia indirizzo.,consegna_carta,fuori tema
+22,"Quando mi aspettavo di ricevere il pacco, ma finora nulla.",consegna_carta,borderline
+23,Avete ricevuto la mia richiesta di spedire la documentazione?,consegna_carta,fuori tema
+24,Ancora nessun avviso di reso a casa per l'articolo ordinato.,consegna_carta,borderline
+25,È passato troppo tempo dall'ordine senza che la merce arrivi.,consegna_carta,borderline
+26,La spedizione sembra essere ferma; non ho ancora visto il pacco.,consegna_carta,borderline
+27,Mi chiedo quando potrà avvenire l'arrivo della corrispondenza.,consegna_carta,borderline
+28,Ho controllato le buste postali ma la mia non c'è.,consegna_carta,fuori tema
+29,"Il corriere dovrebbe consegnare il plico entro domani, vero?",consegna_carta,borderline
+30,Rimango in attesa dell'invio del materiale necessario.,consegna_carta,borderline
+31,Quando prevede l'invio della documentazione cartacea?,consegna_carta,fuori tema
+32,"Non ho trovato la busta nella cassetta postale, è stata persa?",consegna_carta,fuori tema
+33,La richiesta inviata lunedì non sembra essere ancora stata spedita.,consegna_carta,borderline
+34,Posso avere conferma che la lettera sia già in consegna?,consegna_carta,fuori tema
+35,Dovrò aspettare ancora un po' prima di ricevere il plico in mano?,consegna_carta,borderline
+36,Ho controllato più volte ma la comunicazione scritta non è arrivata.,consegna_carta,fuori tema
+37,È possibile accelerare la spedizione del documento fisico?,consegna_carta,fuori tema
+38,Sembra che la raccomandata sia rimasta al servizio postale da giorni.,consegna_carta,fuori tema
+39,Ho bisogno di sapere se mi invierete le copie cartacee entro fine settimana.,consegna_carta,fuori tema
+40,La pratica è stata chiusa ma non ho ancora ricevuto il verbale in originale.,consegna_carta,fuori tema
