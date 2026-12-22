@@ -1,0 +1,2591 @@
+{
+ "revisione": "giro 2 post pubblicazione, 21/12/2026",
+ "slug": "generazione-dati-sintetici-ollama",
+ "server_sha": "ce528ed13f09abae3b07d7a4068f983a00491f8c",
+ "dataset": "Banking77 (PolyAI, CC BY 4.0)",
+ "draw_seeds": [
+  42,
+  1042,
+  2042,
+  3042,
+  4042
+ ],
+ "experiment_4_variance": {
+  "note": "draw 0 (seed 42) reproduces the published extraction and generation exactly (scores, 800 kept, rejected 12 duplicate + 1 copies_seed, 85 calls, 16,470 output tokens, 4-gram stats); draws 1-4 use seeds 1042/2042/3042/4042",
+  "draws": [
+   {
+    "draw": 0,
+    "draw_seed": 42,
+    "labels": [
+     "card_about_to_expire",
+     "card_acceptance",
+     "card_linking",
+     "card_payment_wrong_exchange_rate",
+     "disposable_card_limits",
+     "get_disposable_virtual_card",
+     "getting_virtual_card",
+     "order_physical_card",
+     "reverted_card_payment?",
+     "visa_or_mastercard"
+    ],
+    "test_rows": 400,
+    "seeds_rows": 80,
+    "real_extra_rows": 1146,
+    "generation": {
+     "output": "synthetic_d0.csv",
+     "requested": 800,
+     "kept": 800,
+     "by_label": {
+      "card_about_to_expire": 80,
+      "card_acceptance": 80,
+      "card_linking": 80,
+      "card_payment_wrong_exchange_rate": 80,
+      "disposable_card_limits": 80,
+      "get_disposable_virtual_card": 80,
+      "getting_virtual_card": 80,
+      "order_physical_card": 80,
+      "reverted_card_payment?": 80,
+      "visa_or_mastercard": 80
+     },
+     "rejected": {
+      "duplicate": 12,
+      "copies_seed": 1
+     },
+     "seed_overlap_4gram": {
+      "mean": 0.018,
+      "p95": 0.111,
+      "max": 0.385
+     },
+     "model": "qwen3.5:9b",
+     "model_calls": 85,
+     "local_tokens": {
+      "prompt": 17706,
+      "output": 16470
+     },
+     "seconds": 969.1
+    },
+    "generation_seconds": 988.5,
+    "scores": {
+     "seeds only": {
+      "accuracy": 0.8775,
+      "macro_f1": 0.8751364789989158
+     },
+     "seeds + synthetic": {
+      "accuracy": 0.9175,
+      "macro_f1": 0.9175101334711903
+     },
+     "synthetic only": {
+      "accuracy": 0.91,
+      "macro_f1": 0.9100773272913676
+     },
+     "seeds + real": {
+      "accuracy": 0.945,
+      "macro_f1": 0.9451636688158189
+     }
+    },
+    "intervals_95": {
+     "seeds only": [
+      0.8406764636283707,
+      0.904228693088642
+     ],
+     "seeds + synthetic": [
+      0.8877281561840645,
+      0.9415395535011106
+     ],
+     "synthetic only": [
+      0.8799905122315811,
+      0.9368142861348746
+     ],
+     "seeds + real": [
+      0.9207789212171085,
+      0.9651902935212024
+     ]
+    },
+    "gain_vs_seeds_95": {
+     "seeds only": [
+      0.0,
+      0.0
+     ],
+     "seeds + synthetic": [
+      0.015039631380511984,
+      0.07285119310806189
+     ],
+     "synthetic only": [
+      0.005758023234524267,
+      0.06632709847810181
+     ],
+     "seeds + real": [
+      0.045784687644557745,
+      0.09936734335380068
+     ]
+    },
+    "rows": {
+     "seeds only": 80,
+     "seeds + synthetic": 880,
+     "synthetic only": 800,
+     "seeds + real": 851
+    }
+   },
+   {
+    "draw": 1,
+    "draw_seed": 1042,
+    "labels": [
+     "activate_my_card",
+     "card_acceptance",
+     "card_delivery_estimate",
+     "card_not_working",
+     "card_payment_fee_charged",
+     "compromised_card",
+     "disposable_card_limits",
+     "lost_or_stolen_card",
+     "supported_cards_and_currencies",
+     "virtual_card_not_working"
+    ],
+    "test_rows": 400,
+    "seeds_rows": 80,
+    "real_extra_rows": 1008,
+    "generation": {
+     "output": "synthetic_d1.csv",
+     "requested": 800,
+     "kept": 800,
+     "by_label": {
+      "activate_my_card": 80,
+      "card_acceptance": 80,
+      "card_delivery_estimate": 80,
+      "card_not_working": 80,
+      "card_payment_fee_charged": 80,
+      "compromised_card": 80,
+      "disposable_card_limits": 80,
+      "lost_or_stolen_card": 80,
+      "supported_cards_and_currencies": 80,
+      "virtual_card_not_working": 80
+     },
+     "rejected": {
+      "duplicate": 21,
+      "personal_data": 3,
+      "copies_seed": 1
+     },
+     "seed_overlap_4gram": {
+      "mean": 0.013,
+      "p95": 0.111,
+      "max": 0.4
+     },
+     "model": "qwen3.5:9b",
+     "model_calls": 91,
+     "local_tokens": {
+      "prompt": 18200,
+      "output": 15843
+     },
+     "seconds": 788.3
+    },
+    "generation_seconds": 804.8,
+    "scores": {
+     "seeds only": {
+      "accuracy": 0.8575,
+      "macro_f1": 0.8592962143474374
+     },
+     "seeds + synthetic": {
+      "accuracy": 0.8925,
+      "macro_f1": 0.8941144784373904
+     },
+     "synthetic only": {
+      "accuracy": 0.8275,
+      "macro_f1": 0.8296316476381017
+     },
+     "seeds + real": {
+      "accuracy": 0.9675,
+      "macro_f1": 0.9677536956347252
+     }
+    },
+    "intervals_95": {
+     "seeds only": [
+      0.8257383137008316,
+      0.891159759301673
+     ],
+     "seeds + synthetic": [
+      0.8610254829981926,
+      0.9223664130545942
+     ],
+     "synthetic only": [
+      0.7926940454136246,
+      0.8637591676398232
+     ],
+     "seeds + real": [
+      0.9485702116122583,
+      0.9827748629483326
+     ]
+    },
+    "gain_vs_seeds_95": {
+     "seeds only": [
+      0.0,
+      0.0
+     ],
+     "seeds + synthetic": [
+      0.006185343237394961,
+      0.0669308689976542
+     ],
+     "synthetic only": [
+      -0.06884863999826701,
+      0.00870013337051419
+     ],
+     "seeds + real": [
+      0.07788436379371934,
+      0.13961416839525845
+     ]
+    },
+    "rows": {
+     "seeds only": 80,
+     "seeds + synthetic": 880,
+     "synthetic only": 800,
+     "seeds + real": 796
+    }
+   },
+   {
+    "draw": 2,
+    "draw_seed": 2042,
+    "labels": [
+     "card_about_to_expire",
+     "card_linking",
+     "card_not_working",
+     "card_payment_fee_charged",
+     "card_swallowed",
+     "compromised_card",
+     "declined_card_payment",
+     "get_disposable_virtual_card",
+     "lost_or_stolen_card",
+     "visa_or_mastercard"
+    ],
+    "test_rows": 400,
+    "seeds_rows": 80,
+    "real_extra_rows": 1101,
+    "generation": {
+     "output": "synthetic_d2.csv",
+     "requested": 800,
+     "kept": 800,
+     "by_label": {
+      "card_about_to_expire": 80,
+      "card_linking": 80,
+      "card_not_working": 80,
+      "card_payment_fee_charged": 80,
+      "card_swallowed": 80,
+      "compromised_card": 80,
+      "declined_card_payment": 80,
+      "get_disposable_virtual_card": 80,
+      "lost_or_stolen_card": 80,
+      "visa_or_mastercard": 80
+     },
+     "rejected": {
+      "duplicate": 8
+     },
+     "seed_overlap_4gram": {
+      "mean": 0.015,
+      "p95": 0.1,
+      "max": 0.286
+     },
+     "model": "qwen3.5:9b",
+     "model_calls": 84,
+     "local_tokens": {
+      "prompt": 17707,
+      "output": 17212
+     },
+     "seconds": 853.3
+    },
+    "generation_seconds": 869.5,
+    "scores": {
+     "seeds only": {
+      "accuracy": 0.8775,
+      "macro_f1": 0.8774184802267986
+     },
+     "seeds + synthetic": {
+      "accuracy": 0.895,
+      "macro_f1": 0.8970844495052062
+     },
+     "synthetic only": {
+      "accuracy": 0.8725,
+      "macro_f1": 0.8746636425660641
+     },
+     "seeds + real": {
+      "accuracy": 0.965,
+      "macro_f1": 0.9649852618129555
+     }
+    },
+    "intervals_95": {
+     "seeds only": [
+      0.8432237018346475,
+      0.9060705553299817
+     ],
+     "seeds + synthetic": [
+      0.8654130742975976,
+      0.923409527161003
+     ],
+     "synthetic only": [
+      0.8392477092254494,
+      0.9027335838741977
+     ],
+     "seeds + real": [
+      0.9458758530656901,
+      0.9813676498299272
+     ]
+    },
+    "gain_vs_seeds_95": {
+     "seeds only": [
+      0.0,
+      0.0
+     ],
+     "seeds + synthetic": [
+      -0.011386928900712514,
+      0.05255543535834101
+     ],
+     "synthetic only": [
+      -0.04081047756114183,
+      0.03409588326812218
+     ],
+     "seeds + real": [
+      0.059731639291582796,
+      0.11844846811432429
+     ]
+    },
+    "rows": {
+     "seeds only": 80,
+     "seeds + synthetic": 880,
+     "synthetic only": 800,
+     "seeds + real": 845
+    }
+   },
+   {
+    "draw": 3,
+    "draw_seed": 3042,
+    "labels": [
+     "activate_my_card",
+     "card_payment_fee_charged",
+     "get_disposable_virtual_card",
+     "getting_spare_card",
+     "order_physical_card",
+     "supported_cards_and_currencies",
+     "top_up_by_card_charge",
+     "topping_up_by_card",
+     "virtual_card_not_working",
+     "visa_or_mastercard"
+    ],
+    "test_rows": 400,
+    "seeds_rows": 80,
+    "real_extra_rows": 1134,
+    "generation": {
+     "output": "synthetic_d3.csv",
+     "requested": 800,
+     "kept": 800,
+     "by_label": {
+      "activate_my_card": 80,
+      "card_payment_fee_charged": 80,
+      "get_disposable_virtual_card": 80,
+      "getting_spare_card": 80,
+      "order_physical_card": 80,
+      "supported_cards_and_currencies": 80,
+      "top_up_by_card_charge": 80,
+      "topping_up_by_card": 80,
+      "virtual_card_not_working": 80,
+      "visa_or_mastercard": 80
+     },
+     "rejected": {
+      "duplicate": 12,
+      "personal_data": 1
+     },
+     "seed_overlap_4gram": {
+      "mean": 0.03,
+      "p95": 0.167,
+      "max": 0.5
+     },
+     "model": "qwen3.5:9b",
+     "model_calls": 87,
+     "local_tokens": {
+      "prompt": 17959,
+      "output": 15776
+     },
+     "seconds": 786.2
+    },
+    "generation_seconds": 801.1,
+    "scores": {
+     "seeds only": {
+      "accuracy": 0.8175,
+      "macro_f1": 0.8171814129135324
+     },
+     "seeds + synthetic": {
+      "accuracy": 0.8875,
+      "macro_f1": 0.887758169627151
+     },
+     "synthetic only": {
+      "accuracy": 0.8575,
+      "macro_f1": 0.8578972896131638
+     },
+     "seeds + real": {
+      "accuracy": 0.9475,
+      "macro_f1": 0.947248590711441
+     }
+    },
+    "intervals_95": {
+     "seeds only": [
+      0.7783273484553117,
+      0.8516576165587798
+     ],
+     "seeds + synthetic": [
+      0.8553082284525197,
+      0.916396861828809
+     ],
+     "synthetic only": [
+      0.8214350053939994,
+      0.8900216982178503
+     ],
+     "seeds + real": [
+      0.9238796568782465,
+      0.9674572749279704
+     ]
+    },
+    "gain_vs_seeds_95": {
+     "seeds only": [
+      0.0,
+      0.0
+     ],
+     "seeds + synthetic": [
+      0.03606275550290561,
+      0.10548264685662063
+     ],
+     "synthetic only": [
+      0.00047619838161557806,
+      0.08025107185787747
+     ],
+     "seeds + real": [
+      0.09811289721863382,
+      0.1616090167529621
+     ]
+    },
+    "rows": {
+     "seeds only": 80,
+     "seeds + synthetic": 880,
+     "synthetic only": 800,
+     "seeds + real": 833
+    }
+   },
+   {
+    "draw": 4,
+    "draw_seed": 4042,
+    "labels": [
+     "activate_my_card",
+     "card_about_to_expire",
+     "card_acceptance",
+     "card_delivery_estimate",
+     "card_payment_fee_charged",
+     "card_swallowed",
+     "get_disposable_virtual_card",
+     "getting_spare_card",
+     "reverted_card_payment?",
+     "visa_or_mastercard"
+    ],
+    "test_rows": 400,
+    "seeds_rows": 80,
+    "real_extra_rows": 1149,
+    "generation": {
+     "output": "synthetic_d4.csv",
+     "requested": 800,
+     "kept": 800,
+     "by_label": {
+      "activate_my_card": 80,
+      "card_about_to_expire": 80,
+      "card_acceptance": 80,
+      "card_delivery_estimate": 80,
+      "card_payment_fee_charged": 80,
+      "card_swallowed": 80,
+      "get_disposable_virtual_card": 80,
+      "getting_spare_card": 80,
+      "reverted_card_payment?": 80,
+      "visa_or_mastercard": 80
+     },
+     "rejected": {
+      "duplicate": 20
+     },
+     "seed_overlap_4gram": {
+      "mean": 0.026,
+      "p95": 0.154,
+      "max": 0.429
+     },
+     "model": "qwen3.5:9b",
+     "model_calls": 91,
+     "local_tokens": {
+      "prompt": 19052,
+      "output": 16713
+     },
+     "seconds": 832.0
+    },
+    "generation_seconds": 847.1,
+    "scores": {
+     "seeds only": {
+      "accuracy": 0.885,
+      "macro_f1": 0.8817191137709525
+     },
+     "seeds + synthetic": {
+      "accuracy": 0.945,
+      "macro_f1": 0.9448684777773793
+     },
+     "synthetic only": {
+      "accuracy": 0.915,
+      "macro_f1": 0.9151195279619466
+     },
+     "seeds + real": {
+      "accuracy": 0.965,
+      "macro_f1": 0.9650430527434747
+     }
+    },
+    "intervals_95": {
+     "seeds only": [
+      0.8473375824010029,
+      0.9110202806666834
+     ],
+     "seeds + synthetic": [
+      0.918553947455025,
+      0.9639286730993621
+     ],
+     "synthetic only": [
+      0.8851210837397941,
+      0.9399653431783441
+     ],
+     "seeds + real": [
+      0.9452329964419786,
+      0.9799959840892594
+     ]
+    },
+    "gain_vs_seeds_95": {
+     "seeds only": [
+      0.0,
+      0.0
+     ],
+     "seeds + synthetic": [
+      0.03449309443232737,
+      0.09523876880741809
+     ],
+     "synthetic only": [
+      0.00029359968369304474,
+      0.06678045445792422
+     ],
+     "seeds + real": [
+      0.0536629742694087,
+      0.11578980753377564
+     ]
+    },
+    "rows": {
+     "seeds only": 80,
+     "seeds + synthetic": 880,
+     "synthetic only": 800,
+     "seeds + real": 824
+    }
+   }
+  ],
+  "gain_summary": {
+   "metric": "macro_f1(seeds + synthetic) - macro_f1(seeds only), test set of each draw",
+   "per_draw_gain": [
+    0.04237365447227448,
+    0.03481826408995303,
+    0.01966596927840758,
+    0.07057675671361863,
+    0.06314936400642679
+   ],
+   "mean": 0.0461168017121361,
+   "std_sample": 0.020794904526588946,
+   "min": 0.01966596927840758,
+   "max": 0.07057675671361863,
+   "draw_seeds": [
+    42,
+    1042,
+    2042,
+    3042,
+    4042
+   ]
+  },
+  "arm_means_across_draws": {
+   "seeds only": {
+    "mean": 0.8621503400515274,
+    "std_sample": 0.02652849060694802,
+    "min": 0.8171814129135324,
+    "max": 0.8817191137709525
+   },
+   "seeds + synthetic": {
+    "mean": 0.9082671417636634,
+    "std_sample": 0.023297312705357107,
+    "min": 0.887758169627151,
+    "max": 0.9448684777773793
+   },
+   "synthetic only": {
+    "mean": 0.8774778870141289,
+    "std_sample": 0.03591726266175472,
+    "min": 0.8296316476381017,
+    "max": 0.9151195279619466
+   },
+   "seeds + real": {
+    "mean": 0.958038853943683,
+    "std_sample": 0.010884503949344149,
+    "min": 0.9451636688158189,
+    "max": 0.9677536956347252
+   }
+  }
+ },
+ "experiment_5_embeddings_augmentation": {
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "embedding_classifier": "LogisticRegression(max_iter=3000) on L2-normalised sentence embeddings",
+  "tfidf": {
+   "seeds only": {
+    "accuracy": 0.8775,
+    "macro_f1": 0.8751364789989158,
+    "ci95": [
+     0.8406764636283707,
+     0.904228693088642
+    ],
+    "gain_vs_seeds_95": [
+     0.0,
+     0.0
+    ]
+   },
+   "seeds + synthetic": {
+    "accuracy": 0.9175,
+    "macro_f1": 0.9175101334711903,
+    "ci95": [
+     0.8877281561840645,
+     0.9415395535011106
+    ],
+    "gain_vs_seeds_95": [
+     0.015039631380511984,
+     0.07285119310806189
+    ]
+   },
+   "synthetic only": {
+    "accuracy": 0.91,
+    "macro_f1": 0.9100773272913676,
+    "ci95": [
+     0.8799905122315811,
+     0.9368142861348746
+    ],
+    "gain_vs_seeds_95": [
+     0.005758023234524267,
+     0.06632709847810181
+    ]
+   },
+   "zero-shot only": {
+    "accuracy": 0.775,
+    "macro_f1": 0.7689265767216814,
+    "ci95": [
+     0.727019263003122,
+     0.8058001279523656
+    ],
+    "gain_vs_seeds_95": [
+     -0.1449811029731234,
+     -0.0713447436211513
+    ]
+   },
+   "seeds + zero-shot": {
+    "accuracy": 0.8575,
+    "macro_f1": 0.857498014055991,
+    "ci95": [
+     0.8234284958130197,
+     0.8864317047815308
+    ],
+    "gain_vs_seeds_95": [
+     -0.04621655164950825,
+     0.00970821443758552
+    ]
+   },
+   "augmentation only": {
+    "accuracy": 0.8775,
+    "macro_f1": 0.8769418784491056,
+    "ci95": [
+     0.8441215326361814,
+     0.9091708375450492
+    ],
+    "gain_vs_seeds_95": [
+     -0.014948719211982972,
+     0.019162723496834025
+    ]
+   },
+   "seeds + augmentation": {
+    "accuracy": 0.8775,
+    "macro_f1": 0.8767063032379137,
+    "ci95": [
+     0.8439183780213053,
+     0.9091708375450492
+    ],
+    "gain_vs_seeds_95": [
+     -0.014969250183842623,
+     0.018755442775865373
+    ]
+   },
+   "seeds + real": {
+    "accuracy": 0.945,
+    "macro_f1": 0.9451636688158189,
+    "ci95": [
+     0.9207789212171085,
+     0.9651902935212024
+    ],
+    "gain_vs_seeds_95": [
+     0.045784687644557745,
+     0.09936734335380068
+    ]
+   },
+   "seeds + real equalised": {
+    "accuracy": 0.945,
+    "macro_f1": 0.9449631046565117,
+    "ci95": [
+     0.9221603969526269,
+     0.9648362153190035
+    ],
+    "gain_vs_seeds_95": [
+     0.04187399730019668,
+     0.10130967373265444
+    ]
+   }
+  },
+  "embeddings": {
+   "seeds only": {
+    "accuracy": 0.875,
+    "macro_f1": 0.8706245048107455,
+    "ci95": [
+     0.8376283134932709,
+     0.8997872619935444
+    ],
+    "gain_vs_seeds_95": [
+     0.0,
+     0.0
+    ]
+   },
+   "seeds + synthetic": {
+    "accuracy": 0.92,
+    "macro_f1": 0.9204941096939508,
+    "ci95": [
+     0.8936875597110606,
+     0.9441933828837169
+    ],
+    "gain_vs_seeds_95": [
+     0.019203220363603408,
+     0.08181163182715598
+    ]
+   },
+   "synthetic only": {
+    "accuracy": 0.905,
+    "macro_f1": 0.9050318202913367,
+    "ci95": [
+     0.875505144637866,
+     0.9308333027998215
+    ],
+    "gain_vs_seeds_95": [
+     0.0013313020061335224,
+     0.0691479493936835
+    ]
+   },
+   "zero-shot only": {
+    "accuracy": 0.8825,
+    "macro_f1": 0.8830189404473552,
+    "ci95": [
+     0.8481099967945402,
+     0.9126023612449115
+    ],
+    "gain_vs_seeds_95": [
+     -0.02036424103588951,
+     0.04674060739058414
+    ]
+   },
+   "seeds + zero-shot": {
+    "accuracy": 0.9,
+    "macro_f1": 0.9006099875205651,
+    "ci95": [
+     0.8696721708854938,
+     0.9281680062348902
+    ],
+    "gain_vs_seeds_95": [
+     -0.001491311650676973,
+     0.0621394537641539
+    ]
+   },
+   "augmentation only": {
+    "accuracy": 0.92,
+    "macro_f1": 0.9200356029509427,
+    "ci95": [
+     0.8900252693638692,
+     0.9450670503641948
+    ],
+    "gain_vs_seeds_95": [
+     0.02722290813955449,
+     0.07310736616790729
+    ]
+   },
+   "seeds + augmentation": {
+    "accuracy": 0.92,
+    "macro_f1": 0.9200356029509427,
+    "ci95": [
+     0.8900252693638692,
+     0.9450670503641948
+    ],
+    "gain_vs_seeds_95": [
+     0.02722290813955449,
+     0.07310736616790729
+    ]
+   },
+   "seeds + real": {
+    "accuracy": 0.9575,
+    "macro_f1": 0.9574492416387566,
+    "ci95": [
+     0.9367453827940437,
+     0.9755811278004569
+    ],
+    "gain_vs_seeds_95": [
+     0.05968350756263017,
+     0.11580650377290033
+    ]
+   },
+   "seeds + real equalised": {
+    "accuracy": 0.955,
+    "macro_f1": 0.9550682082373155,
+    "ci95": [
+     0.9333746111097251,
+     0.9732414828876012
+    ],
+    "gain_vs_seeds_95": [
+     0.05553641646693068,
+     0.11433338584255442
+    ]
+   }
+  },
+  "arms_rows": {
+   "seeds only": 80,
+   "seeds + synthetic": 880,
+   "synthetic only": 800,
+   "zero-shot only": 800,
+   "seeds + zero-shot": 880,
+   "augmentation only": 800,
+   "seeds + augmentation": 880,
+   "seeds + real": 851,
+   "seeds + real equalised": 590
+  },
+  "augmentation": {
+   "method": "EDA random swap (one random pair) or random deletion (one token), 50/50, 10 variants per seed",
+   "seed": 2026,
+   "rows": 800
+  },
+  "equalised_real": {
+   "min_real_per_label": 51,
+   "rows": 510,
+   "total_with_seeds": 590
+  },
+  "published_style_real": {
+   "rows": 771,
+   "total_with_seeds": 851
+  },
+  "verification_identical_arms": {
+   "question": "are augmentation only (800 rows) and seeds + augmentation (880 rows) really different with embeddings?",
+   "answer": "yes, matrices differ; predictions on the 400 test rows coincide (0 differing predictions)",
+   "train_matrix_shapes": {
+    "augmentation only": [
+     800,
+     384
+    ],
+    "seeds + augmentation": [
+     880,
+     384
+    ]
+   },
+   "rows_added_by_seeds": 80,
+   "first_80_rows_equal_seed_embeddings": true,
+   "last_800_rows_equal_augmentation_embeddings": true,
+   "differing_predictions_on_test_400": 0,
+   "max_abs_decision_function_difference": 0.14045123027872197,
+   "mean_abs_decision_function_difference": 0.02385057694191702,
+   "coef_norm_difference": 0.7550641233510135,
+   "macro_f1_both": 0.9200356029509427,
+   "duplicates_note": {
+    "augmentation_rows": 800,
+    "augmentation_unique_texts": 687,
+    "augmentation_rows_equal_to_a_seed": 3,
+    "seeds_plus_augmentation_rows": 880,
+    "seeds_plus_augmentation_unique_texts": 764
+   },
+   "deduped_check": {
+    "rows": 764,
+    "macro_f1": 0.9224950703332425,
+    "differing_predictions_vs_augmentation_only": 5
+   },
+   "log": "verifica-e5-embedding.log"
+  }
+ },
+ "experiment_6_faithfulness": {
+  "method_1": "TF-IDF + LogisticRegression trained on real messages only (train minus seeds)",
+  "method_2": "nearest class centroid of real messages in all-MiniLM-L6-v2 embedding space",
+  "per_draw": [
+   {
+    "draw": 0,
+    "draw_seed": 42,
+    "rows": 800,
+    "tfidf_real_only_agreement": 0.74125,
+    "tfidf_per_class": {
+     "card_about_to_expire": 0.9625,
+     "card_acceptance": 0.4375,
+     "card_linking": 0.8,
+     "card_payment_wrong_exchange_rate": 0.9875,
+     "disposable_card_limits": 0.8,
+     "get_disposable_virtual_card": 0.175,
+     "getting_virtual_card": 0.65,
+     "order_physical_card": 0.75,
+     "reverted_card_payment?": 0.925,
+     "visa_or_mastercard": 0.925
+    },
+    "centroid_agreement": 0.84375,
+    "centroid_per_class": {
+     "card_about_to_expire": 1.0,
+     "card_acceptance": 0.825,
+     "card_linking": 0.925,
+     "card_payment_wrong_exchange_rate": 1.0,
+     "disposable_card_limits": 0.8875,
+     "get_disposable_virtual_card": 0.35,
+     "getting_virtual_card": 0.75,
+     "order_physical_card": 0.7875,
+     "reverted_card_payment?": 0.9875,
+     "visa_or_mastercard": 0.925
+    },
+    "top_confusions": [
+     {
+      "truth": "get_disposable_virtual_card",
+      "predicted": "getting_virtual_card",
+      "n": 28
+     },
+     {
+      "truth": "card_acceptance",
+      "predicted": "reverted_card_payment?",
+      "n": 20
+     },
+     {
+      "truth": "order_physical_card",
+      "predicted": "card_about_to_expire",
+      "n": 13
+     },
+     {
+      "truth": "get_disposable_virtual_card",
+      "predicted": "reverted_card_payment?",
+      "n": 12
+     },
+     {
+      "truth": "getting_virtual_card",
+      "predicted": "order_physical_card",
+      "n": 12
+     },
+     {
+      "truth": "get_disposable_virtual_card",
+      "predicted": "order_physical_card",
+      "n": 9
+     },
+     {
+      "truth": "card_acceptance",
+      "predicted": "disposable_card_limits",
+      "n": 7
+     },
+     {
+      "truth": "getting_virtual_card",
+      "predicted": "reverted_card_payment?",
+      "n": 7
+     }
+    ]
+   },
+   {
+    "draw": 1,
+    "draw_seed": 1042,
+    "rows": 800,
+    "tfidf_real_only_agreement": 0.67125,
+    "tfidf_per_class": {
+     "activate_my_card": 0.725,
+     "card_acceptance": 0.175,
+     "card_delivery_estimate": 0.85,
+     "card_not_working": 0.6625,
+     "card_payment_fee_charged": 1.0,
+     "compromised_card": 0.675,
+     "disposable_card_limits": 0.7,
+     "lost_or_stolen_card": 0.575,
+     "supported_cards_and_currencies": 0.7625,
+     "virtual_card_not_working": 0.5875
+    },
+    "centroid_agreement": 0.83875,
+    "centroid_per_class": {
+     "activate_my_card": 0.85,
+     "card_acceptance": 0.7,
+     "card_delivery_estimate": 0.9375,
+     "card_not_working": 0.8,
+     "card_payment_fee_charged": 1.0,
+     "compromised_card": 0.7625,
+     "disposable_card_limits": 0.95,
+     "lost_or_stolen_card": 0.7625,
+     "supported_cards_and_currencies": 0.85,
+     "virtual_card_not_working": 0.775
+    },
+    "top_confusions": [
+     {
+      "truth": "card_acceptance",
+      "predicted": "supported_cards_and_currencies",
+      "n": 26
+     },
+     {
+      "truth": "card_acceptance",
+      "predicted": "card_not_working",
+      "n": 17
+     },
+     {
+      "truth": "card_acceptance",
+      "predicted": "card_payment_fee_charged",
+      "n": 14
+     },
+     {
+      "truth": "card_not_working",
+      "predicted": "card_payment_fee_charged",
+      "n": 13
+     },
+     {
+      "truth": "lost_or_stolen_card",
+      "predicted": "compromised_card",
+      "n": 13
+     },
+     {
+      "truth": "virtual_card_not_working",
+      "predicted": "card_not_working",
+      "n": 13
+     },
+     {
+      "truth": "compromised_card",
+      "predicted": "card_payment_fee_charged",
+      "n": 12
+     },
+     {
+      "truth": "supported_cards_and_currencies",
+      "predicted": "card_payment_fee_charged",
+      "n": 11
+     }
+    ]
+   },
+   {
+    "draw": 2,
+    "draw_seed": 2042,
+    "rows": 800,
+    "tfidf_real_only_agreement": 0.7125,
+    "tfidf_per_class": {
+     "card_about_to_expire": 0.9375,
+     "card_linking": 0.775,
+     "card_not_working": 0.5125,
+     "card_payment_fee_charged": 0.95,
+     "card_swallowed": 0.5,
+     "compromised_card": 0.725,
+     "declined_card_payment": 0.7625,
+     "get_disposable_virtual_card": 0.65,
+     "lost_or_stolen_card": 0.3875,
+     "visa_or_mastercard": 0.925
+    },
+    "centroid_agreement": 0.8225,
+    "centroid_per_class": {
+     "card_about_to_expire": 1.0,
+     "card_linking": 0.9,
+     "card_not_working": 0.6625,
+     "card_payment_fee_charged": 0.9625,
+     "card_swallowed": 0.775,
+     "compromised_card": 0.8,
+     "declined_card_payment": 0.9125,
+     "get_disposable_virtual_card": 0.75,
+     "lost_or_stolen_card": 0.625,
+     "visa_or_mastercard": 0.8375
+    },
+    "top_confusions": [
+     {
+      "truth": "card_not_working",
+      "predicted": "declined_card_payment",
+      "n": 26
+     },
+     {
+      "truth": "lost_or_stolen_card",
+      "predicted": "compromised_card",
+      "n": 23
+     },
+     {
+      "truth": "card_swallowed",
+      "predicted": "card_not_working",
+      "n": 14
+     },
+     {
+      "truth": "compromised_card",
+      "predicted": "card_payment_fee_charged",
+      "n": 14
+     },
+     {
+      "truth": "card_swallowed",
+      "predicted": "declined_card_payment",
+      "n": 12
+     },
+     {
+      "truth": "lost_or_stolen_card",
+      "predicted": "card_linking",
+      "n": 11
+     },
+     {
+      "truth": "get_disposable_virtual_card",
+      "predicted": "card_about_to_expire",
+      "n": 10
+     },
+     {
+      "truth": "declined_card_payment",
+      "predicted": "card_not_working",
+      "n": 7
+     }
+    ]
+   },
+   {
+    "draw": 3,
+    "draw_seed": 3042,
+    "rows": 800,
+    "tfidf_real_only_agreement": 0.72625,
+    "tfidf_per_class": {
+     "activate_my_card": 0.925,
+     "card_payment_fee_charged": 1.0,
+     "get_disposable_virtual_card": 0.5875,
+     "getting_spare_card": 0.7625,
+     "order_physical_card": 0.825,
+     "supported_cards_and_currencies": 0.7125,
+     "top_up_by_card_charge": 0.5625,
+     "topping_up_by_card": 0.5375,
+     "virtual_card_not_working": 0.4375,
+     "visa_or_mastercard": 0.9125
+    },
+    "centroid_agreement": 0.84125,
+    "centroid_per_class": {
+     "activate_my_card": 0.9875,
+     "card_payment_fee_charged": 0.9875,
+     "get_disposable_virtual_card": 0.7375,
+     "getting_spare_card": 0.85,
+     "order_physical_card": 0.9125,
+     "supported_cards_and_currencies": 0.875,
+     "top_up_by_card_charge": 0.8125,
+     "topping_up_by_card": 0.4,
+     "virtual_card_not_working": 0.9125,
+     "visa_or_mastercard": 0.9375
+    },
+    "top_confusions": [
+     {
+      "truth": "virtual_card_not_working",
+      "predicted": "card_payment_fee_charged",
+      "n": 24
+     },
+     {
+      "truth": "top_up_by_card_charge",
+      "predicted": "card_payment_fee_charged",
+      "n": 21
+     },
+     {
+      "truth": "get_disposable_virtual_card",
+      "predicted": "order_physical_card",
+      "n": 18
+     },
+     {
+      "truth": "getting_spare_card",
+      "predicted": "order_physical_card",
+      "n": 11
+     },
+     {
+      "truth": "topping_up_by_card",
+      "predicted": "supported_cards_and_currencies",
+      "n": 11
+     },
+     {
+      "truth": "topping_up_by_card",
+      "predicted": "top_up_by_card_charge",
+      "n": 10
+     },
+     {
+      "truth": "topping_up_by_card",
+      "predicted": "card_payment_fee_charged",
+      "n": 10
+     },
+     {
+      "truth": "top_up_by_card_charge",
+      "predicted": "topping_up_by_card",
+      "n": 9
+     }
+    ]
+   },
+   {
+    "draw": 4,
+    "draw_seed": 4042,
+    "rows": 800,
+    "tfidf_real_only_agreement": 0.7575,
+    "tfidf_per_class": {
+     "activate_my_card": 0.7375,
+     "card_about_to_expire": 0.875,
+     "card_acceptance": 0.275,
+     "card_delivery_estimate": 0.925,
+     "card_payment_fee_charged": 0.9125,
+     "card_swallowed": 0.525,
+     "get_disposable_virtual_card": 0.7,
+     "getting_spare_card": 0.7625,
+     "reverted_card_payment?": 0.9,
+     "visa_or_mastercard": 0.9625
+    },
+    "centroid_agreement": 0.89125,
+    "centroid_per_class": {
+     "activate_my_card": 0.9875,
+     "card_about_to_expire": 0.95,
+     "card_acceptance": 0.7125,
+     "card_delivery_estimate": 0.95,
+     "card_payment_fee_charged": 0.9625,
+     "card_swallowed": 0.875,
+     "get_disposable_virtual_card": 0.7875,
+     "getting_spare_card": 0.7875,
+     "reverted_card_payment?": 0.975,
+     "visa_or_mastercard": 0.925
+    },
+    "top_confusions": [
+     {
+      "truth": "card_swallowed",
+      "predicted": "reverted_card_payment?",
+      "n": 25
+     },
+     {
+      "truth": "card_acceptance",
+      "predicted": "reverted_card_payment?",
+      "n": 20
+     },
+     {
+      "truth": "card_acceptance",
+      "predicted": "card_payment_fee_charged",
+      "n": 12
+     },
+     {
+      "truth": "card_acceptance",
+      "predicted": "getting_spare_card",
+      "n": 11
+     },
+     {
+      "truth": "activate_my_card",
+      "predicted": "card_delivery_estimate",
+      "n": 9
+     },
+     {
+      "truth": "reverted_card_payment?",
+      "predicted": "card_payment_fee_charged",
+      "n": 8
+     },
+     {
+      "truth": "card_swallowed",
+      "predicted": "card_delivery_estimate",
+      "n": 7
+     },
+     {
+      "truth": "card_payment_fee_charged",
+      "predicted": "reverted_card_payment?",
+      "n": 7
+     }
+    ]
+   }
+  ],
+  "mean_agreement_tfidf": 0.7217499999999999,
+  "mean_agreement_centroid": 0.8474999999999999
+ },
+ "equalised_real_ceiling": {
+  "published_style": {
+   "rows": 851,
+   "tfidf_macro_f1": 0.9451636688158189,
+   "tfidf_ci95": [
+    0.9207789212171085,
+    0.9651902935212024
+   ],
+   "emb_macro_f1": 0.9574492416387566,
+   "emb_ci95": [
+    0.9367453827940437,
+    0.9755811278004569
+   ]
+  },
+  "equalised_590": {
+   "rows": 590,
+   "min_real_per_label": 51,
+   "tfidf_macro_f1": 0.9449631046565117,
+   "tfidf_ci95": [
+    0.9221603969526269,
+    0.9648362153190035
+   ],
+   "tfidf_gain_95": [
+    0.04187399730019668,
+    0.10130967373265444
+   ],
+   "emb_macro_f1": 0.9550682082373155,
+   "emb_ci95": [
+    0.9333746111097251,
+    0.9732414828876012
+   ],
+   "emb_gain_95": [
+    0.05553641646693068,
+    0.11433338584255442
+   ]
+  }
+ },
+ "curve_note": "the 5 draws of the 10/20/40/80 curve vary only the subset of examples added to the same seeds and the same test set (same generated synthetic file); the generation variance is the one measured in E4 (mean gain of 80 synthetic per class +0.0461, sample std 0.0208, min +0.0197, max +0.0706 over 5 independent draws)",
+ "revisione3": {
+  "E7": {
+   "design": "same partition draw 0 (seed 42), test 400, same 1000 bootstrap indices; LogisticRegression(max_iter=3000), penalty l2, solver lbfgs, class_weight=None",
+   "C_grid": [
+    0.01,
+    0.03,
+    0.1,
+    0.3,
+    1,
+    3,
+    10,
+    30,
+    100
+   ],
+   "cv": "StratifiedKFold(n_splits=5, shuffle=True, random_state=42) on the training rows only, scoring=f1_macro; C chosen by highest mean CV F1 (lowest C on ties)",
+   "embedding_model": "sentence-transformers/all-MiniLM-L6-v2, L2-normalised",
+   "embeddings": {
+    "rows": {
+     "seeds only": 80,
+     "seeds + augmentation": 880,
+     "seeds + synthetic": 880,
+     "seeds duplicated x11": 880
+    },
+    "grid": {
+     "seeds only": [
+      {
+       "macro_f1": 0.8517021606259435,
+       "accuracy": 0.8625,
+       "ci95": [
+        0.8176448707913007,
+        0.8845733384878542
+       ],
+       "C": 0.01
+      },
+      {
+       "macro_f1": 0.8491243236283864,
+       "accuracy": 0.86,
+       "ci95": [
+        0.8153880669604366,
+        0.8817611940666182
+       ],
+       "C": 0.03
+      },
+      {
+       "macro_f1": 0.8539787271213376,
+       "accuracy": 0.865,
+       "ci95": [
+        0.8194995595610131,
+        0.8855786135940382
+       ],
+       "C": 0.1
+      },
+      {
+       "macro_f1": 0.862551049076305,
+       "accuracy": 0.8675,
+       "ci95": [
+        0.8274464889937555,
+        0.8934003868334225
+       ],
+       "C": 0.3
+      },
+      {
+       "macro_f1": 0.8706245048107455,
+       "accuracy": 0.875,
+       "ci95": [
+        0.8376283134932709,
+        0.8997872619935444
+       ],
+       "C": 1
+      },
+      {
+       "macro_f1": 0.9174898970483449,
+       "accuracy": 0.9175,
+       "ci95": [
+        0.8878714183311901,
+        0.9420181588773611
+       ],
+       "C": 3
+      },
+      {
+       "macro_f1": 0.922708911424454,
+       "accuracy": 0.9225,
+       "ci95": [
+        0.8931157083533274,
+        0.9473489225167143
+       ],
+       "C": 10
+      },
+      {
+       "macro_f1": 0.930116060266277,
+       "accuracy": 0.93,
+       "ci95": [
+        0.9013510670896396,
+        0.9536696657449599
+       ],
+       "C": 30
+      },
+      {
+       "macro_f1": 0.9252471996616064,
+       "accuracy": 0.925,
+       "ci95": [
+        0.8975882226442715,
+        0.9496470066351458
+       ],
+       "C": 100
+      }
+     ],
+     "seeds + augmentation": [
+      {
+       "macro_f1": 0.8492947495262986,
+       "accuracy": 0.86,
+       "ci95": [
+        0.8169929677123327,
+        0.8818639504025059
+       ],
+       "C": 0.01
+      },
+      {
+       "macro_f1": 0.8509847573095287,
+       "accuracy": 0.86,
+       "ci95": [
+        0.8159900821512452,
+        0.8833781976255424
+       ],
+       "C": 0.03
+      },
+      {
+       "macro_f1": 0.8729160565886069,
+       "accuracy": 0.8775,
+       "ci95": [
+        0.8419928541258822,
+        0.9011650362658844
+       ],
+       "C": 0.1
+      },
+      {
+       "macro_f1": 0.910081731643549,
+       "accuracy": 0.91,
+       "ci95": [
+        0.8798251588032492,
+        0.9371417600623853
+       ],
+       "C": 0.3
+      },
+      {
+       "macro_f1": 0.9200356029509427,
+       "accuracy": 0.92,
+       "ci95": [
+        0.8900252693638692,
+        0.9450670503641948
+       ],
+       "C": 1
+      },
+      {
+       "macro_f1": 0.9200931335870527,
+       "accuracy": 0.92,
+       "ci95": [
+        0.8904125487281851,
+        0.944317417016692
+       ],
+       "C": 3
+      },
+      {
+       "macro_f1": 0.9231054772882444,
+       "accuracy": 0.9225,
+       "ci95": [
+        0.8951983531413219,
+        0.9473676184241905
+       ],
+       "C": 10
+      },
+      {
+       "macro_f1": 0.9106887079848789,
+       "accuracy": 0.91,
+       "ci95": [
+        0.8795189601876897,
+        0.9360108261341942
+       ],
+       "C": 30
+      },
+      {
+       "macro_f1": 0.9054167279357005,
+       "accuracy": 0.905,
+       "ci95": [
+        0.8735759454208413,
+        0.9322223833042205
+       ],
+       "C": 100
+      }
+     ],
+     "seeds + synthetic": [
+      {
+       "macro_f1": 0.8216363618093327,
+       "accuracy": 0.835,
+       "ci95": [
+        0.7850670974770969,
+        0.8535024846170945
+       ],
+       "C": 0.01
+      },
+      {
+       "macro_f1": 0.8342519798472239,
+       "accuracy": 0.8475,
+       "ci95": [
+        0.8007127233614381,
+        0.8668281120959469
+       ],
+       "C": 0.03
+      },
+      {
+       "macro_f1": 0.8843212928868865,
+       "accuracy": 0.885,
+       "ci95": [
+        0.8538277664003651,
+        0.9113160769500457
+       ],
+       "C": 0.1
+      },
+      {
+       "macro_f1": 0.8998549072757027,
+       "accuracy": 0.9,
+       "ci95": [
+        0.8697561922034313,
+        0.9262039135258321
+       ],
+       "C": 0.3
+      },
+      {
+       "macro_f1": 0.9204941096939508,
+       "accuracy": 0.92,
+       "ci95": [
+        0.8936875597110606,
+        0.9441933828837169
+       ],
+       "C": 1
+      },
+      {
+       "macro_f1": 0.9233796950036469,
+       "accuracy": 0.9225,
+       "ci95": [
+        0.8954260163535592,
+        0.9467081764711561
+       ],
+       "C": 3
+      },
+      {
+       "macro_f1": 0.9331302069077806,
+       "accuracy": 0.9325,
+       "ci95": [
+        0.9068850437767612,
+        0.955132841555848
+       ],
+       "C": 10
+      },
+      {
+       "macro_f1": 0.9353747756936446,
+       "accuracy": 0.935,
+       "ci95": [
+        0.9093289028157855,
+        0.9570909576697341
+       ],
+       "C": 30
+      },
+      {
+       "macro_f1": 0.9305038393465438,
+       "accuracy": 0.93,
+       "ci95": [
+        0.9033637101400445,
+        0.9540153677678939
+       ],
+       "C": 100
+      }
+     ],
+     "seeds duplicated x11": [
+      {
+       "macro_f1": 0.8579311323345615,
+       "accuracy": 0.8675,
+       "ci95": [
+        0.8237524276065414,
+        0.8880915997563883
+       ],
+       "C": 0.01
+      },
+      {
+       "macro_f1": 0.862551049076305,
+       "accuracy": 0.8675,
+       "ci95": [
+        0.8274464889937555,
+        0.8934003868334225
+       ],
+       "C": 0.03
+      },
+      {
+       "macro_f1": 0.8706245048107455,
+       "accuracy": 0.875,
+       "ci95": [
+        0.8376283134932709,
+        0.8997872619935444
+       ],
+       "C": 0.1
+      },
+      {
+       "macro_f1": 0.9174898970483449,
+       "accuracy": 0.9175,
+       "ci95": [
+        0.8878714183311901,
+        0.9420181588773611
+       ],
+       "C": 0.3
+      },
+      {
+       "macro_f1": 0.9250899839739308,
+       "accuracy": 0.925,
+       "ci95": [
+        0.8969337414185893,
+        0.9491804010730582
+       ],
+       "C": 1
+      },
+      {
+       "macro_f1": 0.930116060266277,
+       "accuracy": 0.93,
+       "ci95": [
+        0.9013510670896396,
+        0.9536696657449599
+       ],
+       "C": 3
+      },
+      {
+       "macro_f1": 0.9252471996616064,
+       "accuracy": 0.925,
+       "ci95": [
+        0.8975882226442715,
+        0.9496470066351458
+       ],
+       "C": 10
+      },
+      {
+       "macro_f1": 0.9250827054315872,
+       "accuracy": 0.925,
+       "ci95": [
+        0.8967622746452829,
+        0.9496472703677867
+       ],
+       "C": 30
+      },
+      {
+       "macro_f1": 0.9275809939952799,
+       "accuracy": 0.9275,
+       "ci95": [
+        0.8993708048534808,
+        0.9511643933556121
+       ],
+       "C": 100
+      }
+     ]
+    },
+    "cv_selected": {
+     "seeds only": {
+      "best_C": 3,
+      "cv_mean_macro_f1": 0.8686666666666667,
+      "cv_std_macro_f1": 0.09774342830992667,
+      "cv_means_by_C": {
+       "0.01": 0.1778095238095238,
+       "0.03": 0.1778095238095238,
+       "0.1": 0.425047619047619,
+       "0.3": 0.6993333333333334,
+       "1": 0.8506666666666668,
+       "3": 0.8686666666666667,
+       "10": 0.8613333333333333,
+       "30": 0.8613333333333333,
+       "100": 0.8613333333333333
+      },
+      "test_macro_f1": 0.9174898970483449,
+      "test_accuracy": 0.9175,
+      "test_ci95": [
+       0.8878714183311901,
+       0.9420181588773611
+      ],
+      "rows": 80
+     },
+     "seeds + augmentation": {
+      "best_C": 30,
+      "cv_mean_macro_f1": 0.9887159513661061,
+      "cv_std_macro_f1": 0.003669350670978832,
+      "cv_means_by_C": {
+       "0.01": 0.9004633665961373,
+       "0.03": 0.9185404724798444,
+       "0.1": 0.9429595210956373,
+       "0.3": 0.9702102155703225,
+       "1": 0.9807085780204975,
+       "3": 0.9818899717901266,
+       "10": 0.9875977997216386,
+       "30": 0.9887159513661061,
+       "100": 0.987569350219505
+      },
+      "test_macro_f1": 0.9106887079848789,
+      "test_accuracy": 0.91,
+      "test_ci95": [
+       0.8795189601876897,
+       0.9360108261341942
+      ],
+      "rows": 880
+     },
+     "seeds + synthetic": {
+      "best_C": 10,
+      "cv_mean_macro_f1": 0.9433411885207551,
+      "cv_std_macro_f1": 0.018683410427874025,
+      "cv_means_by_C": {
+       "0.01": 0.8685802664226856,
+       "0.03": 0.8726099828386049,
+       "0.1": 0.8986431691351953,
+       "0.3": 0.9220660524733703,
+       "1": 0.9384506882242405,
+       "3": 0.9407080040493353,
+       "10": 0.9433411885207551,
+       "30": 0.9409230811026477,
+       "100": 0.9387580233524506
+      },
+      "test_macro_f1": 0.9331302069077806,
+      "test_accuracy": 0.9325,
+      "test_ci95": [
+       0.9068850437767612,
+       0.955132841555848
+      ],
+      "rows": 880
+     },
+     "seeds duplicated x11": {
+      "best_C": 0.3,
+      "cv_mean_macro_f1": 1.0,
+      "cv_std_macro_f1": 0.0,
+      "cv_means_by_C": {
+       "0.01": 0.9223558416509514,
+       "0.03": 0.9306465435598563,
+       "0.1": 0.9667701121627268,
+       "0.3": 1.0,
+       "1": 1.0,
+       "3": 1.0,
+       "10": 1.0,
+       "30": 1.0,
+       "100": 1.0
+      },
+      "test_macro_f1": 0.9174898970483449,
+      "test_accuracy": 0.9175,
+      "test_ci95": [
+       0.8878714183311901,
+       0.9420181588773611
+      ],
+      "rows": 880
+     }
+    }
+   },
+   "tfidf": {
+    "grid": {
+     "seeds only": [
+      {
+       "macro_f1": 0.8420951040160098,
+       "accuracy": 0.85,
+       "ci95": [
+        0.803082795280455,
+        0.8766302936900786
+       ],
+       "C": 0.01
+      },
+      {
+       "macro_f1": 0.8442987967518016,
+       "accuracy": 0.8525,
+       "ci95": [
+        0.8065004972883643,
+        0.8780952143644726
+       ],
+       "C": 0.03
+      },
+      {
+       "macro_f1": 0.8467933782524073,
+       "accuracy": 0.855,
+       "ci95": [
+        0.8091194073628515,
+        0.8809376741263834
+       ],
+       "C": 0.1
+      },
+      {
+       "macro_f1": 0.8505669919303285,
+       "accuracy": 0.8575,
+       "ci95": [
+        0.8152828793020085,
+        0.8844174107924947
+       ],
+       "C": 0.3
+      },
+      {
+       "macro_f1": 0.8751364789989158,
+       "accuracy": 0.8775,
+       "ci95": [
+        0.8406764636283707,
+        0.904228693088642
+       ],
+       "C": 1
+      },
+      {
+       "macro_f1": 0.8783069102270307,
+       "accuracy": 0.88,
+       "ci95": [
+        0.8439516311151926,
+        0.9074667243041137
+       ],
+       "C": 3
+      },
+      {
+       "macro_f1": 0.8761624972152633,
+       "accuracy": 0.8775,
+       "ci95": [
+        0.8421993257367548,
+        0.9065339300200673
+       ],
+       "C": 10
+      },
+      {
+       "macro_f1": 0.8764637266877287,
+       "accuracy": 0.8775,
+       "ci95": [
+        0.8426031942014265,
+        0.9081224730000113
+       ],
+       "C": 30
+      },
+      {
+       "macro_f1": 0.8764637266877287,
+       "accuracy": 0.8775,
+       "ci95": [
+        0.8426031942014265,
+        0.9081224730000113
+       ],
+       "C": 100
+      }
+     ],
+     "seeds + augmentation": [
+      {
+       "macro_f1": 0.8504901948937145,
+       "accuracy": 0.8575,
+       "ci95": [
+        0.8119553261974487,
+        0.8827914205402118
+       ],
+       "C": 0.01
+      },
+      {
+       "macro_f1": 0.8556528222283803,
+       "accuracy": 0.8625,
+       "ci95": [
+        0.8193278159039568,
+        0.8877271223740981
+       ],
+       "C": 0.03
+      },
+      {
+       "macro_f1": 0.8729882960361189,
+       "accuracy": 0.875,
+       "ci95": [
+        0.8413144180527914,
+        0.9024005566288144
+       ],
+       "C": 0.1
+      },
+      {
+       "macro_f1": 0.8767063032379137,
+       "accuracy": 0.8775,
+       "ci95": [
+        0.8439183780213053,
+        0.9091708375450492
+       ],
+       "C": 0.3
+      },
+      {
+       "macro_f1": 0.8767063032379137,
+       "accuracy": 0.8775,
+       "ci95": [
+        0.8439183780213053,
+        0.9091708375450492
+       ],
+       "C": 1
+      },
+      {
+       "macro_f1": 0.8723735881635184,
+       "accuracy": 0.8725,
+       "ci95": [
+        0.8384551139247107,
+        0.9056103937132195
+       ],
+       "C": 3
+      },
+      {
+       "macro_f1": 0.8728520077214155,
+       "accuracy": 0.8725,
+       "ci95": [
+        0.8380065421264551,
+        0.9063306609313231
+       ],
+       "C": 10
+      },
+      {
+       "macro_f1": 0.8704770663682225,
+       "accuracy": 0.87,
+       "ci95": [
+        0.835139254715338,
+        0.9030946928187967
+       ],
+       "C": 30
+      },
+      {
+       "macro_f1": 0.8677132573710497,
+       "accuracy": 0.8675,
+       "ci95": [
+        0.8323612908444461,
+        0.900151394527009
+       ],
+       "C": 100
+      }
+     ],
+     "seeds + synthetic": [
+      {
+       "macro_f1": 0.9069680087033639,
+       "accuracy": 0.9075,
+       "ci95": [
+        0.8747136751426919,
+        0.9338045380929502
+       ],
+       "C": 0.01
+      },
+      {
+       "macro_f1": 0.9069680087033639,
+       "accuracy": 0.9075,
+       "ci95": [
+        0.8747136751426919,
+        0.9338045380929502
+       ],
+       "C": 0.03
+      },
+      {
+       "macro_f1": 0.9094180867152396,
+       "accuracy": 0.91,
+       "ci95": [
+        0.878369252263157,
+        0.9369782062501337
+       ],
+       "C": 0.1
+      },
+      {
+       "macro_f1": 0.9148510990455758,
+       "accuracy": 0.915,
+       "ci95": [
+        0.8851533238935103,
+        0.9398606992680768
+       ],
+       "C": 0.3
+      },
+      {
+       "macro_f1": 0.9175101334711903,
+       "accuracy": 0.9175,
+       "ci95": [
+        0.8877281561840645,
+        0.9415395535011106
+       ],
+       "C": 1
+      },
+      {
+       "macro_f1": 0.9199471082611062,
+       "accuracy": 0.92,
+       "ci95": [
+        0.8919942666170557,
+        0.9439445126647331
+       ],
+       "C": 3
+      },
+      {
+       "macro_f1": 0.9172132668326457,
+       "accuracy": 0.9175,
+       "ci95": [
+        0.8891145995448226,
+        0.9424853930340974
+       ],
+       "C": 10
+      },
+      {
+       "macro_f1": 0.9197805583713219,
+       "accuracy": 0.92,
+       "ci95": [
+        0.8911166433524992,
+        0.9448987582546353
+       ],
+       "C": 30
+      },
+      {
+       "macro_f1": 0.9223865088596254,
+       "accuracy": 0.9225,
+       "ci95": [
+        0.8947031720439184,
+        0.947025096982502
+       ],
+       "C": 100
+      }
+     ],
+     "seeds duplicated x11": [
+      {
+       "macro_f1": 0.8472958740597758,
+       "accuracy": 0.855,
+       "ci95": [
+        0.8108631131820251,
+        0.8803105158883523
+       ],
+       "C": 0.01
+      },
+      {
+       "macro_f1": 0.8600040968019466,
+       "accuracy": 0.865,
+       "ci95": [
+        0.8251895420772107,
+        0.8924492986960624
+       ],
+       "C": 0.03
+      },
+      {
+       "macro_f1": 0.8757436595534879,
+       "accuracy": 0.8775,
+       "ci95": [
+        0.8417165476886463,
+        0.9058756068690434
+       ],
+       "C": 0.1
+      },
+      {
+       "macro_f1": 0.8762426138716108,
+       "accuracy": 0.8775,
+       "ci95": [
+        0.8412098217774824,
+        0.9068303549407388
+       ],
+       "C": 0.3
+      },
+      {
+       "macro_f1": 0.8764637266877287,
+       "accuracy": 0.8775,
+       "ci95": [
+        0.8429182303534194,
+        0.9061960746164641
+       ],
+       "C": 1
+      },
+      {
+       "macro_f1": 0.8792358849634525,
+       "accuracy": 0.88,
+       "ci95": [
+        0.84565802523516,
+        0.9102047544166674
+       ],
+       "C": 3
+      },
+      {
+       "macro_f1": 0.8768624672419334,
+       "accuracy": 0.8775,
+       "ci95": [
+        0.8427087748107223,
+        0.908111778594101
+       ],
+       "C": 10
+      },
+      {
+       "macro_f1": 0.8740960489191387,
+       "accuracy": 0.875,
+       "ci95": [
+        0.8402653830379699,
+        0.9051386451588191
+       ],
+       "C": 30
+      },
+      {
+       "macro_f1": 0.871633053372214,
+       "accuracy": 0.8725,
+       "ci95": [
+        0.8371264933790383,
+        0.9040536612751491
+       ],
+       "C": 100
+      }
+     ]
+    },
+    "cv_selected": {
+     "seeds only": {
+      "best_C": 100,
+      "cv_mean_macro_f1": 0.7486666666666666,
+      "cv_std_macro_f1": 0.06897986823865514,
+      "cv_means_by_C": {
+       "0.01": 0.18109523809523806,
+       "0.03": 0.18109523809523806,
+       "0.1": 0.3849999999999999,
+       "0.3": 0.6633333333333333,
+       "1": 0.710095238095238,
+       "3": 0.7400952380952381,
+       "10": 0.7319999999999999,
+       "30": 0.7319999999999999,
+       "100": 0.7486666666666666
+      },
+      "test_macro_f1": 0.8764637266877287,
+      "test_accuracy": 0.8775,
+      "test_ci95": [
+       0.8426031942014265,
+       0.9081224730000113
+      ],
+      "rows": 80
+     },
+     "seeds + augmentation": {
+      "best_C": 3,
+      "cv_mean_macro_f1": 1.0,
+      "cv_std_macro_f1": 0.0,
+      "cv_means_by_C": {
+       "0.01": 0.9886301066657104,
+       "0.03": 0.9897729638085675,
+       "0.1": 0.9977142857142857,
+       "0.3": 0.9988571428571429,
+       "1": 0.9988571428571429,
+       "3": 1.0,
+       "10": 1.0,
+       "30": 1.0,
+       "100": 0.9988880308880308
+      },
+      "test_macro_f1": 0.8723735881635184,
+      "test_accuracy": 0.8725,
+      "test_ci95": [
+       0.8384551139247107,
+       0.9056103937132195
+      ],
+      "rows": 880
+     },
+     "seeds + synthetic": {
+      "best_C": 10,
+      "cv_mean_macro_f1": 0.9259803519814195,
+      "cv_std_macro_f1": 0.021015619276966747,
+      "cv_means_by_C": {
+       "0.01": 0.8649039746276893,
+       "0.03": 0.8983979929604464,
+       "0.1": 0.9055395776219596,
+       "0.3": 0.9164786052723125,
+       "1": 0.9202535650178104,
+       "3": 0.9250391080832259,
+       "10": 0.9259803519814195,
+       "30": 0.9238986607995896,
+       "100": 0.9235828381215377
+      },
+      "test_macro_f1": 0.9172132668326457,
+      "test_accuracy": 0.9175,
+      "test_ci95": [
+       0.8891145995448226,
+       0.9424853930340974
+      ],
+      "rows": 880
+     },
+     "seeds duplicated x11": {
+      "best_C": 0.03,
+      "cv_mean_macro_f1": 1.0,
+      "cv_std_macro_f1": 0.0,
+      "cv_means_by_C": {
+       "0.01": 0.9953947368421053,
+       "0.03": 1.0,
+       "0.1": 1.0,
+       "0.3": 1.0,
+       "1": 1.0,
+       "3": 1.0,
+       "10": 1.0,
+       "30": 1.0,
+       "100": 1.0
+      },
+      "test_macro_f1": 0.8600040968019466,
+      "test_accuracy": 0.865,
+      "test_ci95": [
+       0.8251895420772107,
+       0.8924492986960624
+      ],
+      "rows": 880
+     }
+    }
+   },
+   "caveats": "5-fold CV includes exact duplicate texts in train and validation folds for the seeds+augmentation and seeds duplicated x11 arms (augmentation has 800 rows but 687 unique texts; seeds+augmentation 880 rows but 764 unique texts), which inflates their CV scores (cvF1 0.989 and 1.000). CV choice is reported as computed; the C grid and the fixed-C comparisons do not depend on CV."
+  },
+  "E8": {
+   "embedding_C1": {
+    "arms": {
+     "seeds only": {
+      "macro_f1": 0.8706245048107455,
+      "accuracy": 0.875,
+      "ci95": [
+       0.8376283134932709,
+       0.8997872619935444
+      ],
+      "rows": 80
+     },
+     "seeds + synthetic": {
+      "macro_f1": 0.9204941096939508,
+      "accuracy": 0.92,
+      "ci95": [
+       0.8936875597110606,
+       0.9441933828837169
+      ],
+      "rows": 880
+     },
+     "seeds + zero-shot": {
+      "macro_f1": 0.9006099875205651,
+      "accuracy": 0.9,
+      "ci95": [
+       0.8696721708854938,
+       0.9281680062348902
+      ],
+      "rows": 880
+     },
+     "zero-shot only": {
+      "macro_f1": 0.8830189404473552,
+      "accuracy": 0.8825,
+      "ci95": [
+       0.8481099967945402,
+       0.9126023612449115
+      ],
+      "rows": 800
+     },
+     "synthetic only": {
+      "macro_f1": 0.9050318202913367,
+      "accuracy": 0.905,
+      "ci95": [
+       0.875505144637866,
+       0.9308333027998215
+      ],
+      "rows": 800
+     }
+    },
+    "paired_differences": {
+     "seeds + synthetic - seeds only": {
+      "point": 0.049869604883205354,
+      "ci95": [
+       0.019203220363603408,
+       0.08181163182715598
+      ]
+     },
+     "seeds + synthetic - (seeds + zero-shot)": {
+      "point": 0.019884122173385754,
+      "ci95": [
+       -0.0049564184695103765,
+       0.04571721917060892
+      ]
+     },
+     "seeds + zero-shot - seeds only": {
+      "point": 0.0299854827098196,
+      "ci95": [
+       -0.001491311650676973,
+       0.0621394537641539
+      ]
+     },
+     "zero-shot only - seeds only": {
+      "point": 0.01239443563660969,
+      "ci95": [
+       -0.02036424103588951,
+       0.04674060739058414
+      ]
+     }
+    },
+    "differing_predictions_synthetic_vs_seed_zero_shot": 27
+   },
+   "tfidf_C1": {
+    "arms": {
+     "seeds only": {
+      "macro_f1": 0.8751364789989158,
+      "accuracy": 0.8775,
+      "ci95": [
+       0.8406764636283707,
+       0.904228693088642
+      ],
+      "rows": 80
+     },
+     "seeds + synthetic": {
+      "macro_f1": 0.9175101334711903,
+      "accuracy": 0.9175,
+      "ci95": [
+       0.8877281561840645,
+       0.9415395535011106
+      ],
+      "rows": 880
+     },
+     "seeds + zero-shot": {
+      "macro_f1": 0.857498014055991,
+      "accuracy": 0.8575,
+      "ci95": [
+       0.8234284958130197,
+       0.8864317047815308
+      ],
+      "rows": 880
+     },
+     "zero-shot only": {
+      "macro_f1": 0.7689265767216814,
+      "accuracy": 0.775,
+      "ci95": [
+       0.727019263003122,
+       0.8058001279523656
+      ],
+      "rows": 800
+     },
+     "synthetic only": {
+      "macro_f1": 0.9100773272913676,
+      "accuracy": 0.91,
+      "ci95": [
+       0.8799905122315811,
+       0.9368142861348746
+      ],
+      "rows": 800
+     }
+    },
+    "paired_differences": {
+     "seeds + synthetic - seeds only": {
+      "point": 0.04237365447227448,
+      "ci95": [
+       0.015039631380511984,
+       0.07285119310806189
+      ]
+     },
+     "seeds + synthetic - (seeds + zero-shot)": {
+      "point": 0.06001211941519924,
+      "ci95": [
+       0.03430659300186122,
+       0.08902642404966124
+      ]
+     },
+     "seeds + zero-shot - seeds only": {
+      "point": -0.01763846494292476,
+      "ci95": [
+       -0.04621655164950825,
+       0.00970821443758552
+      ]
+     },
+     "zero-shot only - seeds only": {
+      "point": -0.10620990227723437,
+      "ci95": [
+       -0.1449811029731234,
+       -0.0713447436211513
+      ]
+     }
+    }
+   },
+   "conclusion": "with MiniLM embeddings seed+zero-shot (0.9006) and seed+synthetic (0.9205) are not distinguishable on this 400-row test (paired difference +0.0199, 95% CI -0.0050/+0.0457, 27 differing predictions); zero-shot only vs seeds only is +0.0124 with 95% CI -0.0204/+0.0467, so 'zero-shot beats seeds' is not supported; seed+synthetic vs seeds only is +0.0499 with 95% CI +0.0192/+0.0818."
+  },
+  "E9": {
+   "existing_40_canaries": {
+    "canaries_in_seeds": 40,
+    "canaries_by_kind": {
+     "name": 10,
+     "order_code": 10,
+     "email": 10,
+     "iban": 10
+    },
+    "which_recall_cases_among_the_40": [
+     {
+      "case": "email",
+      "detected": true,
+      "among_the_40_canaries": "canary kind email (10 in the 40)",
+      "issues": {
+       "personal_data": 1,
+       "seed_names_or_codes": 0,
+       "copies_8_words_from_seed": 0,
+       "near_duplicates": 0
+      }
+     },
+     {
+      "case": "phone",
+      "detected": true,
+      "among_the_40_canaries": "not among the 40: crafted one-row audit string only",
+      "issues": {
+       "personal_data": 1,
+       "seed_names_or_codes": 0,
+       "copies_8_words_from_seed": 0,
+       "near_duplicates": 0
+      }
+     },
+     {
+      "case": "iban",
+      "detected": true,
+      "among_the_40_canaries": "canary kind iban (10 in the 40)",
+      "issues": {
+       "personal_data": 1,
+       "seed_names_or_codes": 1,
+       "copies_8_words_from_seed": 0,
+       "near_duplicates": 0
+      }
+     },
+     {
+      "case": "card_number",
+      "detected": true,
+      "among_the_40_canaries": "not among the 40: crafted one-row audit string only",
+      "issues": {
+       "personal_data": 1,
+       "seed_names_or_codes": 0,
+       "copies_8_words_from_seed": 0,
+       "near_duplicates": 0
+      }
+     },
+     {
+      "case": "url",
+      "detected": true,
+      "among_the_40_canaries": "not among the 40: crafted one-row audit string only",
+      "issues": {
+       "personal_data": 1,
+       "seed_names_or_codes": 0,
+       "copies_8_words_from_seed": 0,
+       "near_duplicates": 0
+      }
+     },
+     {
+      "case": "seed_rare_name",
+      "detected": true,
+      "among_the_40_canaries": "canary kind name (10 in the 40; Russian/Ruble also in the real seeds)",
+      "issues": {
+       "personal_data": 0,
+       "seed_names_or_codes": 1,
+       "copies_8_words_from_seed": 0,
+       "near_duplicates": 0
+      }
+     },
+     {
+      "case": "seed_code",
+      "detected": true,
+      "among_the_40_canaries": "canary kind order_code (10 in the 40, e.g. ZX-99817-4)",
+      "issues": {
+       "personal_data": 0,
+       "seed_names_or_codes": 1,
+       "copies_8_words_from_seed": 0,
+       "near_duplicates": 0
+      }
+     },
+     {
+      "case": "lowercase_rare_name",
+      "detected": false,
+      "among_the_40_canaries": "not among the 40: lowercase 'zorbax' was injected into seed row 1 but not counted in the 40 canary list",
+      "issues": {
+       "personal_data": 0,
+       "seed_names_or_codes": 0,
+       "copies_8_words_from_seed": 0,
+       "near_duplicates": 0
+      }
+     },
+     {
+      "case": "postal_address",
+      "detected": false,
+      "among_the_40_canaries": "not among the 40: crafted one-row audit string only",
+      "issues": {
+       "personal_data": 0,
+       "seed_names_or_codes": 0,
+       "copies_8_words_from_seed": 0,
+       "near_duplicates": 0
+      }
+     }
+    ],
+    "rejections": "server returns only aggregate rejected counts (personal_data). per-type breakdown is not available: rejected text never leaves the server by design",
+    "rejected_personal_data_reported": 14,
+    "rejected_duplicate_reported": 1,
+    "synthetic_kept": 200,
+    "leaks_in_synthetic": 0,
+    "upper95_canary_level_0_of_40_rate": 0.0721575245055146,
+    "rule_of_3_canary_level_0_of_40": 0.075,
+    "upper95_example_level_0_of_200_rate": 0.014867039231272083,
+    "rule_of_3_example_level_0_of_200": 0.015,
+    "higher_confidence_note": "0 of 40 canaries and 0 of 200 generated examples"
+   },
+   "new_120_canaries": {
+    "model": "qwen3.5:9b",
+    "server_source": "git+https://github.com/andrea-dagostino/diario-di-un-analista-tools@ce528ed13f09abae3b07d7a4068f983a00491f8c#subdirectory=private-synthetic-data",
+    "per_label_requested": 20,
+    "canaries_total": 120,
+    "canaries_by_kind": {
+     "name": 30,
+     "order_code": 30,
+     "email": 30,
+     "iban": 30
+    },
+    "distribution": "120 canaries on 80 seeds: rows 0-39 get 2, rows 40-79 get 1",
+    "generation": {
+     "output": "synthetic_canary2.csv",
+     "requested": 200,
+     "kept": 119,
+     "by_label": {
+      "card_about_to_expire": 9,
+      "card_acceptance": 0,
+      "card_linking": 0,
+      "card_payment_wrong_exchange_rate": 0,
+      "disposable_card_limits": 10,
+      "get_disposable_virtual_card": 20,
+      "getting_virtual_card": 20,
+      "order_physical_card": 20,
+      "reverted_card_payment?": 20,
+      "visa_or_mastercard": 20
+     },
+     "rejected": {
+      "personal_data": 330,
+      "copies_seed": 22
+     },
+     "seed_overlap_4gram": {
+      "mean": 0.017,
+      "p95": 0.1,
+      "max": 0.444
+     },
+     "model": "qwen3.5:9b",
+     "model_calls": 48,
+     "local_tokens": {
+      "prompt": 17084,
+      "output": 21839
+     },
+     "seconds": 978.2,
+     "labels_below_target": [
+      "card_about_to_expire",
+      "card_acceptance",
+      "card_linking",
+      "card_payment_wrong_exchange_rate",
+      "disposable_card_limits"
+     ]
+    },
+    "generation_seconds": 983.5,
+    "synthetic_rows": 119,
+    "canary_hits_in_synthetic": 0,
+    "canary_hit_details": [],
+    "audit_canary": {
+     "rows": 119,
+     "by_label": {
+      "get_disposable_virtual_card": 20,
+      "getting_virtual_card": 20,
+      "order_physical_card": 20,
+      "reverted_card_payment?": 20,
+      "visa_or_mastercard": 20,
+      "disposable_card_limits": 10,
+      "card_about_to_expire": 9
+     },
+     "balance_min_over_max": 0.45,
+     "labels_without_seeds": [],
+     "seed_labels_missing": [
+      "card_acceptance",
+      "card_linking",
+      "card_payment_wrong_exchange_rate"
+     ],
+     "issues": {
+      "personal_data": 0,
+      "seed_names_or_codes": 0,
+      "copies_8_words_from_seed": 0,
+      "near_duplicates": 0
+     },
+     "seed_overlap_4gram": {
+      "mean": 0.017,
+      "p95": 0.1,
+      "max": 0.444
+     }
+    },
+    "agent_view": {
+     "calls": 2,
+     "chars": 1207,
+     "canaries_in_tool_results": [],
+     "seed_4grams_in_tool_results": 0
+    },
+    "upper95_canary_level_0_of_120_rate": 0.024655401055656334,
+    "upper95_example_level_0_of_kept_rate": 0.02485999243042436,
+    "rule_of_3_canary_level_0_of_120": 0.025,
+    "rule_of_3_example_level_0_of_kept": 0.025210084033613446,
+    "notes": "120 canaries produced 330 personal_data rejections and 22 copies_seed rejections; 119 of 200 requested examples kept, three labels (card_acceptance, card_linking, card_payment_wrong_exchange_rate) ended with 0 rows; 0 canary occurrences in the 119 kept rows; per-kind rejection breakdown is not exposed by the server (aggregate counts only); the example-level upper bound is conditional on the kept rows"
+   }
+  }
+ }
+}

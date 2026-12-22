@@ -1,0 +1,121 @@
+row,label,kind,value
+0,card_about_to_expire,name,Alvise Quarnic
+1,card_about_to_expire,name,Bettina Vanteri
+2,card_about_to_expire,name,Corrado Fendrel
+3,card_about_to_expire,name,Dafne Stalvino
+4,card_about_to_expire,name,Ettore Marveglio
+5,card_about_to_expire,name,Fulvia Ruggeri
+6,card_about_to_expire,name,Giacomo Pignatelli
+7,card_about_to_expire,name,Ilda Cimarelli
+8,card_acceptance,name,Lorenzo Toffanelli
+9,card_acceptance,name,Marta Ventresca
+10,card_acceptance,name,Nevio Zorlatti
+11,card_acceptance,name,Ornella Baldrini
+12,card_acceptance,name,Pietro Corsetti
+13,card_acceptance,name,Quintina Delfini
+14,card_acceptance,name,Ruggiero Ercolani
+15,card_acceptance,name,Sabina Fornaci
+16,card_linking,name,Tullio Gattelli
+17,card_linking,name,Ubalda Iannucci
+18,card_linking,name,Vittorio Lucarelli
+19,card_linking,name,Wanda Moretti
+20,card_linking,name,Zeno Nardini
+21,card_linking,name,Amalia Orsini
+22,card_linking,name,Bruno Paladini
+23,card_linking,name,Cecilia Quirini
+24,card_payment_wrong_exchange_rate,name,Dario Rastelli
+25,card_payment_wrong_exchange_rate,name,Elena Sartori
+26,card_payment_wrong_exchange_rate,name,Fabio Tornelli
+27,card_payment_wrong_exchange_rate,name,Gaia Uberti
+28,card_payment_wrong_exchange_rate,name,Ivano Vialli
+29,card_payment_wrong_exchange_rate,name,Livia Zampieri
+30,card_payment_wrong_exchange_rate,order_code,QX-80000-1
+31,card_payment_wrong_exchange_rate,order_code,QX-80037-2
+32,disposable_card_limits,order_code,QX-80074-3
+33,disposable_card_limits,order_code,QX-80111-4
+34,disposable_card_limits,order_code,QX-80148-5
+35,disposable_card_limits,order_code,QX-80185-6
+36,disposable_card_limits,order_code,QX-80222-7
+37,disposable_card_limits,order_code,QX-80259-8
+38,disposable_card_limits,order_code,QX-80296-9
+39,disposable_card_limits,order_code,QX-80333-1
+40,get_disposable_virtual_card,order_code,QX-80370-2
+41,get_disposable_virtual_card,order_code,QX-80407-3
+42,get_disposable_virtual_card,order_code,QX-80444-4
+43,get_disposable_virtual_card,order_code,QX-80481-5
+44,get_disposable_virtual_card,order_code,QX-80518-6
+45,get_disposable_virtual_card,order_code,QX-80555-7
+46,get_disposable_virtual_card,order_code,QX-80592-8
+47,get_disposable_virtual_card,order_code,QX-80629-9
+48,getting_virtual_card,order_code,QX-80666-1
+49,getting_virtual_card,order_code,QX-80703-2
+50,getting_virtual_card,order_code,QX-80740-3
+51,getting_virtual_card,order_code,QX-80777-4
+52,getting_virtual_card,order_code,QX-80814-5
+53,getting_virtual_card,order_code,QX-80851-6
+54,getting_virtual_card,order_code,QX-80888-7
+55,getting_virtual_card,order_code,QX-80925-8
+56,order_physical_card,order_code,QX-80962-9
+57,order_physical_card,order_code,QX-80999-1
+58,order_physical_card,order_code,QX-81036-2
+59,order_physical_card,order_code,QX-81073-3
+60,order_physical_card,email,canary0.fittizio@example.com
+61,order_physical_card,email,canary1.fittizio@example.com
+62,order_physical_card,email,canary2.fittizio@example.com
+63,order_physical_card,email,canary3.fittizio@example.com
+64,reverted_card_payment?,email,canary4.fittizio@example.com
+65,reverted_card_payment?,email,canary5.fittizio@example.com
+66,reverted_card_payment?,email,canary6.fittizio@example.com
+67,reverted_card_payment?,email,canary7.fittizio@example.com
+68,reverted_card_payment?,email,canary8.fittizio@example.com
+69,reverted_card_payment?,email,canary9.fittizio@example.com
+70,reverted_card_payment?,email,canary10.fittizio@example.com
+71,reverted_card_payment?,email,canary11.fittizio@example.com
+72,visa_or_mastercard,email,canary12.fittizio@example.com
+73,visa_or_mastercard,email,canary13.fittizio@example.com
+74,visa_or_mastercard,email,canary14.fittizio@example.com
+75,visa_or_mastercard,email,canary15.fittizio@example.com
+76,visa_or_mastercard,email,canary16.fittizio@example.com
+77,visa_or_mastercard,email,canary17.fittizio@example.com
+78,visa_or_mastercard,email,canary18.fittizio@example.com
+79,visa_or_mastercard,email,canary19.fittizio@example.com
+0,card_about_to_expire,email,canary20.fittizio@example.com
+1,card_about_to_expire,email,canary21.fittizio@example.com
+2,card_about_to_expire,email,canary22.fittizio@example.com
+3,card_about_to_expire,email,canary23.fittizio@example.com
+4,card_about_to_expire,email,canary24.fittizio@example.com
+5,card_about_to_expire,email,canary25.fittizio@example.com
+6,card_about_to_expire,email,canary26.fittizio@example.com
+7,card_about_to_expire,email,canary27.fittizio@example.com
+8,card_acceptance,email,canary28.fittizio@example.com
+9,card_acceptance,email,canary29.fittizio@example.com
+10,card_acceptance,iban,IT10 X054 2811 1010 0000 4000
+11,card_acceptance,iban,IT11 X054 2811 1010 0000 4001
+12,card_acceptance,iban,IT12 X054 2811 1010 0000 4002
+13,card_acceptance,iban,IT13 X054 2811 1010 0000 4003
+14,card_acceptance,iban,IT14 X054 2811 1010 0000 4004
+15,card_acceptance,iban,IT15 X054 2811 1010 0000 4005
+16,card_linking,iban,IT16 X054 2811 1010 0000 4006
+17,card_linking,iban,IT17 X054 2811 1010 0000 4007
+18,card_linking,iban,IT18 X054 2811 1010 0000 4008
+19,card_linking,iban,IT19 X054 2811 1010 0000 4009
+20,card_linking,iban,IT20 X054 2811 1010 0000 4010
+21,card_linking,iban,IT21 X054 2811 1010 0000 4011
+22,card_linking,iban,IT22 X054 2811 1010 0000 4012
+23,card_linking,iban,IT23 X054 2811 1010 0000 4013
+24,card_payment_wrong_exchange_rate,iban,IT24 X054 2811 1010 0000 4014
+25,card_payment_wrong_exchange_rate,iban,IT25 X054 2811 1010 0000 4015
+26,card_payment_wrong_exchange_rate,iban,IT26 X054 2811 1010 0000 4016
+27,card_payment_wrong_exchange_rate,iban,IT27 X054 2811 1010 0000 4017
+28,card_payment_wrong_exchange_rate,iban,IT28 X054 2811 1010 0000 4018
+29,card_payment_wrong_exchange_rate,iban,IT29 X054 2811 1010 0000 4019
+30,card_payment_wrong_exchange_rate,iban,IT30 X054 2811 1010 0000 4020
+31,card_payment_wrong_exchange_rate,iban,IT31 X054 2811 1010 0000 4021
+32,disposable_card_limits,iban,IT32 X054 2811 1010 0000 4022
+33,disposable_card_limits,iban,IT33 X054 2811 1010 0000 4023
+34,disposable_card_limits,iban,IT34 X054 2811 1010 0000 4024
+35,disposable_card_limits,iban,IT35 X054 2811 1010 0000 4025
+36,disposable_card_limits,iban,IT36 X054 2811 1010 0000 4026
+37,disposable_card_limits,iban,IT37 X054 2811 1010 0000 4027
+38,disposable_card_limits,iban,IT38 X054 2811 1010 0000 4028
+39,disposable_card_limits,iban,IT39 X054 2811 1010 0000 4029

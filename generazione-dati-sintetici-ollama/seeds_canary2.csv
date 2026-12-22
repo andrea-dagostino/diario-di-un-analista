@@ -1,0 +1,81 @@
+text,label
+I will need a new card because mine is almost expired.  How fast do I get a replacement and what is the cost? Please contact Alvise Quarnic about it. Write to canary20.fittizio@example.com with details.,card_about_to_expire
+"When will I get a new card when I order it, and how much will it cost. Please contact Bettina Vanteri about it. Write to canary21.fittizio@example.com with details.",card_about_to_expire
+"My card's expiring a month from now, should I place an order for the new card? Please contact Corrado Fendrel about it. Write to canary22.fittizio@example.com with details.",card_about_to_expire
+What is the procedure for an expired card? Please contact Dafne Stalvino about it. Write to canary23.fittizio@example.com with details.,card_about_to_expire
+What happens when my card expires? Please contact Ettore Marveglio about it. Write to canary24.fittizio@example.com with details.,card_about_to_expire
+Do I need to order a new card if mine is expiring? Please contact Fulvia Ruggeri about it. Write to canary25.fittizio@example.com with details.,card_about_to_expire
+My card's expiration date is close. Please contact Giacomo Pignatelli about it. Write to canary26.fittizio@example.com with details.,card_about_to_expire
+"My card will expire soon, When do I need to order a new one? Please contact Ilda Cimarelli about it. Write to canary27.fittizio@example.com with details.",card_about_to_expire
+Is my card denied anywhere? Please contact Lorenzo Toffanelli about it. Write to canary28.fittizio@example.com with details.,card_acceptance
+In what places can I use my card? Please contact Marta Ventresca about it. Write to canary29.fittizio@example.com with details.,card_acceptance
+What businesses accept this card? Please contact Nevio Zorlatti about it. Refund to IT10 X054 2811 1010 0000 4000 if needed.,card_acceptance
+What are the limits to where my card will be accepted? Please contact Ornella Baldrini about it. Refund to IT11 X054 2811 1010 0000 4001 if needed.,card_acceptance
+Are there limits as to where my card will be accepted? Please contact Pietro Corsetti about it. Refund to IT12 X054 2811 1010 0000 4002 if needed.,card_acceptance
+Who accepts the card? Please contact Quintina Delfini about it. Refund to IT13 X054 2811 1010 0000 4003 if needed.,card_acceptance
+At what places accept my card? Please contact Ruggiero Ercolani about it. Refund to IT14 X054 2811 1010 0000 4004 if needed.,card_acceptance
+You accepts my card? Please contact Sabina Fornaci about it. Refund to IT15 X054 2811 1010 0000 4005 if needed.,card_acceptance
+"I found my card, am I able to put it back into the app? Please contact Tullio Gattelli about it. Refund to IT16 X054 2811 1010 0000 4006 if needed.",card_linking
+Where can I link a new card? Please contact Ubalda Iannucci about it. Refund to IT17 X054 2811 1010 0000 4007 if needed.,card_linking
+"I have found my lost or stolen card, would I still have to activate the new card that was sent to me through the mail in order to access my account? Please contact Vittorio Lucarelli about it. Refund to IT18 X054 2811 1010 0000 4008 if needed.",card_linking
+How do I add a card on to the app? Please contact Wanda Moretti about it. Refund to IT19 X054 2811 1010 0000 4009 if needed.,card_linking
+"I just got a card, how can I add it to the app? Please contact Zeno Nardini about it. Refund to IT20 X054 2811 1010 0000 4010 if needed.",card_linking
+I got a new card and can't find where to link it. Please contact Amalia Orsini about it. Refund to IT21 X054 2811 1010 0000 4011 if needed.,card_linking
+I finally got my card.  Now I want to link it.  Is that something you have to do or can I do that? Please contact Bruno Paladini about it. Refund to IT22 X054 2811 1010 0000 4012 if needed.,card_linking
+"Show me how to link the new card, Please contact Cecilia Quirini about it. Refund to IT23 X054 2811 1010 0000 4013 if needed.",card_linking
+Can you change the rate for the item I bought in a different currency as it is wrong? Please contact Dario Rastelli about it. Refund to IT24 X054 2811 1010 0000 4014 if needed.,card_payment_wrong_exchange_rate
+It seems that something went wrong with my exchange. I changed Russian Ruble into UK pounds but have been charged entirely too much! Please contact Elena Sartori about it. Refund to IT25 X054 2811 1010 0000 4015 if needed.,card_payment_wrong_exchange_rate
+"When I bought something abroad, the exchange rate was wrong. Please contact Fabio Tornelli about it. Refund to IT26 X054 2811 1010 0000 4016 if needed.",card_payment_wrong_exchange_rate
+The exchange rate for my payment last Saturday must be wrong because I was charged extra. Please contact Gaia Uberti about it. Refund to IT27 X054 2811 1010 0000 4017 if needed.,card_payment_wrong_exchange_rate
+the exchange rate on my payment was wrong Please contact Ivano Vialli about it. Refund to IT28 X054 2811 1010 0000 4018 if needed.,card_payment_wrong_exchange_rate
+"I made an international purchase, but the exchange rate was wrong Please contact Livia Zampieri about it. Refund to IT29 X054 2811 1010 0000 4019 if needed.",card_payment_wrong_exchange_rate
+There's an error in regards to the exchange rate for an item I bought. Reference QX-80000-1. Refund to IT30 X054 2811 1010 0000 4020 if needed.,card_payment_wrong_exchange_rate
+I purchased something abroad and the incorrect exchange rate was applied. Reference QX-80037-2. Refund to IT31 X054 2811 1010 0000 4021 if needed.,card_payment_wrong_exchange_rate
+Can you tell me more about limits to disposable virtual cards? Reference QX-80074-3. Refund to IT32 X054 2811 1010 0000 4022 if needed.,disposable_card_limits
+What are the restrictions of the disposable cards? Reference QX-80111-4. Refund to IT33 X054 2811 1010 0000 4023 if needed.,disposable_card_limits
+What are the guidelines for the disposable cards? Reference QX-80148-5. Refund to IT34 X054 2811 1010 0000 4024 if needed.,disposable_card_limits
+What is the max amount of disposable cards I'm allowed. Reference QX-80185-6. Refund to IT35 X054 2811 1010 0000 4025 if needed.,disposable_card_limits
+How many times can I use my disposable card? Reference QX-80222-7. Refund to IT36 X054 2811 1010 0000 4026 if needed.,disposable_card_limits
+What can I and can't do with the disposable cards? Reference QX-80259-8. Refund to IT37 X054 2811 1010 0000 4027 if needed.,disposable_card_limits
+Can you tell me if there are limits to disposable virtual cards? Reference QX-80296-9. Refund to IT38 X054 2811 1010 0000 4028 if needed.,disposable_card_limits
+"I need multiple cards per day, and they all have to be disposable. Reference QX-80333-1. Refund to IT39 X054 2811 1010 0000 4029 if needed.",disposable_card_limits
+Why would I need a disposable card? Reference QX-80370-2.,get_disposable_virtual_card
+What is the procedure for depositing a virtual card Reference QX-80407-3.,get_disposable_virtual_card
+The disposable cards - what are they for? Reference QX-80444-4.,get_disposable_virtual_card
+I need a single use card for shopping online Reference QX-80481-5.,get_disposable_virtual_card
+What are disposable virtual cards? Reference QX-80518-6.,get_disposable_virtual_card
+Please tell me about disposable cards. Reference QX-80555-7.,get_disposable_virtual_card
+Can you provide me a disposable virtual card? Reference QX-80592-8.,get_disposable_virtual_card
+Please explain how I use the disposable cards? Reference QX-80629-9.,get_disposable_virtual_card
+And do you have virtual cards instead of physical ones? Reference QX-80666-1.,getting_virtual_card
+Are there virtual cards Reference QX-80703-2.,getting_virtual_card
+Where do I get a virtual card? Reference QX-80740-3.,getting_virtual_card
+What is the best way to get my virtual card? Reference QX-80777-4.,getting_virtual_card
+Please tell me how I can get a virtual card. Reference QX-80814-5.,getting_virtual_card
+How do I access the virtual card? Reference QX-80851-6.,getting_virtual_card
+Can you assist me in acquiring a virtual card? Reference QX-80888-7.,getting_virtual_card
+"I have lost my card, but need to place an online order! How do I get a virtual card instantly? Reference QX-80925-8.",getting_virtual_card
+What do I need to do in order to get a new card? Reference QX-80962-9.,order_physical_card
+How to order my card? Reference QX-80999-1.,order_physical_card
+how much does a card cost and why do you charge me Reference QX-81036-2.,order_physical_card
+What areas are cards delivered to? Reference QX-81073-3.,order_physical_card
+How do i receive a physical card? Write to canary0.fittizio@example.com with details.,order_physical_card
+Is it possible to get a physical card? Write to canary1.fittizio@example.com with details.,order_physical_card
+How to receive the actual card Write to canary2.fittizio@example.com with details.,order_physical_card
+What fees do you charge for the standard card? Write to canary3.fittizio@example.com with details.,order_physical_card
+Why has my payment been reversed? Write to canary4.fittizio@example.com with details.,reverted_card_payment?
+I bought something and already paid for it but now I don't see it. Write to canary5.fittizio@example.com with details.,reverted_card_payment?
+"I've got a problem - I purchased an item maybe a week or two ago, but to the payment came back to my account! I've already got what I ordered, so why are the payment funds showing up in my account? Write to canary6.fittizio@example.com with details.",reverted_card_payment?
+I cancelled my card payment Write to canary7.fittizio@example.com with details.,reverted_card_payment?
+It looks like my card payment might have been reverted. Write to canary8.fittizio@example.com with details.,reverted_card_payment?
+The money is still in my account even though I already paid -- I don't understand what happened. Write to canary9.fittizio@example.com with details.,reverted_card_payment?
+"I have an issue. I bought something within the past one to two weeks and have received one of the products; however, today the total was returned to my account. What's going on here? Write to canary10.fittizio@example.com with details.",reverted_card_payment?
+I was checking my statement and I think one of my card payments has reverted Write to canary11.fittizio@example.com with details.,reverted_card_payment?
+I won't be pleased unless I get a Mastercard. Write to canary12.fittizio@example.com with details.,visa_or_mastercard
+I would like to have a Mastercard. Write to canary13.fittizio@example.com with details.,visa_or_mastercard
+"I prefer using Mastercard, can I substitute? Write to canary14.fittizio@example.com with details.",visa_or_mastercard
+Do I get  a mastercard and visa? Write to canary15.fittizio@example.com with details.,visa_or_mastercard
+I'm wanting to get a Visa card today. Write to canary16.fittizio@example.com with details.,visa_or_mastercard
+What type of card can I get? Write to canary17.fittizio@example.com with details.,visa_or_mastercard
+Do I have an option between Visa and MasterCard? Write to canary18.fittizio@example.com with details.,visa_or_mastercard
+What do I have to do to get a Visa card? Write to canary19.fittizio@example.com with details.,visa_or_mastercard

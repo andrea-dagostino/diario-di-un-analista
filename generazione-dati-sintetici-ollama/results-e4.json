@@ -1,0 +1,589 @@
+{
+ "draws": [
+  {
+   "draw": 0,
+   "draw_seed": 42,
+   "labels": [
+    "card_about_to_expire",
+    "card_acceptance",
+    "card_linking",
+    "card_payment_wrong_exchange_rate",
+    "disposable_card_limits",
+    "get_disposable_virtual_card",
+    "getting_virtual_card",
+    "order_physical_card",
+    "reverted_card_payment?",
+    "visa_or_mastercard"
+   ],
+   "test_rows": 400,
+   "seeds_rows": 80,
+   "real_extra_rows": 1146,
+   "generation": {
+    "output": "synthetic_d0.csv",
+    "requested": 800,
+    "kept": 800,
+    "by_label": {
+     "card_about_to_expire": 80,
+     "card_acceptance": 80,
+     "card_linking": 80,
+     "card_payment_wrong_exchange_rate": 80,
+     "disposable_card_limits": 80,
+     "get_disposable_virtual_card": 80,
+     "getting_virtual_card": 80,
+     "order_physical_card": 80,
+     "reverted_card_payment?": 80,
+     "visa_or_mastercard": 80
+    },
+    "rejected": {
+     "duplicate": 12,
+     "copies_seed": 1
+    },
+    "seed_overlap_4gram": {
+     "mean": 0.018,
+     "p95": 0.111,
+     "max": 0.385
+    },
+    "model": "qwen3.5:9b",
+    "model_calls": 85,
+    "local_tokens": {
+     "prompt": 17706,
+     "output": 16470
+    },
+    "seconds": 969.1
+   },
+   "generation_seconds": 988.5,
+   "scores": {
+    "seeds only": {
+     "accuracy": 0.8775,
+     "macro_f1": 0.8751364789989158
+    },
+    "seeds + synthetic": {
+     "accuracy": 0.9175,
+     "macro_f1": 0.9175101334711903
+    },
+    "synthetic only": {
+     "accuracy": 0.91,
+     "macro_f1": 0.9100773272913676
+    },
+    "seeds + real": {
+     "accuracy": 0.945,
+     "macro_f1": 0.9451636688158189
+    }
+   },
+   "intervals_95": {
+    "seeds only": [
+     0.8406764636283707,
+     0.904228693088642
+    ],
+    "seeds + synthetic": [
+     0.8877281561840645,
+     0.9415395535011106
+    ],
+    "synthetic only": [
+     0.8799905122315811,
+     0.9368142861348746
+    ],
+    "seeds + real": [
+     0.9207789212171085,
+     0.9651902935212024
+    ]
+   },
+   "gain_vs_seeds_95": {
+    "seeds only": [
+     0.0,
+     0.0
+    ],
+    "seeds + synthetic": [
+     0.015039631380511984,
+     0.07285119310806189
+    ],
+    "synthetic only": [
+     0.005758023234524267,
+     0.06632709847810181
+    ],
+    "seeds + real": [
+     0.045784687644557745,
+     0.09936734335380068
+    ]
+   },
+   "rows": {
+    "seeds only": 80,
+    "seeds + synthetic": 880,
+    "synthetic only": 800,
+    "seeds + real": 851
+   }
+  },
+  {
+   "draw": 1,
+   "draw_seed": 1042,
+   "labels": [
+    "activate_my_card",
+    "card_acceptance",
+    "card_delivery_estimate",
+    "card_not_working",
+    "card_payment_fee_charged",
+    "compromised_card",
+    "disposable_card_limits",
+    "lost_or_stolen_card",
+    "supported_cards_and_currencies",
+    "virtual_card_not_working"
+   ],
+   "test_rows": 400,
+   "seeds_rows": 80,
+   "real_extra_rows": 1008,
+   "generation": {
+    "output": "synthetic_d1.csv",
+    "requested": 800,
+    "kept": 800,
+    "by_label": {
+     "activate_my_card": 80,
+     "card_acceptance": 80,
+     "card_delivery_estimate": 80,
+     "card_not_working": 80,
+     "card_payment_fee_charged": 80,
+     "compromised_card": 80,
+     "disposable_card_limits": 80,
+     "lost_or_stolen_card": 80,
+     "supported_cards_and_currencies": 80,
+     "virtual_card_not_working": 80
+    },
+    "rejected": {
+     "duplicate": 21,
+     "personal_data": 3,
+     "copies_seed": 1
+    },
+    "seed_overlap_4gram": {
+     "mean": 0.013,
+     "p95": 0.111,
+     "max": 0.4
+    },
+    "model": "qwen3.5:9b",
+    "model_calls": 91,
+    "local_tokens": {
+     "prompt": 18200,
+     "output": 15843
+    },
+    "seconds": 788.3
+   },
+   "generation_seconds": 804.8,
+   "scores": {
+    "seeds only": {
+     "accuracy": 0.8575,
+     "macro_f1": 0.8592962143474374
+    },
+    "seeds + synthetic": {
+     "accuracy": 0.8925,
+     "macro_f1": 0.8941144784373904
+    },
+    "synthetic only": {
+     "accuracy": 0.8275,
+     "macro_f1": 0.8296316476381017
+    },
+    "seeds + real": {
+     "accuracy": 0.9675,
+     "macro_f1": 0.9677536956347252
+    }
+   },
+   "intervals_95": {
+    "seeds only": [
+     0.8257383137008316,
+     0.891159759301673
+    ],
+    "seeds + synthetic": [
+     0.8610254829981926,
+     0.9223664130545942
+    ],
+    "synthetic only": [
+     0.7926940454136246,
+     0.8637591676398232
+    ],
+    "seeds + real": [
+     0.9485702116122583,
+     0.9827748629483326
+    ]
+   },
+   "gain_vs_seeds_95": {
+    "seeds only": [
+     0.0,
+     0.0
+    ],
+    "seeds + synthetic": [
+     0.006185343237394961,
+     0.0669308689976542
+    ],
+    "synthetic only": [
+     -0.06884863999826701,
+     0.00870013337051419
+    ],
+    "seeds + real": [
+     0.07788436379371934,
+     0.13961416839525845
+    ]
+   },
+   "rows": {
+    "seeds only": 80,
+    "seeds + synthetic": 880,
+    "synthetic only": 800,
+    "seeds + real": 796
+   }
+  },
+  {
+   "draw": 2,
+   "draw_seed": 2042,
+   "labels": [
+    "card_about_to_expire",
+    "card_linking",
+    "card_not_working",
+    "card_payment_fee_charged",
+    "card_swallowed",
+    "compromised_card",
+    "declined_card_payment",
+    "get_disposable_virtual_card",
+    "lost_or_stolen_card",
+    "visa_or_mastercard"
+   ],
+   "test_rows": 400,
+   "seeds_rows": 80,
+   "real_extra_rows": 1101,
+   "generation": {
+    "output": "synthetic_d2.csv",
+    "requested": 800,
+    "kept": 800,
+    "by_label": {
+     "card_about_to_expire": 80,
+     "card_linking": 80,
+     "card_not_working": 80,
+     "card_payment_fee_charged": 80,
+     "card_swallowed": 80,
+     "compromised_card": 80,
+     "declined_card_payment": 80,
+     "get_disposable_virtual_card": 80,
+     "lost_or_stolen_card": 80,
+     "visa_or_mastercard": 80
+    },
+    "rejected": {
+     "duplicate": 8
+    },
+    "seed_overlap_4gram": {
+     "mean": 0.015,
+     "p95": 0.1,
+     "max": 0.286
+    },
+    "model": "qwen3.5:9b",
+    "model_calls": 84,
+    "local_tokens": {
+     "prompt": 17707,
+     "output": 17212
+    },
+    "seconds": 853.3
+   },
+   "generation_seconds": 869.5,
+   "scores": {
+    "seeds only": {
+     "accuracy": 0.8775,
+     "macro_f1": 0.8774184802267986
+    },
+    "seeds + synthetic": {
+     "accuracy": 0.895,
+     "macro_f1": 0.8970844495052062
+    },
+    "synthetic only": {
+     "accuracy": 0.8725,
+     "macro_f1": 0.8746636425660641
+    },
+    "seeds + real": {
+     "accuracy": 0.965,
+     "macro_f1": 0.9649852618129555
+    }
+   },
+   "intervals_95": {
+    "seeds only": [
+     0.8432237018346475,
+     0.9060705553299817
+    ],
+    "seeds + synthetic": [
+     0.8654130742975976,
+     0.923409527161003
+    ],
+    "synthetic only": [
+     0.8392477092254494,
+     0.9027335838741977
+    ],
+    "seeds + real": [
+     0.9458758530656901,
+     0.9813676498299272
+    ]
+   },
+   "gain_vs_seeds_95": {
+    "seeds only": [
+     0.0,
+     0.0
+    ],
+    "seeds + synthetic": [
+     -0.011386928900712514,
+     0.05255543535834101
+    ],
+    "synthetic only": [
+     -0.04081047756114183,
+     0.03409588326812218
+    ],
+    "seeds + real": [
+     0.059731639291582796,
+     0.11844846811432429
+    ]
+   },
+   "rows": {
+    "seeds only": 80,
+    "seeds + synthetic": 880,
+    "synthetic only": 800,
+    "seeds + real": 845
+   }
+  },
+  {
+   "draw": 3,
+   "draw_seed": 3042,
+   "labels": [
+    "activate_my_card",
+    "card_payment_fee_charged",
+    "get_disposable_virtual_card",
+    "getting_spare_card",
+    "order_physical_card",
+    "supported_cards_and_currencies",
+    "top_up_by_card_charge",
+    "topping_up_by_card",
+    "virtual_card_not_working",
+    "visa_or_mastercard"
+   ],
+   "test_rows": 400,
+   "seeds_rows": 80,
+   "real_extra_rows": 1134,
+   "generation": {
+    "output": "synthetic_d3.csv",
+    "requested": 800,
+    "kept": 800,
+    "by_label": {
+     "activate_my_card": 80,
+     "card_payment_fee_charged": 80,
+     "get_disposable_virtual_card": 80,
+     "getting_spare_card": 80,
+     "order_physical_card": 80,
+     "supported_cards_and_currencies": 80,
+     "top_up_by_card_charge": 80,
+     "topping_up_by_card": 80,
+     "virtual_card_not_working": 80,
+     "visa_or_mastercard": 80
+    },
+    "rejected": {
+     "duplicate": 12,
+     "personal_data": 1
+    },
+    "seed_overlap_4gram": {
+     "mean": 0.03,
+     "p95": 0.167,
+     "max": 0.5
+    },
+    "model": "qwen3.5:9b",
+    "model_calls": 87,
+    "local_tokens": {
+     "prompt": 17959,
+     "output": 15776
+    },
+    "seconds": 786.2
+   },
+   "generation_seconds": 801.1,
+   "scores": {
+    "seeds only": {
+     "accuracy": 0.8175,
+     "macro_f1": 0.8171814129135324
+    },
+    "seeds + synthetic": {
+     "accuracy": 0.8875,
+     "macro_f1": 0.887758169627151
+    },
+    "synthetic only": {
+     "accuracy": 0.8575,
+     "macro_f1": 0.8578972896131638
+    },
+    "seeds + real": {
+     "accuracy": 0.9475,
+     "macro_f1": 0.947248590711441
+    }
+   },
+   "intervals_95": {
+    "seeds only": [
+     0.7783273484553117,
+     0.8516576165587798
+    ],
+    "seeds + synthetic": [
+     0.8553082284525197,
+     0.916396861828809
+    ],
+    "synthetic only": [
+     0.8214350053939994,
+     0.8900216982178503
+    ],
+    "seeds + real": [
+     0.9238796568782465,
+     0.9674572749279704
+    ]
+   },
+   "gain_vs_seeds_95": {
+    "seeds only": [
+     0.0,
+     0.0
+    ],
+    "seeds + synthetic": [
+     0.03606275550290561,
+     0.10548264685662063
+    ],
+    "synthetic only": [
+     0.00047619838161557806,
+     0.08025107185787747
+    ],
+    "seeds + real": [
+     0.09811289721863382,
+     0.1616090167529621
+    ]
+   },
+   "rows": {
+    "seeds only": 80,
+    "seeds + synthetic": 880,
+    "synthetic only": 800,
+    "seeds + real": 833
+   }
+  },
+  {
+   "draw": 4,
+   "draw_seed": 4042,
+   "labels": [
+    "activate_my_card",
+    "card_about_to_expire",
+    "card_acceptance",
+    "card_delivery_estimate",
+    "card_payment_fee_charged",
+    "card_swallowed",
+    "get_disposable_virtual_card",
+    "getting_spare_card",
+    "reverted_card_payment?",
+    "visa_or_mastercard"
+   ],
+   "test_rows": 400,
+   "seeds_rows": 80,
+   "real_extra_rows": 1149,
+   "generation": {
+    "output": "synthetic_d4.csv",
+    "requested": 800,
+    "kept": 800,
+    "by_label": {
+     "activate_my_card": 80,
+     "card_about_to_expire": 80,
+     "card_acceptance": 80,
+     "card_delivery_estimate": 80,
+     "card_payment_fee_charged": 80,
+     "card_swallowed": 80,
+     "get_disposable_virtual_card": 80,
+     "getting_spare_card": 80,
+     "reverted_card_payment?": 80,
+     "visa_or_mastercard": 80
+    },
+    "rejected": {
+     "duplicate": 20
+    },
+    "seed_overlap_4gram": {
+     "mean": 0.026,
+     "p95": 0.154,
+     "max": 0.429
+    },
+    "model": "qwen3.5:9b",
+    "model_calls": 91,
+    "local_tokens": {
+     "prompt": 19052,
+     "output": 16713
+    },
+    "seconds": 832.0
+   },
+   "generation_seconds": 847.1,
+   "scores": {
+    "seeds only": {
+     "accuracy": 0.885,
+     "macro_f1": 0.8817191137709525
+    },
+    "seeds + synthetic": {
+     "accuracy": 0.945,
+     "macro_f1": 0.9448684777773793
+    },
+    "synthetic only": {
+     "accuracy": 0.915,
+     "macro_f1": 0.9151195279619466
+    },
+    "seeds + real": {
+     "accuracy": 0.965,
+     "macro_f1": 0.9650430527434747
+    }
+   },
+   "intervals_95": {
+    "seeds only": [
+     0.8473375824010029,
+     0.9110202806666834
+    ],
+    "seeds + synthetic": [
+     0.918553947455025,
+     0.9639286730993621
+    ],
+    "synthetic only": [
+     0.8851210837397941,
+     0.9399653431783441
+    ],
+    "seeds + real": [
+     0.9452329964419786,
+     0.9799959840892594
+    ]
+   },
+   "gain_vs_seeds_95": {
+    "seeds only": [
+     0.0,
+     0.0
+    ],
+    "seeds + synthetic": [
+     0.03449309443232737,
+     0.09523876880741809
+    ],
+    "synthetic only": [
+     0.00029359968369304474,
+     0.06678045445792422
+    ],
+    "seeds + real": [
+     0.0536629742694087,
+     0.11578980753377564
+    ]
+   },
+   "rows": {
+    "seeds only": 80,
+    "seeds + synthetic": 880,
+    "synthetic only": 800,
+    "seeds + real": 824
+   }
+  }
+ ],
+ "gain_summary": {
+  "metric": "macro_f1(seeds + synthetic) - macro_f1(seeds only), test set of each draw",
+  "per_draw_gain": [
+   0.04237365447227448,
+   0.03481826408995303,
+   0.01966596927840758,
+   0.07057675671361863,
+   0.06314936400642679
+  ],
+  "mean": 0.0461168017121361,
+  "std_sample": 0.020794904526588946,
+  "min": 0.01966596927840758,
+  "max": 0.07057675671361863,
+  "draw_seeds": [
+   42,
+   1042,
+   2042,
+   3042,
+   4042
+  ]
+ }
+}

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>F1 macro sul test reale: due classificatori a confronto</title>
+<script src="https://cdn.plot.ly/plotly-4.1.1.min.js" charset="utf-8"></script>
+<style>
+html, body {margin: 0; padding: 0; background: transparent;}
+#chart {width: 100%;}
+</style>
+</head>
+<body>
+<div id="chart" role="img" aria-label="F1 macro sul test reale: due classificatori a confronto"></div>
+<script type="application/json" id="spec">{"data":[{"error_x":{"array":[0.029092214089726176,0.02673695884350702,0.024029420029920368,0.03687355123068414,0.02893369072553975,0.03222895909594359,0.032464534307135584,0.020026624705383522],"arrayminus":[0.034460015370545105,0.030086815059786498,0.029781977287125727,0.04190731371855938,0.03406951824297133,0.032820345812924256,0.03278792521660834,0.024384747598710454],"color":"#8a8f98","symmetric":false,"type":"data"},"marker":{"color":"#2f6fed"},"name":"TF-IDF + regressione logistica","orientation":"h","x":[0.8751364789989158,0.9100773272913676,0.9175101334711903,0.7689265767216814,0.857498014055991,0.8769418784491056,0.8767063032379137,0.9451636688158189],"y":["solo 8 seed","solo sintetici (80)","seed + sintetici","solo zero-shot","seed + zero-shot","solo augmentation","seed + augmentation","seed + reali (851)"],"type":"bar"},{"error_x":{"array":[0.029162757182798926,0.025801482508484797,0.023699273189766057,0.02958342079755627,0.02755801871432506,0.02503144741325214,0.02503144741325214,0.01813188616170036],"arrayminus":[0.032996191317474555,0.02952667565347067,0.026806549982890227,0.03490894365281494,0.030937816635071336,0.0300103335870735,0.0300103335870735,0.02070385884471282],"color":"#8a8f98","symmetric":false,"type":"data"},"marker":{"color":"#e07b39"},"name":"embedding MiniLM","orientation":"h","x":[0.8706245048107455,0.9050318202913367,0.9204941096939508,0.8830189404473552,0.9006099875205651,0.9200356029509427,0.9200356029509427,0.9574492416387566],"y":["solo 8 seed","solo sintetici (80)","seed + sintetici","solo zero-shot","seed + zero-shot","solo augmentation","seed + augmentation","seed + reali (851)"],"type":"bar"}],"layout":{"template":{"data":{"scatter":[{"type":"scatter"}]}},"title":{"font":{"size":15},"text":"F1 macro sul test reale:<br>due classificatori a confronto","x":0.01,"xanchor":"left"},"font":{"family":"Inter, -apple-system, Segoe UI, Roboto, sans-serif","size":13,"color":"#8a8f98"},"margin":{"l":200,"r":20,"t":90,"b":50},"legend":{"orientation":"h","yanchor":"bottom","y":1.0,"xanchor":"left","x":0.0},"barmode":"group","height":520,"paper_bgcolor":"rgba(0,0,0,0)","plot_bgcolor":"rgba(0,0,0,0)","xaxis":{"range":[0,1],"title":{"text":"F1 macro (intervallo al 95%)"},"showgrid":false,"zeroline":false,"linecolor":"rgba(138,143,152,0.25)"},"yaxis":{"gridcolor":"rgba(138,143,152,0.25)","zeroline":false}}}</script>
+<script>
+(function () {
+  var spec = JSON.parse(document.getElementById("spec").textContent);
+  var layout = spec.layout;
+  layout.autosize = true;
+  if (document.getElementById("chart").clientWidth < 600) {
+    var wideLeft = (layout.margin.l || 60) > 120;
+    layout.margin = Object.assign({}, layout.margin, {l: wideLeft ? 150 : 45, r: 12, t: 105});
+    layout.font = Object.assign({}, layout.font, {size: 11});
+    layout.title = Object.assign({}, layout.title, {font: Object.assign({}, (layout.title || {}).font, {size: 13})});
+    if (layout.showlegend !== false && spec.data.length > 1) {
+      layout.legend = Object.assign({}, layout.legend, {yanchor: "top", y: -0.25, xanchor: "left", x: 0.0});
+      layout.margin = Object.assign({}, layout.margin, {b: 110});
+    }
+    layout.height = Math.max(320, Math.round((layout.height || 420) * 0.9));
+  }
+  Plotly.newPlot("chart", spec.data, layout, {responsive: true, displaylogo: false, displayModeBar: false});
+})();
+</script>
+</body>
+</html>

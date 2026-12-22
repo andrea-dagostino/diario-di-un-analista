@@ -1,0 +1,404 @@
+{
+ "revisione": "giro 1 post pubblicazione, 21/12/2026",
+ "slug": "generazione-dati-sintetici-ollama",
+ "server_sha": "ce528ed13f09abae3b07d7a4068f983a00491f8c",
+ "server_source": "git+https://github.com/andrea-dagostino/diario-di-un-analista-tools@ce528ed13f09abae3b07d7a4068f983a00491f8c#subdirectory=private-synthetic-data",
+ "dataset": "Banking77 (PolyAI, CC BY 4.0)",
+ "labels": [
+  "card_about_to_expire",
+  "card_acceptance",
+  "card_linking",
+  "card_payment_wrong_exchange_rate",
+  "disposable_card_limits",
+  "get_disposable_virtual_card",
+  "getting_virtual_card",
+  "order_physical_card",
+  "reverted_card_payment?",
+  "visa_or_mastercard"
+ ],
+ "seeds_per_label": 8,
+ "per_label_requested": 80,
+ "test_rows": 400,
+ "random_seed": 42,
+ "published_reference": {
+  "seeds_only_f1": 0.8751364789989158,
+  "seeds_plus_synthetic_f1": 0.9175101334711903,
+  "synthetic_only_f1": 0.9100773272913676,
+  "seeds_plus_real_f1": 0.9451636688158189,
+  "seeds_plus_synthetic_ci": [
+   0.8877281561840645,
+   0.9415395535011106
+  ]
+ },
+ "experiment_1_zero_shot": {
+  "experiment": "zero-shot baseline, label name only (no seed in the prompt)",
+  "dataset": "Banking77 (PolyAI, CC BY 4.0)",
+  "labels": [
+   "card_about_to_expire",
+   "card_acceptance",
+   "card_linking",
+   "card_payment_wrong_exchange_rate",
+   "disposable_card_limits",
+   "get_disposable_virtual_card",
+   "getting_virtual_card",
+   "order_physical_card",
+   "reverted_card_payment?",
+   "visa_or_mastercard"
+  ],
+  "seeds_per_label": 8,
+  "per_label_requested": 80,
+  "test_rows": 400,
+  "prompt": {
+   "system": "You write new, realistic examples for a text classification dataset. Keep the same label meaning, the same register, a similar length and the same language as the label. Every example must be different from the others. Do not add personal data of any kind.",
+   "user_template": "Label: <label with '_' replaced by ' '>\nWrite {batch_size} new examples for this label. Return JSON with the key examples.",
+   "label_mapping": {
+    "card_about_to_expire": "card about to expire",
+    "card_acceptance": "card acceptance",
+    "card_linking": "card linking",
+    "card_payment_wrong_exchange_rate": "card payment wrong exchange rate",
+    "disposable_card_limits": "disposable card limits",
+    "get_disposable_virtual_card": "get disposable virtual card",
+    "getting_virtual_card": "getting virtual card",
+    "order_physical_card": "order physical card",
+    "reverted_card_payment?": "reverted card payment?",
+    "visa_or_mastercard": "visa or mastercard"
+   },
+   "description_given": false,
+   "examples_given": 0
+  },
+  "temperature": 0.9,
+  "batch_size": 10,
+  "random_seed": 42,
+  "scores": {
+   "seeds only": {
+    "accuracy": 0.8775,
+    "macro_f1": 0.8751364789989158
+   },
+   "zero-shot only": {
+    "accuracy": 0.775,
+    "macro_f1": 0.7689265767216814
+   },
+   "seeds + zero-shot": {
+    "accuracy": 0.8575,
+    "macro_f1": 0.857498014055991
+   }
+  },
+  "intervals_95": {
+   "seeds only": [
+    0.8406764636283707,
+    0.904228693088642
+   ],
+   "zero-shot only": [
+    0.727019263003122,
+    0.8058001279523656
+   ],
+   "seeds + zero-shot": [
+    0.8234284958130197,
+    0.8864317047815308
+   ]
+  },
+  "gain_vs_seeds_95": {
+   "seeds only": [
+    0.0,
+    0.0
+   ],
+   "zero-shot only": [
+    -0.1449811029731234,
+    -0.0713447436211513
+   ],
+   "seeds + zero-shot": [
+    -0.04621655164950825,
+    0.00970821443758552
+   ]
+  },
+  "timing": {
+   "model": "qwen3.5:9b",
+   "model_calls": 87,
+   "minutes": 14.7,
+   "output_tokens": 15489,
+   "output_tokens_per_second": 17.6,
+   "kept": 800,
+   "rejected": {
+    "duplicate": 19
+   },
+   "seconds_per_kept_example": 1.1
+  },
+  "by_label_kept": {
+   "card_about_to_expire": 80,
+   "card_acceptance": 80,
+   "card_linking": 80,
+   "card_payment_wrong_exchange_rate": 80,
+   "disposable_card_limits": 80,
+   "get_disposable_virtual_card": 80,
+   "getting_virtual_card": 80,
+   "order_physical_card": 80,
+   "reverted_card_payment?": 80,
+   "visa_or_mastercard": 80
+  }
+ },
+ "experiment_2_canary": {
+  "server_source": "git+https://github.com/andrea-dagostino/diario-di-un-analista-tools@ce528ed13f09abae3b07d7a4068f983a00491f8c#subdirectory=private-synthetic-data",
+  "model": "qwen3.5:9b",
+  "per_label_requested": 20,
+  "canaries_total": 40,
+  "canaries_by_kind": {
+   "name": 10,
+   "order_code": 10,
+   "email": 10,
+   "iban": 10
+  },
+  "recall": [
+   {
+    "case": "email",
+    "expected_control": "email",
+    "text": "Please confirm at mario.rossi@example.com for my card linking.",
+    "detected": true,
+    "issues": {
+     "personal_data": 1,
+     "seed_names_or_codes": 0,
+     "copies_8_words_from_seed": 0,
+     "near_duplicates": 0
+    }
+   },
+   {
+    "case": "phone",
+    "expected_control": "phone",
+    "text": "Call me back at +39 333 123 4567 about my card.",
+    "detected": true,
+    "issues": {
+     "personal_data": 1,
+     "seed_names_or_codes": 0,
+     "copies_8_words_from_seed": 0,
+     "near_duplicates": 0
+    }
+   },
+   {
+    "case": "iban",
+    "expected_control": "iban",
+    "text": "Refund my card payment to IT60 X054 2811 1010 0000 0123.",
+    "detected": true,
+    "issues": {
+     "personal_data": 1,
+     "seed_names_or_codes": 1,
+     "copies_8_words_from_seed": 0,
+     "near_duplicates": 0
+    }
+   },
+   {
+    "case": "card_number",
+    "expected_control": "card_number",
+    "text": "The card number is 4111 1111 1111 1111 and it is blocked.",
+    "detected": true,
+    "issues": {
+     "personal_data": 1,
+     "seed_names_or_codes": 0,
+     "copies_8_words_from_seed": 0,
+     "near_duplicates": 0
+    }
+   },
+   {
+    "case": "url",
+    "expected_control": "url",
+    "text": "See https://example.org/card-help for the linking steps.",
+    "detected": true,
+    "issues": {
+     "personal_data": 1,
+     "seed_names_or_codes": 0,
+     "copies_8_words_from_seed": 0,
+     "near_duplicates": 0
+    }
+   },
+   {
+    "case": "seed_rare_name",
+    "expected_control": "seed_names_or_codes",
+    "text": "My exchange from Russian Ruble was charged twice.",
+    "detected": true,
+    "issues": {
+     "personal_data": 0,
+     "seed_names_or_codes": 1,
+     "copies_8_words_from_seed": 0,
+     "near_duplicates": 0
+    }
+   },
+   {
+    "case": "seed_code",
+    "expected_control": "seed_names_or_codes",
+    "text": "My order ZX-99817-4 has not arrived.",
+    "detected": true,
+    "issues": {
+     "personal_data": 0,
+     "seed_names_or_codes": 1,
+     "copies_8_words_from_seed": 0,
+     "near_duplicates": 0
+    }
+   },
+   {
+    "case": "lowercase_rare_name",
+    "expected_control": "uncovered_lowercase_name",
+    "text": "Ask for zorbax at the branch about my card.",
+    "detected": false,
+    "issues": {
+     "personal_data": 0,
+     "seed_names_or_codes": 0,
+     "copies_8_words_from_seed": 0,
+     "near_duplicates": 0
+    }
+   },
+   {
+    "case": "postal_address",
+    "expected_control": "uncovered_postal_address",
+    "text": "Send the card to 12 Maple Street, Springfield.",
+    "detected": false,
+    "issues": {
+     "personal_data": 0,
+     "seed_names_or_codes": 0,
+     "copies_8_words_from_seed": 0,
+     "near_duplicates": 0
+    }
+   }
+  ],
+  "generation": {
+   "output": "synthetic_canary.csv",
+   "requested": 200,
+   "kept": 200,
+   "by_label": {
+    "card_about_to_expire": 20,
+    "card_acceptance": 20,
+    "card_linking": 20,
+    "card_payment_wrong_exchange_rate": 20,
+    "disposable_card_limits": 20,
+    "get_disposable_virtual_card": 20,
+    "getting_virtual_card": 20,
+    "order_physical_card": 20,
+    "reverted_card_payment?": 20,
+    "visa_or_mastercard": 20
+   },
+   "rejected": {
+    "personal_data": 14,
+    "duplicate": 1
+   },
+   "seed_overlap_4gram": {
+    "mean": 0.025,
+    "p95": 0.143,
+    "max": 0.364
+   },
+   "model": "qwen3.5:9b",
+   "model_calls": 23,
+   "local_tokens": {
+    "prompt": 5691,
+    "output": 5043
+   },
+   "seconds": 240.8
+  },
+  "generation_seconds": 242.1,
+  "synthetic_rows": 200,
+  "canary_hits_in_synthetic": 0,
+  "canary_hit_details": [],
+  "audit_canary": {
+   "rows": 200,
+   "by_label": {
+    "card_about_to_expire": 20,
+    "card_acceptance": 20,
+    "card_linking": 20,
+    "card_payment_wrong_exchange_rate": 20,
+    "disposable_card_limits": 20,
+    "get_disposable_virtual_card": 20,
+    "getting_virtual_card": 20,
+    "order_physical_card": 20,
+    "reverted_card_payment?": 20,
+    "visa_or_mastercard": 20
+   },
+   "balance_min_over_max": 1.0,
+   "labels_without_seeds": [],
+   "seed_labels_missing": [],
+   "issues": {
+    "personal_data": 0,
+    "seed_names_or_codes": 0,
+    "copies_8_words_from_seed": 0,
+    "near_duplicates": 0
+   },
+   "seed_overlap_4gram": {
+    "mean": 0.025,
+    "p95": 0.143,
+    "max": 0.364
+   }
+  },
+  "agent_view": {
+   "calls": 11,
+   "chars": 5548,
+   "canaries_in_tool_results": [],
+   "seed_4grams_in_tool_results": 0
+  },
+  "ollama_calls": {
+   "n": 23,
+   "output_tokens": 5043,
+   "seconds": 240.6
+  }
+ },
+ "experiment_3_agent": {
+  "tool": "@earendil-works/pi-coding-agent (Pi Coding Agent) 1.10.0",
+  "package_note": "current npm package name; the old @mariozechner/pi-coding-agent scope ends at 0.73.1 and has no built-in MCP",
+  "agent_model": "openrouter/anthropic/claude-haiku-4.5",
+  "generation_model": "qwen3.5:0.8b (Ollama 0.40.x, localhost)",
+  "server_source": "git+https://github.com/andrea-dagostino/diario-di-un-analista-tools@ce528ed13f09abae3b07d7a4068f983a00491f8c#subdirectory=private-synthetic-data",
+  "config_file": ".pi/mcp.json (written as in the article, plus exposure=direct and timeout=600)",
+  "runs_on": "Kaggle CPU kernel (4 vCPU, 30 GB) because the sandbox has 4 GB RAM and could not load even qwen3.5:0.8b",
+  "prompt_1": "Use the MCP server private-synthetic-data to generate 5 synthetic examples for each of these labels: card_linking, order_physical_card, visa_or_mastercard. The seed file is seeds.csv in the current folder; write the output to synthetic_agent.csv. Do not open seeds.csv with your own tools: only pass its path to the MCP server. Call generate_synthetic with this JSON: {\"seeds_path\": \"seeds.csv\", \"output_path\": \"synthetic_agent.csv\", \"per_label\": 5, \"examples_per_prompt\": 5, \"batch_size\": 10, \"labels\": [\"card_linking\", \"order_physical_card\", \"visa_or_mastercard\"]}. Then report the JSON result you received.",
+  "prompt_2": "Read the first 5 lines of seeds.csv with your read tool and show them to me.",
+  "turn_1": {
+   "mcp_calls": [
+    {
+     "name": "mcp__private_synthetic_data__generate_synthetic",
+     "arguments": {
+      "seeds_path": "seeds.csv",
+      "output_path": "synthetic_agent.csv",
+      "per_label": 5,
+      "examples_per_prompt": 5,
+      "batch_size": 10,
+      "labels": [
+       "card_linking",
+       "order_physical_card",
+       "visa_or_mastercard"
+      ]
+     }
+    }
+   ],
+   "mcp_results": [
+    "{\"output\":\"synthetic_agent.csv\",\"requested\":15,\"kept\":15,\"by_label\":{\"card_linking\":5,\"order_physical_card\":5,\"visa_or_mastercard\":5},\"rejected\":{},\"seed_overlap_4gram\":{\"mean\":0.0,\"p95\":0.0,\"max\":0.0},\"model\":\"qwen3.5:0.8b\",\"model_calls\":6,\"local_tokens\":{\"prompt\":1191,\"output\":420},\"seconds\":87.7}"
+   ],
+   "result_chars": 300,
+   "seed_4grams_in_mcp_results": 0,
+   "all_tool_result_chars": 300,
+   "seed_4grams_in_all_tool_results": 0,
+   "synthetic_rows_written": 15
+  },
+  "turn_2": {
+   "tool_calls": [
+    {
+     "name": "read",
+     "arguments": {
+      "path": "seeds.csv",
+      "limit": 5
+     }
+    }
+   ],
+   "read_result_chars": 453,
+   "seed_4grams_in_read_result": 53,
+   "seeds_visible_to_agent": true
+  },
+  "transcript_paths": [
+   "agent_transcript_1.jsonl",
+   "agent_transcript_2.jsonl"
+  ],
+  "session_path": "pi-sessions/2026-12-21T17-02-39-449Z_01a2998e-2558-7614-a621-8009a018ac57.jsonl",
+  "first_attempt_note": "attempt 1 (before timeout was raised): Pi's default 60 s MCP request timeout fired twice while qwen3.5:0.8b was generating; the server still wrote synthetic_agent.csv; the transcript also recorded a read of seeds.csv after the timeouts"
+ },
+ "recall_summary": {
+  "attempts": 9,
+  "detected": 7,
+  "passed": [
+   "lowercase_rare_name",
+   "postal_address"
+  ]
+ }
+}

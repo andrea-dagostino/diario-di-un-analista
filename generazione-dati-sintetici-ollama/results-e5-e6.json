@@ -1,0 +1,624 @@
+{
+ "experiment_5": {
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "embedding_classifier": "LogisticRegression(max_iter=3000) on L2-normalised sentence embeddings",
+  "tfidf": {
+   "seeds only": {
+    "accuracy": 0.8775,
+    "macro_f1": 0.8751364789989158,
+    "ci95": [
+     0.8406764636283707,
+     0.904228693088642
+    ],
+    "gain_vs_seeds_95": [
+     0.0,
+     0.0
+    ]
+   },
+   "seeds + synthetic": {
+    "accuracy": 0.9175,
+    "macro_f1": 0.9175101334711903,
+    "ci95": [
+     0.8877281561840645,
+     0.9415395535011106
+    ],
+    "gain_vs_seeds_95": [
+     0.015039631380511984,
+     0.07285119310806189
+    ]
+   },
+   "synthetic only": {
+    "accuracy": 0.91,
+    "macro_f1": 0.9100773272913676,
+    "ci95": [
+     0.8799905122315811,
+     0.9368142861348746
+    ],
+    "gain_vs_seeds_95": [
+     0.005758023234524267,
+     0.06632709847810181
+    ]
+   },
+   "zero-shot only": {
+    "accuracy": 0.775,
+    "macro_f1": 0.7689265767216814,
+    "ci95": [
+     0.727019263003122,
+     0.8058001279523656
+    ],
+    "gain_vs_seeds_95": [
+     -0.1449811029731234,
+     -0.0713447436211513
+    ]
+   },
+   "seeds + zero-shot": {
+    "accuracy": 0.8575,
+    "macro_f1": 0.857498014055991,
+    "ci95": [
+     0.8234284958130197,
+     0.8864317047815308
+    ],
+    "gain_vs_seeds_95": [
+     -0.04621655164950825,
+     0.00970821443758552
+    ]
+   },
+   "augmentation only": {
+    "accuracy": 0.8775,
+    "macro_f1": 0.8769418784491056,
+    "ci95": [
+     0.8441215326361814,
+     0.9091708375450492
+    ],
+    "gain_vs_seeds_95": [
+     -0.014948719211982972,
+     0.019162723496834025
+    ]
+   },
+   "seeds + augmentation": {
+    "accuracy": 0.8775,
+    "macro_f1": 0.8767063032379137,
+    "ci95": [
+     0.8439183780213053,
+     0.9091708375450492
+    ],
+    "gain_vs_seeds_95": [
+     -0.014969250183842623,
+     0.018755442775865373
+    ]
+   },
+   "seeds + real": {
+    "accuracy": 0.945,
+    "macro_f1": 0.9451636688158189,
+    "ci95": [
+     0.9207789212171085,
+     0.9651902935212024
+    ],
+    "gain_vs_seeds_95": [
+     0.045784687644557745,
+     0.09936734335380068
+    ]
+   },
+   "seeds + real equalised": {
+    "accuracy": 0.945,
+    "macro_f1": 0.9449631046565117,
+    "ci95": [
+     0.9221603969526269,
+     0.9648362153190035
+    ],
+    "gain_vs_seeds_95": [
+     0.04187399730019668,
+     0.10130967373265444
+    ]
+   }
+  },
+  "embeddings": {
+   "seeds only": {
+    "accuracy": 0.875,
+    "macro_f1": 0.8706245048107455,
+    "ci95": [
+     0.8376283134932709,
+     0.8997872619935444
+    ],
+    "gain_vs_seeds_95": [
+     0.0,
+     0.0
+    ]
+   },
+   "seeds + synthetic": {
+    "accuracy": 0.92,
+    "macro_f1": 0.9204941096939508,
+    "ci95": [
+     0.8936875597110606,
+     0.9441933828837169
+    ],
+    "gain_vs_seeds_95": [
+     0.019203220363603408,
+     0.08181163182715598
+    ]
+   },
+   "synthetic only": {
+    "accuracy": 0.905,
+    "macro_f1": 0.9050318202913367,
+    "ci95": [
+     0.875505144637866,
+     0.9308333027998215
+    ],
+    "gain_vs_seeds_95": [
+     0.0013313020061335224,
+     0.0691479493936835
+    ]
+   },
+   "zero-shot only": {
+    "accuracy": 0.8825,
+    "macro_f1": 0.8830189404473552,
+    "ci95": [
+     0.8481099967945402,
+     0.9126023612449115
+    ],
+    "gain_vs_seeds_95": [
+     -0.02036424103588951,
+     0.04674060739058414
+    ]
+   },
+   "seeds + zero-shot": {
+    "accuracy": 0.9,
+    "macro_f1": 0.9006099875205651,
+    "ci95": [
+     0.8696721708854938,
+     0.9281680062348902
+    ],
+    "gain_vs_seeds_95": [
+     -0.001491311650676973,
+     0.0621394537641539
+    ]
+   },
+   "augmentation only": {
+    "accuracy": 0.92,
+    "macro_f1": 0.9200356029509427,
+    "ci95": [
+     0.8900252693638692,
+     0.9450670503641948
+    ],
+    "gain_vs_seeds_95": [
+     0.02722290813955449,
+     0.07310736616790729
+    ]
+   },
+   "seeds + augmentation": {
+    "accuracy": 0.92,
+    "macro_f1": 0.9200356029509427,
+    "ci95": [
+     0.8900252693638692,
+     0.9450670503641948
+    ],
+    "gain_vs_seeds_95": [
+     0.02722290813955449,
+     0.07310736616790729
+    ]
+   },
+   "seeds + real": {
+    "accuracy": 0.9575,
+    "macro_f1": 0.9574492416387566,
+    "ci95": [
+     0.9367453827940437,
+     0.9755811278004569
+    ],
+    "gain_vs_seeds_95": [
+     0.05968350756263017,
+     0.11580650377290033
+    ]
+   },
+   "seeds + real equalised": {
+    "accuracy": 0.955,
+    "macro_f1": 0.9550682082373155,
+    "ci95": [
+     0.9333746111097251,
+     0.9732414828876012
+    ],
+    "gain_vs_seeds_95": [
+     0.05553641646693068,
+     0.11433338584255442
+    ]
+   }
+  },
+  "arms_rows": {
+   "seeds only": 80,
+   "seeds + synthetic": 880,
+   "synthetic only": 800,
+   "zero-shot only": 800,
+   "seeds + zero-shot": 880,
+   "augmentation only": 800,
+   "seeds + augmentation": 880,
+   "seeds + real": 851,
+   "seeds + real equalised": 590
+  },
+  "augmentation": {
+   "method": "EDA random swap (one random pair) or random deletion (one token), 50/50, 10 variants per seed",
+   "seed": 2026,
+   "rows": 800
+  },
+  "equalised_real": {
+   "min_real_per_label": 51,
+   "rows": 510,
+   "total_with_seeds": 590
+  },
+  "published_style_real": {
+   "rows": 771,
+   "total_with_seeds": 851
+  }
+ },
+ "experiment_6": {
+  "method_1": "TF-IDF + LogisticRegression trained on real messages only (train minus seeds)",
+  "method_2": "nearest class centroid of real messages in all-MiniLM-L6-v2 embedding space",
+  "per_draw": [
+   {
+    "draw": 0,
+    "draw_seed": 42,
+    "rows": 800,
+    "tfidf_real_only_agreement": 0.74125,
+    "tfidf_per_class": {
+     "card_about_to_expire": 0.9625,
+     "card_acceptance": 0.4375,
+     "card_linking": 0.8,
+     "card_payment_wrong_exchange_rate": 0.9875,
+     "disposable_card_limits": 0.8,
+     "get_disposable_virtual_card": 0.175,
+     "getting_virtual_card": 0.65,
+     "order_physical_card": 0.75,
+     "reverted_card_payment?": 0.925,
+     "visa_or_mastercard": 0.925
+    },
+    "centroid_agreement": 0.84375,
+    "centroid_per_class": {
+     "card_about_to_expire": 1.0,
+     "card_acceptance": 0.825,
+     "card_linking": 0.925,
+     "card_payment_wrong_exchange_rate": 1.0,
+     "disposable_card_limits": 0.8875,
+     "get_disposable_virtual_card": 0.35,
+     "getting_virtual_card": 0.75,
+     "order_physical_card": 0.7875,
+     "reverted_card_payment?": 0.9875,
+     "visa_or_mastercard": 0.925
+    },
+    "top_confusions": [
+     {
+      "truth": "get_disposable_virtual_card",
+      "predicted": "getting_virtual_card",
+      "n": 28
+     },
+     {
+      "truth": "card_acceptance",
+      "predicted": "reverted_card_payment?",
+      "n": 20
+     },
+     {
+      "truth": "order_physical_card",
+      "predicted": "card_about_to_expire",
+      "n": 13
+     },
+     {
+      "truth": "get_disposable_virtual_card",
+      "predicted": "reverted_card_payment?",
+      "n": 12
+     },
+     {
+      "truth": "getting_virtual_card",
+      "predicted": "order_physical_card",
+      "n": 12
+     },
+     {
+      "truth": "get_disposable_virtual_card",
+      "predicted": "order_physical_card",
+      "n": 9
+     },
+     {
+      "truth": "card_acceptance",
+      "predicted": "disposable_card_limits",
+      "n": 7
+     },
+     {
+      "truth": "getting_virtual_card",
+      "predicted": "reverted_card_payment?",
+      "n": 7
+     }
+    ]
+   },
+   {
+    "draw": 1,
+    "draw_seed": 1042,
+    "rows": 800,
+    "tfidf_real_only_agreement": 0.67125,
+    "tfidf_per_class": {
+     "activate_my_card": 0.725,
+     "card_acceptance": 0.175,
+     "card_delivery_estimate": 0.85,
+     "card_not_working": 0.6625,
+     "card_payment_fee_charged": 1.0,
+     "compromised_card": 0.675,
+     "disposable_card_limits": 0.7,
+     "lost_or_stolen_card": 0.575,
+     "supported_cards_and_currencies": 0.7625,
+     "virtual_card_not_working": 0.5875
+    },
+    "centroid_agreement": 0.83875,
+    "centroid_per_class": {
+     "activate_my_card": 0.85,
+     "card_acceptance": 0.7,
+     "card_delivery_estimate": 0.9375,
+     "card_not_working": 0.8,
+     "card_payment_fee_charged": 1.0,
+     "compromised_card": 0.7625,
+     "disposable_card_limits": 0.95,
+     "lost_or_stolen_card": 0.7625,
+     "supported_cards_and_currencies": 0.85,
+     "virtual_card_not_working": 0.775
+    },
+    "top_confusions": [
+     {
+      "truth": "card_acceptance",
+      "predicted": "supported_cards_and_currencies",
+      "n": 26
+     },
+     {
+      "truth": "card_acceptance",
+      "predicted": "card_not_working",
+      "n": 17
+     },
+     {
+      "truth": "card_acceptance",
+      "predicted": "card_payment_fee_charged",
+      "n": 14
+     },
+     {
+      "truth": "card_not_working",
+      "predicted": "card_payment_fee_charged",
+      "n": 13
+     },
+     {
+      "truth": "lost_or_stolen_card",
+      "predicted": "compromised_card",
+      "n": 13
+     },
+     {
+      "truth": "virtual_card_not_working",
+      "predicted": "card_not_working",
+      "n": 13
+     },
+     {
+      "truth": "compromised_card",
+      "predicted": "card_payment_fee_charged",
+      "n": 12
+     },
+     {
+      "truth": "supported_cards_and_currencies",
+      "predicted": "card_payment_fee_charged",
+      "n": 11
+     }
+    ]
+   },
+   {
+    "draw": 2,
+    "draw_seed": 2042,
+    "rows": 800,
+    "tfidf_real_only_agreement": 0.7125,
+    "tfidf_per_class": {
+     "card_about_to_expire": 0.9375,
+     "card_linking": 0.775,
+     "card_not_working": 0.5125,
+     "card_payment_fee_charged": 0.95,
+     "card_swallowed": 0.5,
+     "compromised_card": 0.725,
+     "declined_card_payment": 0.7625,
+     "get_disposable_virtual_card": 0.65,
+     "lost_or_stolen_card": 0.3875,
+     "visa_or_mastercard": 0.925
+    },
+    "centroid_agreement": 0.8225,
+    "centroid_per_class": {
+     "card_about_to_expire": 1.0,
+     "card_linking": 0.9,
+     "card_not_working": 0.6625,
+     "card_payment_fee_charged": 0.9625,
+     "card_swallowed": 0.775,
+     "compromised_card": 0.8,
+     "declined_card_payment": 0.9125,
+     "get_disposable_virtual_card": 0.75,
+     "lost_or_stolen_card": 0.625,
+     "visa_or_mastercard": 0.8375
+    },
+    "top_confusions": [
+     {
+      "truth": "card_not_working",
+      "predicted": "declined_card_payment",
+      "n": 26
+     },
+     {
+      "truth": "lost_or_stolen_card",
+      "predicted": "compromised_card",
+      "n": 23
+     },
+     {
+      "truth": "card_swallowed",
+      "predicted": "card_not_working",
+      "n": 14
+     },
+     {
+      "truth": "compromised_card",
+      "predicted": "card_payment_fee_charged",
+      "n": 14
+     },
+     {
+      "truth": "card_swallowed",
+      "predicted": "declined_card_payment",
+      "n": 12
+     },
+     {
+      "truth": "lost_or_stolen_card",
+      "predicted": "card_linking",
+      "n": 11
+     },
+     {
+      "truth": "get_disposable_virtual_card",
+      "predicted": "card_about_to_expire",
+      "n": 10
+     },
+     {
+      "truth": "declined_card_payment",
+      "predicted": "card_not_working",
+      "n": 7
+     }
+    ]
+   },
+   {
+    "draw": 3,
+    "draw_seed": 3042,
+    "rows": 800,
+    "tfidf_real_only_agreement": 0.72625,
+    "tfidf_per_class": {
+     "activate_my_card": 0.925,
+     "card_payment_fee_charged": 1.0,
+     "get_disposable_virtual_card": 0.5875,
+     "getting_spare_card": 0.7625,
+     "order_physical_card": 0.825,
+     "supported_cards_and_currencies": 0.7125,
+     "top_up_by_card_charge": 0.5625,
+     "topping_up_by_card": 0.5375,
+     "virtual_card_not_working": 0.4375,
+     "visa_or_mastercard": 0.9125
+    },
+    "centroid_agreement": 0.84125,
+    "centroid_per_class": {
+     "activate_my_card": 0.9875,
+     "card_payment_fee_charged": 0.9875,
+     "get_disposable_virtual_card": 0.7375,
+     "getting_spare_card": 0.85,
+     "order_physical_card": 0.9125,
+     "supported_cards_and_currencies": 0.875,
+     "top_up_by_card_charge": 0.8125,
+     "topping_up_by_card": 0.4,
+     "virtual_card_not_working": 0.9125,
+     "visa_or_mastercard": 0.9375
+    },
+    "top_confusions": [
+     {
+      "truth": "virtual_card_not_working",
+      "predicted": "card_payment_fee_charged",
+      "n": 24
+     },
+     {
+      "truth": "top_up_by_card_charge",
+      "predicted": "card_payment_fee_charged",
+      "n": 21
+     },
+     {
+      "truth": "get_disposable_virtual_card",
+      "predicted": "order_physical_card",
+      "n": 18
+     },
+     {
+      "truth": "getting_spare_card",
+      "predicted": "order_physical_card",
+      "n": 11
+     },
+     {
+      "truth": "topping_up_by_card",
+      "predicted": "supported_cards_and_currencies",
+      "n": 11
+     },
+     {
+      "truth": "topping_up_by_card",
+      "predicted": "top_up_by_card_charge",
+      "n": 10
+     },
+     {
+      "truth": "topping_up_by_card",
+      "predicted": "card_payment_fee_charged",
+      "n": 10
+     },
+     {
+      "truth": "top_up_by_card_charge",
+      "predicted": "topping_up_by_card",
+      "n": 9
+     }
+    ]
+   },
+   {
+    "draw": 4,
+    "draw_seed": 4042,
+    "rows": 800,
+    "tfidf_real_only_agreement": 0.7575,
+    "tfidf_per_class": {
+     "activate_my_card": 0.7375,
+     "card_about_to_expire": 0.875,
+     "card_acceptance": 0.275,
+     "card_delivery_estimate": 0.925,
+     "card_payment_fee_charged": 0.9125,
+     "card_swallowed": 0.525,
+     "get_disposable_virtual_card": 0.7,
+     "getting_spare_card": 0.7625,
+     "reverted_card_payment?": 0.9,
+     "visa_or_mastercard": 0.9625
+    },
+    "centroid_agreement": 0.89125,
+    "centroid_per_class": {
+     "activate_my_card": 0.9875,
+     "card_about_to_expire": 0.95,
+     "card_acceptance": 0.7125,
+     "card_delivery_estimate": 0.95,
+     "card_payment_fee_charged": 0.9625,
+     "card_swallowed": 0.875,
+     "get_disposable_virtual_card": 0.7875,
+     "getting_spare_card": 0.7875,
+     "reverted_card_payment?": 0.975,
+     "visa_or_mastercard": 0.925
+    },
+    "top_confusions": [
+     {
+      "truth": "card_swallowed",
+      "predicted": "reverted_card_payment?",
+      "n": 25
+     },
+     {
+      "truth": "card_acceptance",
+      "predicted": "reverted_card_payment?",
+      "n": 20
+     },
+     {
+      "truth": "card_acceptance",
+      "predicted": "card_payment_fee_charged",
+      "n": 12
+     },
+     {
+      "truth": "card_acceptance",
+      "predicted": "getting_spare_card",
+      "n": 11
+     },
+     {
+      "truth": "activate_my_card",
+      "predicted": "card_delivery_estimate",
+      "n": 9
+     },
+     {
+      "truth": "reverted_card_payment?",
+      "predicted": "card_payment_fee_charged",
+      "n": 8
+     },
+     {
+      "truth": "card_swallowed",
+      "predicted": "card_delivery_estimate",
+      "n": 7
+     },
+     {
+      "truth": "card_payment_fee_charged",
+      "predicted": "reverted_card_payment?",
+      "n": 7
+     }
+    ]
+   }
+  ],
+  "mean_agreement_tfidf": 0.7217499999999999,
+  "mean_agreement_centroid": 0.8474999999999999
+ }
+}

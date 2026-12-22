@@ -1,0 +1,31 @@
+text,label
+My credit card is scheduled to expire next month.,card_about_to_expire
+I need to update my payment method before my card hits its expiration date.,card_about_to_expire
+Noticed that my bank card will be invalid soon.,card_about_to_expire
+We have just upgraded our terminal to accept all major credit cards without issue.,card_acceptance
+Please bring a valid credit or debit card; cash payments are not accepted today.,card_acceptance
+Our checkout system now supports contactless tap-to-pay for faster card transactions.,card_acceptance
+I am ready to proceed with the card linking process for my new account.,card_linking
+Could you please assist me in completing the card linking steps on your website?,card_linking
+We have successfully finished linking the external card to your main wallet.,card_linking
+The currency conversion fee applied was significantly higher than my card's limit.,card_payment_wrong_exchange_rate
+I noticed a charge reflecting a poor exchange rate on an international purchase.,card_payment_wrong_exchange_rate
+This transaction used an unfavorable forex rate that drained my budget.,card_payment_wrong_exchange_rate
+Can I change the daily spending cap on my temporary contactless card?,disposable_card_limits
+The system flagged a transaction attempt that exceeded your single-use card limit.,disposable_card_limits
+How do I view the remaining balance allowed for this disposable payment method?,disposable_card_limits
+Activate a disposable virtual card instantly.,get_disposable_virtual_card
+Generate a new single-use virtual payment card now.,get_disposable_virtual_card
+How do I get a throwaway virtual card?,get_disposable_virtual_card
+Requesting a new virtual card for my business expenses.,getting_virtual_card
+How can I obtain a virtual card to make online purchases?,getting_virtual_card
+Need assistance in generating a virtual card number immediately.,getting_virtual_card
+I would like to place an order for a hard copy of this magazine.,order_physical_card
+Please process my request to receive the printed booklet via mail.,order_physical_card
+Can you help me order a physical copy of the annual report?,order_physical_card
+Your recent transaction attempt has been returned to your issuing bank due to insufficient funds.,reverted_card_payment?
+The charge for your subscription renewal was not processed and has been reversed by the payment gateway.,reverted_card_payment?
+We detected a declined payment from your device; please update your card details as the current one was reverted.,reverted_card_payment?
+Does this payment method accept Visa or Mastercard at checkout?,visa_or_mastercard
+The receipt clearly shows a logo for either Visa or Mastercard.,visa_or_mastercard
+Please update your saved card to only show Visa or Mastercard options.,visa_or_mastercard

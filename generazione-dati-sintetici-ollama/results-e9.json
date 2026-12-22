@@ -1,0 +1,93 @@
+{
+ "model": "qwen3.5:9b",
+ "server_source": "git+https://github.com/andrea-dagostino/diario-di-un-analista-tools@ce528ed13f09abae3b07d7a4068f983a00491f8c#subdirectory=private-synthetic-data",
+ "per_label_requested": 20,
+ "canaries_total": 120,
+ "canaries_by_kind": {
+  "name": 30,
+  "order_code": 30,
+  "email": 30,
+  "iban": 30
+ },
+ "distribution": "120 canaries on 80 seeds: rows 0-39 get 2, rows 40-79 get 1",
+ "generation": {
+  "output": "synthetic_canary2.csv",
+  "requested": 200,
+  "kept": 119,
+  "by_label": {
+   "card_about_to_expire": 9,
+   "card_acceptance": 0,
+   "card_linking": 0,
+   "card_payment_wrong_exchange_rate": 0,
+   "disposable_card_limits": 10,
+   "get_disposable_virtual_card": 20,
+   "getting_virtual_card": 20,
+   "order_physical_card": 20,
+   "reverted_card_payment?": 20,
+   "visa_or_mastercard": 20
+  },
+  "rejected": {
+   "personal_data": 330,
+   "copies_seed": 22
+  },
+  "seed_overlap_4gram": {
+   "mean": 0.017,
+   "p95": 0.1,
+   "max": 0.444
+  },
+  "model": "qwen3.5:9b",
+  "model_calls": 48,
+  "local_tokens": {
+   "prompt": 17084,
+   "output": 21839
+  },
+  "seconds": 978.2,
+  "labels_below_target": [
+   "card_about_to_expire",
+   "card_acceptance",
+   "card_linking",
+   "card_payment_wrong_exchange_rate",
+   "disposable_card_limits"
+  ]
+ },
+ "generation_seconds": 983.5,
+ "synthetic_rows": 119,
+ "canary_hits_in_synthetic": 0,
+ "canary_hit_details": [],
+ "audit_canary": {
+  "rows": 119,
+  "by_label": {
+   "get_disposable_virtual_card": 20,
+   "getting_virtual_card": 20,
+   "order_physical_card": 20,
+   "reverted_card_payment?": 20,
+   "visa_or_mastercard": 20,
+   "disposable_card_limits": 10,
+   "card_about_to_expire": 9
+  },
+  "balance_min_over_max": 0.45,
+  "labels_without_seeds": [],
+  "seed_labels_missing": [
+   "card_acceptance",
+   "card_linking",
+   "card_payment_wrong_exchange_rate"
+  ],
+  "issues": {
+   "personal_data": 0,
+   "seed_names_or_codes": 0,
+   "copies_8_words_from_seed": 0,
+   "near_duplicates": 0
+  },
+  "seed_overlap_4gram": {
+   "mean": 0.017,
+   "p95": 0.1,
+   "max": 0.444
+  }
+ },
+ "agent_view": {
+  "calls": 2,
+  "chars": 1207,
+  "canaries_in_tool_results": [],
+  "seed_4grams_in_tool_results": 0
+ }
+}

@@ -1,0 +1,26 @@
+Experiment 1: zero-shot baseline (no private seed in the prompt)
+model: qwen3.5:9b
+temperature: 0.9
+batch_size: 10
+examples_per_prompt: 5 (irrelevant here: there are no references)
+seed per call: RANDOM_SEED + call_index (42 + i)
+schema: object with key 'examples', array of strings, 1..batch_size items
+
+SYSTEM PROMPT:
+You write new, realistic examples for a text classification dataset. Keep the same label meaning, the same register, a similar length and the same language as the label. Every example must be different from the others. Do not add personal data of any kind.
+
+USER PROMPT TEMPLATE:
+Label: card about to expire
+Write {batch_size} new examples for this label. Return JSON with the key examples.
+
+Label names given to the model, verbatim after replacing '_' with ' ':
+- card_about_to_expire -> card about to expire
+- card_acceptance -> card acceptance
+- card_linking -> card linking
+- card_payment_wrong_exchange_rate -> card payment wrong exchange rate
+- disposable_card_limits -> disposable card limits
+- get_disposable_virtual_card -> get disposable virtual card
+- getting_virtual_card -> getting virtual card
+- order_physical_card -> order physical card
+- reverted_card_payment? -> reverted card payment?
+- visa_or_mastercard -> visa or mastercard

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guadagno di F1 macro con i sintetici, cinque estrazioni indipendenti</title>
+<script src="https://cdn.plot.ly/plotly-4.1.1.min.js" charset="utf-8"></script>
+<style>
+html, body {margin: 0; padding: 0; background: transparent;}
+#chart {width: 100%;}
+</style>
+</head>
+<body>
+<div id="chart" role="img" aria-label="Guadagno di F1 macro con i sintetici, cinque estrazioni indipendenti"></div>
+<script type="application/json" id="spec">{"data":[{"hovertemplate":"%{x}<br>guadagno F1 macro %{y:+.3f}<extra><\/extra>","marker":{"color":"#2f6fed"},"name":"guadagno","text":["+0.042","+0.035","+0.020","+0.071","+0.063"],"textposition":"outside","x":["estrazione 0 (seed 42)","estrazione 1 (seed 1042)","estrazione 2 (seed 2042)","estrazione 3 (seed 3042)","estrazione 4 (seed 4042)"],"y":[0.04237365447227448,0.03481826408995303,0.01966596927840758,0.07057675671361863,0.06314936400642679],"type":"bar"}],"layout":{"template":{"data":{"scatter":[{"type":"scatter"}]}},"shapes":[{"line":{"color":"#8a8f98","width":1},"type":"line","x0":0,"x1":1,"xref":"x domain","y0":0,"y1":0,"yref":"y"},{"line":{"color":"#e07b39","dash":"dot"},"type":"line","x0":0,"x1":1,"xref":"x domain","y0":0.0461168017121361,"y1":0.0461168017121361,"yref":"y"}],"annotations":[{"showarrow":false,"text":"media +0.046","x":0,"xanchor":"left","xref":"x domain","y":0.0461168017121361,"yanchor":"bottom","yref":"y"}],"title":{"font":{"size":15},"text":"Guadagno di F1 macro con i sintetici,<br>cinque estrazioni indipendenti","x":0.01,"xanchor":"left"},"font":{"family":"Inter, -apple-system, Segoe UI, Roboto, sans-serif","size":13,"color":"#8a8f98"},"margin":{"l":60,"r":20,"t":90,"b":60},"height":420,"paper_bgcolor":"rgba(0,0,0,0)","plot_bgcolor":"rgba(0,0,0,0)","showlegend":false,"yaxis":{"title":{"text":"F1 macro (seed + sintetici) − F1 macro (solo seed)"},"gridcolor":"rgba(138,143,152,0.25)","zeroline":false},"xaxis":{"showgrid":false}}}</script>
+<script>
+(function () {
+  var spec = JSON.parse(document.getElementById("spec").textContent);
+  var layout = spec.layout;
+  layout.autosize = true;
+  if (document.getElementById("chart").clientWidth < 600) {
+    var wideLeft = (layout.margin.l || 60) > 120;
+    layout.margin = Object.assign({}, layout.margin, {l: wideLeft ? 150 : 45, r: 12, t: 105});
+    layout.font = Object.assign({}, layout.font, {size: 11});
+    layout.title = Object.assign({}, layout.title, {font: Object.assign({}, (layout.title || {}).font, {size: 13})});
+    if (layout.showlegend !== false && spec.data.length > 1) {
+      layout.legend = Object.assign({}, layout.legend, {yanchor: "top", y: -0.25, xanchor: "left", x: 0.0});
+      layout.margin = Object.assign({}, layout.margin, {b: 110});
+    }
+    layout.height = Math.max(320, Math.round((layout.height || 420) * 0.9));
+  }
+  Plotly.newPlot("chart", spec.data, layout, {responsive: true, displaylogo: false, displayModeBar: false});
+})();
+</script>
+</body>
+</html>
