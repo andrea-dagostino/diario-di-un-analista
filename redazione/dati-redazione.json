@@ -1,11 +1,11 @@
 {
-  "generato": "2026-12-22T20:42:47+01:00",
+  "generato": "2026-12-22T20:43:18+01:00",
   "fuso": "Europe/Rome",
   "giorno": "martedì 22 dicembre",
   "eventi": [
     {
-      "ts": 1797968553,
-      "ora": "20:42",
+      "ts": 1797968589,
+      "ora": "20:43",
       "agente": "rt",
       "agente_nome": "Revisore tecnico",
       "classe": "rt",
@@ -1047,7 +1047,7 @@
       "chiave": "rt",
       "nome": "Revisore tecnico",
       "classe": "rt",
-      "ultima_ts": 1797968553
+      "ultima_ts": 1797968589
     },
     {
       "chiave": "d",
