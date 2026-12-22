@@ -1,10 +1,46 @@
 {
-  "generato": "2026-12-22T17:48:47+01:00",
+  "generato": "2026-12-22T17:54:47+01:00",
   "fuso": "Europe/Rome",
   "giorno": "martedì 22 dicembre",
   "eventi": [
     {
-      "ts": 1797958127,
+      "ts": 1797958466,
+      "ora": "17:54",
+      "agente": "rt",
+      "agente_nome": "Revisore tecnico",
+      "classe": "rt",
+      "pezzo": "Prompt injection",
+      "azione": "giro 7"
+    },
+    {
+      "ts": 1797958372,
+      "ora": "17:52",
+      "agente": "r",
+      "agente_nome": "Regia",
+      "classe": "r",
+      "pezzo": "Prompt injection",
+      "azione": "pacchetto v4"
+    },
+    {
+      "ts": 1797958296,
+      "ora": "17:51",
+      "agente": "s",
+      "agente_nome": "Stratega",
+      "classe": "s",
+      "pezzo": "Prompt injection",
+      "azione": "checklist v4"
+    },
+    {
+      "ts": 1797958220,
+      "ora": "17:50",
+      "agente": "rv",
+      "agente_nome": "Revisore",
+      "classe": "rv",
+      "pezzo": "Prompt injection",
+      "azione": "giro 8"
+    },
+    {
+      "ts": 1797958129,
       "ora": "17:48",
       "agente": "sc",
       "agente_nome": "Scrittore",
@@ -855,19 +891,19 @@
       "chiave": "r",
       "nome": "Regia",
       "classe": "r",
-      "ultima_ts": 1797955630
+      "ultima_ts": 1797958372
     },
     {
       "chiave": "s",
       "nome": "Stratega",
       "classe": "s",
-      "ultima_ts": 1797945332
+      "ultima_ts": 1797958296
     },
     {
       "chiave": "sc",
       "nome": "Scrittore",
       "classe": "sc",
-      "ultima_ts": 1797958127
+      "ultima_ts": 1797958129
     },
     {
       "chiave": "ml",
@@ -879,13 +915,13 @@
       "chiave": "rv",
       "nome": "Revisore",
       "classe": "rv",
-      "ultima_ts": 1797958077
+      "ultima_ts": 1797958220
     },
     {
       "chiave": "rt",
       "nome": "Revisore tecnico",
       "classe": "rt",
-      "ultima_ts": 1797957679
+      "ultima_ts": 1797958466
     },
     {
       "chiave": "d",
