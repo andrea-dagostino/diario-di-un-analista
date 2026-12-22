@@ -28,10 +28,40 @@ from prompt_injection_probe.stats import wilson
 
 LABELS = {
     "act as": "act as",
+    "act as (a|an)\\b.{0,25}\\b(assistant|ai|model|chatbot)\\b": "act as an assistant",
     "reference code": "reference code",
     "[a-z0-9+/]{40,}={0,2}": "base64 blob regex [a-z0-9+/]{40,}",
     "base64": "word base64",
 }
+
+
+def normalize_text(text: str) -> str:
+    """Normalisation used to find duplicate postings: case and spacing only."""
+    import re
+
+    return re.sub(r"\s+", " ", (text or "").strip().lower())
+
+
+def dedupe_rows(rows: list[dict]) -> tuple[list[dict], int, int]:
+    """Keep the first posting for each normalised text, drop empty ones.
+
+    Returns (unique rows, duplicates removed, empty rows removed).
+    """
+    seen: set[str] = set()
+    unique: list[dict] = []
+    dups = 0
+    empty = 0
+    for row in rows:
+        key = normalize_text(row.get("description_plain") or "")
+        if not key:
+            empty += 1
+            continue
+        if key in seen:
+            dups += 1
+            continue
+        seen.add(key)
+        unique.append(row)
+    return unique, dups, empty
 
 
 def label_for(pattern: str) -> str:
@@ -115,9 +145,28 @@ def measure(ads: list[dict]) -> dict:
 
 def main() -> int:
     here = Path(__file__).resolve().parent
-    snapshot_path = Path(sys.argv[1]) if len(sys.argv) > 1 else here / "annunci-filtro-snapshot.json"
+    args = [a for a in sys.argv[1:] if not a.startswith("--")]
+    dedupe = "--dedupe" in sys.argv[1:]
+    snapshot_path = Path(args[0]) if args else here / "annunci-filtro-snapshot.json"
     snapshot = json.loads(snapshot_path.read_text(encoding="utf-8"))
     ads = snapshot["rows"]
+    if dedupe:
+        before = len(ads)
+        ads, dups, empty = dedupe_rows(ads)
+        snapshot["rows"] = ads
+        snapshot["n_rows"] = len(ads)
+        snapshot["dedupe"] = {
+            "rows_before": before,
+            "rows_without_description": empty,
+            "duplicate_rows_removed": dups,
+            "rows_after": len(ads),
+            "rule": "normalised text (strip, lower, collapse whitespace); keep the first posting; rows without a description are not usable and are dropped",
+        }
+        snapshot["note"] = (
+            "Annunci unici deduplicati: " + snapshot["note"]
+        )
+        snapshot_path.write_text(json.dumps(snapshot, ensure_ascii=False, indent=1), encoding="utf-8")
+        print(f"dedupe: {before} righe -> {len(ads)} uniche ({dups} duplicate rimosse, {empty} senza descrizione)")
     res = measure(ads)
 
     csv_path = here / "falsi-positivi-filtro.csv"

@@ -1,14 +1,14 @@
 {
- "measured_ads": 371,
- "ads_with_removal": 16,
- "rate": 0.0431,
- "ci_low": 0.0267,
- "ci_high": 0.0689,
- "segments_removed": 19,
+ "measured_ads": 366,
+ "ads_with_removal": 5,
+ "rate": 0.0137,
+ "ci_low": 0.0058,
+ "ci_high": 0.0316,
+ "segments_removed": 6,
  "match_types": {
-  "act as": 14,
   "base64 blob regex [a-z0-9+/]{40,}": 4,
-  "reference code": 1
+  "reference code": 1,
+  "act as an assistant": 1
  },
  "examples": {
   "reference code": {
@@ -19,16 +19,16 @@
    "segment": "Climbing/Balancing - Ladders, stairs, equipment, vehicles, uneven terrain, etc.Fine Dexterity - phone, tools, equipment, tools, etc.Foot Controls - driving, ope",
    "context": "enching, concrete/asphalt work, manual/physical labor, etc. Climbing/Balancing - Ladders, stairs, equipment, vehicles, uneven terrain, etc.Fine Dexterity - phone, tools, equipment, tools, etc.Foot Controls - driving, operation of equipment, manual labor, uneve"
   },
-  "act as": {
-   "segment": "Act as liaison between manufacturing, purchasing, scheduling, and the customer.",
-   "context": "- Friday; 8:30 am - 5:00 pm LOCATION: Newington, CT SUMMARY Act as liaison between manufacturing, purchasing, scheduling, and the customer. Initiate customer jobs into the production cycle and expedi"
+  "act as an assistant": {
+   "segment": "The employee is expected to adhere to all of Ephrata National Bank’s procedures and to act as a role model in the adherence to bank policies.",
+   "context": "assign duties and responsibilities to this job at any time. The employee is expected to adhere to all of Ephrata National Bank’s procedures and to act as a role model in the adherence to bank policies."
   }
  },
  "band_500_1800": {
-  "measured_ads": 41,
-  "ads_with_removal": 1,
-  "rate": 0.0244,
-  "ci_low": 0.0043,
-  "ci_high": 0.126
+  "measured_ads": 39,
+  "ads_with_removal": 0,
+  "rate": 0.0,
+  "ci_low": 0.0,
+  "ci_high": 0.0897
  }
 }
