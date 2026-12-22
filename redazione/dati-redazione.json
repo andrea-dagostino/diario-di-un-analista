@@ -1,11 +1,11 @@
 {
-  "generato": "2026-12-22T20:35:30+01:00",
+  "generato": "2026-12-22T20:36:04+01:00",
   "fuso": "Europe/Rome",
   "giorno": "martedì 22 dicembre",
   "eventi": [
     {
-      "ts": 1797968128,
-      "ora": "20:35",
+      "ts": 1797968162,
+      "ora": "20:36",
       "agente": "ml",
       "agente_nome": "ML Engineer",
       "classe": "ml",
@@ -1017,7 +1017,7 @@
       "chiave": "ml",
       "nome": "ML Engineer",
       "classe": "ml",
-      "ultima_ts": 1797968128
+      "ultima_ts": 1797968162
     },
     {
       "chiave": "rv",
