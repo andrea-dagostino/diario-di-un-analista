@@ -1,0 +1,21 @@
+riga,text,label,giudizio
+1,Quando mi sarà spedito il nuovo bancomat per posta?,consegna_carta_di_credito,corretto
+2,Posso rintracciare l'avanzamento della spedizione della mia nuova carta di credito?,consegna_carta_di_credito,corretto
+3,"Ho appena ricevuto la notifica, ma ancora non ho trovato la mia carta nella cassetta.",consegna_carta_di_credito,corretto
+4,A quale indirizzo verrà inviato il rimpiazzo della mia carta smarrita?,consegna_carta_di_credito,corretto
+5,Perché non è ancora arrivata la sostituzione ordinata ieri?,consegna_carta_di_credito,borderline
+6,"Il pacco con la nuova carta di debito è in arrivo, quanto tempo impiegherà?",consegna_carta_di_credito,corretto
+7,Come faccio a sapere quando riceverò la mia nuova carta per posta?,consegna_carta_di_credito,corretto
+8,Non ho ricevuto il pacchetto contenente la nuova carta di credito prevista.,consegna_carta_di_credito,corretto
+9,Posso verificare lo stato della spedizione del mio nuovo mezzo di pagamento?,consegna_carta_di_credito,corretto
+10,A quale indirizzo postale verrà consegnata la mia carta di debito sostitutiva?,consegna_carta_di_credito,corretto
+11,Quando prevedete l'arrivo del mio nuovo bancomat?,consegna_carta_di_credito,corretto
+12,Per quale indirizzo devo indicare la nuova carta di pagamento?,consegna_carta_di_credito,borderline
+13,Ho richiesto una carta di debito da tempo e non ho ancora ricevuto nulla,consegna_carta_di_credito,corretto
+14,La mia carta di credito non è stata consegnata nel termine stabilito,consegna_carta_di_credito,corretto
+15,Dove posso verificare lo stato della spedizione della mia nuova carta?,consegna_carta_di_credito,corretto
+16,Riceverò il nuovo strumento di pagamento in mano entro domani?,consegna_carta_di_credito,corretto
+17,Perché non sono giunte le carte di debito richieste alla mia residenza?,consegna_carta_di_credito,corretto
+18,È possibile accelerare l'invio del mio nuovo bancomat?,consegna_carta_di_credito,corretto
+19,A quale indirizzo fisico spedisce la nuova carta di credito?,consegna_carta_di_credito,corretto
+20,La mia richiesta di sostituzione carta è ancora in fase di spedizione?,consegna_carta_di_credito,corretto

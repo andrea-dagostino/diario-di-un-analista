@@ -1,0 +1,98 @@
+{
+ "model": "qwen3.5:9b",
+ "project": "/kaggle/working/clean-room6-arms",
+ "arm_B_new_label_old_seeds": {
+  "result": "{\"output\":\"synthetic_B.csv\",\"requested\":20,\"kept\":20,\"by_label\":{\"consegna_carta_di_credito\":20},\"rejected\":{},\"seed_overlap_4gram\":{\"mean\":0.047,\"p95\":0.182,\"max\":0.2},\"model\":\"qwen3.5:9b\",\"model_calls\":2,\"local_tokens\":{\"prompt\":384,\"output\":405},\"seconds\":169.4}",
+  "is_error": false,
+  "elapsed_s": 173.98,
+  "rows": 20,
+  "by_label": {
+   "consegna_carta_di_credito": 20
+  },
+  "calls": [
+   {
+    "tool": "generate_synthetic",
+    "model": "qwen3.5:9b",
+    "prompt_tokens": 192,
+    "output_tokens": 216,
+    "seconds": 162.71
+   },
+   {
+    "tool": "generate_synthetic",
+    "model": "qwen3.5:9b",
+    "prompt_tokens": 192,
+    "output_tokens": 189,
+    "seconds": 6.65
+   }
+  ],
+  "texts": [
+   "Non ho ricevuto il numero di tracking per la spedizione della mia nuova carta.",
+   "Mi chiedo perché la spedizione della carta di credito sia così lenta rispetto al previsto.",
+   "Ho controllato il pacco postale ma non c'è traccia della mia adesione alla carta.",
+   "La consegna della carta fisica sembra essersi inceppata nel sistema logistico.",
+   "Posso aggiornare l'indirizzo di spedizione visto che la carta non è ancora partita?",
+   "Mi piacerebbe sapere se la carta mi verrà inviata in busta chiusa o con il pacco.",
+   "Da quando ho richiesto l'attivazione sono passati alcuni giorni senza ricevere nulla.",
+   "La mia carta di credito non compare tra i recenti invii registrati dal portale.",
+   "È normale che la consegna della carta richieda così tanto tempo in questa fase?",
+   "Vorrei cambiare metodo di recapito urgente poiché la vecchia indirizzo risulta bloccato.",
+   "Quando arriverà la mia nuova carta di credito?",
+   "La spedizione della carta è in ritardo rispetto alla scadenza promessa.",
+   "Non ho ancora ricevuto il plico contenente la tessera.",
+   "Posso verificare lo stato dell'ordine per la consegna del nuovo conto?",
+   "Ho fatto già una settimana di attesa e la carta non è pervenuta.",
+   "Mi chiamo a dire che la carta non è ancora giunta all'indirizzo indicato.",
+   "Vorrei sapere l'esatto giorno in cui riceverò la mia nuova tessera.",
+   "Sembra che il corriere non abbia consegnato il pacco con la carta di credito.",
+   "Da quanto tempo attendete per spedirmi la nuova carta di plastica?",
+   "Il mio nuovo documento di pagamento non è ancora arrivato a domicilio."
+  ]
+ },
+ "arm_C_old_label_new_seeds": {
+  "result": "{\"output\":\"synthetic_C.csv\",\"requested\":20,\"kept\":20,\"by_label\":{\"consegna_carta\":20},\"rejected\":{},\"seed_overlap_4gram\":{\"mean\":0.061,\"p95\":0.167,\"max\":0.5},\"model\":\"qwen3.5:9b\",\"model_calls\":2,\"local_tokens\":{\"prompt\":398,\"output\":388},\"seconds\":14.5}",
+  "is_error": false,
+  "elapsed_s": 15.72,
+  "rows": 20,
+  "by_label": {
+   "consegna_carta": 20
+  },
+  "calls": [
+   {
+    "tool": "generate_synthetic",
+    "model": "qwen3.5:9b",
+    "prompt_tokens": 199,
+    "output_tokens": 206,
+    "seconds": 7.55
+   },
+   {
+    "tool": "generate_synthetic",
+    "model": "qwen3.5:9b",
+    "prompt_tokens": 199,
+    "output_tokens": 182,
+    "seconds": 6.91
+   }
+  ],
+  "texts": [
+   "Non ho ricevuto ancora l'ordinazione della nuova carta.",
+   "Qual è la data stimata per l'arrivo del mio bancomat?",
+   "La mia richiesta di sostituzione della carta è in elaborazione, quando arriva?",
+   "Ho verificato il pacco ma non c'è traccia della spedizione della mia carta prepagata.",
+   "È possibile tracciare il corriere che porta la nuova carta a casa mia?",
+   "Da quanto tempo aspetto l'invio della mia carta di debito rinnovata?",
+   "Il nuovo documento plastificato mi sarà spedito via posta ordinaria o raccomandata?",
+   "Ho impostato un indirizzo diverso per la consegna, arriverà comunque la carta?",
+   "La spedizione della mia nuova carta è in ritardo rispetto alla previsione.",
+   "Posso accelerare l'invio postale per la ricezione immediata del bancomat?",
+   "Quando riceverò la nuova tessera al mio domicilio?",
+   "A quale indirizzo invierete il nuovo bancomat ordinato?",
+   "Ho richiesto una carta di debito ieri e non l'ho ancora ricevuta",
+   "La mia carta di credito non è giunta nel termine previsto",
+   "È possibile monitorare la spedizione della mia tessera bancaria?",
+   "Posso conoscere i tempi di consegna per il rinnovo della mia carta?",
+   "Non ho ancora ricevuto la nuova carta sostitutiva al mio indirizzo",
+   "Quando arriverà la carta sostitutiva a casa mia?",
+   "Ho ordinato una nuova tessera e mi chiedo se l'hai ricevuta",
+   "Posso tracciare il pacco contenente la mia carta di debito?"
+  ]
+ }
+}

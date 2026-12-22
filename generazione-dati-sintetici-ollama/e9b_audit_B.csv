@@ -1,0 +1,21 @@
+riga,text,label,giudizio
+1,Non ho ricevuto il numero di tracking per la spedizione della mia nuova carta.,consegna_carta_di_credito,corretto
+2,Mi chiedo perché la spedizione della carta di credito sia così lenta rispetto al previsto.,consegna_carta_di_credito,corretto
+3,Ho controllato il pacco postale ma non c'è traccia della mia adesione alla carta.,consegna_carta_di_credito,borderline
+4,La consegna della carta fisica sembra essersi inceppata nel sistema logistico.,consegna_carta_di_credito,corretto
+5,Posso aggiornare l'indirizzo di spedizione visto che la carta non è ancora partita?,consegna_carta_di_credito,corretto
+6,Mi piacerebbe sapere se la carta mi verrà inviata in busta chiusa o con il pacco.,consegna_carta_di_credito,corretto
+7,Da quando ho richiesto l'attivazione sono passati alcuni giorni senza ricevere nulla.,consegna_carta_di_credito,borderline
+8,La mia carta di credito non compare tra i recenti invii registrati dal portale.,consegna_carta_di_credito,corretto
+9,È normale che la consegna della carta richieda così tanto tempo in questa fase?,consegna_carta_di_credito,corretto
+10,Vorrei cambiare metodo di recapito urgente poiché la vecchia indirizzo risulta bloccato.,consegna_carta_di_credito,borderline
+11,Quando arriverà la mia nuova carta di credito?,consegna_carta_di_credito,corretto
+12,La spedizione della carta è in ritardo rispetto alla scadenza promessa.,consegna_carta_di_credito,corretto
+13,Non ho ancora ricevuto il plico contenente la tessera.,consegna_carta_di_credito,corretto
+14,Posso verificare lo stato dell'ordine per la consegna del nuovo conto?,consegna_carta_di_credito,borderline
+15,Ho fatto già una settimana di attesa e la carta non è pervenuta.,consegna_carta_di_credito,corretto
+16,Mi chiamo a dire che la carta non è ancora giunta all'indirizzo indicato.,consegna_carta_di_credito,corretto
+17,Vorrei sapere l'esatto giorno in cui riceverò la mia nuova tessera.,consegna_carta_di_credito,corretto
+18,Sembra che il corriere non abbia consegnato il pacco con la carta di credito.,consegna_carta_di_credito,corretto
+19,Da quanto tempo attendete per spedirmi la nuova carta di plastica?,consegna_carta_di_credito,corretto
+20,Il mio nuovo documento di pagamento non è ancora arrivato a domicilio.,consegna_carta_di_credito,corretto

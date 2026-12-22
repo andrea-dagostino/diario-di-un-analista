@@ -1,0 +1,11 @@
+text,label
+La mia carta di credito non è ancora arrivata,consegna_carta_di_credito
+Quando ricevo il nuovo bancomat a casa?,consegna_carta_di_credito
+Ho chiesto una carta di debito dieci giorni fa e non è arrivata,consegna_carta_di_credito
+Posso seguire la spedizione della mia carta di credito?,consegna_carta_di_credito
+A quale indirizzo mandate la nuova carta di debito?,consegna_carta_di_credito
+Come posso cambiare il PIN?,cambio_pin
+Ho dimenticato il PIN della carta,cambio_pin
+Come reimposto il codice PIN?,cambio_pin
+Posso cambiare il PIN dall'app?,cambio_pin
+"Il mio PIN non funziona, come lo cambio?",cambio_pin

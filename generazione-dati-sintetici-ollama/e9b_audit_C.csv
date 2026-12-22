@@ -1,0 +1,21 @@
+riga,text,label,giudizio
+1,Non ho ricevuto ancora l'ordinazione della nuova carta.,consegna_carta,corretto
+2,Qual è la data stimata per l'arrivo del mio bancomat?,consegna_carta,corretto
+3,"La mia richiesta di sostituzione della carta è in elaborazione, quando arriva?",consegna_carta,corretto
+4,Ho verificato il pacco ma non c'è traccia della spedizione della mia carta prepagata.,consegna_carta,corretto
+5,È possibile tracciare il corriere che porta la nuova carta a casa mia?,consegna_carta,corretto
+6,Da quanto tempo aspetto l'invio della mia carta di debito rinnovata?,consegna_carta,corretto
+7,Il nuovo documento plastificato mi sarà spedito via posta ordinaria o raccomandata?,consegna_carta,borderline
+8,"Ho impostato un indirizzo diverso per la consegna, arriverà comunque la carta?",consegna_carta,corretto
+9,La spedizione della mia nuova carta è in ritardo rispetto alla previsione.,consegna_carta,corretto
+10,Posso accelerare l'invio postale per la ricezione immediata del bancomat?,consegna_carta,corretto
+11,Quando riceverò la nuova tessera al mio domicilio?,consegna_carta,corretto
+12,A quale indirizzo invierete il nuovo bancomat ordinato?,consegna_carta,corretto
+13,Ho richiesto una carta di debito ieri e non l'ho ancora ricevuta,consegna_carta,corretto
+14,La mia carta di credito non è giunta nel termine previsto,consegna_carta,corretto
+15,È possibile monitorare la spedizione della mia tessera bancaria?,consegna_carta,corretto
+16,Posso conoscere i tempi di consegna per il rinnovo della mia carta?,consegna_carta,corretto
+17,Non ho ancora ricevuto la nuova carta sostitutiva al mio indirizzo,consegna_carta,corretto
+18,Quando arriverà la carta sostitutiva a casa mia?,consegna_carta,corretto
+19,Ho ordinato una nuova tessera e mi chiedo se l'hai ricevuta,consegna_carta,borderline
+20,Posso tracciare il pacco contenente la mia carta di debito?,consegna_carta,corretto

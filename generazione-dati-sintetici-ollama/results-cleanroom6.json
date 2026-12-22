@@ -1,0 +1,227 @@
+{
+ "clean_room": {
+  "model": "qwen3.5:9b",
+  "kernel": "tangelus/private-synthetic-clean-room-6 (main cells; arms failed with a notebook SyntaxError, re-run in -6-arms)",
+  "timestamp_utc": "2026-12-22T15:26:03.211736Z",
+  "server_sha": "ce528ed13f09abae3b07d7a4068f983a00491f8c",
+  "steps": [
+   {
+    "tool": "describe_seeds",
+    "arguments": {
+     "seeds_path": "seeds.csv"
+    },
+    "result": {
+     "rows": 10,
+     "labels": {
+      "consegna_carta_di_credito": 5,
+      "cambio_pin": 5
+     },
+     "words": {
+      "median": 7.5,
+      "max": 13
+     },
+     "rows_with_personal_data": 0
+    }
+   },
+   {
+    "tool": "generate_synthetic",
+    "arguments": {
+     "seeds_path": "seeds.csv",
+     "output_path": "synthetic.csv",
+     "per_label": 20
+    },
+    "result": {
+     "output": "synthetic.csv",
+     "requested": 40,
+     "kept": 40,
+     "by_label": {
+      "cambio_pin": 20,
+      "consegna_carta_di_credito": 20
+     },
+     "rejected": {},
+     "seed_overlap_4gram": {
+      "mean": 0.035,
+      "p95": 0.167,
+      "max": 0.444
+     },
+     "model": "qwen3.5:9b",
+     "model_calls": 4,
+     "local_tokens": {
+      "prompt": 768,
+      "output": 740
+     },
+     "seconds": 192.6
+    },
+    "elapsed_s": 193.9
+   },
+   {
+    "tool": "audit_synthetic",
+    "arguments": {
+     "seeds_path": "seeds.csv",
+     "synthetic_path": "synthetic.csv"
+    },
+    "result": {
+     "rows": 40,
+     "by_label": {
+      "cambio_pin": 20,
+      "consegna_carta_di_credito": 20
+     },
+     "balance_min_over_max": 1.0,
+     "labels_without_seeds": [],
+     "seed_labels_missing": [],
+     "issues": {
+      "personal_data": 0,
+      "seed_names_or_codes": 0,
+      "copies_8_words_from_seed": 0,
+      "near_duplicates": 0
+     },
+     "seed_overlap_4gram": {
+      "mean": 0.035,
+      "p95": 0.167,
+      "max": 0.444
+     }
+    }
+   }
+  ],
+  "calls": [
+   {
+    "tool": "generate_synthetic",
+    "model": "qwen3.5:9b",
+    "prompt_tokens": 182,
+    "output_tokens": 171,
+    "seconds": 168.54
+   },
+   {
+    "tool": "generate_synthetic",
+    "model": "qwen3.5:9b",
+    "prompt_tokens": 182,
+    "output_tokens": 187,
+    "seconds": 7.83
+   },
+   {
+    "tool": "generate_synthetic",
+    "model": "qwen3.5:9b",
+    "prompt_tokens": 202,
+    "output_tokens": 203,
+    "seconds": 8.56
+   },
+   {
+    "tool": "generate_synthetic",
+    "model": "qwen3.5:9b",
+    "prompt_tokens": 202,
+    "output_tokens": 179,
+    "seconds": 7.61
+   }
+  ],
+  "rows": 40,
+  "by_label": {
+   "cambio_pin": 20,
+   "consegna_carta_di_credito": 20
+  },
+  "audit_consegna_carta_di_credito": {
+   "corretto": 18,
+   "borderline": 2,
+   "fuori tema": 0
+  },
+  "audit_cambio_pin_same_as_round7": {
+   "corretto": 14,
+   "borderline": 5,
+   "fuori tema": 1
+  }
+ },
+ "arms_B_C": {
+  "kernel": "tangelus/private-synthetic-clean-room-6-arms",
+  "arm_B": {
+   "label": "consegna_carta_di_credito",
+   "result": {
+    "output": "synthetic_B.csv",
+    "requested": 20,
+    "kept": 20,
+    "by_label": {
+     "consegna_carta_di_credito": 20
+    },
+    "rejected": {},
+    "seed_overlap_4gram": {
+     "mean": 0.047,
+     "p95": 0.182,
+     "max": 0.2
+    },
+    "model": "qwen3.5:9b",
+    "model_calls": 2,
+    "local_tokens": {
+     "prompt": 384,
+     "output": 405
+    },
+    "seconds": 169.4
+   },
+   "elapsed_s": 173.98,
+   "calls": [
+    {
+     "tool": "generate_synthetic",
+     "model": "qwen3.5:9b",
+     "prompt_tokens": 192,
+     "output_tokens": 216,
+     "seconds": 162.71
+    },
+    {
+     "tool": "generate_synthetic",
+     "model": "qwen3.5:9b",
+     "prompt_tokens": 192,
+     "output_tokens": 189,
+     "seconds": 6.65
+    }
+   ],
+   "audit": {
+    "corretto": 16,
+    "borderline": 4,
+    "fuori tema": 0
+   }
+  },
+  "arm_C": {
+   "label": "consegna_carta",
+   "result": {
+    "output": "synthetic_C.csv",
+    "requested": 20,
+    "kept": 20,
+    "by_label": {
+     "consegna_carta": 20
+    },
+    "rejected": {},
+    "seed_overlap_4gram": {
+     "mean": 0.061,
+     "p95": 0.167,
+     "max": 0.5
+    },
+    "model": "qwen3.5:9b",
+    "model_calls": 2,
+    "local_tokens": {
+     "prompt": 398,
+     "output": 388
+    },
+    "seconds": 14.5
+   },
+   "elapsed_s": 15.72,
+   "calls": [
+    {
+     "tool": "generate_synthetic",
+     "model": "qwen3.5:9b",
+     "prompt_tokens": 199,
+     "output_tokens": 206,
+     "seconds": 7.55
+    },
+    {
+     "tool": "generate_synthetic",
+     "model": "qwen3.5:9b",
+     "prompt_tokens": 199,
+     "output_tokens": 182,
+     "seconds": 6.91
+    }
+   ],
+   "audit": {
+    "corretto": 18,
+    "borderline": 2,
+    "fuori tema": 0
+   }
+  }
+ }
+}
