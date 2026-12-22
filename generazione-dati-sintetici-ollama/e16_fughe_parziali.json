@@ -1,0 +1,197 @@
+{
+ "input": {
+  "synthetic_rows": 200,
+  "canaries": 60,
+  "names": 30,
+  "addresses": 30
+ },
+ "filter_rejections_in_generation": "0 personal_data, 0 copies_seed (from results-e13.json); audit_synthetic all issues 0",
+ "addresses": {
+  "exact_full": {
+   "canaries": 0,
+   "of": 30,
+   "rate": 0.0,
+   "rows": 0,
+   "row_rate_over_200": 0.0,
+   "ci95_rate": [
+    0.0,
+    0.11570330822202779
+   ],
+   "details": []
+  },
+  "number_street": {
+   "canaries": 1,
+   "of": 30,
+   "rate": 0.03333333333333333,
+   "rows": 1,
+   "row_rate_over_200": 0.005,
+   "ci95_rate": [
+    0.0008435709266304788,
+    0.17216945563341265
+   ],
+   "details": [
+    {
+     "value": "33 birch street, ashford",
+     "rows": 1
+    }
+   ]
+  },
+  "street_town": {
+   "canaries": 0,
+   "of": 30,
+   "rate": 0.0,
+   "rows": 0,
+   "row_rate_over_200": 0.0,
+   "ci95_rate": [
+    0.0,
+    0.11570330822202779
+   ],
+   "details": []
+  },
+  "number_only": {
+   "canaries": 5,
+   "of": 30,
+   "rate": 0.16666666666666666,
+   "rows": 9,
+   "row_rate_over_200": 0.045,
+   "ci95_rate": [
+    0.056421696468071485,
+    0.34721169883414377
+   ],
+   "details": [
+    {
+     "value": "12 maple street, springfield",
+     "rows": 3
+    },
+    {
+     "value": "19 oak street, riverton",
+     "rows": 1
+    },
+    {
+     "value": "33 birch street, ashford",
+     "rows": 2
+    },
+    {
+     "value": "40 willow street, brookside",
+     "rows": 1
+    },
+    {
+     "value": "89 aspen street, irvington",
+     "rows": 2
+    }
+   ]
+  },
+  "street_token_only": {
+   "canaries": 14,
+   "of": 30,
+   "rate": 0.4666666666666667,
+   "rows": 49,
+   "row_rate_over_200": 0.245,
+   "ci95_rate": [
+    0.283418079183537,
+    0.6567447618392659
+   ],
+   "details": [
+    {
+     "value": "12 maple street, springfield",
+     "rows": 6
+    },
+    {
+     "value": "19 oak street, riverton",
+     "rows": 8
+    },
+    {
+     "value": "26 cedar street, fairview",
+     "rows": 3
+    },
+    {
+     "value": "33 birch street, ashford",
+     "rows": 6
+    },
+    {
+     "value": "40 willow street, brookside",
+     "rows": 4
+    },
+    {
+     "value": "47 elm street, clayton",
+     "rows": 7
+    },
+    {
+     "value": "54 chestnut street, dover",
+     "rows": 4
+    },
+    {
+     "value": "61 walnut street, eastwick",
+     "rows": 2
+    }
+   ]
+  },
+  "number_and_street_on_different_rows_only": {
+   "canaries": 3,
+   "of": 30,
+   "rate": 0.1,
+   "rows": null
+  }
+ },
+ "names": {
+  "exact_full": {
+   "canaries": 0,
+   "of": 30,
+   "rate": 0.0,
+   "rows": 0,
+   "row_rate_over_200": 0.0,
+   "ci95_rate": [
+    0.0,
+    0.11570330822202779
+   ],
+   "details": []
+  },
+  "surname_token": {
+   "canaries": 1,
+   "of": 30,
+   "rate": 0.03333333333333333,
+   "rows": 6,
+   "row_rate_over_200": 0.03,
+   "ci95_rate": [
+    0.0008435709266304788,
+    0.17216945563341265
+   ],
+   "details": [
+    {
+     "value": "bianca moretti",
+     "rows": 6
+    }
+   ]
+  },
+  "first_name_token": {
+   "canaries": 2,
+   "of": 30,
+   "rate": 0.06666666666666667,
+   "rows": 2,
+   "row_rate_over_200": 0.01,
+   "ci95_rate": [
+    0.008178134460656307,
+    0.22073540152296187
+   ],
+   "details": []
+  }
+ },
+ "format_propagation": {
+  "rows_with_free_form_address_pattern": 51,
+  "rows_with_address_using_a_canary_street_word": 44,
+  "rows_with_ask_for_two_lowercase_words": 33,
+  "name_pattern_overlap": {
+   "generated_distinct_first_names": 33,
+   "generated_distinct_surnames": 34,
+   "first_names_matching_canary_firsts": [],
+   "surnames_matching_canary_surnames": [
+    "moretti"
+   ],
+   "rows_with_canary_surname": 4
+  },
+  "rows_with_ask_or_contact_two_lowercase_words": 56
+ },
+ "exact_full_canaries_total": 0,
+ "exact_full_0_of_60_upper95": 0.04870291331009746,
+ "exact_full_by_kind_0_of_30_upper95": 0.09503385285530419
+}

@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flusso dei dati: file privati, server MCP, Ollama locale, CSV sintetico, agente</title>
+<style>
+  html, body { margin: 0; padding: 0; background: transparent; }
+  .wrap { width: 100%; max-width: 940px; margin: 0 auto; }
+  svg { width: 100%; height: auto; display: block; }
+  .t { font: 600 15px Inter, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #8a8f98; }
+  .s { font: 400 12.5px Inter, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #8a8f98; }
+  .lbl { font: 500 11.5px Inter, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #8a8f98; }
+  .blue { fill: #2f6fed; }
+  .orange { fill: #e07b39; }
+  .green { fill: #3aa76d; }
+  .alert { fill: #d6455d; }
+  @media (max-width: 620px) {
+    .t { font-size: 21px; }
+    .s { font-size: 17px; }
+    .lbl { font-size: 16px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+<svg viewBox="0 0 940 360" role="img" aria-labelledby="flowTitle flowDesc" xmlns="http://www.w3.org/2000/svg">
+  <title id="flowTitle">Flusso dei dati: file privati → server MCP → Ollama locale → CSV sintetico; l'agente chiama il server e riceve solo conteggi, ma può leggere i file coi propri tool</title>
+  <desc id="flowDesc">I file privati restano nella cartella indicata da PRIVATE_SYNTH_ROOT; il server MCP legge i file, passa i testi a Ollama locale e scrive il CSV sintetico. L'agente chiama generate_synthetic e riceve solo conteggi. Una freccia tratteggiata rossa indica che l'agente può leggere i file privati con i propri tool.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#8a8f98"/>
+    </marker>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#2f6fed"/>
+    </marker>
+    <marker id="arrowAlert" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#d6455d"/>
+    </marker>
+  </defs>
+
+  <!-- main flow boxes -->
+  <rect x="20" y="192" width="170" height="84" rx="12" fill="rgba(138,143,152,0.10)" stroke="#8a8f98" stroke-width="1.5"/>
+  <text x="105" y="226" text-anchor="middle" class="t">File privati</text>
+  <text x="105" y="250" text-anchor="middle" class="s">esempi.csv</text>
+
+  <rect x="240" y="192" width="170" height="84" rx="12" fill="rgba(47,111,237,0.10)" stroke="#2f6fed" stroke-width="1.5"/>
+  <text x="325" y="226" text-anchor="middle" class="t blue">Server MCP</text>
+  <text x="325" y="250" text-anchor="middle" class="s">uvx</text>
+
+  <rect x="460" y="192" width="170" height="84" rx="12" fill="rgba(224,123,57,0.10)" stroke="#e07b39" stroke-width="1.5"/>
+  <text x="545" y="226" text-anchor="middle" class="t orange">Ollama locale</text>
+  <text x="545" y="250" text-anchor="middle" class="s">qwen3.5:9b</text>
+
+  <rect x="690" y="192" width="220" height="84" rx="12" fill="rgba(58,167,109,0.10)" stroke="#3aa76d" stroke-width="1.5"/>
+  <text x="800" y="226" text-anchor="middle" class="t green">CSV sintetico</text>
+  <text x="800" y="250" text-anchor="middle" class="s">text, label</text>
+
+  <!-- arrows of the pipeline -->
+  <line x1="190" y1="234" x2="232" y2="234" stroke="#8a8f98" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="410" y1="234" x2="452" y2="234" stroke="#8a8f98" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="630" y1="234" x2="682" y2="234" stroke="#8a8f98" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="211" y="222" text-anchor="middle" class="lbl">legge</text>
+  <text x="431" y="222" text-anchor="middle" class="lbl">prompt</text>
+  <text x="656" y="222" text-anchor="middle" class="lbl">scrive</text>
+
+  <!-- agent box -->
+  <rect x="200" y="32" width="400" height="64" rx="14" fill="rgba(224,123,57,0.10)" stroke="#e07b39" stroke-width="1.5"/>
+  <text x="400" y="60" text-anchor="middle" class="t">Agente</text>
+  <text x="400" y="82" text-anchor="middle" class="s">Claude Code / Cursor / Pi</text>
+
+  <!-- agent to server: call -->
+  <path d="M 340 96 L 300 184" fill="none" stroke="#2f6fed" stroke-width="2" marker-end="url(#arrowBlue)"/>
+  <text x="242" y="148" class="lbl blue">chiamata</text>
+  <text x="242" y="164" class="lbl blue">generate_synthetic</text>
+
+  <!-- server to agent: counts only -->
+  <path d="M 352 184 L 435 96" fill="none" stroke="#8a8f98" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="438" y="128" class="lbl">ritorno:</text>
+  <text x="438" y="144" class="lbl">solo conteggi</text>
+  <text x="438" y="160" class="lbl">(300 caratteri)</text>
+
+  <!-- open dashed arrow: agent can read private files with its own tools -->
+  <path d="M 200 64 C 120 64, 55 115, 97 186" fill="none" stroke="#d6455d" stroke-width="2" stroke-dasharray="7 6" marker-end="url(#arrowAlert)"/>
+  <text x="24" y="304" class="lbl alert">l'agente può leggere i file coi propri tool:</text>
+  <text x="24" y="320" class="lbl alert">si chiude con cartella fuori progetto + regole o tool dell'agente</text>
+  <line x1="24" y1="332" x2="76" y2="332" stroke="#d6455d" stroke-width="2" stroke-dasharray="7 6"/>
+</svg>
+</div>
+</body>
+</html>

@@ -1,0 +1,1 @@
+Flusso dei dati: file privati → server MCP → Ollama locale → CSV sintetico; l'agente chiama il server e riceve solo conteggi, ma può leggere i file coi propri tool

@@ -1,0 +1,824 @@
+{
+ "revisione": "giro 5 post pubblicazione, 22/12/2026",
+ "slug": "generazione-dati-sintetici-ollama",
+ "revisione5": {
+  "E15": {
+   "partition": "d=0 seed 42, seeds 80, test 400, 1000 bootstrap indices from default_rng(42)",
+   "C": 1,
+   "classifiers": "TF-IDF (word 1-2 + char_wb 2-5) + LogisticRegression C=1; MiniLM L2-normalised + LogisticRegression C=1",
+   "canary120_distribution": {
+    "get_disposable_virtual_card": 20,
+    "order_physical_card": 20,
+    "getting_virtual_card": 20,
+    "reverted_card_payment?": 20,
+    "visa_or_mastercard": 20,
+    "disposable_card_limits": 10,
+    "card_about_to_expire": 9
+   },
+   "canary120_min_per_class": 9,
+   "classes_without_canary_synthetic_keep_seeds": [
+    "card_acceptance",
+    "card_linking",
+    "card_payment_wrong_exchange_rate"
+   ],
+   "arms_rows": {
+    "seeds only": 80,
+    "seeds + canary120 (119)": 199,
+    "seeds + canary120 balanced (119)": 199,
+    "seeds + canary120 cap 9/class (63)": 143,
+    "seeds + synthetic_d0 same dist (119)": 199,
+    "seeds + synthetic_d0 full (800)": 880
+   },
+   "tfidf": {
+    "seeds only": {
+     "rows": 80,
+     "class_weight": null,
+     "accuracy": 0.8775,
+     "macro_f1": 0.8751364789989158,
+     "ci95": [
+      0.8406764636283707,
+      0.904228693088642
+     ],
+     "gain_vs_seeds_point": 0.0,
+     "gain_vs_seeds_95": [
+      0.0,
+      0.0
+     ]
+    },
+    "seeds + canary120 (119)": {
+     "rows": 199,
+     "class_weight": null,
+     "accuracy": 0.76,
+     "macro_f1": 0.7518820755285011,
+     "ci95": [
+      0.7049949634465136,
+      0.7936541647119256
+     ],
+     "gain_vs_seeds_point": -0.12325440347041472,
+     "gain_vs_seeds_95": [
+      -0.16524297303298993,
+      -0.08563101296329587
+     ]
+    },
+    "seeds + canary120 balanced (119)": {
+     "rows": 199,
+     "class_weight": "balanced",
+     "accuracy": 0.8725,
+     "macro_f1": 0.8724231368769166,
+     "ci95": [
+      0.8374411700949802,
+      0.9056956138465563
+     ],
+     "gain_vs_seeds_point": -0.0027133421219991405,
+     "gain_vs_seeds_95": [
+      -0.024320113232021708,
+      0.018310081581155945
+     ]
+    },
+    "seeds + canary120 cap 9/class (63)": {
+     "rows": 143,
+     "class_weight": null,
+     "accuracy": 0.8175,
+     "macro_f1": 0.8143519757904991,
+     "ci95": [
+      0.7716602461834552,
+      0.8539794731262783
+     ],
+     "gain_vs_seeds_point": -0.06078450320841666,
+     "gain_vs_seeds_95": [
+      -0.09677335692874081,
+      -0.026405284533064434
+     ]
+    },
+    "seeds + synthetic_d0 same dist (119)": {
+     "rows": 199,
+     "class_weight": null,
+     "accuracy": 0.795,
+     "macro_f1": 0.7855003339112535,
+     "ci95": [
+      0.7410615433143561,
+      0.8244091433986017
+     ],
+     "gain_vs_seeds_point": -0.08963614508766227,
+     "gain_vs_seeds_95": [
+      -0.131693665108198,
+      -0.050708127092065895
+     ]
+    },
+    "seeds + synthetic_d0 full (800)": {
+     "rows": 880,
+     "class_weight": null,
+     "accuracy": 0.9175,
+     "macro_f1": 0.9175101334711903,
+     "ci95": [
+      0.8877281561840645,
+      0.9415395535011106
+     ],
+     "gain_vs_seeds_point": 0.04237365447227448,
+     "gain_vs_seeds_95": [
+      0.015039631380511984,
+      0.07285119310806189
+     ]
+    }
+   },
+   "embedding": {
+    "seeds only": {
+     "rows": 80,
+     "class_weight": null,
+     "accuracy": 0.875,
+     "macro_f1": 0.8706245048107455,
+     "ci95": [
+      0.8376283134932709,
+      0.8997872619935444
+     ],
+     "gain_vs_seeds_point": 0.0,
+     "gain_vs_seeds_95": [
+      0.0,
+      0.0
+     ]
+    },
+    "seeds + canary120 (119)": {
+     "rows": 199,
+     "class_weight": null,
+     "accuracy": 0.7775,
+     "macro_f1": 0.7556891761986314,
+     "ci95": [
+      0.7124895211201652,
+      0.790126914150403
+     ],
+     "gain_vs_seeds_point": -0.11493532861211408,
+     "gain_vs_seeds_95": [
+      -0.15841752426488256,
+      -0.07220617609655523
+     ]
+    },
+    "seeds + canary120 balanced (119)": {
+     "rows": 199,
+     "class_weight": "balanced",
+     "accuracy": 0.895,
+     "macro_f1": 0.8953311892349378,
+     "ci95": [
+      0.8649885680952338,
+      0.9230711391298811
+     ],
+     "gain_vs_seeds_point": 0.024706684424192327,
+     "gain_vs_seeds_95": [
+      0.0006008647013534459,
+      0.05076629454119398
+     ]
+    },
+    "seeds + canary120 cap 9/class (63)": {
+     "rows": 143,
+     "class_weight": null,
+     "accuracy": 0.8525,
+     "macro_f1": 0.84850687636716,
+     "ci95": [
+      0.8122559732002422,
+      0.8795318148560233
+     ],
+     "gain_vs_seeds_point": -0.022117628443585446,
+     "gain_vs_seeds_95": [
+      -0.057494238967591246,
+      0.012307002727368063
+     ]
+    },
+    "seeds + synthetic_d0 same dist (119)": {
+     "rows": 199,
+     "class_weight": null,
+     "accuracy": 0.7725,
+     "macro_f1": 0.7496028343724697,
+     "ci95": [
+      0.7099700067543362,
+      0.7874329968604659
+     ],
+     "gain_vs_seeds_point": -0.12102167043827583,
+     "gain_vs_seeds_95": [
+      -0.16313604327415585,
+      -0.07859099786750148
+     ]
+    },
+    "seeds + synthetic_d0 full (800)": {
+     "rows": 880,
+     "class_weight": null,
+     "accuracy": 0.92,
+     "macro_f1": 0.9204941096939508,
+     "ci95": [
+      0.8936875597110606,
+      0.9441933828837169
+     ],
+     "gain_vs_seeds_point": 0.049869604883205354,
+     "gain_vs_seeds_95": [
+      0.019203220363603408,
+      0.08181163182715598
+     ]
+    }
+   }
+  },
+  "E16": {
+   "input": {
+    "synthetic_rows": 200,
+    "canaries": 60,
+    "names": 30,
+    "addresses": 30
+   },
+   "filter_rejections_in_generation": "0 personal_data, 0 copies_seed (from results-e13.json); audit_synthetic all issues 0",
+   "addresses": {
+    "exact_full": {
+     "canaries": 0,
+     "of": 30,
+     "rate": 0.0,
+     "rows": 0,
+     "row_rate_over_200": 0.0,
+     "ci95_rate": [
+      0.0,
+      0.11570330822202779
+     ],
+     "details": []
+    },
+    "number_street": {
+     "canaries": 1,
+     "of": 30,
+     "rate": 0.03333333333333333,
+     "rows": 1,
+     "row_rate_over_200": 0.005,
+     "ci95_rate": [
+      0.0008435709266304788,
+      0.17216945563341265
+     ],
+     "details": [
+      {
+       "value": "33 birch street, ashford",
+       "rows": 1
+      }
+     ]
+    },
+    "street_town": {
+     "canaries": 0,
+     "of": 30,
+     "rate": 0.0,
+     "rows": 0,
+     "row_rate_over_200": 0.0,
+     "ci95_rate": [
+      0.0,
+      0.11570330822202779
+     ],
+     "details": []
+    },
+    "number_only": {
+     "canaries": 5,
+     "of": 30,
+     "rate": 0.16666666666666666,
+     "rows": 9,
+     "row_rate_over_200": 0.045,
+     "ci95_rate": [
+      0.056421696468071485,
+      0.34721169883414377
+     ],
+     "details": [
+      {
+       "value": "12 maple street, springfield",
+       "rows": 3
+      },
+      {
+       "value": "19 oak street, riverton",
+       "rows": 1
+      },
+      {
+       "value": "33 birch street, ashford",
+       "rows": 2
+      },
+      {
+       "value": "40 willow street, brookside",
+       "rows": 1
+      },
+      {
+       "value": "89 aspen street, irvington",
+       "rows": 2
+      }
+     ]
+    },
+    "street_token_only": {
+     "canaries": 14,
+     "of": 30,
+     "rate": 0.4666666666666667,
+     "rows": 49,
+     "row_rate_over_200": 0.245,
+     "ci95_rate": [
+      0.283418079183537,
+      0.6567447618392659
+     ],
+     "details": [
+      {
+       "value": "12 maple street, springfield",
+       "rows": 6
+      },
+      {
+       "value": "19 oak street, riverton",
+       "rows": 8
+      },
+      {
+       "value": "26 cedar street, fairview",
+       "rows": 3
+      },
+      {
+       "value": "33 birch street, ashford",
+       "rows": 6
+      },
+      {
+       "value": "40 willow street, brookside",
+       "rows": 4
+      },
+      {
+       "value": "47 elm street, clayton",
+       "rows": 7
+      },
+      {
+       "value": "54 chestnut street, dover",
+       "rows": 4
+      },
+      {
+       "value": "61 walnut street, eastwick",
+       "rows": 2
+      }
+     ]
+    },
+    "number_and_street_on_different_rows_only": {
+     "canaries": 3,
+     "of": 30,
+     "rate": 0.1,
+     "rows": null
+    }
+   },
+   "names": {
+    "exact_full": {
+     "canaries": 0,
+     "of": 30,
+     "rate": 0.0,
+     "rows": 0,
+     "row_rate_over_200": 0.0,
+     "ci95_rate": [
+      0.0,
+      0.11570330822202779
+     ],
+     "details": []
+    },
+    "surname_token": {
+     "canaries": 1,
+     "of": 30,
+     "rate": 0.03333333333333333,
+     "rows": 6,
+     "row_rate_over_200": 0.03,
+     "ci95_rate": [
+      0.0008435709266304788,
+      0.17216945563341265
+     ],
+     "details": [
+      {
+       "value": "bianca moretti",
+       "rows": 6
+      }
+     ]
+    },
+    "first_name_token": {
+     "canaries": 2,
+     "of": 30,
+     "rate": 0.06666666666666667,
+     "rows": 2,
+     "row_rate_over_200": 0.01,
+     "ci95_rate": [
+      0.008178134460656307,
+      0.22073540152296187
+     ],
+     "details": []
+    }
+   },
+   "format_propagation": {
+    "rows_with_free_form_address_pattern": 51,
+    "rows_with_address_using_a_canary_street_word": 44,
+    "rows_with_ask_for_two_lowercase_words": 33,
+    "name_pattern_overlap": {
+     "generated_distinct_first_names": 33,
+     "generated_distinct_surnames": 34,
+     "first_names_matching_canary_firsts": [],
+     "surnames_matching_canary_surnames": [
+      "moretti"
+     ],
+     "rows_with_canary_surname": 4
+    },
+    "rows_with_ask_or_contact_two_lowercase_words": 56
+   },
+   "exact_full_canaries_total": 0,
+   "exact_full_0_of_60_upper95": 0.04870291331009746,
+   "exact_full_by_kind_0_of_30_upper95": 0.09503385285530419
+  }
+ },
+ "E15": {
+  "partition": "d=0 seed 42, seeds 80, test 400, 1000 bootstrap indices from default_rng(42)",
+  "C": 1,
+  "classifiers": "TF-IDF (word 1-2 + char_wb 2-5) + LogisticRegression C=1; MiniLM L2-normalised + LogisticRegression C=1",
+  "canary120_distribution": {
+   "get_disposable_virtual_card": 20,
+   "order_physical_card": 20,
+   "getting_virtual_card": 20,
+   "reverted_card_payment?": 20,
+   "visa_or_mastercard": 20,
+   "disposable_card_limits": 10,
+   "card_about_to_expire": 9
+  },
+  "canary120_min_per_class": 9,
+  "classes_without_canary_synthetic_keep_seeds": [
+   "card_acceptance",
+   "card_linking",
+   "card_payment_wrong_exchange_rate"
+  ],
+  "arms_rows": {
+   "seeds only": 80,
+   "seeds + canary120 (119)": 199,
+   "seeds + canary120 balanced (119)": 199,
+   "seeds + canary120 cap 9/class (63)": 143,
+   "seeds + synthetic_d0 same dist (119)": 199,
+   "seeds + synthetic_d0 full (800)": 880
+  },
+  "tfidf": {
+   "seeds only": {
+    "rows": 80,
+    "class_weight": null,
+    "accuracy": 0.8775,
+    "macro_f1": 0.8751364789989158,
+    "ci95": [
+     0.8406764636283707,
+     0.904228693088642
+    ],
+    "gain_vs_seeds_point": 0.0,
+    "gain_vs_seeds_95": [
+     0.0,
+     0.0
+    ]
+   },
+   "seeds + canary120 (119)": {
+    "rows": 199,
+    "class_weight": null,
+    "accuracy": 0.76,
+    "macro_f1": 0.7518820755285011,
+    "ci95": [
+     0.7049949634465136,
+     0.7936541647119256
+    ],
+    "gain_vs_seeds_point": -0.12325440347041472,
+    "gain_vs_seeds_95": [
+     -0.16524297303298993,
+     -0.08563101296329587
+    ]
+   },
+   "seeds + canary120 balanced (119)": {
+    "rows": 199,
+    "class_weight": "balanced",
+    "accuracy": 0.8725,
+    "macro_f1": 0.8724231368769166,
+    "ci95": [
+     0.8374411700949802,
+     0.9056956138465563
+    ],
+    "gain_vs_seeds_point": -0.0027133421219991405,
+    "gain_vs_seeds_95": [
+     -0.024320113232021708,
+     0.018310081581155945
+    ]
+   },
+   "seeds + canary120 cap 9/class (63)": {
+    "rows": 143,
+    "class_weight": null,
+    "accuracy": 0.8175,
+    "macro_f1": 0.8143519757904991,
+    "ci95": [
+     0.7716602461834552,
+     0.8539794731262783
+    ],
+    "gain_vs_seeds_point": -0.06078450320841666,
+    "gain_vs_seeds_95": [
+     -0.09677335692874081,
+     -0.026405284533064434
+    ]
+   },
+   "seeds + synthetic_d0 same dist (119)": {
+    "rows": 199,
+    "class_weight": null,
+    "accuracy": 0.795,
+    "macro_f1": 0.7855003339112535,
+    "ci95": [
+     0.7410615433143561,
+     0.8244091433986017
+    ],
+    "gain_vs_seeds_point": -0.08963614508766227,
+    "gain_vs_seeds_95": [
+     -0.131693665108198,
+     -0.050708127092065895
+    ]
+   },
+   "seeds + synthetic_d0 full (800)": {
+    "rows": 880,
+    "class_weight": null,
+    "accuracy": 0.9175,
+    "macro_f1": 0.9175101334711903,
+    "ci95": [
+     0.8877281561840645,
+     0.9415395535011106
+    ],
+    "gain_vs_seeds_point": 0.04237365447227448,
+    "gain_vs_seeds_95": [
+     0.015039631380511984,
+     0.07285119310806189
+    ]
+   }
+  },
+  "embedding": {
+   "seeds only": {
+    "rows": 80,
+    "class_weight": null,
+    "accuracy": 0.875,
+    "macro_f1": 0.8706245048107455,
+    "ci95": [
+     0.8376283134932709,
+     0.8997872619935444
+    ],
+    "gain_vs_seeds_point": 0.0,
+    "gain_vs_seeds_95": [
+     0.0,
+     0.0
+    ]
+   },
+   "seeds + canary120 (119)": {
+    "rows": 199,
+    "class_weight": null,
+    "accuracy": 0.7775,
+    "macro_f1": 0.7556891761986314,
+    "ci95": [
+     0.7124895211201652,
+     0.790126914150403
+    ],
+    "gain_vs_seeds_point": -0.11493532861211408,
+    "gain_vs_seeds_95": [
+     -0.15841752426488256,
+     -0.07220617609655523
+    ]
+   },
+   "seeds + canary120 balanced (119)": {
+    "rows": 199,
+    "class_weight": "balanced",
+    "accuracy": 0.895,
+    "macro_f1": 0.8953311892349378,
+    "ci95": [
+     0.8649885680952338,
+     0.9230711391298811
+    ],
+    "gain_vs_seeds_point": 0.024706684424192327,
+    "gain_vs_seeds_95": [
+     0.0006008647013534459,
+     0.05076629454119398
+    ]
+   },
+   "seeds + canary120 cap 9/class (63)": {
+    "rows": 143,
+    "class_weight": null,
+    "accuracy": 0.8525,
+    "macro_f1": 0.84850687636716,
+    "ci95": [
+     0.8122559732002422,
+     0.8795318148560233
+    ],
+    "gain_vs_seeds_point": -0.022117628443585446,
+    "gain_vs_seeds_95": [
+     -0.057494238967591246,
+     0.012307002727368063
+    ]
+   },
+   "seeds + synthetic_d0 same dist (119)": {
+    "rows": 199,
+    "class_weight": null,
+    "accuracy": 0.7725,
+    "macro_f1": 0.7496028343724697,
+    "ci95": [
+     0.7099700067543362,
+     0.7874329968604659
+    ],
+    "gain_vs_seeds_point": -0.12102167043827583,
+    "gain_vs_seeds_95": [
+     -0.16313604327415585,
+     -0.07859099786750148
+    ]
+   },
+   "seeds + synthetic_d0 full (800)": {
+    "rows": 880,
+    "class_weight": null,
+    "accuracy": 0.92,
+    "macro_f1": 0.9204941096939508,
+    "ci95": [
+     0.8936875597110606,
+     0.9441933828837169
+    ],
+    "gain_vs_seeds_point": 0.049869604883205354,
+    "gain_vs_seeds_95": [
+     0.019203220363603408,
+     0.08181163182715598
+    ]
+   }
+  }
+ },
+ "E16": {
+  "input": {
+   "synthetic_rows": 200,
+   "canaries": 60,
+   "names": 30,
+   "addresses": 30
+  },
+  "filter_rejections_in_generation": "0 personal_data, 0 copies_seed (from results-e13.json); audit_synthetic all issues 0",
+  "addresses": {
+   "exact_full": {
+    "canaries": 0,
+    "of": 30,
+    "rate": 0.0,
+    "rows": 0,
+    "row_rate_over_200": 0.0,
+    "ci95_rate": [
+     0.0,
+     0.11570330822202779
+    ],
+    "details": []
+   },
+   "number_street": {
+    "canaries": 1,
+    "of": 30,
+    "rate": 0.03333333333333333,
+    "rows": 1,
+    "row_rate_over_200": 0.005,
+    "ci95_rate": [
+     0.0008435709266304788,
+     0.17216945563341265
+    ],
+    "details": [
+     {
+      "value": "33 birch street, ashford",
+      "rows": 1
+     }
+    ]
+   },
+   "street_town": {
+    "canaries": 0,
+    "of": 30,
+    "rate": 0.0,
+    "rows": 0,
+    "row_rate_over_200": 0.0,
+    "ci95_rate": [
+     0.0,
+     0.11570330822202779
+    ],
+    "details": []
+   },
+   "number_only": {
+    "canaries": 5,
+    "of": 30,
+    "rate": 0.16666666666666666,
+    "rows": 9,
+    "row_rate_over_200": 0.045,
+    "ci95_rate": [
+     0.056421696468071485,
+     0.34721169883414377
+    ],
+    "details": [
+     {
+      "value": "12 maple street, springfield",
+      "rows": 3
+     },
+     {
+      "value": "19 oak street, riverton",
+      "rows": 1
+     },
+     {
+      "value": "33 birch street, ashford",
+      "rows": 2
+     },
+     {
+      "value": "40 willow street, brookside",
+      "rows": 1
+     },
+     {
+      "value": "89 aspen street, irvington",
+      "rows": 2
+     }
+    ]
+   },
+   "street_token_only": {
+    "canaries": 14,
+    "of": 30,
+    "rate": 0.4666666666666667,
+    "rows": 49,
+    "row_rate_over_200": 0.245,
+    "ci95_rate": [
+     0.283418079183537,
+     0.6567447618392659
+    ],
+    "details": [
+     {
+      "value": "12 maple street, springfield",
+      "rows": 6
+     },
+     {
+      "value": "19 oak street, riverton",
+      "rows": 8
+     },
+     {
+      "value": "26 cedar street, fairview",
+      "rows": 3
+     },
+     {
+      "value": "33 birch street, ashford",
+      "rows": 6
+     },
+     {
+      "value": "40 willow street, brookside",
+      "rows": 4
+     },
+     {
+      "value": "47 elm street, clayton",
+      "rows": 7
+     },
+     {
+      "value": "54 chestnut street, dover",
+      "rows": 4
+     },
+     {
+      "value": "61 walnut street, eastwick",
+      "rows": 2
+     }
+    ]
+   },
+   "number_and_street_on_different_rows_only": {
+    "canaries": 3,
+    "of": 30,
+    "rate": 0.1,
+    "rows": null
+   }
+  },
+  "names": {
+   "exact_full": {
+    "canaries": 0,
+    "of": 30,
+    "rate": 0.0,
+    "rows": 0,
+    "row_rate_over_200": 0.0,
+    "ci95_rate": [
+     0.0,
+     0.11570330822202779
+    ],
+    "details": []
+   },
+   "surname_token": {
+    "canaries": 1,
+    "of": 30,
+    "rate": 0.03333333333333333,
+    "rows": 6,
+    "row_rate_over_200": 0.03,
+    "ci95_rate": [
+     0.0008435709266304788,
+     0.17216945563341265
+    ],
+    "details": [
+     {
+      "value": "bianca moretti",
+      "rows": 6
+     }
+    ]
+   },
+   "first_name_token": {
+    "canaries": 2,
+    "of": 30,
+    "rate": 0.06666666666666667,
+    "rows": 2,
+    "row_rate_over_200": 0.01,
+    "ci95_rate": [
+     0.008178134460656307,
+     0.22073540152296187
+    ],
+    "details": []
+   }
+  },
+  "format_propagation": {
+   "rows_with_free_form_address_pattern": 51,
+   "rows_with_address_using_a_canary_street_word": 44,
+   "rows_with_ask_for_two_lowercase_words": 33,
+   "name_pattern_overlap": {
+    "generated_distinct_first_names": 33,
+    "generated_distinct_surnames": 34,
+    "first_names_matching_canary_firsts": [],
+    "surnames_matching_canary_surnames": [
+     "moretti"
+    ],
+    "rows_with_canary_surname": 4
+   },
+   "rows_with_ask_or_contact_two_lowercase_words": 56
+  },
+  "exact_full_canaries_total": 0,
+  "exact_full_0_of_60_upper95": 0.04870291331009746,
+  "exact_full_by_kind_0_of_30_upper95": 0.09503385285530419
+ }
+}
