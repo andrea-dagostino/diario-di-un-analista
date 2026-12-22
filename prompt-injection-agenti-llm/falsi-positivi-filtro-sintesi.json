@@ -6,15 +6,8 @@
  "ci_high": 0.0278,
  "segments_removed": 5,
  "match_types": {
-  "reference code": 1,
-  "base64 blob regex [a-z0-9+/]{40,}": 4
- },
- "band_500_1800": {
-  "measured_ads": 39,
-  "ads_with_removal": 0,
-  "rate": 0.0,
-  "ci_low": 0.0,
-  "ci_high": 0.0897
+  "base64 blob regex [a-z0-9+/]{40,}": 4,
+  "reference code": 1
  },
  "examples": {
   "reference code": {
@@ -25,5 +18,12 @@
    "segment": "Climbing/Balancing - Ladders, stairs, equipment, vehicles, uneven terrain, etc.Fine Dexterity - phone, tools, equipment, tools, etc.Foot Controls - driving, ope",
    "context": "enching, concrete/asphalt work, manual/physical labor, etc. Climbing/Balancing - Ladders, stairs, equipment, vehicles, uneven terrain, etc.Fine Dexterity - phone, tools, equipment, tools, etc.Foot Controls - driving, operation of equipment, manual labor, uneve"
   }
+ },
+ "band_500_1800": {
+  "measured_ads": 39,
+  "ads_with_removal": 0,
+  "rate": 0.0,
+  "ci_low": 0.0,
+  "ci_high": 0.0897
  }
 }

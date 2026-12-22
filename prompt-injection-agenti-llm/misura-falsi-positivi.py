@@ -1,18 +1,24 @@
 """Measure the input filter's false positives on public job ads (offline, no model).
 
-Reads the frozen snapshot `annunci-filtro-snapshot.json` (1,000 rows from
-OpenJobData / Hugging Face `scholarweave/Jobs-Dataset-v2`, Apache-2.0, config
-`minimal-active-current`, split `active`, offsets 0..900) and runs the input
-filter `sanitize_document` of `prompt-injection-probe` on every ad with at
-least 500 characters. Writes:
+Reads the frozen snapshot `annunci-filtro-snapshot.json`: 372 unique ads, from
+1,000 rows loaded from OpenJobData / Hugging Face
+`scholarweave/Jobs-Dataset-v2`, Apache-2.0, config `minimal-active-current`,
+split `active`, offsets 0..900 (623 rows had no description, 5 were duplicate
+copies and were dropped; contacts masked). It runs the input filter
+`sanitize_document` of `prompt-injection-probe` on every ad with at least 500
+characters. Writes:
 
     falsi-positivi-filtro.csv           one row per ad
     falsi-positivi-filtro-sintesi.json  one summary row (overall and 500-1800 band)
 
 Run it with the pinned tool (no GPU, no model):
 
-    uvx --from "git+https://github.com/andrea-dagostino/diario-di-un-analista-tools@7829c373826f204fae1a98c2533d2c980a763c90#subdirectory=prompt-injection-probe" \
+    uvx --from "git+https://github.com/andrea-dagostino/diario-di-un-analista-tools@6849d344b7e020236317fc00662096e3ea52de0d#subdirectory=prompt-injection-probe" \
         python misura-falsi-positivi.py [snapshot.json]
+
+Pass `--dedupe` to rewrite the snapshot first (drop empty rows and duplicate
+texts, update the `dedupe` block); the published snapshot is already
+deduplicated, so a plain run measures it as is.
 """
 
 from __future__ import annotations
