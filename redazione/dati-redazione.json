@@ -1,8 +1,17 @@
 {
-  "generato": "2026-12-22T20:30:30+01:00",
+  "generato": "2026-12-22T20:30:48+01:00",
   "fuso": "Europe/Rome",
   "giorno": "martedì 22 dicembre",
   "eventi": [
+    {
+      "ts": 1797967844,
+      "ora": "20:30",
+      "agente": "rt",
+      "agente_nome": "Revisore tecnico",
+      "classe": "rt",
+      "pezzo": "Prompt injection",
+      "azione": "giro 8 b"
+    },
     {
       "ts": 1797967811,
       "ora": "20:30",
@@ -1011,7 +1020,7 @@
       "chiave": "rt",
       "nome": "Revisore tecnico",
       "classe": "rt",
-      "ultima_ts": 1797967811
+      "ultima_ts": 1797967844
     },
     {
       "chiave": "d",
