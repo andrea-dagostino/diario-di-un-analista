@@ -1,10 +1,19 @@
 {
-  "generato": "2026-12-22T20:28:16+01:00",
+  "generato": "2026-12-22T20:28:47+01:00",
   "fuso": "Europe/Rome",
   "giorno": "martedì 22 dicembre",
   "eventi": [
     {
-      "ts": 1797967696,
+      "ts": 1797967724,
+      "ora": "20:28",
+      "agente": "rt",
+      "agente_nome": "Revisore tecnico",
+      "classe": "rt",
+      "pezzo": "Prompt injection",
+      "azione": "giro 8"
+    },
+    {
+      "ts": 1797967699,
       "ora": "20:28",
       "agente": "sc",
       "agente_nome": "Scrittore",
@@ -984,7 +993,7 @@
       "chiave": "sc",
       "nome": "Scrittore",
       "classe": "sc",
-      "ultima_ts": 1797967696
+      "ultima_ts": 1797967699
     },
     {
       "chiave": "ml",
@@ -1002,7 +1011,7 @@
       "chiave": "rt",
       "nome": "Revisore tecnico",
       "classe": "rt",
-      "ultima_ts": 1797958466
+      "ultima_ts": 1797967724
     },
     {
       "chiave": "d",
