@@ -75,10 +75,8 @@ def measure(ads: list[dict]) -> dict:
                             pos = text.find(seg)
                             start = max(0, pos - 60)
                             examples[lab] = {
-                                "segment": seg[:200],
-                                "context": text[start:pos + len(seg) + 60].replace("\n", " ")[:320],
-                                "posting_id": ad.get("posting_id", ""),
-                                "title": (ad.get("title") or "")[:80],
+                                "segment": seg[:160],
+                                "context": text[start:pos + len(seg) + 60].replace("\n", " ")[:260],
                             }
                         break
             row["types"] = "; ".join(sorted(set(seg_types)))
@@ -110,7 +108,6 @@ def measure(ads: list[dict]) -> dict:
             "rate": round(b_rate, 4),
             "ci_low": round(b_lo, 4),
             "ci_high": round(b_hi, 4),
-            "segments_removed": band_segments,
         },
         "rows": rows,
     }
