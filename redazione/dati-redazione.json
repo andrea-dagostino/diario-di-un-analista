@@ -1,11 +1,29 @@
 {
-  "generato": "2026-12-22T22:52:48+01:00",
+  "generato": "2026-12-22T22:54:48+01:00",
   "fuso": "Europe/Rome",
   "giorno": "martedì 22 dicembre",
   "eventi": [
     {
-      "ts": 1797976367,
-      "ora": "22:52",
+      "ts": 1797976483,
+      "ora": "22:54",
+      "agente": "d",
+      "agente_nome": "Designer",
+      "classe": "d",
+      "pezzo": "Pagina Redazione",
+      "azione": "proto v 3 fix"
+    },
+    {
+      "ts": 1797976476,
+      "ora": "22:54",
+      "agente": "rt",
+      "agente_nome": "Revisore tecnico",
+      "classe": "rt",
+      "pezzo": "Prompt injection",
+      "azione": "giro 9 g"
+    },
+    {
+      "ts": 1797976456,
+      "ora": "22:54",
       "agente": "d",
       "agente_nome": "Designer",
       "classe": "d",
@@ -1164,13 +1182,13 @@
       "chiave": "rt",
       "nome": "Revisore tecnico",
       "classe": "rt",
-      "ultima_ts": 1797969155
+      "ultima_ts": 1797976476
     },
     {
       "chiave": "d",
       "nome": "Designer",
       "classe": "d",
-      "ultima_ts": 1797976367
+      "ultima_ts": 1797976483
     }
   ],
   "pezzi": [
