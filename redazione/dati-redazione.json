@@ -1,11 +1,11 @@
 {
-  "generato": "2026-12-23T11:38:42+01:00",
+  "generato": "2026-12-23T11:40:08+01:00",
   "fuso": "Europe/Rome",
   "giorno": "mercoledì 23 dicembre",
   "eventi": [
     {
-      "ts": 1798022321,
-      "ora": "11:38",
+      "ts": 1798022403,
+      "ora": "11:40",
       "agente": "rv",
       "agente_nome": "Revisore",
       "classe": "rv",
@@ -114,7 +114,7 @@
       "chiave": "rv",
       "nome": "Revisore",
       "classe": "rv",
-      "ultima_ts": 1798022321
+      "ultima_ts": 1798022403
     },
     {
       "chiave": "rt",
