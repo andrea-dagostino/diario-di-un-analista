@@ -1,8 +1,17 @@
 {
-  "generato": "2026-12-23T11:17:58+01:00",
+  "generato": "2026-12-23T11:19:58+01:00",
   "fuso": "Europe/Rome",
   "giorno": "mercoledì 23 dicembre",
   "eventi": [
+    {
+      "ts": 1798021197,
+      "ora": "11:19",
+      "agente": "d",
+      "agente_nome": "Designer",
+      "classe": "d",
+      "pezzo": "Pagina Redazione",
+      "azione": "developer stage"
+    },
     {
       "ts": 1798021024,
       "ora": "11:17",
@@ -61,7 +70,7 @@
     },
     {
       "chiave": "ml",
-      "nome": "ML Engineer",
+      "nome": "Developer",
       "classe": "ml",
       "ultima_ts": null
     },
@@ -81,7 +90,7 @@
       "chiave": "d",
       "nome": "Designer",
       "classe": "d",
-      "ultima_ts": null
+      "ultima_ts": 1798021197
     }
   ],
   "pezzi": [
