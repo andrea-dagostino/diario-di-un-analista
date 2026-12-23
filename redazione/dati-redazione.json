@@ -1,8 +1,26 @@
 {
-  "generato": "2026-12-23T12:48:09+01:00",
+  "generato": "2026-12-23T12:50:09+01:00",
   "fuso": "Europe/Rome",
   "giorno": "mercoledì 23 dicembre",
   "eventi": [
+    {
+      "ts": 1798026606,
+      "ora": "12:50",
+      "agente": "rt",
+      "agente_nome": "Revisore tecnico",
+      "classe": "rt",
+      "pezzo": "Algoritmi · Parte 2",
+      "azione": "conferma finale"
+    },
+    {
+      "ts": 1798026606,
+      "ora": "12:50",
+      "agente": "rv",
+      "agente_nome": "Revisore",
+      "classe": "rv",
+      "pezzo": "Algoritmi · Parte 2",
+      "azione": "giro 9 verifica"
+    },
     {
       "ts": 1798026479,
       "ora": "12:47",
@@ -258,13 +276,13 @@
       "chiave": "rv",
       "nome": "Revisore",
       "classe": "rv",
-      "ultima_ts": 1798026479
+      "ultima_ts": 1798026606
     },
     {
       "chiave": "rt",
       "nome": "Revisore tecnico",
       "classe": "rt",
-      "ultima_ts": 1798025780
+      "ultima_ts": 1798026606
     },
     {
       "chiave": "d",
