@@ -1,8 +1,17 @@
 {
-  "generato": "2026-12-23T11:08:36+01:00",
+  "generato": "2026-12-23T11:11:58+01:00",
   "fuso": "Europe/Rome",
   "giorno": "mercoledì 23 dicembre",
   "eventi": [
+    {
+      "ts": 1798020718,
+      "ora": "11:11",
+      "agente": "rv",
+      "agente_nome": "Revisore",
+      "classe": "rv",
+      "pezzo": "Ontology mapping",
+      "azione": "leggibilita"
+    },
     {
       "ts": 1798020387,
       "ora": "11:06",
@@ -42,7 +51,7 @@
       "chiave": "rv",
       "nome": "Revisore",
       "classe": "rv",
-      "ultima_ts": null
+      "ultima_ts": 1798020718
     },
     {
       "chiave": "rt",
