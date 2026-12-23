@@ -1,5 +1,5 @@
 {
-  "generato": "2026-12-23T00:00:47+01:00",
+  "generato": "2026-12-23T10:24:35+01:00",
   "fuso": "Europe/Rome",
   "giorno": "mercoledì 23 dicembre",
   "eventi": [],
@@ -49,8 +49,8 @@
   ],
   "pezzi": [
     {
-      "id": "ontology-mapping",
-      "data": "mer 23 dic 2026",
+      "id": "ontology-mapping-python-esco-onet",
+      "data": "23 dic",
       "titolo": "Ontology mapping in Python (ESCO ↔ O*NET)",
       "stato": "In uscita",
       "gate": "via-libera",
@@ -65,8 +65,8 @@
       }
     },
     {
-      "id": "algoritmi-parte-2",
-      "data": "dom 27 dic 2026",
+      "id": "algoritmi-e-strutture-dati-per-la-data-science-in-python-parte-2",
+      "data": "27 dic",
       "titolo": "Algoritmi e strutture dati per la data science in Python · Parte 2",
       "stato": "In uscita",
       "gate": "via-libera",
@@ -81,11 +81,11 @@
       }
     },
     {
-      "id": "prompt-injection",
-      "data": "mar 12 gen 2027",
-      "titolo": "Prompt injection negli agenti",
+      "id": "prompt-injection-agenti-llm",
+      "data": "12 gen",
+      "titolo": "Prompt injection negli agenti: esempi, tecniche e difese (con test da eseguire)",
       "stato": "Pronto",
-      "gate": "in-attesa",
+      "gate": "via-libera",
       "stadi": {
         "regia": "fatto",
         "stratega": "fatto",
@@ -94,22 +94,6 @@
         "revisore": "fatto",
         "revisore-tecnico": "fatto",
         "designer": "fatto"
-      }
-    },
-    {
-      "id": "dati-sintetici-ollama",
-      "data": "entro gio 24 dic 12:00",
-      "titolo": "Generazione dati sintetici con Ollama via server MCP",
-      "stato": "Pronto",
-      "gate": "in-attesa",
-      "stadi": {
-        "regia": "fatto",
-        "stratega": "fatto",
-        "scrittore": "fatto",
-        "ml": "fatto",
-        "revisore": "fatto",
-        "revisore-tecnico": "non-previsto",
-        "designer": "non-previsto"
       }
     }
   ],
