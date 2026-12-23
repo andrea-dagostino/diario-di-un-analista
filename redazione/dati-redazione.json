@@ -1,8 +1,17 @@
 {
-  "generato": "2026-12-23T11:20:31+01:00",
+  "generato": "2026-12-23T11:21:58+01:00",
   "fuso": "Europe/Rome",
   "giorno": "mercoledì 23 dicembre",
   "eventi": [
+    {
+      "ts": 1798021317,
+      "ora": "11:21",
+      "agente": "sc",
+      "agente_nome": "Scrittore",
+      "classe": "sc",
+      "pezzo": "Ontology mapping",
+      "azione": "leggibilita 3"
+    },
     {
       "ts": 1798021207,
       "ora": "11:20",
@@ -66,7 +75,7 @@
       "chiave": "sc",
       "nome": "Scrittore",
       "classe": "sc",
-      "ultima_ts": 1798020941
+      "ultima_ts": 1798021317
     },
     {
       "chiave": "ml",
