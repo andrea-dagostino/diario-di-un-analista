@@ -1,25 +1,43 @@
 {
-  "generato": "2026-12-23T12:34:42+01:00",
+  "generato": "2026-12-23T12:36:09+01:00",
   "fuso": "Europe/Rome",
   "giorno": "mercoledì 23 dicembre",
   "eventi": [
     {
-      "ts": 1798025681,
-      "ora": "12:34",
-      "agente": "rv",
-      "agente_nome": "Revisore",
-      "classe": "rv",
-      "pezzo": "Ontology mapping",
-      "azione": "giro 27"
+      "ts": 1798025768,
+      "ora": "12:36",
+      "agente": "sc",
+      "agente_nome": "Scrittore",
+      "classe": "sc",
+      "pezzo": "Algoritmi · Parte 2",
+      "azione": "giro 9"
     },
     {
-      "ts": 1798025681,
-      "ora": "12:34",
+      "ts": 1798025768,
+      "ora": "12:36",
+      "agente": "rt",
+      "agente_nome": "Revisore tecnico",
+      "classe": "rt",
+      "pezzo": "Ontology mapping",
+      "azione": "conferma numeri"
+    },
+    {
+      "ts": 1798025747,
+      "ora": "12:35",
       "agente": "rv",
       "agente_nome": "Revisore",
       "classe": "rv",
       "pezzo": "Algoritmi · Parte 2",
       "azione": "giro 8"
+    },
+    {
+      "ts": 1798025741,
+      "ora": "12:35",
+      "agente": "rv",
+      "agente_nome": "Revisore",
+      "classe": "rv",
+      "pezzo": "Ontology mapping",
+      "azione": "giro 27"
     },
     {
       "ts": 1798025651,
@@ -219,7 +237,7 @@
       "chiave": "sc",
       "nome": "Scrittore",
       "classe": "sc",
-      "ultima_ts": 1798025643
+      "ultima_ts": 1798025768
     },
     {
       "chiave": "ml",
@@ -231,13 +249,13 @@
       "chiave": "rv",
       "nome": "Revisore",
       "classe": "rv",
-      "ultima_ts": 1798025681
+      "ultima_ts": 1798025747
     },
     {
       "chiave": "rt",
       "nome": "Revisore tecnico",
       "classe": "rt",
-      "ultima_ts": 1798025287
+      "ultima_ts": 1798025768
     },
     {
       "chiave": "d",
