@@ -1,8 +1,17 @@
 {
-  "generato": "2026-12-23T11:28:08+01:00",
+  "generato": "2026-12-23T11:34:09+01:00",
   "fuso": "Europe/Rome",
   "giorno": "mercoledì 23 dicembre",
   "eventi": [
+    {
+      "ts": 1798022047,
+      "ora": "11:34",
+      "agente": "rv",
+      "agente_nome": "Revisore",
+      "classe": "rv",
+      "pezzo": "Ontology mapping",
+      "azione": "giro 26"
+    },
     {
       "ts": 1798021589,
       "ora": "11:26",
@@ -96,7 +105,7 @@
       "chiave": "rv",
       "nome": "Revisore",
       "classe": "rv",
-      "ultima_ts": 1798021589
+      "ultima_ts": 1798022047
     },
     {
       "chiave": "rt",
