@@ -1,5 +1,5 @@
 {
-  "generato": "2026-12-23T10:30:35+01:00",
+  "generato": "2026-12-23T10:47:50+01:00",
   "fuso": "Europe/Rome",
   "giorno": "mercoledì 23 dicembre",
   "eventi": [],
@@ -52,7 +52,7 @@
       "id": "ontology-mapping-python-esco-onet",
       "data": "mer 23 dic 2026",
       "titolo": "Ontology mapping in Python (ESCO ↔ O*NET)",
-      "stato": "In uscita",
+      "stato": "Uscito",
       "gate": "via-libera",
       "stadi": {
         "regia": "fatto",
@@ -102,7 +102,7 @@
       "mese": "Dicembre 2026",
       "quando": "23 dic",
       "titolo": "Ontology mapping in Python (ESCO ↔ O*NET)",
-      "stato": "In uscita"
+      "stato": "Uscito"
     },
     {
       "mese": "Dicembre 2026",
