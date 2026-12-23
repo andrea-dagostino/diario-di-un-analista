@@ -1,10 +1,19 @@
 {
-  "generato": "2026-12-23T11:12:31+01:00",
+  "generato": "2026-12-23T11:13:58+01:00",
   "fuso": "Europe/Rome",
   "giorno": "mercoledì 23 dicembre",
   "eventi": [
     {
-      "ts": 1798020751,
+      "ts": 1798020838,
+      "ora": "11:13",
+      "agente": "sc",
+      "agente_nome": "Scrittore",
+      "classe": "sc",
+      "pezzo": "Ontology mapping",
+      "azione": "leggibilita 2"
+    },
+    {
+      "ts": 1798020770,
       "ora": "11:12",
       "agente": "rv",
       "agente_nome": "Revisore",
@@ -39,7 +48,7 @@
       "chiave": "sc",
       "nome": "Scrittore",
       "classe": "sc",
-      "ultima_ts": 1798020387
+      "ultima_ts": 1798020838
     },
     {
       "chiave": "ml",
@@ -51,7 +60,7 @@
       "chiave": "rv",
       "nome": "Revisore",
       "classe": "rv",
-      "ultima_ts": 1798020751
+      "ultima_ts": 1798020770
     },
     {
       "chiave": "rt",
