@@ -1,11 +1,20 @@
 {
-  "generato": "2026-12-23T11:44:42+01:00",
+  "generato": "2026-12-23T11:46:08+01:00",
   "fuso": "Europe/Rome",
   "giorno": "mercoledì 23 dicembre",
   "eventi": [
     {
-      "ts": 1798022674,
-      "ora": "11:44",
+      "ts": 1798022768,
+      "ora": "11:46",
+      "agente": "rv",
+      "agente_nome": "Revisore",
+      "classe": "rv",
+      "pezzo": "Ontology mapping",
+      "azione": "giro 26 verifica 2"
+    },
+    {
+      "ts": 1798022729,
+      "ora": "11:45",
       "agente": "sc",
       "agente_nome": "Scrittore",
       "classe": "sc",
@@ -129,7 +138,7 @@
       "chiave": "sc",
       "nome": "Scrittore",
       "classe": "sc",
-      "ultima_ts": 1798022674
+      "ultima_ts": 1798022729
     },
     {
       "chiave": "ml",
@@ -141,7 +150,7 @@
       "chiave": "rv",
       "nome": "Revisore",
       "classe": "rv",
-      "ultima_ts": 1798022644
+      "ultima_ts": 1798022768
     },
     {
       "chiave": "rt",
