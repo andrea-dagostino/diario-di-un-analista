@@ -1,11 +1,11 @@
 {
-  "generato": "2026-12-23T12:38:42+01:00",
+  "generato": "2026-12-23T12:40:09+01:00",
   "fuso": "Europe/Rome",
   "giorno": "mercoledì 23 dicembre",
   "eventi": [
     {
-      "ts": 1798025922,
-      "ora": "12:38",
+      "ts": 1798026008,
+      "ora": "12:40",
       "agente": "sc",
       "agente_nome": "Scrittore",
       "classe": "sc",
@@ -237,7 +237,7 @@
       "chiave": "sc",
       "nome": "Scrittore",
       "classe": "sc",
-      "ultima_ts": 1798025922
+      "ultima_ts": 1798026008
     },
     {
       "chiave": "ml",
