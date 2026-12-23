@@ -1,16 +1,34 @@
 {
-  "generato": "2026-12-23T12:32:42+01:00",
+  "generato": "2026-12-23T12:34:09+01:00",
   "fuso": "Europe/Rome",
   "giorno": "mercoledì 23 dicembre",
   "eventi": [
     {
-      "ts": 1798025560,
-      "ora": "12:32",
+      "ts": 1798025648,
+      "ora": "12:34",
+      "agente": "s",
+      "agente_nome": "Stratega",
+      "classe": "s",
+      "pezzo": "Ontology mapping",
+      "azione": "checklist"
+    },
+    {
+      "ts": 1798025646,
+      "ora": "12:34",
       "agente": "rv",
       "agente_nome": "Revisore",
       "classe": "rv",
       "pezzo": "Algoritmi · Parte 2",
       "azione": "giro 8"
+    },
+    {
+      "ts": 1798025643,
+      "ora": "12:34",
+      "agente": "sc",
+      "agente_nome": "Scrittore",
+      "classe": "sc",
+      "pezzo": "Ontology mapping",
+      "azione": "giro 27"
     },
     {
       "ts": 1798025410,
@@ -186,13 +204,13 @@
       "chiave": "s",
       "nome": "Stratega",
       "classe": "s",
-      "ultima_ts": null
+      "ultima_ts": 1798025648
     },
     {
       "chiave": "sc",
       "nome": "Scrittore",
       "classe": "sc",
-      "ultima_ts": 1798025410
+      "ultima_ts": 1798025643
     },
     {
       "chiave": "ml",
@@ -204,7 +222,7 @@
       "chiave": "rv",
       "nome": "Revisore",
       "classe": "rv",
-      "ultima_ts": 1798025560
+      "ultima_ts": 1798025646
     },
     {
       "chiave": "rt",
