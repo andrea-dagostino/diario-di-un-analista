@@ -1,11 +1,11 @@
 {
-  "generato": "2026-12-23T12:18:43+01:00",
+  "generato": "2026-12-23T12:20:08+01:00",
   "fuso": "Europe/Rome",
   "giorno": "mercoledì 23 dicembre",
   "eventi": [
     {
-      "ts": 1798024723,
-      "ora": "12:18",
+      "ts": 1798024808,
+      "ora": "12:20",
       "agente": "rt",
       "agente_nome": "Revisore tecnico",
       "classe": "rt",
@@ -13,8 +13,8 @@
       "azione": "giro 1"
     },
     {
-      "ts": 1798024717,
-      "ora": "12:18",
+      "ts": 1798024798,
+      "ora": "12:19",
       "agente": "rt",
       "agente_nome": "Revisore tecnico",
       "classe": "rt",
@@ -174,7 +174,7 @@
       "chiave": "rt",
       "nome": "Revisore tecnico",
       "classe": "rt",
-      "ultima_ts": 1798024723
+      "ultima_ts": 1798024808
     },
     {
       "chiave": "d",
