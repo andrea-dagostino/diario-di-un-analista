@@ -1,24 +1,24 @@
 {
-  "generato": "2026-12-23T12:16:09+01:00",
+  "generato": "2026-12-23T12:16:42+01:00",
   "fuso": "Europe/Rome",
   "giorno": "mercoledì 23 dicembre",
   "eventi": [
     {
-      "ts": 1798024569,
-      "ora": "12:16",
-      "agente": "rt",
-      "agente_nome": "Revisore tecnico",
-      "classe": "rt",
-      "pezzo": "Ontology mapping",
-      "azione": "giro 1"
-    },
-    {
-      "ts": 1798024569,
+      "ts": 1798024602,
       "ora": "12:16",
       "agente": "rt",
       "agente_nome": "Revisore tecnico",
       "classe": "rt",
       "pezzo": "Algoritmi · Parte 2",
+      "azione": "giro 1"
+    },
+    {
+      "ts": 1798024602,
+      "ora": "12:16",
+      "agente": "rt",
+      "agente_nome": "Revisore tecnico",
+      "classe": "rt",
+      "pezzo": "Ontology mapping",
       "azione": "giro 1"
     },
     {
@@ -174,7 +174,7 @@
       "chiave": "rt",
       "nome": "Revisore tecnico",
       "classe": "rt",
-      "ultima_ts": 1798024569
+      "ultima_ts": 1798024602
     },
     {
       "chiave": "d",
