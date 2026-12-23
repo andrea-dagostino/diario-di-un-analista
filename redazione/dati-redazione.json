@@ -1,252 +1,8 @@
 {
-  "generato": "2026-12-23T12:52:09+01:00",
+  "generato": "2026-12-24T00:04:22+01:00",
   "fuso": "Europe/Rome",
-  "giorno": "mercoledì 23 dicembre",
-  "eventi": [
-    {
-      "ts": 1798026632,
-      "ora": "12:50",
-      "agente": "rv",
-      "agente_nome": "Revisore",
-      "classe": "rv",
-      "pezzo": "Algoritmi · Parte 2",
-      "azione": "giro 9 verifica"
-    },
-    {
-      "ts": 1798026614,
-      "ora": "12:50",
-      "agente": "rt",
-      "agente_nome": "Revisore tecnico",
-      "classe": "rt",
-      "pezzo": "Algoritmi · Parte 2",
-      "azione": "conferma finale"
-    },
-    {
-      "ts": 1798026479,
-      "ora": "12:47",
-      "agente": "rv",
-      "agente_nome": "Revisore",
-      "classe": "rv",
-      "pezzo": "Algoritmi · Parte 2",
-      "azione": "giro 9"
-    },
-    {
-      "ts": 1798026132,
-      "ora": "12:42",
-      "agente": "sc",
-      "agente_nome": "Scrittore",
-      "classe": "sc",
-      "pezzo": "Algoritmi · Parte 2",
-      "azione": "giro 9"
-    },
-    {
-      "ts": 1798025780,
-      "ora": "12:36",
-      "agente": "rt",
-      "agente_nome": "Revisore tecnico",
-      "classe": "rt",
-      "pezzo": "Ontology mapping",
-      "azione": "conferma numeri"
-    },
-    {
-      "ts": 1798025747,
-      "ora": "12:35",
-      "agente": "rv",
-      "agente_nome": "Revisore",
-      "classe": "rv",
-      "pezzo": "Algoritmi · Parte 2",
-      "azione": "giro 8"
-    },
-    {
-      "ts": 1798025741,
-      "ora": "12:35",
-      "agente": "rv",
-      "agente_nome": "Revisore",
-      "classe": "rv",
-      "pezzo": "Ontology mapping",
-      "azione": "giro 27"
-    },
-    {
-      "ts": 1798025651,
-      "ora": "12:34",
-      "agente": "s",
-      "agente_nome": "Stratega",
-      "classe": "s",
-      "pezzo": "Ontology mapping",
-      "azione": "checklist"
-    },
-    {
-      "ts": 1798025643,
-      "ora": "12:34",
-      "agente": "sc",
-      "agente_nome": "Scrittore",
-      "classe": "sc",
-      "pezzo": "Ontology mapping",
-      "azione": "giro 27"
-    },
-    {
-      "ts": 1798025410,
-      "ora": "12:30",
-      "agente": "sc",
-      "agente_nome": "Scrittore",
-      "classe": "sc",
-      "pezzo": "Algoritmi · Parte 2",
-      "azione": "giro 8"
-    },
-    {
-      "ts": 1798025287,
-      "ora": "12:28",
-      "agente": "rt",
-      "agente_nome": "Revisore tecnico",
-      "classe": "rt",
-      "pezzo": "Ontology mapping",
-      "azione": "verifica giro 1"
-    },
-    {
-      "ts": 1798025221,
-      "ora": "12:27",
-      "agente": "ml",
-      "agente_nome": "Developer",
-      "classe": "ml",
-      "pezzo": "Ontology mapping",
-      "azione": "giro 1"
-    },
-    {
-      "ts": 1798025052,
-      "ora": "12:24",
-      "agente": "rt",
-      "agente_nome": "Revisore tecnico",
-      "classe": "rt",
-      "pezzo": "Ontology mapping",
-      "azione": "giro 1"
-    },
-    {
-      "ts": 1798025050,
-      "ora": "12:24",
-      "agente": "rt",
-      "agente_nome": "Revisore tecnico",
-      "classe": "rt",
-      "pezzo": "Algoritmi · Parte 2",
-      "azione": "giro 1"
-    },
-    {
-      "ts": 1798022791,
-      "ora": "11:46",
-      "agente": "rv",
-      "agente_nome": "Revisore",
-      "classe": "rv",
-      "pezzo": "Ontology mapping",
-      "azione": "giro 26 verifica 2"
-    },
-    {
-      "ts": 1798022729,
-      "ora": "11:45",
-      "agente": "sc",
-      "agente_nome": "Scrittore",
-      "classe": "sc",
-      "pezzo": "Ontology mapping",
-      "azione": "giro 26 b"
-    },
-    {
-      "ts": 1798022644,
-      "ora": "11:44",
-      "agente": "rv",
-      "agente_nome": "Revisore",
-      "classe": "rv",
-      "pezzo": "Ontology mapping",
-      "azione": "giro 26 verifica"
-    },
-    {
-      "ts": 1798022558,
-      "ora": "11:42",
-      "agente": "sc",
-      "agente_nome": "Scrittore",
-      "classe": "sc",
-      "pezzo": "Ontology mapping",
-      "azione": "giro 26"
-    },
-    {
-      "ts": 1798022424,
-      "ora": "11:40",
-      "agente": "rv",
-      "agente_nome": "Revisore",
-      "classe": "rv",
-      "pezzo": "Ontology mapping",
-      "azione": "giro 26 b"
-    },
-    {
-      "ts": 1798022142,
-      "ora": "11:35",
-      "agente": "rv",
-      "agente_nome": "Revisore",
-      "classe": "rv",
-      "pezzo": "Ontology mapping",
-      "azione": "giro 26"
-    },
-    {
-      "ts": 1798021589,
-      "ora": "11:26",
-      "agente": "rv",
-      "agente_nome": "Revisore",
-      "classe": "rv",
-      "pezzo": "Ontology mapping",
-      "azione": "leggibilita 3"
-    },
-    {
-      "ts": 1798021343,
-      "ora": "11:22",
-      "agente": "sc",
-      "agente_nome": "Scrittore",
-      "classe": "sc",
-      "pezzo": "Ontology mapping",
-      "azione": "leggibilita 3"
-    },
-    {
-      "ts": 1798021207,
-      "ora": "11:20",
-      "agente": "d",
-      "agente_nome": "Designer",
-      "classe": "d",
-      "pezzo": "Pagina Redazione",
-      "azione": "developer stage"
-    },
-    {
-      "ts": 1798021024,
-      "ora": "11:17",
-      "agente": "rv",
-      "agente_nome": "Revisore",
-      "classe": "rv",
-      "pezzo": "Ontology mapping",
-      "azione": "leggibilita 2"
-    },
-    {
-      "ts": 1798020941,
-      "ora": "11:15",
-      "agente": "sc",
-      "agente_nome": "Scrittore",
-      "classe": "sc",
-      "pezzo": "Ontology mapping",
-      "azione": "leggibilita 2"
-    },
-    {
-      "ts": 1798020770,
-      "ora": "11:12",
-      "agente": "rv",
-      "agente_nome": "Revisore",
-      "classe": "rv",
-      "pezzo": "Ontology mapping",
-      "azione": "leggibilita"
-    },
-    {
-      "ts": 1798020387,
-      "ora": "11:06",
-      "agente": "sc",
-      "agente_nome": "Scrittore",
-      "classe": "sc",
-      "pezzo": "Ontology mapping",
-      "azione": "leggibilita"
-    }
-  ],
+  "giorno": "giovedì 24 dicembre",
+  "eventi": [],
   "bot": [
     {
       "chiave": "r",
@@ -258,37 +14,37 @@
       "chiave": "s",
       "nome": "Stratega",
       "classe": "s",
-      "ultima_ts": 1798025651
+      "ultima_ts": null
     },
     {
       "chiave": "sc",
       "nome": "Scrittore",
       "classe": "sc",
-      "ultima_ts": 1798026132
+      "ultima_ts": null
     },
     {
       "chiave": "ml",
       "nome": "Developer",
       "classe": "ml",
-      "ultima_ts": 1798025221
+      "ultima_ts": null
     },
     {
       "chiave": "rv",
       "nome": "Revisore",
       "classe": "rv",
-      "ultima_ts": 1798026632
+      "ultima_ts": null
     },
     {
       "chiave": "rt",
       "nome": "Revisore tecnico",
       "classe": "rt",
-      "ultima_ts": 1798026614
+      "ultima_ts": null
     },
     {
       "chiave": "d",
       "nome": "Designer",
       "classe": "d",
-      "ultima_ts": 1798021207
+      "ultima_ts": null
     }
   ],
   "pezzi": [
