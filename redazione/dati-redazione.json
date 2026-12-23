@@ -1,8 +1,17 @@
 {
-  "generato": "2026-12-23T12:42:42+01:00",
+  "generato": "2026-12-23T12:46:09+01:00",
   "fuso": "Europe/Rome",
   "giorno": "mercoledì 23 dicembre",
   "eventi": [
+    {
+      "ts": 1798026366,
+      "ora": "12:46",
+      "agente": "rv",
+      "agente_nome": "Revisore",
+      "classe": "rv",
+      "pezzo": "Algoritmi · Parte 2",
+      "azione": "giro 9"
+    },
     {
       "ts": 1798026132,
       "ora": "12:42",
@@ -249,7 +258,7 @@
       "chiave": "rv",
       "nome": "Revisore",
       "classe": "rv",
-      "ultima_ts": 1798025747
+      "ultima_ts": 1798026366
     },
     {
       "chiave": "rt",
