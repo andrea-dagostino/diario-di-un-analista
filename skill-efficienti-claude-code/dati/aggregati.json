@@ -1,0 +1,162 @@
+{
+  "mattpocock/skills": {
+    "skills": 39,
+    "sections": {
+      "engineering": 20,
+      "in-progress": 9,
+      "misc": 3,
+      "productivity": 7
+    },
+    "lines": {
+      "n": 39,
+      "min": 7,
+      "median": 75.0,
+      "max": 170
+    },
+    "body_lines": {
+      "n": 39,
+      "min": 1,
+      "median": 69.0,
+      "max": 159
+    },
+    "chars": {
+      "n": 39,
+      "min": 157,
+      "median": 4107.0,
+      "max": 12609
+    },
+    "body_tokens_est": {
+      "n": 39,
+      "min": 9,
+      "median": 942.0,
+      "max": 3114
+    },
+    "description_chars": {
+      "n": 39,
+      "min": 27,
+      "median": 125.0,
+      "max": 435
+    },
+    "counts": {
+      "frontmatter_ok": 39,
+      "description_has_when": 15,
+      "disable_model_invocation": 24,
+      "allowed_tools": 0,
+      "license_in_frontmatter": 0,
+      "mentions_references": 0,
+      "has_references_dir": 0,
+      "mentions_scripts": 3,
+      "has_scripts_dir": 2
+    },
+    "with_local_md_links": 16,
+    "links_local_md_total": 46,
+    "with_other_files": 39,
+    "skinnier_than_150": 38,
+    "over_500_lines": 0
+  },
+  "anthropics/skills": {
+    "skills": 20,
+    "sections": {
+      "skills": 19,
+      "template": 1
+    },
+    "lines": {
+      "n": 20,
+      "min": 6,
+      "median": 138.5,
+      "max": 665
+    },
+    "body_lines": {
+      "n": 20,
+      "min": 1,
+      "median": 125.5,
+      "max": 656
+    },
+    "chars": {
+      "n": 20,
+      "min": 140,
+      "median": 8692.0,
+      "max": 114718
+    },
+    "body_tokens_est": {
+      "n": 20,
+      "min": 7,
+      "median": 2027.5,
+      "max": 28390
+    },
+    "description_chars": {
+      "n": 20,
+      "min": 68,
+      "median": 321.5,
+      "max": 1068
+    },
+    "counts": {
+      "frontmatter_ok": 20,
+      "description_has_when": 18,
+      "disable_model_invocation": 0,
+      "allowed_tools": 0,
+      "license_in_frontmatter": 17,
+      "mentions_references": 1,
+      "has_references_dir": 1,
+      "mentions_scripts": 7,
+      "has_scripts_dir": 8
+    },
+    "with_local_md_links": 4,
+    "links_local_md_total": 69,
+    "with_other_files": 18,
+    "skinnier_than_150": 11,
+    "over_500_lines": 1,
+    "excluding_template": {
+      "skills": 19,
+      "sections": {
+        "skills": 19
+      },
+      "lines": {
+        "n": 19,
+        "min": 32,
+        "median": 147.0,
+        "max": 665
+      },
+      "body_lines": {
+        "n": 19,
+        "min": 26,
+        "median": 127.0,
+        "max": 656
+      },
+      "chars": {
+        "n": 19,
+        "min": 1511,
+        "median": 9363.0,
+        "max": 114718
+      },
+      "body_tokens_est": {
+        "n": 19,
+        "min": 275,
+        "median": 2173.0,
+        "max": 28390
+      },
+      "description_chars": {
+        "n": 19,
+        "min": 204,
+        "median": 324.0,
+        "max": 1068
+      },
+      "counts": {
+        "frontmatter_ok": 19,
+        "description_has_when": 17,
+        "disable_model_invocation": 0,
+        "allowed_tools": 0,
+        "license_in_frontmatter": 17,
+        "mentions_references": 1,
+        "has_references_dir": 1,
+        "mentions_scripts": 7,
+        "has_scripts_dir": 8
+      },
+      "with_local_md_links": 4,
+      "links_local_md_total": 69,
+      "with_other_files": 18,
+      "skinnier_than_150": 10,
+      "over_500_lines": 1
+    }
+  }
+}

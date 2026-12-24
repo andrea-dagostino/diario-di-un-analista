@@ -1,0 +1,18 @@
+{
+  "mattpocock/skills": {
+    "commit": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
+    "read_date": "2026-12-24",
+    "stars": 356601,
+    "forks": 30198,
+    "license": "MIT",
+    "skills": 39
+  },
+  "anthropics/skills": {
+    "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+    "read_date": "2026-12-24",
+    "stars": 211517,
+    "forks": 24675,
+    "license": null,
+    "skills": 20
+  }
+}

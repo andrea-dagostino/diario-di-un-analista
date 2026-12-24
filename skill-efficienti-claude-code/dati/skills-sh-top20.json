@@ -1,0 +1,229 @@
+{
+  "source": "https://skills.sh/ (leaderboard pubblica, vista all-time)",
+  "read_date": "2026-12-24",
+  "note": "la pagina accorpa alcune righe della stessa sorgente: le posizioni 9-11 sono mostrate come «+3 more from mattpocock/skills (5.6M total)»",
+  "collapsed_rows": [
+    {
+      "hidden": 3,
+      "source": "mattpocock/skills",
+      "total": "5.6M"
+    },
+    {
+      "hidden": 3,
+      "source": "mattpocock/skills",
+      "total": "5.0M"
+    },
+    {
+      "hidden": 4,
+      "source": "mattpocock/skills",
+      "total": "5.5M"
+    },
+    {
+      "hidden": 10,
+      "source": "microsoft/azure-skills",
+      "total": "10.3M"
+    },
+    {
+      "hidden": 5,
+      "source": "microsoft/azure-skills",
+      "total": "5.1M"
+    },
+    {
+      "hidden": 6,
+      "source": "google/agents-cli",
+      "total": "4.6M"
+    },
+    {
+      "hidden": 3,
+      "source": "remotion-dev/skills",
+      "total": "2.6M"
+    },
+    {
+      "hidden": 3,
+      "source": "mattpocock/skills",
+      "total": "2.5M"
+    },
+    {
+      "hidden": 4,
+      "source": "remotion-dev/skills",
+      "total": "3.1M"
+    },
+    {
+      "hidden": 5,
+      "source": "larksuite/cli",
+      "total": "3.1M"
+    },
+    {
+      "hidden": 3,
+      "source": "larksuite/cli",
+      "total": "2.1M"
+    },
+    {
+      "hidden": 3,
+      "source": "obra/superpowers",
+      "total": "1.3M"
+    }
+  ],
+  "rows": [
+    {
+      "rank": 1,
+      "name": "find-skills",
+      "source": "vercel-labs/skills",
+      "slug": "find-skills",
+      "installs_label": "4.9M",
+      "url": "https://skills.sh/vercel-labs/skills/find-skills"
+    },
+    {
+      "rank": 2,
+      "name": "agent-browser",
+      "source": "vercel-labs/agent-browser",
+      "slug": "agent-browser",
+      "installs_label": "2.2M",
+      "url": "https://skills.sh/vercel-labs/agent-browser/agent-browser"
+    },
+    {
+      "rank": 3,
+      "name": "hyperframes-cli",
+      "source": "heygen-com/hyperframes",
+      "slug": "hyperframes-cli",
+      "installs_label": "2.0M",
+      "url": "https://skills.sh/heygen-com/hyperframes/hyperframes-cli"
+    },
+    {
+      "rank": 4,
+      "name": "hyperframes",
+      "source": "heygen-com/hyperframes",
+      "slug": "hyperframes",
+      "installs_label": "2.0M",
+      "url": "https://skills.sh/heygen-com/hyperframes/hyperframes"
+    },
+    {
+      "rank": 5,
+      "name": "media-use",
+      "source": "heygen-com/hyperframes",
+      "slug": "media-use",
+      "installs_label": "1.9M",
+      "url": "https://skills.sh/heygen-com/hyperframes/media-use"
+    },
+    {
+      "rank": 6,
+      "name": "grill-me",
+      "source": "mattpocock/skills",
+      "slug": "grill-me",
+      "installs_label": "1.8M",
+      "url": "https://skills.sh/mattpocock/skills/grill-me"
+    },
+    {
+      "rank": 7,
+      "name": "hyperframes-registry",
+      "source": "heygen-com/hyperframes",
+      "slug": "hyperframes-registry",
+      "installs_label": "1.8M",
+      "url": "https://skills.sh/heygen-com/hyperframes/hyperframes-registry"
+    },
+    {
+      "rank": 8,
+      "name": "grill-with-docs",
+      "source": "mattpocock/skills",
+      "slug": "grill-with-docs",
+      "installs_label": "1.5M",
+      "url": "https://skills.sh/mattpocock/skills/grill-with-docs"
+    },
+    {
+      "rank": 12,
+      "name": "frontend-design",
+      "source": "anthropics/skills",
+      "slug": "frontend-design",
+      "installs_label": "1.3M",
+      "url": "https://skills.sh/anthropics/skills/frontend-design"
+    },
+    {
+      "rank": 13,
+      "name": "setup-matt-pocock-skills",
+      "source": "mattpocock/skills",
+      "slug": "setup-matt-pocock-skills",
+      "installs_label": "1.3M",
+      "url": "https://skills.sh/mattpocock/skills/setup-matt-pocock-skills"
+    },
+    {
+      "rank": 17,
+      "name": "remotion-best-practices",
+      "source": "remotion-dev/skills",
+      "slug": "remotion-best-practices",
+      "installs_label": "1.2M",
+      "url": "https://skills.sh/remotion-dev/skills/remotion-best-practices"
+    },
+    {
+      "rank": 18,
+      "name": "domain-modeling",
+      "source": "mattpocock/skills",
+      "slug": "domain-modeling",
+      "installs_label": "1.1M",
+      "url": "https://skills.sh/mattpocock/skills/domain-modeling"
+    },
+    {
+      "rank": 23,
+      "name": "web-design-guidelines",
+      "source": "vercel-labs/agent-skills",
+      "slug": "web-design-guidelines",
+      "installs_label": "1.0M",
+      "url": "https://skills.sh/vercel-labs/agent-skills/web-design-guidelines"
+    },
+    {
+      "rank": 24,
+      "name": "vercel-react-best-practices",
+      "source": "vercel-labs/agent-skills",
+      "slug": "vercel-react-best-practices",
+      "installs_label": "1.0M",
+      "url": "https://skills.sh/vercel-labs/agent-skills/vercel-react-best-practices"
+    },
+    {
+      "rank": 25,
+      "name": "hyperframes-animation",
+      "source": "heygen-com/hyperframes",
+      "slug": "hyperframes-animation",
+      "installs_label": "1.0M",
+      "url": "https://skills.sh/heygen-com/hyperframes/hyperframes-animation"
+    },
+    {
+      "rank": 26,
+      "name": "implement",
+      "source": "mattpocock/skills",
+      "slug": "implement",
+      "installs_label": "1.0M",
+      "url": "https://skills.sh/mattpocock/skills/implement"
+    },
+    {
+      "rank": 27,
+      "name": "ask-matt",
+      "source": "mattpocock/skills",
+      "slug": "ask-matt",
+      "installs_label": "974.9K",
+      "url": "https://skills.sh/mattpocock/skills/ask-matt"
+    },
+    {
+      "rank": 28,
+      "name": "to-spec",
+      "source": "mattpocock/skills",
+      "slug": "to-spec",
+      "installs_label": "954.0K",
+      "url": "https://skills.sh/mattpocock/skills/to-spec"
+    },
+    {
+      "rank": 29,
+      "name": "microsoft-foundry",
+      "source": "microsoft/azure-skills",
+      "slug": "microsoft-foundry",
+      "installs_label": "952.4K",
+      "url": "https://skills.sh/microsoft/azure-skills/microsoft-foundry"
+    },
+    {
+      "rank": 30,
+      "name": "to-tickets",
+      "source": "mattpocock/skills",
+      "slug": "to-tickets",
+      "installs_label": "947.9K",
+      "url": "https://skills.sh/mattpocock/skills/to-tickets"
+    }
+  ]
+}
