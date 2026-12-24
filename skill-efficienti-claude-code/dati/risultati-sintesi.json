@@ -9,10 +9,10 @@
       "label": "senza skill",
       "all": {
         "n": 42,
-        "successes": 17,
-        "rate": 0.4048,
-        "ci_low": 0.2704,
-        "ci_high": 0.5551,
+        "successes": 20,
+        "rate": 0.4762,
+        "ci_low": 0.3336,
+        "ci_high": 0.6228,
         "tokens_in_mean": 7848.9,
         "tokens_out_mean": 1645.0,
         "tokens_total_mean": 9493.9,
@@ -80,10 +80,10 @@
         },
         "format": {
           "n": 12,
-          "successes": 9,
-          "rate": 0.75,
-          "ci_low": 0.4677,
-          "ci_high": 0.9111,
+          "successes": 12,
+          "rate": 1.0,
+          "ci_low": 0.7575,
+          "ci_high": 1.0,
           "tokens_in_mean": 1938.1,
           "tokens_out_mean": 226.9,
           "tokens_total_mean": 2165,
@@ -156,10 +156,10 @@
       "label": "skill naive",
       "all": {
         "n": 42,
-        "successes": 17,
-        "rate": 0.4048,
-        "ci_low": 0.2704,
-        "ci_high": 0.5551,
+        "successes": 20,
+        "rate": 0.4762,
+        "ci_low": 0.3336,
+        "ci_high": 0.6228,
         "tokens_in_mean": 11388.5,
         "tokens_out_mean": 1177.7,
         "tokens_total_mean": 12566.2,
@@ -227,10 +227,10 @@
         },
         "format": {
           "n": 12,
-          "successes": 9,
-          "rate": 0.75,
-          "ci_low": 0.4677,
-          "ci_high": 0.9111,
+          "successes": 12,
+          "rate": 1.0,
+          "ci_low": 0.7575,
+          "ci_high": 1.0,
           "tokens_in_mean": 2104.9,
           "tokens_out_mean": 238.2,
           "tokens_total_mean": 2343.1,
@@ -303,10 +303,10 @@
       "label": "skill secondo regole",
       "all": {
         "n": 42,
-        "successes": 38,
-        "rate": 0.9048,
-        "ci_low": 0.7793,
-        "ci_high": 0.9623,
+        "successes": 41,
+        "rate": 0.9762,
+        "ci_low": 0.8768,
+        "ci_high": 0.9958,
         "tokens_in_mean": 10395.7,
         "tokens_out_mean": 1841.4,
         "tokens_total_mean": 12237.1,
@@ -374,10 +374,10 @@
         },
         "format": {
           "n": 12,
-          "successes": 9,
-          "rate": 0.75,
-          "ci_low": 0.4677,
-          "ci_high": 0.9111,
+          "successes": 12,
+          "rate": 1.0,
+          "ci_low": 0.7575,
+          "ci_high": 1.0,
           "tokens_in_mean": 2200.2,
           "tokens_out_mean": 238.2,
           "tokens_total_mean": 2438.4,
@@ -445,6 +445,26 @@
           "tool_calls_mean": 2.67
         }
       }
+    }
+  },
+  "paired_tests_mcnemar": {
+    "A_vs_C": {
+      "n_pairs": 42,
+      "arm2_only": 22,
+      "arm1_only": 1,
+      "p_value": 5.72e-06
+    },
+    "B_vs_C": {
+      "n_pairs": 42,
+      "arm2_only": 22,
+      "arm1_only": 1,
+      "p_value": 5.72e-06
+    },
+    "A_vs_B": {
+      "n_pairs": 42,
+      "arm2_only": 1,
+      "arm1_only": 1,
+      "p_value": 1.0
     }
   },
   "per_task": [
@@ -597,27 +617,21 @@
     {
       "task_id": "F1",
       "A": {
-        "successes": 0,
+        "successes": 3,
         "n": 3,
-        "failed_checks": [
-          "F3_values"
-        ],
+        "failed_checks": [],
         "tokens_total_mean": 2163.7
       },
       "B": {
-        "successes": 0,
+        "successes": 3,
         "n": 3,
-        "failed_checks": [
-          "F3_values"
-        ],
+        "failed_checks": [],
         "tokens_total_mean": 2330
       },
       "C": {
-        "successes": 0,
+        "successes": 3,
         "n": 3,
-        "failed_checks": [
-          "F3_values"
-        ],
+        "failed_checks": [],
         "tokens_total_mean": 2409.7
       }
     },
@@ -692,7 +706,6 @@
         "failed_checks": [
           "T4_description_len",
           "T6_when_first100",
-          "T7_body_lines",
           "T9_example"
         ],
         "tokens_total_mean": 7674.3
@@ -733,7 +746,6 @@
         "failed_checks": [
           "T4_description_len",
           "T6_when_first100",
-          "T7_body_lines",
           "T9_example"
         ],
         "tokens_total_mean": 8877.3
@@ -782,7 +794,6 @@
           "T10_no_essay",
           "T4_description_len",
           "T6_when_first100",
-          "T7_body_lines",
           "T9_example"
         ],
         "tokens_total_mean": 25411.3
