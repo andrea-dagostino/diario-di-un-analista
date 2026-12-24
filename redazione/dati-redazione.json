@@ -1,5 +1,5 @@
 {
-  "generato": "2026-12-24T13:16:23+01:00",
+  "generato": "2026-12-24T13:17:50+01:00",
   "fuso": "Europe/Rome",
   "giorno": "giovedì 24 dicembre",
   "eventi": [
@@ -123,7 +123,7 @@
         "stratega": "fatto",
         "scrittore": "fatto",
         "ml": "fatto",
-        "revisore": "fatto",
+        "revisore": "in-corso",
         "revisore-tecnico": "fatto",
         "designer": "fatto"
       }
@@ -169,11 +169,11 @@
       "stadi": {
         "regia": "fatto",
         "stratega": "fatto",
-        "scrittore": "in-corso",
+        "scrittore": "fatto",
         "ml": "fatto",
         "revisore": "da-fare",
         "revisore-tecnico": "fatto",
-        "designer": "da-fare"
+        "designer": "in-corso"
       }
     }
   ],
