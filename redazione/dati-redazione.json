@@ -1,5 +1,5 @@
 {
-  "generato": "2026-12-24T12:41:50+01:00",
+  "generato": "2026-12-24T12:43:49+01:00",
   "fuso": "Europe/Rome",
   "giorno": "giovedì 24 dicembre",
   "eventi": [
@@ -118,22 +118,6 @@
         "scrittore": "da-fare",
         "ml": "da-fare",
         "revisore": "da-fare",
-        "revisore-tecnico": "da-fare",
-        "designer": "da-fare"
-      }
-    },
-    {
-      "id": "generazione-dati-sintetici-ollama",
-      "data": "mar 2 feb 2027",
-      "titolo": "Estrarre dati da PDF con un LLM",
-      "stato": "Da fare",
-      "gate": "in-attesa",
-      "stadi": {
-        "regia": "fatto",
-        "stratega": "fatto",
-        "scrittore": "fatto",
-        "ml": "fatto",
-        "revisore": "fatto",
         "revisore-tecnico": "da-fare",
         "designer": "da-fare"
       }
