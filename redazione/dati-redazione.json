@@ -1,11 +1,11 @@
 {
-  "generato": "2026-12-24T12:36:21+01:00",
+  "generato": "2026-12-24T12:37:49+01:00",
   "fuso": "Europe/Rome",
   "giorno": "giovedì 24 dicembre",
   "eventi": [
     {
-      "ts": 1798112179,
-      "ora": "12:36",
+      "ts": 1798112263,
+      "ora": "12:37",
       "agente": "r",
       "agente_nome": "Regia",
       "classe": "r",
@@ -18,7 +18,7 @@
       "chiave": "r",
       "nome": "Regia",
       "classe": "r",
-      "ultima_ts": 1798112179
+      "ultima_ts": 1798112263
     },
     {
       "chiave": "s",
@@ -104,6 +104,22 @@
         "revisore": "fatto",
         "revisore-tecnico": "fatto",
         "designer": "fatto"
+      }
+    },
+    {
+      "id": "skill-efficienti-claude-code",
+      "data": "mar 19 gen 2027",
+      "titolo": "Come scrivere skill efficienti per Claude Code",
+      "stato": "Da fare",
+      "gate": "via-libera",
+      "stadi": {
+        "regia": "fatto",
+        "stratega": "fatto",
+        "scrittore": "da-fare",
+        "ml": "da-fare",
+        "revisore": "da-fare",
+        "revisore-tecnico": "da-fare",
+        "designer": "da-fare"
       }
     }
   ],
