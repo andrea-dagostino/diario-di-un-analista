@@ -1,5 +1,5 @@
 {
-  "generato": "2026-12-24T15:28:22+01:00",
+  "generato": "2026-12-24T15:29:50+01:00",
   "fuso": "Europe/Rome",
   "giorno": "giovedì 24 dicembre",
   "eventi": [
@@ -133,7 +133,7 @@
         "scrittore": "fatto",
         "ml": "fatto",
         "revisore": "fatto",
-        "revisore-tecnico": "fatto",
+        "revisore-tecnico": "in-corso",
         "designer": "fatto"
       }
     },
