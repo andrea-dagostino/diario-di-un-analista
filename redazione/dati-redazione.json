@@ -1,5 +1,5 @@
 {
-  "generato": "2026-12-24T13:20:23+01:00",
+  "generato": "2026-12-24T13:21:49+01:00",
   "fuso": "Europe/Rome",
   "giorno": "giovedì 24 dicembre",
   "eventi": [
@@ -129,10 +129,10 @@
       "gate": "via-libera",
       "stadi": {
         "regia": "fatto",
-        "stratega": "fatto",
+        "stratega": "in-corso",
         "scrittore": "fatto",
         "ml": "fatto",
-        "revisore": "in-corso",
+        "revisore": "fatto",
         "revisore-tecnico": "fatto",
         "designer": "fatto"
       }
