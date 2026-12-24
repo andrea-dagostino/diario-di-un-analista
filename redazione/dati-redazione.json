@@ -1,10 +1,10 @@
 {
-  "generato": "2026-12-24T13:15:49+01:00",
+  "generato": "2026-12-24T13:16:23+01:00",
   "fuso": "Europe/Rome",
   "giorno": "giovedì 24 dicembre",
   "eventi": [
     {
-      "ts": 1798114547,
+      "ts": 1798114556,
       "ora": "13:15",
       "agente": "sc",
       "agente_nome": "Scrittore",
@@ -84,7 +84,7 @@
       "chiave": "sc",
       "nome": "Scrittore",
       "classe": "sc",
-      "ultima_ts": 1798114547
+      "ultima_ts": 1798114556
     },
     {
       "chiave": "ml",
@@ -121,7 +121,7 @@
       "stadi": {
         "regia": "fatto",
         "stratega": "fatto",
-        "scrittore": "in-corso",
+        "scrittore": "fatto",
         "ml": "fatto",
         "revisore": "fatto",
         "revisore-tecnico": "fatto",
