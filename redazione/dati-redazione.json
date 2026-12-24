@@ -1,11 +1,20 @@
 {
-  "generato": "2026-12-24T13:13:50+01:00",
+  "generato": "2026-12-24T13:14:25+01:00",
   "fuso": "Europe/Rome",
   "giorno": "giovedì 24 dicembre",
   "eventi": [
     {
-      "ts": 1798114423,
-      "ora": "13:13",
+      "ts": 1798114462,
+      "ora": "13:14",
+      "agente": "sc",
+      "agente_nome": "Scrittore",
+      "classe": "sc",
+      "pezzo": "Ontology mapping",
+      "azione": "giro 29"
+    },
+    {
+      "ts": 1798114448,
+      "ora": "13:14",
       "agente": "ml",
       "agente_nome": "Developer",
       "classe": "ml",
@@ -75,13 +84,13 @@
       "chiave": "sc",
       "nome": "Scrittore",
       "classe": "sc",
-      "ultima_ts": 1798113973
+      "ultima_ts": 1798114462
     },
     {
       "chiave": "ml",
       "nome": "Developer",
       "classe": "ml",
-      "ultima_ts": 1798114423
+      "ultima_ts": 1798114448
     },
     {
       "chiave": "rv",
@@ -112,8 +121,8 @@
       "stadi": {
         "regia": "fatto",
         "stratega": "fatto",
-        "scrittore": "fatto",
-        "ml": "in-corso",
+        "scrittore": "in-corso",
+        "ml": "fatto",
         "revisore": "fatto",
         "revisore-tecnico": "fatto",
         "designer": "fatto"
