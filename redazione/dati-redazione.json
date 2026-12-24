@@ -1,8 +1,17 @@
 {
-  "generato": "2026-12-24T13:12:22+01:00",
+  "generato": "2026-12-24T13:13:50+01:00",
   "fuso": "Europe/Rome",
   "giorno": "giovedì 24 dicembre",
   "eventi": [
+    {
+      "ts": 1798114423,
+      "ora": "13:13",
+      "agente": "ml",
+      "agente_nome": "Developer",
+      "classe": "ml",
+      "pezzo": "Ontology mapping",
+      "azione": "tempo"
+    },
     {
       "ts": 1798113973,
       "ora": "13:06",
@@ -72,7 +81,7 @@
       "chiave": "ml",
       "nome": "Developer",
       "classe": "ml",
-      "ultima_ts": 1798113654
+      "ultima_ts": 1798114423
     },
     {
       "chiave": "rv",
@@ -104,8 +113,8 @@
         "regia": "fatto",
         "stratega": "fatto",
         "scrittore": "fatto",
-        "ml": "fatto",
-        "revisore": "in-corso",
+        "ml": "in-corso",
+        "revisore": "fatto",
         "revisore-tecnico": "fatto",
         "designer": "fatto"
       }
@@ -151,10 +160,10 @@
       "stadi": {
         "regia": "fatto",
         "stratega": "fatto",
-        "scrittore": "da-fare",
+        "scrittore": "in-corso",
         "ml": "fatto",
         "revisore": "da-fare",
-        "revisore-tecnico": "in-corso",
+        "revisore-tecnico": "fatto",
         "designer": "da-fare"
       }
     }
