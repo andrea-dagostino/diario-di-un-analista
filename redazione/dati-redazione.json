@@ -1,8 +1,17 @@
 {
-  "generato": "2026-12-24T13:18:23+01:00",
+  "generato": "2026-12-24T13:19:49+01:00",
   "fuso": "Europe/Rome",
   "giorno": "giovedì 24 dicembre",
   "eventi": [
+    {
+      "ts": 1798114788,
+      "ora": "13:19",
+      "agente": "sc",
+      "agente_nome": "Scrittore",
+      "classe": "sc",
+      "pezzo": "Ontology mapping",
+      "azione": "micro 29"
+    },
     {
       "ts": 1798114556,
       "ora": "13:15",
@@ -84,7 +93,7 @@
       "chiave": "sc",
       "nome": "Scrittore",
       "classe": "sc",
-      "ultima_ts": 1798114556
+      "ultima_ts": 1798114788
     },
     {
       "chiave": "ml",
@@ -121,9 +130,9 @@
       "stadi": {
         "regia": "fatto",
         "stratega": "fatto",
-        "scrittore": "fatto",
+        "scrittore": "in-corso",
         "ml": "fatto",
-        "revisore": "in-corso",
+        "revisore": "fatto",
         "revisore-tecnico": "fatto",
         "designer": "fatto"
       }
@@ -171,7 +180,7 @@
         "stratega": "fatto",
         "scrittore": "fatto",
         "ml": "fatto",
-        "revisore": "da-fare",
+        "revisore": "in-corso",
         "revisore-tecnico": "fatto",
         "designer": "fatto"
       }
