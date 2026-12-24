@@ -1,14 +1,24 @@
 {
-  "generato": "2026-12-24T00:04:22+01:00",
+  "generato": "2026-12-24T12:36:21+01:00",
   "fuso": "Europe/Rome",
   "giorno": "giovedì 24 dicembre",
-  "eventi": [],
+  "eventi": [
+    {
+      "ts": 1798112179,
+      "ora": "12:36",
+      "agente": "r",
+      "agente_nome": "Regia",
+      "classe": "r",
+      "pezzo": "skill efficienti claude code",
+      "azione": "state sync"
+    }
+  ],
   "bot": [
     {
       "chiave": "r",
       "nome": "Regia",
       "classe": "r",
-      "ultima_ts": null
+      "ultima_ts": 1798112179
     },
     {
       "chiave": "s",
