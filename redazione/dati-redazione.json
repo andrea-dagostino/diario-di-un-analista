@@ -1,8 +1,20 @@
 {
-  "generato": "2026-12-26T20:29:35+01:00",
+  "generato": "2026-12-26T20:31:35+01:00",
   "fuso": "Europe/Rome",
   "giorno": "sabato 26 dicembre",
   "eventi": [
+    {
+      "id": "EFDDE",
+      "ts": 1798313477,
+      "ora": "20:31",
+      "inizio_ts": 1798313420,
+      "inizio": "20:30",
+      "agente": "ml",
+      "agente_nome": "Developer",
+      "classe": "ml",
+      "pezzo": "graphrag python",
+      "azione": "sessione di lavoro"
+    },
     {
       "id": "4CF9C",
       "ts": 1798313331,
@@ -795,7 +807,7 @@
       "chiave": "ml",
       "nome": "Developer",
       "classe": "ml",
-      "ultima_ts": 1798313331
+      "ultima_ts": 1798313477
     },
     {
       "chiave": "rv",
