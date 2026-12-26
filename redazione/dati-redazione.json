@@ -1,11 +1,23 @@
 {
-  "generato": "2026-12-26T20:52:09+01:00",
+  "generato": "2026-12-26T20:53:35+01:00",
   "fuso": "Europe/Rome",
   "giorno": "sabato 26 dicembre",
   "eventi": [
     {
+      "id": "F4478",
+      "ts": 1798314814,
+      "ora": "20:53",
+      "inizio_ts": 1798314787,
+      "inizio": "20:53",
+      "agente": "rv",
+      "agente_nome": "Revisore",
+      "classe": "rv",
+      "pezzo": "graphrag python",
+      "azione": "sessione di lavoro"
+    },
+    {
       "id": "64E97",
-      "ts": 1798314729,
+      "ts": 1798314750,
       "ora": "20:52",
       "inizio_ts": 1798314695,
       "inizio": "20:51",
@@ -17,7 +29,7 @@
     },
     {
       "id": "4DFED",
-      "ts": 1798314722,
+      "ts": 1798314737,
       "ora": "20:52",
       "inizio_ts": 1798314695,
       "inizio": "20:51",
@@ -933,19 +945,19 @@
       "chiave": "sc",
       "nome": "Scrittore",
       "classe": "sc",
-      "ultima_ts": 1798314729
+      "ultima_ts": 1798314750
     },
     {
       "chiave": "ml",
       "nome": "Developer",
       "classe": "ml",
-      "ultima_ts": 1798314722
+      "ultima_ts": 1798314737
     },
     {
       "chiave": "rv",
       "nome": "Revisore",
       "classe": "rv",
-      "ultima_ts": 1798314443
+      "ultima_ts": 1798314814
     },
     {
       "chiave": "rt",
@@ -1034,10 +1046,10 @@
       "stadi": {
         "regia": "fatto",
         "stratega": "fatto",
-        "scrittore": "in-corso",
-        "ml": "in-corso",
-        "revisore": "fatto",
-        "revisore-tecnico": "fatto",
+        "scrittore": "fatto",
+        "ml": "fatto",
+        "revisore": "in-corso",
+        "revisore-tecnico": "in-corso",
         "designer": "fatto"
       }
     }
