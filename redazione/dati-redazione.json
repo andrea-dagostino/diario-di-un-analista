@@ -1,8 +1,20 @@
 {
-  "generato": "2026-12-26T20:31:35+01:00",
+  "generato": "2026-12-26T20:32:09+01:00",
   "fuso": "Europe/Rome",
   "giorno": "sabato 26 dicembre",
   "eventi": [
+    {
+      "id": "AB22D",
+      "ts": 1798313529,
+      "ora": "20:32",
+      "inizio_ts": 1798313495,
+      "inizio": "20:31",
+      "agente": "sc",
+      "agente_nome": "Scrittore",
+      "classe": "sc",
+      "pezzo": "graphrag python",
+      "azione": "sessione di lavoro"
+    },
     {
       "id": "EFDDE",
       "ts": 1798313477,
@@ -801,7 +813,7 @@
       "chiave": "sc",
       "nome": "Scrittore",
       "classe": "sc",
-      "ultima_ts": 1798306576
+      "ultima_ts": 1798313529
     },
     {
       "chiave": "ml",
@@ -902,7 +914,7 @@
       "stadi": {
         "regia": "fatto",
         "stratega": "fatto",
-        "scrittore": "fatto",
+        "scrittore": "in-corso",
         "ml": "fatto",
         "revisore": "fatto",
         "revisore-tecnico": "fatto",
