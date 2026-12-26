@@ -1,16 +1,34 @@
 {
-  "generato": "2026-12-26T15:04:33+01:00",
+  "generato": "2026-12-26T15:06:33+01:00",
   "fuso": "Europe/Rome",
   "giorno": "sabato 26 dicembre",
   "eventi": [
     {
-      "ts": 1798293869,
-      "ora": "15:04",
+      "ts": 1798293993,
+      "ora": "15:06",
+      "agente": "ml",
+      "agente_nome": "Developer",
+      "classe": "ml",
+      "pezzo": "skill efficienti claude code",
+      "azione": "controllo del codice, passaggio 6"
+    },
+    {
+      "ts": 1798293981,
+      "ora": "15:06",
       "agente": "rt",
       "agente_nome": "Revisore tecnico",
       "classe": "rt",
       "pezzo": "skill efficienti claude code",
       "azione": "controllo tecnico, passaggio 2b"
+    },
+    {
+      "ts": 1798293965,
+      "ora": "15:06",
+      "agente": "sc",
+      "agente_nome": "Scrittore",
+      "classe": "sc",
+      "pezzo": "skill efficienti claude code",
+      "azione": "riscrittura, passaggio 4"
     },
     {
       "ts": 1798293764,
@@ -66,13 +84,13 @@
       "chiave": "sc",
       "nome": "Scrittore",
       "classe": "sc",
-      "ultima_ts": 1798293495
+      "ultima_ts": 1798293965
     },
     {
       "chiave": "ml",
       "nome": "Developer",
       "classe": "ml",
-      "ultima_ts": 1798293300
+      "ultima_ts": 1798293993
     },
     {
       "chiave": "rv",
@@ -84,7 +102,7 @@
       "chiave": "rt",
       "nome": "Revisore tecnico",
       "classe": "rt",
-      "ultima_ts": 1798293869
+      "ultima_ts": 1798293981
     },
     {
       "chiave": "d",
@@ -152,9 +170,9 @@
         "regia": "fatto",
         "stratega": "fatto",
         "scrittore": "fatto",
-        "ml": "fatto",
+        "ml": "in-corso",
         "revisore": "fatto",
-        "revisore-tecnico": "in-corso",
+        "revisore-tecnico": "fatto",
         "designer": "fatto"
       }
     }
