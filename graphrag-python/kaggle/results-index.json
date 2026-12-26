@@ -1,0 +1,71 @@
+{
+  "index_cost_usd": 0.4401,
+  "index_wall_seconds": 2820.8,
+  "index_chat_calls": 3955,
+  "index_embed_calls": 732,
+  "index_prompt_tokens": 7898733,
+  "index_completion_tokens": 2623832,
+  "index_embedding_tokens": 1973628,
+  "corpus": {
+    "documents": 372,
+    "chars": 1553291,
+    "tokens": 284851,
+    "chars_per_token": 5.45,
+    "text_units": 417,
+    "tokens_in_units": 289351,
+    "max_doc_tokens": 3006,
+    "docs_over_one_unit": 43
+  },
+  "index_entities": 8696,
+  "index_relationships": 14417,
+  "index_communities": 1561,
+  "index_reports": 1561,
+  "community_levels": {
+    "0": 49,
+    "1": 415,
+    "2": 938,
+    "3": 152,
+    "4": 7
+  },
+  "entities_by_type": {
+    "SKILL": 3758,
+    "EVENT": 1644,
+    "ORGANIZATION": 1523,
+    "ROLE": 1019,
+    "GEO": 543,
+    "PERSON": 205,
+    "MENTAL HEALTH PROFESSIONAL (MHP)": 1,
+    ">SKILL": 1,
+    ">EVENT": 1,
+    "POLLY MANAGEMENT": 1
+  },
+  "per_method": [
+    {
+      "method": "basic",
+      "queries": 7,
+      "mean_prompt_tokens": 6131.428571428572,
+      "mean_completion_tokens": 798.0,
+      "mean_cost_usd": 0.00020242857142857145,
+      "total_cost_usd": 0.001417,
+      "queries_per_1_usd": 4940.0
+    },
+    {
+      "method": "global",
+      "queries": 7,
+      "mean_prompt_tokens": 1144604.7142857143,
+      "mean_completion_tokens": 49681.42857142857,
+      "mean_cost_usd": 0.027860285714285716,
+      "total_cost_usd": 0.195022,
+      "queries_per_1_usd": 36.0
+    },
+    {
+      "method": "local",
+      "queries": 1,
+      "mean_prompt_tokens": 10288.0,
+      "mean_completion_tokens": 1403.0,
+      "mean_cost_usd": 0.000346,
+      "total_cost_usd": 0.000346,
+      "queries_per_1_usd": 2890.0
+    }
+  ]
+}

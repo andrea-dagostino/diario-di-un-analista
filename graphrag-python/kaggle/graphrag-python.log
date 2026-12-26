@@ -1,0 +1,882 @@
+[{"stream_name":"stderr","time":10.352655255,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.35277061,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.352778044,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.352782235,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":11.218513177,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":11.218549412,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":11.218555571,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":11.21855981,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":19.808765263,"data":"/usr/local/lib/python3.13/dist-packages/pandas/core/arrays/masked.py:63: UserWarning: Pandas requires version '1.5.0' or newer of 'bottleneck' (version '1.4.2' currently installed).\n"}
+,{"stream_name":"stderr","time":19.808801685,"data":"  from pandas.core import (\n"}
+,{"stream_name":"stderr","time":19.808807035,"data":"\n"}
+,{"stream_name":"stderr","time":19.808810806,"data":"/usr/local/lib/python3.13/dist-packages/pandas/core/arrays/masked.py:63: UserWarning: Pandas requires version '1.5.0' or newer of 'bottleneck' (version '1.4.2' currently installed).\n"}
+,{"stream_name":"stderr","time":19.808816151,"data":"  from pandas.core import (\n"}
+,{"stream_name":"stdout","time":25.296729138,"data":"python 3.13.18\n"}
+,{"stream_name":"stdout","time":25.296802761,"data":"graphrag 3.3.0 | litellm 1.100.1\n"}
+,{"stream_name":"stdout","time":25.2968079,"data":"pandas 3.1.2 | plotly 5.24.1 | tiktoken 0.14.0\n"}
+,{"stream_name":"stdout","time":25.296810902,"data":"modello deepseek/deepseek-v4.1-flash-1214 | embedding baai/bge-m3\n"}
+,{"stream_name":"stdout","time":25.296813704,"data":"kaggle_secrets: ConnectionError Connection error trying to communicate with service.\n"}
+,{"stream_name":"stdout","time":25.507457559,"data":"OPENROUTER_API_KEY: trovata (dataset privato)\n"}
+,{"stream_name":"stdout","time":26.021188647,"data":"documenti 372 | caratteri 1.553.291\n"}
+,{"stream_name":"stdout","time":26.021276107,"data":"token o200k 284.851 (5.45 caratteri/token)\n"}
+,{"stream_name":"stdout","time":26.021284731,"data":"TextUnit 1200/100 417 | token nei TextUnit 289.351\n"}
+,{"stream_name":"stdout","time":26.021289438,"data":"documento piu' lungo 3006 token; annunci spezzati in due TextUnit 43\n"}
+,{"stream_name":"stdout","time":26.021293748,"data":"primo annuncio: Technical Development \u0026 Sales Manager, Animal Nutrition\n"}
+,{"stream_name":"stdout","time":27.499457953,"data":"settings.yaml: 3053 caratteri | 13 prompt\n"}
+,{"stream_name":"stdout","time":27.499489938,"data":"  model_provider: openrouter\n"}
+,{"stream_name":"stdout","time":27.499495204,"data":"  reasoning:\n"}
+,{"stream_name":"stdout","time":27.499499069,"data":"  enabled: false\n"}
+,{"stream_name":"stdout","time":27.49950373,"data":"  model_provider: openrouter\n"}
+,{"stream_name":"stdout","time":27.499506696,"data":"  size: 1200\n"}
+,{"stream_name":"stdout","time":27.4995093,"data":"  max_cluster_size: 10\n"}
+,{"stream_name":"stdout","time":27.499511787,"data":"  enabled: false\n"}
+,{"stream_name":"stdout","time":2848.298498842,"data":"chiamate per modello: {'openrouter/baai/bge-m3': 732, 'openrouter/deepseek/deepseek-v4.1-flash-1214': 3955}\n"}
+,{"stream_name":"stdout","time":2848.298732639,"data":"graphrag index rc=0 durata 2821 s\n"}
+,{"stream_name":"stdout","time":2848.298741047,"data":"chiamate chat 3955 | prompt 7.898.733 | completion 2.623.832\n"}
+,{"stream_name":"stdout","time":2848.298743997,"data":"chiamate embedding 732 | token 1.973.628\n"}
+,{"stream_name":"stdout","time":2848.298746631,"data":"costo indice 0.4401 USD\n"}
+,{"stream_name":"stdout","time":2848.513817457,"data":"documenti 372 | TextUnit 417 | entita' 8696 | relazioni 14417\n"}
+,{"stream_name":"stdout","time":2848.513852948,"data":"comunita' 1561 | community report 1561\n"}
+,{"stream_name":"stdout","time":2848.513860055,"data":"entita' per tipo: SKILL 3758, EVENT 1644, ORGANIZATION 1523, ROLE 1019, GEO 543, PERSON 205, MENTAL HEALTH PROFESSIONAL (MHP) 1, \u003eSKILL 1, \u003eEVENT 1, POLLY MANAGEMENT 1\n"}
+,{"stream_name":"stdout","time":2848.513865604,"data":"comunita' per livello: L0 49, L1 415, L2 938, L3 152, L4 7\n"}
+,{"stream_name":"stdout","time":2848.513870126,"data":"top 5 per grado: MEDICAL ASSISTANT (165), MAINTENANCE TECHNICIAN (161), REGISTERED NURSE (140), COMMUNICATION (113), MECHANICAL ENGINEER (97)\n"}
+,{"stream_name":"stdout","time":2848.949210742,"data":"  question_id    kind                                           question\n"}
+,{"stream_name":"stdout","time":2848.949250642,"data":"0          Q1  global  What types of jobs make up this collection of ...\n"}
+,{"stream_name":"stdout","time":2848.949256102,"data":"1          Q2  global  Which skills and qualifications do employers r...\n"}
+,{"stream_name":"stdout","time":2848.949260284,"data":"2          Q3  global  What do the ads say about physical demands and...\n"}
+,{"stream_name":"stdout","time":2848.949264482,"data":"3          Q4  global  Which benefits do employers mention in these j...\n"}
+,{"stream_name":"stdout","time":2848.949268671,"data":"4          Q5  global  What does the collection say about location an...\n"}
+,{"stream_name":"stdout","time":2848.949272589,"data":"5          Q6  global  Which safety, compliance and licensing require...\n"}
+,{"stream_name":"stdout","time":2848.949276492,"data":"6          Q7  entity  What duties and requirements are associated wi...\n"}
+,{"stream_name":"stdout","time":2848.949280822,"data":"7 domande | 44 fatti attesi\n"}
+,{"stream_name":"stdout","time":2848.949285005,"data":"verifica: un fatto e' coperto se re.search(match_regex, risposta.lower()) trova un match\n"}
+,{"stream_name":"stdout","time":2856.129017601,"data":"motori pronti: basic, global, local | report al livello 2 : 1402\n"}
+,{"stream_name":"stdout","time":2862.498040116,"data":"Q1 basic  fatti 1/7 | token 6168+684 | 6.13 s\n"}
+,{"stream_name":"stderr","time":2887.511631218,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":2887.511679211,"data":"\n"}
+,{"stream_name":"stderr","time":2887.511686509,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":2909.100256435,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":2909.100300001,"data":"\n"}
+,{"stream_name":"stderr","time":2909.100305758,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":2912.903215019,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":2912.903256418,"data":"\n"}
+,{"stream_name":"stderr","time":2912.903261795,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":2913.554761979,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":2913.554801425,"data":"\n"}
+,{"stream_name":"stderr","time":2913.554826362,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stdout","time":2920.919395166,"data":"Q1 global fatti 7/7 | token 1145380+64221 | 58.41 s\n"}
+,{"stream_name":"stdout","time":2925.237279822,"data":"Q2 basic  fatti 4/7 | token 5241+636 | 4.32 s\n"}
+,{"stream_name":"stderr","time":2936.915561936,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":2936.915626607,"data":"\n"}
+,{"stream_name":"stderr","time":2936.915635264,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":2941.791779707,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":2941.791818303,"data":"\n"}
+,{"stream_name":"stderr","time":2941.791824376,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":2951.560388494,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":2951.560424961,"data":"\n"}
+,{"stream_name":"stderr","time":2951.560432186,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":2955.749329026,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":2955.7493765,"data":"\n"}
+,{"stream_name":"stderr","time":2955.749382395,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":2962.805742253,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":2962.805785201,"data":"\n"}
+,{"stream_name":"stderr","time":2962.805790833,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":2975.524105199,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":2975.524150305,"data":"\n"}
+,{"stream_name":"stderr","time":2975.524156107,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stdout","time":2994.259764122,"data":"Q2 global fatti 6/7 | token 1145345+74614 | 69.02 s\n"}
+,{"stream_name":"stdout","time":3001.014216117,"data":"Q3 basic  fatti 6/6 | token 7494+719 | 6.76 s\n"}
+,{"stream_name":"stderr","time":3004.046167492,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3004.046206171,"data":"\n"}
+,{"stream_name":"stderr","time":3004.046211059,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3006.229147051,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3006.229196815,"data":"\n"}
+,{"stream_name":"stderr","time":3006.229209682,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3007.154446266,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3007.15448382,"data":"\n"}
+,{"stream_name":"stderr","time":3007.154495152,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3008.876958583,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3008.876995246,"data":"\n"}
+,{"stream_name":"stderr","time":3008.877000378,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3009.507026882,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3009.507065314,"data":"\n"}
+,{"stream_name":"stderr","time":3009.50707057,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3010.782978339,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3010.783019904,"data":"\n"}
+,{"stream_name":"stderr","time":3010.783039837,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3010.837803818,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3010.83784202,"data":"\n"}
+,{"stream_name":"stderr","time":3010.837847422,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3011.381191314,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3011.381232424,"data":"\n"}
+,{"stream_name":"stderr","time":3011.381238294,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3012.284495405,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3012.284534056,"data":"\n"}
+,{"stream_name":"stderr","time":3012.284545486,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3012.983056542,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3012.983095757,"data":"\n"}
+,{"stream_name":"stderr","time":3012.983101237,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3013.218976027,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3013.219012291,"data":"\n"}
+,{"stream_name":"stderr","time":3013.21901716,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3013.532883468,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3013.532919746,"data":"\n"}
+,{"stream_name":"stderr","time":3013.532924547,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3014.487894675,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3014.487928738,"data":"\n"}
+,{"stream_name":"stderr","time":3014.487933443,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3015.20958523,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3015.209639551,"data":"\n"}
+,{"stream_name":"stderr","time":3015.209647538,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3015.543186042,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3015.543222784,"data":"\n"}
+,{"stream_name":"stderr","time":3015.543227772,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3016.097579499,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3016.097635089,"data":"\n"}
+,{"stream_name":"stderr","time":3016.09764396,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3019.051471303,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3019.051515448,"data":"\n"}
+,{"stream_name":"stderr","time":3019.051520498,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3022.078552611,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3022.078588125,"data":"\n"}
+,{"stream_name":"stderr","time":3022.078592923,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3022.263218768,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3022.263254736,"data":"\n"}
+,{"stream_name":"stderr","time":3022.263260374,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3022.558324422,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3022.558376933,"data":"\n"}
+,{"stream_name":"stderr","time":3022.558381731,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3023.955184375,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3023.95521937,"data":"\n"}
+,{"stream_name":"stderr","time":3023.955223294,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3024.726365264,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3024.726401305,"data":"\n"}
+,{"stream_name":"stderr","time":3024.726407131,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3024.805894321,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3024.805951712,"data":"\n"}
+,{"stream_name":"stderr","time":3024.805958394,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3025.328020117,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3025.328062137,"data":"\n"}
+,{"stream_name":"stderr","time":3025.32806868,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3027.217340945,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3027.217379763,"data":"\n"}
+,{"stream_name":"stderr","time":3027.21738638,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3027.286088827,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3027.286128221,"data":"\n"}
+,{"stream_name":"stderr","time":3027.286135179,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3027.512306871,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3027.512346284,"data":"\n"}
+,{"stream_name":"stderr","time":3027.512352333,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3028.128265926,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3028.128304067,"data":"\n"}
+,{"stream_name":"stderr","time":3028.128311043,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stdout","time":3049.115659246,"data":"Q3 global fatti 6/6 | token 1145418+47415 | 48.1 s\n"}
+,{"stream_name":"stdout","time":3055.061101569,"data":"Q4 basic  fatti 6/7 | token 3816+1055 | 5.94 s\n"}
+,{"stream_name":"stderr","time":3058.985209224,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3058.985255591,"data":"\n"}
+,{"stream_name":"stderr","time":3058.985261341,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3059.359564719,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3059.359627269,"data":"\n"}
+,{"stream_name":"stderr","time":3059.359638008,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3059.998361122,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3059.998398099,"data":"\n"}
+,{"stream_name":"stderr","time":3059.998402969,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3060.641080179,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3060.641126765,"data":"\n"}
+,{"stream_name":"stderr","time":3060.641133622,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3064.602340094,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3064.602378604,"data":"\n"}
+,{"stream_name":"stderr","time":3064.602382502,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3066.143202566,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3066.143247211,"data":"\n"}
+,{"stream_name":"stderr","time":3066.143251691,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3066.621238855,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3066.621287051,"data":"\n"}
+,{"stream_name":"stderr","time":3066.621293522,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3066.9279233,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3066.92796295,"data":"\n"}
+,{"stream_name":"stderr","time":3066.927968392,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3067.701397111,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3067.701437764,"data":"\n"}
+,{"stream_name":"stderr","time":3067.701445159,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3071.317331534,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3071.3173728,"data":"\n"}
+,{"stream_name":"stderr","time":3071.317378353,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3072.445342723,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3072.445384579,"data":"\n"}
+,{"stream_name":"stderr","time":3072.445390242,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3072.785343185,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3072.785408669,"data":"\n"}
+,{"stream_name":"stderr","time":3072.785414457,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3073.803988284,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3073.804029569,"data":"\n"}
+,{"stream_name":"stderr","time":3073.804035514,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3073.969462399,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3073.969498822,"data":"\n"}
+,{"stream_name":"stderr","time":3073.969504853,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3074.540693947,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3074.540729249,"data":"\n"}
+,{"stream_name":"stderr","time":3074.540733341,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3075.047686179,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3075.047725252,"data":"\n"}
+,{"stream_name":"stderr","time":3075.047729277,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3075.687467445,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3075.687506409,"data":"\n"}
+,{"stream_name":"stderr","time":3075.687512123,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3076.274731283,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3076.274785222,"data":"\n"}
+,{"stream_name":"stderr","time":3076.274790288,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3077.851368447,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3077.851408024,"data":"\n"}
+,{"stream_name":"stderr","time":3077.851413235,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3078.277390787,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3078.277441308,"data":"\n"}
+,{"stream_name":"stderr","time":3078.277447619,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3080.289503292,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3080.28954443,"data":"\n"}
+,{"stream_name":"stderr","time":3080.289551393,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3080.392945563,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3080.392989502,"data":"\n"}
+,{"stream_name":"stderr","time":3080.392994982,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3081.118214127,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3081.118252028,"data":"\n"}
+,{"stream_name":"stderr","time":3081.118257231,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3082.039196084,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3082.039236834,"data":"\n"}
+,{"stream_name":"stderr","time":3082.039242133,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3082.238704341,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3082.238751177,"data":"\n"}
+,{"stream_name":"stderr","time":3082.238757131,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3084.397411564,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3084.397449828,"data":"\n"}
+,{"stream_name":"stderr","time":3084.397454766,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3084.855303237,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3084.855340544,"data":"\n"}
+,{"stream_name":"stderr","time":3084.85534588,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3085.594894652,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3085.594920987,"data":"\n"}
+,{"stream_name":"stderr","time":3085.594925396,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3086.490048367,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3086.490086187,"data":"\n"}
+,{"stream_name":"stderr","time":3086.490090842,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stdout","time":3093.38587853,"data":"Q4 global fatti 7/7 | token 1145465+30353 | 38.33 s\n"}
+,{"stream_name":"stdout","time":3096.583590285,"data":"Q5 basic  fatti 5/5 | token 5566+718 | 3.2 s\n"}
+,{"stream_name":"stderr","time":3098.493567759,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3098.49362877,"data":"\n"}
+,{"stream_name":"stderr","time":3098.493653134,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3099.699204797,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3099.699266039,"data":"\n"}
+,{"stream_name":"stderr","time":3099.699270863,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3099.765160956,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3099.765204167,"data":"\n"}
+,{"stream_name":"stderr","time":3099.765211554,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3100.006441914,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3100.006485504,"data":"\n"}
+,{"stream_name":"stderr","time":3100.006491554,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3101.438978268,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3101.439087129,"data":"\n"}
+,{"stream_name":"stderr","time":3101.439096892,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3101.880270973,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3101.88030732,"data":"\n"}
+,{"stream_name":"stderr","time":3101.880312571,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3104.80686191,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3104.806902163,"data":"\n"}
+,{"stream_name":"stderr","time":3104.806907023,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3106.260434619,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3106.260484833,"data":"\n"}
+,{"stream_name":"stderr","time":3106.260491243,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3106.617454637,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3106.617495104,"data":"\n"}
+,{"stream_name":"stderr","time":3106.617499916,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3106.788450656,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3106.788489661,"data":"\n"}
+,{"stream_name":"stderr","time":3106.788495725,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3108.137170489,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3108.137207236,"data":"\n"}
+,{"stream_name":"stderr","time":3108.13721345,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3112.778902792,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3112.778955724,"data":"\n"}
+,{"stream_name":"stderr","time":3112.778960205,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3112.956311954,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3112.956346836,"data":"\n"}
+,{"stream_name":"stderr","time":3112.956350879,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3114.046691781,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3114.046731869,"data":"\n"}
+,{"stream_name":"stderr","time":3114.046736642,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3114.101357889,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3114.10139395,"data":"\n"}
+,{"stream_name":"stderr","time":3114.101416701,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3115.092166065,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3115.092205262,"data":"\n"}
+,{"stream_name":"stderr","time":3115.092209571,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3115.786706479,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3115.786736828,"data":"\n"}
+,{"stream_name":"stderr","time":3115.786741083,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3115.972076974,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3115.972116781,"data":"\n"}
+,{"stream_name":"stderr","time":3115.972122529,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3116.187270365,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3116.187309009,"data":"\n"}
+,{"stream_name":"stderr","time":3116.187314091,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3116.905514519,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3116.905555272,"data":"\n"}
+,{"stream_name":"stderr","time":3116.905561285,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3118.678967354,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3118.679010419,"data":"\n"}
+,{"stream_name":"stderr","time":3118.679016501,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3118.692483866,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3118.692521173,"data":"\n"}
+,{"stream_name":"stderr","time":3118.692533862,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3120.010142527,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3120.010178582,"data":"\n"}
+,{"stream_name":"stderr","time":3120.010184071,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3121.055925156,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3121.055962451,"data":"\n"}
+,{"stream_name":"stderr","time":3121.055968455,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3121.340832003,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3121.340869887,"data":"\n"}
+,{"stream_name":"stderr","time":3121.340875528,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3123.677621786,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3123.677662062,"data":"\n"}
+,{"stream_name":"stderr","time":3123.677667159,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3126.02319663,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3126.023244947,"data":"\n"}
+,{"stream_name":"stderr","time":3126.023251727,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3126.364592482,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3126.364646806,"data":"\n"}
+,{"stream_name":"stderr","time":3126.364653778,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stdout","time":3135.147515281,"data":"Q5 global fatti 5/5 | token 1145404+54472 | 38.56 s\n"}
+,{"stream_name":"stdout","time":3139.786559716,"data":"Q6 basic  fatti 3/6 | token 6996+801 | 4.64 s\n"}
+,{"stream_name":"stderr","time":3145.018082816,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3145.018124053,"data":"\n"}
+,{"stream_name":"stderr","time":3145.01812915,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3148.550078912,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3148.550107607,"data":"\n"}
+,{"stream_name":"stderr","time":3148.550111929,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3153.880988762,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3153.881029524,"data":"\n"}
+,{"stream_name":"stderr","time":3153.881090508,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3154.788549317,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3154.788589105,"data":"\n"}
+,{"stream_name":"stderr","time":3154.788595342,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3156.831072562,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3156.831115255,"data":"\n"}
+,{"stream_name":"stderr","time":3156.831120858,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3166.974692902,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3166.974737831,"data":"\n"}
+,{"stream_name":"stderr","time":3166.974744574,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3169.326745881,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3169.326786519,"data":"\n"}
+,{"stream_name":"stderr","time":3169.326791599,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3170.469429839,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3170.46946651,"data":"\n"}
+,{"stream_name":"stderr","time":3170.46947226,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3171.191931698,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3171.191967404,"data":"\n"}
+,{"stream_name":"stderr","time":3171.191974133,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3171.75174155,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3171.751779966,"data":"\n"}
+,{"stream_name":"stderr","time":3171.751785924,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3174.482798998,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3174.482836894,"data":"\n"}
+,{"stream_name":"stderr","time":3174.482842524,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stdout","time":3198.56323622,"data":"Q6 global fatti 6/6 | token 1145343+61744 | 58.76 s\n"}
+,{"stream_name":"stdout","time":3203.774560635,"data":"Q7 basic  fatti 3/6 | token 7639+973 | 5.22 s\n"}
+,{"stream_name":"stderr","time":3205.328760086,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3205.328802238,"data":"\n"}
+,{"stream_name":"stderr","time":3205.328861963,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3205.341586982,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3205.341658027,"data":"\n"}
+,{"stream_name":"stderr","time":3205.341666105,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3205.47548079,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3205.475516974,"data":"\n"}
+,{"stream_name":"stderr","time":3205.475522059,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3205.545206323,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3205.54524264,"data":"\n"}
+,{"stream_name":"stderr","time":3205.545247864,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3206.059793073,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3206.059833602,"data":"\n"}
+,{"stream_name":"stderr","time":3206.059840014,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3206.168015416,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3206.168062494,"data":"\n"}
+,{"stream_name":"stderr","time":3206.168069127,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3206.475301394,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3206.475345718,"data":"\n"}
+,{"stream_name":"stderr","time":3206.475351651,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3206.574539539,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3206.574577032,"data":"\n"}
+,{"stream_name":"stderr","time":3206.574582624,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3206.974198131,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3206.974236107,"data":"\n"}
+,{"stream_name":"stderr","time":3206.974241845,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3207.033840279,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3207.033875374,"data":"\n"}
+,{"stream_name":"stderr","time":3207.033880101,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3207.291960486,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3207.292006952,"data":"\n"}
+,{"stream_name":"stderr","time":3207.292013576,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3207.304551148,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3207.304588344,"data":"\n"}
+,{"stream_name":"stderr","time":3207.304593788,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3207.537357196,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3207.537395252,"data":"\n"}
+,{"stream_name":"stderr","time":3207.53739946,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3207.744205733,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3207.744242056,"data":"\n"}
+,{"stream_name":"stderr","time":3207.74424669,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3207.891011149,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3207.891050392,"data":"\n"}
+,{"stream_name":"stderr","time":3207.891070906,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3207.984317699,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3207.98436583,"data":"\n"}
+,{"stream_name":"stderr","time":3207.984372533,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3208.30670991,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3208.306747466,"data":"\n"}
+,{"stream_name":"stderr","time":3208.306751618,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3208.403303599,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3208.403340369,"data":"\n"}
+,{"stream_name":"stderr","time":3208.403346304,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3208.416309002,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3208.416347508,"data":"\n"}
+,{"stream_name":"stderr","time":3208.416354129,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3208.47213961,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3208.472176655,"data":"\n"}
+,{"stream_name":"stderr","time":3208.472182429,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3208.879022831,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3208.879061668,"data":"\n"}
+,{"stream_name":"stderr","time":3208.879068068,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3209.132730519,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3209.132767889,"data":"\n"}
+,{"stream_name":"stderr","time":3209.132773205,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3209.427311603,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3209.427354304,"data":"\n"}
+,{"stream_name":"stderr","time":3209.427359358,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3209.569176221,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3209.569222232,"data":"\n"}
+,{"stream_name":"stderr","time":3209.569227082,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3209.80168615,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3209.801722744,"data":"\n"}
+,{"stream_name":"stderr","time":3209.801726347,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3209.832711374,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3209.832743838,"data":"\n"}
+,{"stream_name":"stderr","time":3209.832748541,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3210.104577798,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3210.104635187,"data":"\n"}
+,{"stream_name":"stderr","time":3210.104642716,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3210.347699677,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3210.347756478,"data":"\n"}
+,{"stream_name":"stderr","time":3210.347762277,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3210.617114556,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3210.617174257,"data":"\n"}
+,{"stream_name":"stderr","time":3210.617179247,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3210.743307747,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3210.743355724,"data":"\n"}
+,{"stream_name":"stderr","time":3210.743361112,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3210.785729365,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3210.785763304,"data":"\n"}
+,{"stream_name":"stderr","time":3210.785767987,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3210.879951683,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3210.879993702,"data":"\n"}
+,{"stream_name":"stderr","time":3210.880005039,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3210.998006248,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3210.998054531,"data":"\n"}
+,{"stream_name":"stderr","time":3210.998059528,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3211.146290334,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3211.14632451,"data":"\n"}
+,{"stream_name":"stderr","time":3211.146329063,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3211.172586254,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3211.172637206,"data":"\n"}
+,{"stream_name":"stderr","time":3211.172643678,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3211.253639113,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3211.253672421,"data":"\n"}
+,{"stream_name":"stderr","time":3211.253677481,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3211.670008184,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3211.670043795,"data":"\n"}
+,{"stream_name":"stderr","time":3211.670049381,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3211.92668152,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3211.926709919,"data":"\n"}
+,{"stream_name":"stderr","time":3211.926713172,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3212.069345658,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3212.069381098,"data":"\n"}
+,{"stream_name":"stderr","time":3212.069384942,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3212.286592759,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3212.286650985,"data":"\n"}
+,{"stream_name":"stderr","time":3212.286656986,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3212.686392566,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3212.686430977,"data":"\n"}
+,{"stream_name":"stderr","time":3212.6864354,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3212.93512869,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3212.935164685,"data":"\n"}
+,{"stream_name":"stderr","time":3212.935169503,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3213.177951078,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3213.177986257,"data":"\n"}
+,{"stream_name":"stderr","time":3213.177991015,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3213.506668009,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3213.506701349,"data":"\n"}
+,{"stream_name":"stderr","time":3213.506706235,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3213.549890575,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3213.549925607,"data":"\n"}
+,{"stream_name":"stderr","time":3213.549930292,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3213.575834457,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3213.575868071,"data":"\n"}
+,{"stream_name":"stderr","time":3213.575872789,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3214.308207733,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3214.308247649,"data":"\n"}
+,{"stream_name":"stderr","time":3214.308253145,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3214.435928735,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3214.435963733,"data":"\n"}
+,{"stream_name":"stderr","time":3214.4359689,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3214.449852197,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3214.449881273,"data":"\n"}
+,{"stream_name":"stderr","time":3214.449896648,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3214.518684734,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3214.518778582,"data":"\n"}
+,{"stream_name":"stderr","time":3214.51878666,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3214.825486661,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3214.825522523,"data":"\n"}
+,{"stream_name":"stderr","time":3214.825527808,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3215.07125393,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3215.071323762,"data":"\n"}
+,{"stream_name":"stderr","time":3215.071331124,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3215.13313104,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3215.133165451,"data":"\n"}
+,{"stream_name":"stderr","time":3215.133170581,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3215.259402235,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3215.259441717,"data":"\n"}
+,{"stream_name":"stderr","time":3215.259446962,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3215.583721257,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3215.583757689,"data":"\n"}
+,{"stream_name":"stderr","time":3215.583763194,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3215.791312485,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3215.791371715,"data":"\n"}
+,{"stream_name":"stderr","time":3215.79137801,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3215.874350944,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3215.874390398,"data":"\n"}
+,{"stream_name":"stderr","time":3215.87439673,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3215.998097961,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3215.998136032,"data":"\n"}
+,{"stream_name":"stderr","time":3215.998141916,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3216.60747665,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3216.607512998,"data":"\n"}
+,{"stream_name":"stderr","time":3216.607518686,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3216.707691874,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3216.707726944,"data":"\n"}
+,{"stream_name":"stderr","time":3216.707732508,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3216.970657837,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3216.970691011,"data":"\n"}
+,{"stream_name":"stderr","time":3216.970694951,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3217.185720833,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3217.185756234,"data":"\n"}
+,{"stream_name":"stderr","time":3217.185760508,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3217.423529019,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3217.423561055,"data":"\n"}
+,{"stream_name":"stderr","time":3217.423580346,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3217.561499735,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3217.561535739,"data":"\n"}
+,{"stream_name":"stderr","time":3217.561539569,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3217.666174423,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3217.666213254,"data":"\n"}
+,{"stream_name":"stderr","time":3217.666218859,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3217.949206471,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3217.949245484,"data":"\n"}
+,{"stream_name":"stderr","time":3217.949251775,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3218.477094597,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3218.477129957,"data":"\n"}
+,{"stream_name":"stderr","time":3218.47713531,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3218.961891797,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3218.961926711,"data":"\n"}
+,{"stream_name":"stderr","time":3218.961931516,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stdout","time":3225.799599279,"data":"Q7 global fatti 5/6 | token 1139878+14951 | 22.02 s\n"}
+,{"stream_name":"stderr","time":3226.002153958,"data":"Warning: No community records added when building community context.\n"}
+,{"stream_name":"stderr","time":3226.002214717,"data":"\n"}
+,{"stream_name":"stderr","time":3226.00221952,"data":"Warning: No community records added when building community context.\n"}
+,{"stream_name":"stderr","time":3226.174108557,"data":"Reached token limit - reverting to previous context state\n"}
+,{"stream_name":"stderr","time":3226.174159161,"data":"\n"}
+,{"stream_name":"stderr","time":3226.174165146,"data":"Reached token limit - reverting to previous context state\n"}
+,{"stream_name":"stdout","time":3232.162594173,"data":"Q7 local  fatti 6/6 | token 10288+1403 | 6.52 s\n"}
+,{"stream_name":"stdout","time":3232.162651827,"data":"\n"}
+,{"stream_name":"stdout","time":3232.162659033,"data":"        domande  fatti_coperti  fatti_totali   token_medi  secondi_medi  costo_totale_usd\n"}
+,{"stream_name":"stdout","time":3232.162665091,"data":"method                                                                                   \n"}
+,{"stream_name":"stdout","time":3232.162670344,"data":"basic         7             28            44     6131.429         5.173             0.001\n"}
+,{"stream_name":"stdout","time":3232.162675422,"data":"global        7             42            44  1144604.714        47.600             0.195\n"}
+,{"stream_name":"stdout","time":3232.162680411,"data":"local         1              6             6    10288.000         6.520             0.000\n"}
+,{"stream_name":"stderr","time":3236.094215168,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3236.094259934,"data":"\n"}
+,{"stream_name":"stderr","time":3236.094266406,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3263.624423858,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3263.624460053,"data":"\n"}
+,{"stream_name":"stderr","time":3263.624467244,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3272.018682547,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3272.01872595,"data":"\n"}
+,{"stream_name":"stderr","time":3272.018732278,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3272.877996993,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3272.878034165,"data":"\n"}
+,{"stream_name":"stderr","time":3272.878040067,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3273.503694763,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3273.503736615,"data":"\n"}
+,{"stream_name":"stderr","time":3273.503743041,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3283.464403183,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3283.46444705,"data":"\n"}
+,{"stream_name":"stderr","time":3283.464452984,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3312.071550446,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3312.071586606,"data":"\n"}
+,{"stream_name":"stderr","time":3312.07159315,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3312.36990849,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3312.369942347,"data":"\n"}
+,{"stream_name":"stderr","time":3312.369947002,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3332.961132169,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3332.961200133,"data":"\n"}
+,{"stream_name":"stderr","time":3332.961206971,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3363.185745163,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3363.185779332,"data":"\n"}
+,{"stream_name":"stderr","time":3363.185798335,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3363.377346258,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3363.377385549,"data":"\n"}
+,{"stream_name":"stderr","time":3363.377390404,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3388.782999496,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3388.783108532,"data":"\n"}
+,{"stream_name":"stderr","time":3388.78311426,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3389.124625436,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3389.124663996,"data":"\n"}
+,{"stream_name":"stderr","time":3389.124669756,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3390.349094114,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3390.349129182,"data":"\n"}
+,{"stream_name":"stderr","time":3390.349134757,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3390.89741256,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3390.897461201,"data":"\n"}
+,{"stream_name":"stderr","time":3390.897467064,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3391.697436169,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3391.697477377,"data":"\n"}
+,{"stream_name":"stderr","time":3391.69748437,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3393.29179006,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3393.291819376,"data":"\n"}
+,{"stream_name":"stderr","time":3393.29182499,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3393.6817699,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3393.681810945,"data":"\n"}
+,{"stream_name":"stderr","time":3393.681819254,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3394.449679519,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3394.449732223,"data":"\n"}
+,{"stream_name":"stderr","time":3394.449739832,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3394.900485247,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3394.900521364,"data":"\n"}
+,{"stream_name":"stderr","time":3394.900527194,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3396.573216556,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3396.573290418,"data":"\n"}
+,{"stream_name":"stderr","time":3396.573297934,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3396.587718124,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3396.587758154,"data":"\n"}
+,{"stream_name":"stderr","time":3396.5877661,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3398.129068528,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3398.129102993,"data":"\n"}
+,{"stream_name":"stderr","time":3398.129108413,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3398.486167695,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3398.486201473,"data":"\n"}
+,{"stream_name":"stderr","time":3398.486206672,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3398.54321814,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3398.543253553,"data":"\n"}
+,{"stream_name":"stderr","time":3398.543259844,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3408.388308165,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3408.388359332,"data":"\n"}
+,{"stream_name":"stderr","time":3408.38836432,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3409.471361091,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3409.471399479,"data":"\n"}
+,{"stream_name":"stderr","time":3409.471405523,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3410.429306168,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3410.429344484,"data":"\n"}
+,{"stream_name":"stderr","time":3410.42935002,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3410.483845935,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3410.483888331,"data":"\n"}
+,{"stream_name":"stderr","time":3410.483894905,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3411.154621574,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3411.154656934,"data":"\n"}
+,{"stream_name":"stderr","time":3411.154660679,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3411.224884629,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3411.225028089,"data":"\n"}
+,{"stream_name":"stderr","time":3411.22503827,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3411.963976417,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3411.964016439,"data":"\n"}
+,{"stream_name":"stderr","time":3411.96402039,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3413.919946682,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3413.919990327,"data":"\n"}
+,{"stream_name":"stderr","time":3413.919995379,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3414.07896333,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3414.079007557,"data":"\n"}
+,{"stream_name":"stderr","time":3414.07901411,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3414.842024944,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3414.842060713,"data":"\n"}
+,{"stream_name":"stderr","time":3414.842064829,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3415.673043185,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3415.673088307,"data":"\n"}
+,{"stream_name":"stderr","time":3415.673117645,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3416.121707617,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3416.121744696,"data":"\n"}
+,{"stream_name":"stderr","time":3416.121749702,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3416.662701041,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3416.662737248,"data":"\n"}
+,{"stream_name":"stderr","time":3416.662743002,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3416.823984035,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3416.82402231,"data":"\n"}
+,{"stream_name":"stderr","time":3416.824028463,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3417.530276659,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3417.530315716,"data":"\n"}
+,{"stream_name":"stderr","time":3417.530346312,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3417.592202238,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3417.592239106,"data":"\n"}
+,{"stream_name":"stderr","time":3417.592244453,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3417.605031895,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3417.60507046,"data":"\n"}
+,{"stream_name":"stderr","time":3417.605075597,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3428.508116818,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3428.508152083,"data":"\n"}
+,{"stream_name":"stderr","time":3428.508158519,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3428.959851404,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3428.959890211,"data":"\n"}
+,{"stream_name":"stderr","time":3428.959894903,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3429.926707056,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3429.926744042,"data":"\n"}
+,{"stream_name":"stderr","time":3429.926750147,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3431.174019132,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3431.174062734,"data":"\n"}
+,{"stream_name":"stderr","time":3431.174077212,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3431.76926013,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3431.769299344,"data":"\n"}
+,{"stream_name":"stderr","time":3431.769307037,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3431.800129236,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3431.80016138,"data":"\n"}
+,{"stream_name":"stderr","time":3431.800166995,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3433.448678501,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3433.448721733,"data":"\n"}
+,{"stream_name":"stderr","time":3433.448728259,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3433.638325177,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3433.638360648,"data":"\n"}
+,{"stream_name":"stderr","time":3433.638366118,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3434.314991614,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3434.315027305,"data":"\n"}
+,{"stream_name":"stderr","time":3434.315031945,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3435.821805611,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3435.821843677,"data":"\n"}
+,{"stream_name":"stderr","time":3435.821848993,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3436.845021036,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3436.845059898,"data":"\n"}
+,{"stream_name":"stderr","time":3436.845064839,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3437.825046462,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3437.825080594,"data":"\n"}
+,{"stream_name":"stderr","time":3437.825085379,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3438.321515466,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3438.321550607,"data":"\n"}
+,{"stream_name":"stderr","time":3438.32155556,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3452.323397232,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3452.323443674,"data":"\n"}
+,{"stream_name":"stderr","time":3452.323448917,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3452.716217615,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3452.716259083,"data":"\n"}
+,{"stream_name":"stderr","time":3452.716264188,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3459.15229121,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3459.152323666,"data":"\n"}
+,{"stream_name":"stderr","time":3459.152328687,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3460.653788312,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3460.653839327,"data":"\n"}
+,{"stream_name":"stderr","time":3460.653844969,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3468.37100085,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3468.371057841,"data":"\n"}
+,{"stream_name":"stderr","time":3468.371063238,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3482.5996646,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3482.599703378,"data":"\n"}
+,{"stream_name":"stderr","time":3482.599707566,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3482.680582704,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3482.680643032,"data":"\n"}
+,{"stream_name":"stderr","time":3482.680649456,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3482.701624045,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3482.701658638,"data":"\n"}
+,{"stream_name":"stderr","time":3482.701680798,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3483.197916858,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3483.197953502,"data":"\n"}
+,{"stream_name":"stderr","time":3483.197958183,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3483.305997617,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3483.306036288,"data":"\n"}
+,{"stream_name":"stderr","time":3483.306041639,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3483.491529491,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3483.491692219,"data":"\n"}
+,{"stream_name":"stderr","time":3483.491701431,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3483.785735023,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3483.785770319,"data":"\n"}
+,{"stream_name":"stderr","time":3483.785775117,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3483.90549156,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3483.905529627,"data":"\n"}
+,{"stream_name":"stderr","time":3483.905534195,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3484.112001545,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3484.112038293,"data":"\n"}
+,{"stream_name":"stderr","time":3484.112042961,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3484.23415595,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3484.234188601,"data":"\n"}
+,{"stream_name":"stderr","time":3484.234193285,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3484.346597706,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3484.346650339,"data":"\n"}
+,{"stream_name":"stderr","time":3484.346655212,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3484.811457786,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3484.811492912,"data":"\n"}
+,{"stream_name":"stderr","time":3484.81149782,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3484.823341437,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3484.823374255,"data":"\n"}
+,{"stream_name":"stderr","time":3484.823379155,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3484.928843257,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3484.928881837,"data":"\n"}
+,{"stream_name":"stderr","time":3484.928887593,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3484.999059919,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3484.999095059,"data":"\n"}
+,{"stream_name":"stderr","time":3484.999099687,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3485.043502764,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3485.043549872,"data":"\n"}
+,{"stream_name":"stderr","time":3485.043554904,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3485.245281315,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3485.24533459,"data":"\n"}
+,{"stream_name":"stderr","time":3485.245340924,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3485.502002789,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3485.502036587,"data":"\n"}
+,{"stream_name":"stderr","time":3485.502041535,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3485.909584446,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3485.909640608,"data":"\n"}
+,{"stream_name":"stderr","time":3485.909649163,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3486.239389938,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3486.2394318,"data":"\n"}
+,{"stream_name":"stderr","time":3486.239435877,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3486.423560224,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3486.423619831,"data":"\n"}
+,{"stream_name":"stderr","time":3486.423628731,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3486.559648532,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3486.559681769,"data":"\n"}
+,{"stream_name":"stderr","time":3486.559687195,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3486.64205775,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3486.642094489,"data":"\n"}
+,{"stream_name":"stderr","time":3486.642100561,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3487.243512507,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3487.243549047,"data":"\n"}
+,{"stream_name":"stderr","time":3487.243555158,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3487.320416034,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3487.320454305,"data":"\n"}
+,{"stream_name":"stderr","time":3487.320458559,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3488.581668104,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stderr","time":3488.581706804,"data":"\n"}
+,{"stream_name":"stderr","time":3488.581711762,"data":"Error decoding faulty json, attempting repair\n"}
+,{"stream_name":"stdout","time":3494.573195185,"data":" level  reports facts  calls_media  costo_medio_usd  secondi_medi\n"}
+,{"stream_name":"stdout","time":3494.573228591,"data":"     0       49 37/44          7.0          0.00192          11.8\n"}
+,{"stream_name":"stdout","time":3494.573235576,"data":"     1      464 40/44         39.0          0.01161          25.6\n"}
+,{"stream_name":"stdout","time":3494.573240731,"data":"     2     1402 42/44         92.0          0.02786          47.6\n"}
+,{"stream_name":"stdout","time":3494.655845817,"data":"indice: 0.4401 USD in 2821 s (3955 chiamate chat, 732 embedding)\n"}
+,{"stream_name":"stdout","time":3494.655887269,"data":"method  queries  mean_prompt_tokens  mean_completion_tokens  mean_cost_usd  total_cost_usd  queries_per_1_usd\n"}
+,{"stream_name":"stdout","time":3494.655893698,"data":" basic        7        6.131429e+03               798.00000        0.00020         0.00142             4940.0\n"}
+,{"stream_name":"stdout","time":3494.655898908,"data":"global        7        1.144605e+06             49681.42857        0.02786         0.19502               36.0\n"}
+,{"stream_name":"stdout","time":3494.655922597,"data":" local        1        1.028800e+04              1403.00000        0.00035         0.00035             2890.0\n"}
+,{"stream_name":"stdout","time":3496.786237468,"data":"scritto grafici/entita-per-tipo.html\n"}
+,{"stream_name":"stdout","time":3496.865552244,"data":"scritto grafici/comunita-per-livello.html\n"}
+,{"stream_name":"stdout","time":3496.984146149,"data":"scritto grafici/confronto-basic-global.html\n"}
+,{"stream_name":"stdout","time":3497.061994802,"data":"scritto grafici/costo-indice-vs-domanda.html\n"}
+,{"stream_name":"stderr","time":3503.405250482,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":3503.405291352,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":3503.621734982,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":3503.621768035,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":3504.63186958,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":3504.776280957,"data":"[NbConvertApp] Writing 73609 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":3508.046060361,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":3508.855964728,"data":"[NbConvertApp] Writing 430412 bytes to __results__.html\n"}
+]
