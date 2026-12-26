@@ -1,24 +1,12 @@
 {
-  "generato": "2026-12-26T17:55:07+01:00",
+  "generato": "2026-12-26T17:56:34+01:00",
   "fuso": "Europe/Rome",
   "giorno": "sabato 26 dicembre",
   "eventi": [
     {
-      "id": "14406",
-      "ts": 1798304105,
-      "ora": "17:55",
-      "inizio_ts": 1798303605,
-      "inizio": "17:46",
-      "agente": "ml",
-      "agente_nome": "Developer",
-      "classe": "ml",
-      "pezzo": "graphrag python",
-      "azione": "esperimento su Kaggle"
-    },
-    {
       "id": "8FB25",
-      "ts": 1798304102,
-      "ora": "17:55",
+      "ts": 1798304193,
+      "ora": "17:56",
       "inizio_ts": 1798304072,
       "inizio": "17:54",
       "agente": "ml",
@@ -26,6 +14,18 @@
       "classe": "ml",
       "pezzo": "skill efficienti claude code",
       "azione": "controllo del codice, passaggio 12"
+    },
+    {
+      "id": "14406",
+      "ts": 1798304170,
+      "ora": "17:56",
+      "inizio_ts": 1798303605,
+      "inizio": "17:46",
+      "agente": "ml",
+      "agente_nome": "Developer",
+      "classe": "ml",
+      "pezzo": "graphrag python",
+      "azione": "esperimento su Kaggle"
     },
     {
       "id": "ECCDD",
@@ -627,7 +627,7 @@
       "chiave": "ml",
       "nome": "Developer",
       "classe": "ml",
-      "ultima_ts": 1798304105
+      "ultima_ts": 1798304193
     },
     {
       "chiave": "rv",
@@ -723,7 +723,7 @@
         "regia": "fatto",
         "stratega": "fatto",
         "scrittore": "da-fare",
-        "ml": "in-corso",
+        "ml": "fatto",
         "revisore": "da-fare",
         "revisore-tecnico": "da-fare",
         "designer": "da-fare"
