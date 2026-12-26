@@ -1,0 +1,136 @@
+{
+  "series": "2026-12-26",
+  "source": "benchmark/runs/measured/<run_id>/transcript.json (calls[].tool_calls[].name == read_file)",
+  "definition": "run in cui l'agente ha chiamato read_file su skills/skill-authoring/SKILL.md almeno una volta",
+  "skill_path": "skills/skill-authoring/SKILL.md",
+  "checklist_path": "skills/skill-authoring/references/checklist.md",
+  "per_arm": {
+    "A": {
+      "n": 42,
+      "opened": 0,
+      "rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0838,
+      "checklist_opened": 0,
+      "first_open_call_median": null
+    },
+    "B": {
+      "n": 42,
+      "opened": 25,
+      "rate": 0.5952,
+      "ci_low": 0.4449,
+      "ci_high": 0.7296,
+      "checklist_opened": 0,
+      "first_open_call_median": 2
+    },
+    "C": {
+      "n": 42,
+      "opened": 26,
+      "rate": 0.619,
+      "ci_low": 0.4681,
+      "ci_high": 0.75,
+      "checklist_opened": 23,
+      "first_open_call_median": 2
+    }
+  },
+  "per_family": {
+    "A": {
+      "write_skill": {
+        "n": 12,
+        "opened": 0,
+        "rate": 0.0
+      },
+      "rewrite_description": {
+        "n": 9,
+        "opened": 0,
+        "rate": 0.0
+      },
+      "audit": {
+        "n": 9,
+        "opened": 0,
+        "rate": 0.0
+      },
+      "format": {
+        "n": 12,
+        "opened": 0,
+        "rate": 0.0
+      }
+    },
+    "B": {
+      "write_skill": {
+        "n": 12,
+        "opened": 12,
+        "rate": 1.0
+      },
+      "rewrite_description": {
+        "n": 9,
+        "opened": 9,
+        "rate": 1.0
+      },
+      "audit": {
+        "n": 9,
+        "opened": 4,
+        "rate": 0.4444
+      },
+      "format": {
+        "n": 12,
+        "opened": 0,
+        "rate": 0.0
+      }
+    },
+    "C": {
+      "write_skill": {
+        "n": 12,
+        "opened": 12,
+        "rate": 1.0
+      },
+      "rewrite_description": {
+        "n": 9,
+        "opened": 9,
+        "rate": 1.0
+      },
+      "audit": {
+        "n": 9,
+        "opened": 5,
+        "rate": 0.5556
+      },
+      "format": {
+        "n": 12,
+        "opened": 0,
+        "rate": 0.0
+      }
+    }
+  },
+  "success_by_opened": {
+    "A": {
+      "open": {
+        "n": 0,
+        "ok": 0
+      },
+      "not_open": {
+        "n": 42,
+        "ok": 19
+      }
+    },
+    "B": {
+      "open": {
+        "n": 25,
+        "ok": 4
+      },
+      "not_open": {
+        "n": 17,
+        "ok": 17
+      }
+    },
+    "C": {
+      "open": {
+        "n": 26,
+        "ok": 24
+      },
+      "not_open": {
+        "n": 16,
+        "ok": 16
+      }
+    }
+  }
+}
