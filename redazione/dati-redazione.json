@@ -1,14 +1,14 @@
 {
-  "generato": "2026-12-26T17:48:34+01:00",
+  "generato": "2026-12-26T17:49:07+01:00",
   "fuso": "Europe/Rome",
   "giorno": "sabato 26 dicembre",
   "eventi": [
     {
-      "id": "04511",
-      "ts": 1798303713,
-      "ora": "17:48",
-      "inizio_ts": null,
-      "inizio": null,
+      "id": "14406",
+      "ts": 1798303743,
+      "ora": "17:49",
+      "inizio_ts": 1798303605,
+      "inizio": "17:46",
       "agente": "ml",
       "agente_nome": "Developer",
       "classe": "ml",
@@ -16,11 +16,11 @@
       "azione": "esperimento su Kaggle"
     },
     {
-      "id": "14406",
-      "ts": 1798303713,
+      "id": "04511",
+      "ts": 1798303714,
       "ora": "17:48",
-      "inizio_ts": 1798303605,
-      "inizio": "17:46",
+      "inizio_ts": null,
+      "inizio": null,
       "agente": "ml",
       "agente_nome": "Developer",
       "classe": "ml",
@@ -591,7 +591,7 @@
       "chiave": "ml",
       "nome": "Developer",
       "classe": "ml",
-      "ultima_ts": 1798303713
+      "ultima_ts": 1798303743
     },
     {
       "chiave": "rv",
