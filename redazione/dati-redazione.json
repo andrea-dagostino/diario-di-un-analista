@@ -1,12 +1,24 @@
 {
-  "generato": "2026-12-26T16:08:33+01:00",
+  "generato": "2026-12-26T16:09:06+01:00",
   "fuso": "Europe/Rome",
   "giorno": "sabato 26 dicembre",
   "eventi": [
     {
+      "id": "02ED4",
+      "ts": 1798297745,
+      "ora": "16:09",
+      "inizio_ts": 1798297732,
+      "inizio": "16:08",
+      "agente": "ml",
+      "agente_nome": "Developer",
+      "classe": "ml",
+      "pezzo": "graphrag python",
+      "azione": "sessione di lavoro"
+    },
+    {
       "id": "ED505",
-      "ts": 1798297713,
-      "ora": "16:08",
+      "ts": 1798297742,
+      "ora": "16:09",
       "inizio_ts": 1798297709,
       "inizio": "16:08",
       "agente": "r",
@@ -357,7 +369,7 @@
       "chiave": "r",
       "nome": "Regia",
       "classe": "r",
-      "ultima_ts": 1798297713
+      "ultima_ts": 1798297742
     },
     {
       "chiave": "s",
@@ -375,7 +387,7 @@
       "chiave": "ml",
       "nome": "Developer",
       "classe": "ml",
-      "ultima_ts": 1798297632
+      "ultima_ts": 1798297745
     },
     {
       "chiave": "rv",
@@ -471,7 +483,7 @@
         "regia": "fatto",
         "stratega": "fatto",
         "scrittore": "da-fare",
-        "ml": "fatto",
+        "ml": "in-corso",
         "revisore": "da-fare",
         "revisore-tecnico": "da-fare",
         "designer": "da-fare"
