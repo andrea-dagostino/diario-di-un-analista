@@ -1,12 +1,12 @@
 {
-  "generato": "2026-12-26T20:34:09+01:00",
+  "generato": "2026-12-26T20:35:35+01:00",
   "fuso": "Europe/Rome",
   "giorno": "sabato 26 dicembre",
   "eventi": [
     {
       "id": "926F4",
-      "ts": 1798313643,
-      "ora": "20:34",
+      "ts": 1798313701,
+      "ora": "20:35",
       "inizio_ts": 1798313544,
       "inizio": "20:32",
       "agente": "s",
@@ -819,7 +819,7 @@
       "chiave": "s",
       "nome": "Stratega",
       "classe": "s",
-      "ultima_ts": 1798313643
+      "ultima_ts": 1798313701
     },
     {
       "chiave": "sc",
@@ -925,7 +925,7 @@
       "gate": "in-attesa",
       "stadi": {
         "regia": "fatto",
-        "stratega": "in-corso",
+        "stratega": "fatto",
         "scrittore": "fatto",
         "ml": "fatto",
         "revisore": "fatto",
