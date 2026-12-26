@@ -1,11 +1,35 @@
 {
-  "generato": "2026-12-26T18:36:09+01:00",
+  "generato": "2026-12-26T18:37:35+01:00",
   "fuso": "Europe/Rome",
   "giorno": "sabato 26 dicembre",
   "eventi": [
     {
+      "id": "4CF9C",
+      "ts": 1798306627,
+      "ora": "18:37",
+      "inizio_ts": 1798305319,
+      "inizio": "18:15",
+      "agente": "ml",
+      "agente_nome": "Developer",
+      "classe": "ml",
+      "pezzo": "graphrag python",
+      "azione": "esperimento su Kaggle"
+    },
+    {
+      "id": "14406",
+      "ts": 1798306627,
+      "ora": "18:37",
+      "inizio_ts": 1798303605,
+      "inizio": "17:46",
+      "agente": "ml",
+      "agente_nome": "Developer",
+      "classe": "ml",
+      "pezzo": "graphrag python",
+      "azione": "esperimento su Kaggle"
+    },
+    {
       "id": "90C15",
-      "ts": 1798306566,
+      "ts": 1798306576,
       "ora": "18:36",
       "inizio_ts": 1798306458,
       "inizio": "18:34",
@@ -28,35 +52,11 @@
       "azione": "revisione, passaggio 1"
     },
     {
-      "id": "4CF9C",
-      "ts": 1798306398,
-      "ora": "18:33",
-      "inizio_ts": 1798305319,
-      "inizio": "18:15",
-      "agente": "ml",
-      "agente_nome": "Developer",
-      "classe": "ml",
-      "pezzo": "graphrag python",
-      "azione": "esperimento su Kaggle"
-    },
-    {
       "id": "283B7",
       "ts": 1798306393,
       "ora": "18:33",
       "inizio_ts": 1798305875,
       "inizio": "18:24",
-      "agente": "ml",
-      "agente_nome": "Developer",
-      "classe": "ml",
-      "pezzo": "graphrag python",
-      "azione": "esperimento su Kaggle"
-    },
-    {
-      "id": "14406",
-      "ts": 1798306391,
-      "ora": "18:33",
-      "inizio_ts": 1798303605,
-      "inizio": "17:46",
       "agente": "ml",
       "agente_nome": "Developer",
       "classe": "ml",
@@ -777,13 +777,13 @@
       "chiave": "sc",
       "nome": "Scrittore",
       "classe": "sc",
-      "ultima_ts": 1798306566
+      "ultima_ts": 1798306576
     },
     {
       "chiave": "ml",
       "nome": "Developer",
       "classe": "ml",
-      "ultima_ts": 1798306398
+      "ultima_ts": 1798306627
     },
     {
       "chiave": "rv",
@@ -878,7 +878,7 @@
       "stadi": {
         "regia": "fatto",
         "stratega": "fatto",
-        "scrittore": "in-corso",
+        "scrittore": "fatto",
         "ml": "in-corso",
         "revisore": "fatto",
         "revisore-tecnico": "fatto",
