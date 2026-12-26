@@ -1,12 +1,12 @@
 {
-  "generato": "2026-12-26T18:28:09+01:00",
+  "generato": "2026-12-26T18:29:35+01:00",
   "fuso": "Europe/Rome",
   "giorno": "sabato 26 dicembre",
   "eventi": [
     {
       "id": "71655",
-      "ts": 1798306088,
-      "ora": "18:28",
+      "ts": 1798306175,
+      "ora": "18:29",
       "inizio_ts": 1798306038,
       "inizio": "18:27",
       "agente": "rv",
@@ -777,7 +777,7 @@
       "chiave": "rv",
       "nome": "Revisore",
       "classe": "rv",
-      "ultima_ts": 1798306088
+      "ultima_ts": 1798306175
     },
     {
       "chiave": "rt",
