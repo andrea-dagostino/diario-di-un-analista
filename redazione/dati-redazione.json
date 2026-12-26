@@ -1,11 +1,11 @@
 {
-  "generato": "2026-12-26T20:36:09+01:00",
+  "generato": "2026-12-26T20:37:35+01:00",
   "fuso": "Europe/Rome",
   "giorno": "sabato 26 dicembre",
   "eventi": [
     {
       "id": "2DCF6",
-      "ts": 1798313768,
+      "ts": 1798313796,
       "ora": "20:36",
       "inizio_ts": 1798313746,
       "inizio": "20:35",
@@ -837,7 +837,7 @@
       "chiave": "sc",
       "nome": "Scrittore",
       "classe": "sc",
-      "ultima_ts": 1798313768
+      "ultima_ts": 1798313796
     },
     {
       "chiave": "ml",
@@ -938,7 +938,7 @@
       "stadi": {
         "regia": "fatto",
         "stratega": "fatto",
-        "scrittore": "in-corso",
+        "scrittore": "fatto",
         "ml": "fatto",
         "revisore": "fatto",
         "revisore-tecnico": "fatto",
