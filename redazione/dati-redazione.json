@@ -1,8 +1,20 @@
 {
-  "generato": "2026-12-26T18:25:35+01:00",
+  "generato": "2026-12-26T18:27:35+01:00",
   "fuso": "Europe/Rome",
   "giorno": "sabato 26 dicembre",
   "eventi": [
+    {
+      "id": "71655",
+      "ts": 1798306055,
+      "ora": "18:27",
+      "inizio_ts": 1798306038,
+      "inizio": "18:27",
+      "agente": "rv",
+      "agente_nome": "Revisore",
+      "classe": "rv",
+      "pezzo": "graphrag python",
+      "azione": "revisione, passaggio 1"
+    },
     {
       "id": "F19DC",
       "ts": 1798305923,
@@ -765,7 +777,7 @@
       "chiave": "rv",
       "nome": "Revisore",
       "classe": "rv",
-      "ultima_ts": 1798304970
+      "ultima_ts": 1798306055
     },
     {
       "chiave": "rt",
@@ -856,7 +868,7 @@
         "stratega": "fatto",
         "scrittore": "fatto",
         "ml": "in-corso",
-        "revisore": "da-fare",
+        "revisore": "in-corso",
         "revisore-tecnico": "fatto",
         "designer": "fatto"
       }
