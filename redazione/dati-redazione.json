@@ -1,11 +1,11 @@
 {
-  "generato": "2026-12-26T16:24:34+01:00",
+  "generato": "2026-12-26T16:25:06+01:00",
   "fuso": "Europe/Rome",
   "giorno": "sabato 26 dicembre",
   "eventi": [
     {
       "id": "66C66",
-      "ts": 1798298668,
+      "ts": 1798298692,
       "ora": "16:24",
       "inizio_ts": 1798298025,
       "inizio": "16:13",
@@ -399,7 +399,7 @@
       "chiave": "ml",
       "nome": "Developer",
       "classe": "ml",
-      "ultima_ts": 1798298668
+      "ultima_ts": 1798298692
     },
     {
       "chiave": "rv",
@@ -479,7 +479,7 @@
         "regia": "fatto",
         "stratega": "fatto",
         "scrittore": "fatto",
-        "ml": "in-corso",
+        "ml": "fatto",
         "revisore": "fatto",
         "revisore-tecnico": "fatto",
         "designer": "fatto"
