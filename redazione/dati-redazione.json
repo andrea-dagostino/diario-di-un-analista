@@ -1,8 +1,32 @@
 {
-  "generato": "2026-12-26T16:31:06+01:00",
+  "generato": "2026-12-26T16:32:33+01:00",
   "fuso": "Europe/Rome",
   "giorno": "sabato 26 dicembre",
   "eventi": [
+    {
+      "id": "02ED4",
+      "ts": 1798299153,
+      "ora": "16:32",
+      "inizio_ts": 1798297732,
+      "inizio": "16:08",
+      "agente": "ml",
+      "agente_nome": "Developer",
+      "classe": "ml",
+      "pezzo": "graphrag python",
+      "azione": "sessione di lavoro"
+    },
+    {
+      "id": "52192",
+      "ts": 1798299134,
+      "ora": "16:32",
+      "inizio_ts": 1798299080,
+      "inizio": "16:31",
+      "agente": "sc",
+      "agente_nome": "Scrittore",
+      "classe": "sc",
+      "pezzo": "skill efficienti claude code",
+      "azione": "riscrittura, passaggio 8"
+    },
     {
       "id": "44D3F",
       "ts": 1798299038,
@@ -50,18 +74,6 @@
       "classe": "ml",
       "pezzo": "skill efficienti claude code",
       "azione": "controllo del codice, passaggio 11"
-    },
-    {
-      "id": "02ED4",
-      "ts": 1798298610,
-      "ora": "16:23",
-      "inizio_ts": 1798297732,
-      "inizio": "16:08",
-      "agente": "ml",
-      "agente_nome": "Developer",
-      "classe": "ml",
-      "pezzo": "graphrag python",
-      "azione": "sessione di lavoro"
     },
     {
       "id": "ED505",
@@ -429,13 +441,13 @@
       "chiave": "sc",
       "nome": "Scrittore",
       "classe": "sc",
-      "ultima_ts": 1798297476
+      "ultima_ts": 1798299134
     },
     {
       "chiave": "ml",
       "nome": "Developer",
       "classe": "ml",
-      "ultima_ts": 1798299002
+      "ultima_ts": 1798299153
     },
     {
       "chiave": "rv",
