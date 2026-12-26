@@ -1,12 +1,48 @@
 {
-  "generato": "2026-12-26T15:53:06+01:00",
+  "generato": "2026-12-26T15:54:34+01:00",
   "fuso": "Europe/Rome",
   "giorno": "sabato 26 dicembre",
   "eventi": [
     {
+      "id": "0006D",
+      "ts": 1798296874,
+      "ora": "15:54",
+      "inizio_ts": 1798296829,
+      "inizio": "15:53",
+      "agente": "sc",
+      "agente_nome": "Scrittore",
+      "classe": "sc",
+      "pezzo": "skill efficienti claude code",
+      "azione": "riscrittura, passaggio 6"
+    },
+    {
+      "id": "01EE7",
+      "ts": 1798296873,
+      "ora": "15:54",
+      "inizio_ts": 1798296841,
+      "inizio": "15:54",
+      "agente": "ml",
+      "agente_nome": "Developer",
+      "classe": "ml",
+      "pezzo": "graphrag python",
+      "azione": "sessione di lavoro"
+    },
+    {
+      "id": "7FFA9",
+      "ts": 1798296873,
+      "ora": "15:54",
+      "inizio_ts": 1798296829,
+      "inizio": "15:53",
+      "agente": "ml",
+      "agente_nome": "Developer",
+      "classe": "ml",
+      "pezzo": "skill efficienti claude code",
+      "azione": "controllo del codice, passaggio 10"
+    },
+    {
       "id": "028B0",
-      "ts": 1798296764,
-      "ora": "15:52",
+      "ts": 1798296828,
+      "ora": "15:53",
       "inizio_ts": 1798296688,
       "inizio": "15:51",
       "agente": "s",
@@ -255,19 +291,19 @@
       "chiave": "s",
       "nome": "Stratega",
       "classe": "s",
-      "ultima_ts": 1798296764
+      "ultima_ts": 1798296828
     },
     {
       "chiave": "sc",
       "nome": "Scrittore",
       "classe": "sc",
-      "ultima_ts": 1798294886
+      "ultima_ts": 1798296874
     },
     {
       "chiave": "ml",
       "nome": "Developer",
       "classe": "ml",
-      "ultima_ts": 1798296588
+      "ultima_ts": 1798296873
     },
     {
       "chiave": "rv",
@@ -346,8 +382,8 @@
       "stadi": {
         "regia": "fatto",
         "stratega": "fatto",
-        "scrittore": "fatto",
-        "ml": "fatto",
+        "scrittore": "in-corso",
+        "ml": "in-corso",
         "revisore": "fatto",
         "revisore-tecnico": "fatto",
         "designer": "fatto"
@@ -361,9 +397,9 @@
       "gate": "in-attesa",
       "stadi": {
         "regia": "fatto",
-        "stratega": "in-corso",
+        "stratega": "fatto",
         "scrittore": "da-fare",
-        "ml": "da-fare",
+        "ml": "in-corso",
         "revisore": "da-fare",
         "revisore-tecnico": "da-fare",
         "designer": "da-fare"
