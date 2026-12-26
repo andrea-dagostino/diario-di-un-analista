@@ -1,13 +1,14 @@
 arm,metric,estimate,measured,error_pct
-senza strumento,tokens,388323,284851,36.32
-con strumento,tokens,284851,284851,0.0
-senza strumento,text_units,,417,
-con strumento,text_units,417,417,0.0
-senza strumento,llm_calls,,3856,
-con strumento,llm_calls_low,2585,3856,-32.96
-con strumento,llm_calls_high,3961,3856,2.72
-con strumento,llm_calls_observed_reports,3848,3856,-0.21
-senza strumento,cost_usd,0.0078,0.441,-98.23
-con strumento,cost_usd_low,0.2939,0.441,-33.36
-con strumento,cost_usd_high,0.4448,0.441,0.86
-con strumento,cost_usd_observed_reports,0.4324,0.441,-1.95
+"senza strumento: stima ingenua (caratteri/4, solo prompt)",tokens,388323,284851,36.32
+"senza strumento: stima ingenua (caratteri/4, solo prompt)",text_units,,417,
+"senza strumento: stima ingenua (caratteri/4, solo prompt)",llm_calls,,3856,
+"senza strumento: stima ingenua (caratteri/4, solo prompt)",cost_usd,0.0078,0.441,-98.23
+senza strumento: stima ingenua con completion+embedding al rapporto osservato,cost_usd,0.3945,0.441,-10.54
+"con strumento, pre-indice (intervallo default 0,8-4,5 report/doc)",tokens,284851,284851,0.0
+"con strumento, pre-indice (intervallo default 0,8-4,5 report/doc)",text_units,417,417,0.0
+"con strumento, pre-indice (intervallo default 0,8-4,5 report/doc)",llm_calls_low,2585,3856,-32.96
+"con strumento, pre-indice (intervallo default 0,8-4,5 report/doc)",llm_calls_high,3961,3856,2.72
+"con strumento, pre-indice (intervallo default 0,8-4,5 report/doc)",cost_usd_low,0.3022,0.441,-31.47
+"con strumento, pre-indice (intervallo default 0,8-4,5 report/doc)",cost_usd_high,0.453,0.441,2.72
+"con strumento, a posteriori (report misurati 1561, back-fit)",llm_calls,3848,3856,-0.21
+"con strumento, a posteriori (report misurati 1561, back-fit)",cost_usd,0.4406,0.441,-0.09

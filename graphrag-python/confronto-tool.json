@@ -1,5 +1,5 @@
 {
-  "estimate_default": {
+  "estimate_pre_indice": {
     "tokens": 284851,
     "text_units": 417,
     "low": {
@@ -7,7 +7,7 @@
       "llm_calls": 2585,
       "prompt_tokens": 4649617,
       "completion_tokens": 1893819,
-      "cost_usd": 0.2939,
+      "cost_usd": 0.3022,
       "wall_minutes": 19.4
     },
     "high": {
@@ -15,18 +15,18 @@
       "llm_calls": 3961,
       "prompt_tokens": 8119889,
       "completion_tokens": 2708411,
-      "cost_usd": 0.4448,
+      "cost_usd": 0.453,
       "wall_minutes": 29.7
     }
   },
-  "estimate_observed_reports": {
+  "estimate_a_posteriori_report_1561": {
     "reports": 1561,
     "low": {
       "reports": 1561,
       "llm_calls": 3848,
       "prompt_tokens": 7834903,
       "completion_tokens": 2641515,
-      "cost_usd": 0.4324,
+      "cost_usd": 0.4406,
       "wall_minutes": 28.9
     },
     "high": {
@@ -34,9 +34,19 @@
       "llm_calls": 3848,
       "prompt_tokens": 7834903,
       "completion_tokens": 2641515,
-      "cost_usd": 0.4324,
+      "cost_usd": 0.4406,
       "wall_minutes": 28.9
     }
+  },
+  "naive_chars_over_4_prompt_only": {
+    "tokens": 388323,
+    "cost_usd": 0.0078
+  },
+  "naive_chars_over_4_plus_observed_ratios": {
+    "tokens": 388323,
+    "completion_per_token": 9.266,
+    "embedding_per_token": 6.944,
+    "cost_usd": 0.3945
   },
   "measured": {
     "tokens": 284851,
@@ -49,96 +59,102 @@
     "reports": 1561
   },
   "decision": {
-    "senza_strumento": "nessuna stima di costo: il budget non e verificabile",
-    "con_strumento": "si paga",
-    "measured_cost_usd": 0.441,
     "cap_usd": 5.0,
-    "interval_covers_measured": true
+    "pre_indice_interval_contains_measured": true,
+    "note": "default calibrati su questa run (in-sample), non validati su un secondo corpus; l arm a posteriori usa il numero di report misurato dopo l indice (back-fit)",
+    "verdict": "si paga: il tetto 5 USD e molto sopra l intervallo pre-indice 0,302-0,453"
   },
   "rows": [
     {
-      "arm": "senza strumento",
+      "arm": "senza strumento: stima ingenua (caratteri/4, solo prompt)",
       "metric": "tokens",
       "estimate": 388323,
       "measured": 284851,
       "error_pct": 36.32
     },
     {
-      "arm": "con strumento",
-      "metric": "tokens",
-      "estimate": 284851,
-      "measured": 284851,
-      "error_pct": 0.0
-    },
-    {
-      "arm": "senza strumento",
+      "arm": "senza strumento: stima ingenua (caratteri/4, solo prompt)",
       "metric": "text_units",
       "estimate": null,
       "measured": 417,
       "error_pct": null
     },
     {
-      "arm": "con strumento",
-      "metric": "text_units",
-      "estimate": 417,
-      "measured": 417,
-      "error_pct": 0.0
-    },
-    {
-      "arm": "senza strumento",
+      "arm": "senza strumento: stima ingenua (caratteri/4, solo prompt)",
       "metric": "llm_calls",
       "estimate": null,
       "measured": 3856,
       "error_pct": null
     },
     {
-      "arm": "con strumento",
-      "metric": "llm_calls_low",
-      "estimate": 2585,
-      "measured": 3856,
-      "error_pct": -32.96
-    },
-    {
-      "arm": "con strumento",
-      "metric": "llm_calls_high",
-      "estimate": 3961,
-      "measured": 3856,
-      "error_pct": 2.72
-    },
-    {
-      "arm": "con strumento",
-      "metric": "llm_calls_observed_reports",
-      "estimate": 3848,
-      "measured": 3856,
-      "error_pct": -0.21
-    },
-    {
-      "arm": "senza strumento",
+      "arm": "senza strumento: stima ingenua (caratteri/4, solo prompt)",
       "metric": "cost_usd",
       "estimate": 0.0078,
       "measured": 0.441,
       "error_pct": -98.23
     },
     {
-      "arm": "con strumento",
+      "arm": "senza strumento: stima ingenua con completion+embedding al rapporto osservato",
+      "metric": "cost_usd",
+      "estimate": 0.3945,
+      "measured": 0.441,
+      "error_pct": -10.54
+    },
+    {
+      "arm": "con strumento, pre-indice (intervallo default 0,8-4,5 report/doc)",
+      "metric": "tokens",
+      "estimate": 284851,
+      "measured": 284851,
+      "error_pct": 0.0
+    },
+    {
+      "arm": "con strumento, pre-indice (intervallo default 0,8-4,5 report/doc)",
+      "metric": "text_units",
+      "estimate": 417,
+      "measured": 417,
+      "error_pct": 0.0
+    },
+    {
+      "arm": "con strumento, pre-indice (intervallo default 0,8-4,5 report/doc)",
+      "metric": "llm_calls_low",
+      "estimate": 2585,
+      "measured": 3856,
+      "error_pct": -32.96
+    },
+    {
+      "arm": "con strumento, pre-indice (intervallo default 0,8-4,5 report/doc)",
+      "metric": "llm_calls_high",
+      "estimate": 3961,
+      "measured": 3856,
+      "error_pct": 2.72
+    },
+    {
+      "arm": "con strumento, pre-indice (intervallo default 0,8-4,5 report/doc)",
       "metric": "cost_usd_low",
-      "estimate": 0.2939,
+      "estimate": 0.3022,
       "measured": 0.441,
-      "error_pct": -33.36
+      "error_pct": -31.47
     },
     {
-      "arm": "con strumento",
+      "arm": "con strumento, pre-indice (intervallo default 0,8-4,5 report/doc)",
       "metric": "cost_usd_high",
-      "estimate": 0.4448,
+      "estimate": 0.453,
       "measured": 0.441,
-      "error_pct": 0.86
+      "error_pct": 2.72
     },
     {
-      "arm": "con strumento",
-      "metric": "cost_usd_observed_reports",
-      "estimate": 0.4324,
+      "arm": "con strumento, a posteriori (report misurati 1561, back-fit)",
+      "metric": "llm_calls",
+      "estimate": 3848,
+      "measured": 3856,
+      "error_pct": -0.21
+    },
+    {
+      "arm": "con strumento, a posteriori (report misurati 1561, back-fit)",
+      "metric": "cost_usd",
+      "estimate": 0.4406,
       "measured": 0.441,
-      "error_pct": -1.95
+      "error_pct": -0.09
     }
   ]
 }
