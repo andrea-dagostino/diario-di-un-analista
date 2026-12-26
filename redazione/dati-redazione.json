@@ -1,11 +1,11 @@
 {
-  "generato": "2026-12-26T21:00:09+01:00",
+  "generato": "2026-12-26T21:01:35+01:00",
   "fuso": "Europe/Rome",
   "giorno": "sabato 26 dicembre",
   "eventi": [
     {
       "id": "D0DB4",
-      "ts": 1798315208,
+      "ts": 1798315219,
       "ora": "21:00",
       "inizio_ts": 1798315140,
       "inizio": "20:59",
@@ -993,7 +993,7 @@
       "chiave": "r",
       "nome": "Regia",
       "classe": "r",
-      "ultima_ts": 1798315208
+      "ultima_ts": 1798315219
     },
     {
       "chiave": "s",
@@ -1099,12 +1099,12 @@
     },
     {
       "id": "graphrag-python",
-      "data": "mar 23 feb 2027",
-      "titolo": "GraphRAG in Python",
-      "stato": "Da fare",
-      "gate": "in-attesa",
+      "data": "mar 5 gen 2027",
+      "titolo": "GraphRAG in Python: grafo della conoscenza vs database vettoriale (con confronto misurato)",
+      "stato": "Pronto",
+      "gate": "via-libera",
       "stadi": {
-        "regia": "in-corso",
+        "regia": "fatto",
         "stratega": "fatto",
         "scrittore": "fatto",
         "ml": "fatto",
@@ -1164,10 +1164,10 @@
       "stato": "Da fare"
     },
     {
-      "mese": "Febbraio 2027",
-      "quando": "23 feb",
+      "mese": "Gennaio 2027",
+      "quando": "5 gen",
       "titolo": "GraphRAG in Python",
-      "stato": "Da fare"
+      "stato": "Pronto"
     },
     {
       "mese": "Marzo 2027",
