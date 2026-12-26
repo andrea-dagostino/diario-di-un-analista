@@ -1,25 +1,34 @@
 {
-  "generato": "2026-12-26T15:19:06+01:00",
+  "generato": "2026-12-26T15:20:33+01:00",
   "fuso": "Europe/Rome",
   "giorno": "sabato 26 dicembre",
   "eventi": [
     {
-      "ts": 1798294745,
-      "ora": "15:19",
-      "agente": "s",
-      "agente_nome": "Stratega",
-      "classe": "s",
+      "ts": 1798294832,
+      "ora": "15:20",
+      "agente": "sc",
+      "agente_nome": "Scrittore",
+      "classe": "sc",
       "pezzo": "skill efficienti claude code",
-      "azione": "checklist SEO, giro 2"
+      "azione": "riscrittura, passaggio 5"
     },
     {
-      "ts": 1798294741,
+      "ts": 1798294757,
       "ora": "15:19",
       "agente": "ml",
       "agente_nome": "Developer",
       "classe": "ml",
       "pezzo": "skill efficienti claude code",
       "azione": "controllo del codice, passaggio 7"
+    },
+    {
+      "ts": 1798294752,
+      "ora": "15:19",
+      "agente": "s",
+      "agente_nome": "Stratega",
+      "classe": "s",
+      "pezzo": "skill efficienti claude code",
+      "azione": "checklist SEO, giro 2"
     },
     {
       "ts": 1798294548,
@@ -114,19 +123,19 @@
       "chiave": "s",
       "nome": "Stratega",
       "classe": "s",
-      "ultima_ts": 1798294745
+      "ultima_ts": 1798294752
     },
     {
       "chiave": "sc",
       "nome": "Scrittore",
       "classe": "sc",
-      "ultima_ts": 1798293965
+      "ultima_ts": 1798294832
     },
     {
       "chiave": "ml",
       "nome": "Developer",
       "classe": "ml",
-      "ultima_ts": 1798294741
+      "ultima_ts": 1798294757
     },
     {
       "chiave": "rv",
@@ -204,9 +213,9 @@
       "gate": "via-libera",
       "stadi": {
         "regia": "fatto",
-        "stratega": "in-corso",
-        "scrittore": "fatto",
-        "ml": "in-corso",
+        "stratega": "fatto",
+        "scrittore": "in-corso",
+        "ml": "fatto",
         "revisore": "fatto",
         "revisore-tecnico": "fatto",
         "designer": "fatto"
