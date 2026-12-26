@@ -1,8 +1,20 @@
 {
-  "generato": "2026-12-26T16:22:33+01:00",
+  "generato": "2026-12-26T16:23:07+01:00",
   "fuso": "Europe/Rome",
   "giorno": "sabato 26 dicembre",
   "eventi": [
+    {
+      "id": "66C66",
+      "ts": 1798298586,
+      "ora": "16:23",
+      "inizio_ts": 1798298025,
+      "inizio": "16:13",
+      "agente": "ml",
+      "agente_nome": "Developer",
+      "classe": "ml",
+      "pezzo": "skill efficienti claude code",
+      "azione": "controllo del codice, passaggio 11"
+    },
     {
       "id": "02ED4",
       "ts": 1798298540,
@@ -14,18 +26,6 @@
       "classe": "ml",
       "pezzo": "graphrag python",
       "azione": "sessione di lavoro"
-    },
-    {
-      "id": "66C66",
-      "ts": 1798298512,
-      "ora": "16:21",
-      "inizio_ts": 1798298025,
-      "inizio": "16:13",
-      "agente": "ml",
-      "agente_nome": "Developer",
-      "classe": "ml",
-      "pezzo": "skill efficienti claude code",
-      "azione": "controllo del codice, passaggio 11"
     },
     {
       "id": "ED505",
@@ -399,7 +399,7 @@
       "chiave": "ml",
       "nome": "Developer",
       "classe": "ml",
-      "ultima_ts": 1798298540
+      "ultima_ts": 1798298586
     },
     {
       "chiave": "rv",
