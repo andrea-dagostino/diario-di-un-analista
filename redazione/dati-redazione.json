@@ -1,14 +1,26 @@
 {
-  "generato": "2026-12-26T17:54:34+01:00",
+  "generato": "2026-12-26T17:55:07+01:00",
   "fuso": "Europe/Rome",
   "giorno": "sabato 26 dicembre",
   "eventi": [
     {
+      "id": "14406",
+      "ts": 1798304105,
+      "ora": "17:55",
+      "inizio_ts": 1798303605,
+      "inizio": "17:46",
+      "agente": "ml",
+      "agente_nome": "Developer",
+      "classe": "ml",
+      "pezzo": "graphrag python",
+      "azione": "esperimento su Kaggle"
+    },
+    {
       "id": "8FB25",
-      "ts": 1798304072,
-      "ora": "17:54",
-      "inizio_ts": null,
-      "inizio": null,
+      "ts": 1798304102,
+      "ora": "17:55",
+      "inizio_ts": 1798304072,
+      "inizio": "17:54",
       "agente": "ml",
       "agente_nome": "Developer",
       "classe": "ml",
@@ -16,11 +28,11 @@
       "azione": "controllo del codice, passaggio 12"
     },
     {
-      "id": "14406",
-      "ts": 1798304004,
-      "ora": "17:53",
-      "inizio_ts": 1798303605,
-      "inizio": "17:46",
+      "id": "ECCDD",
+      "ts": 1798304100,
+      "ora": "17:55",
+      "inizio_ts": null,
+      "inizio": null,
       "agente": "ml",
       "agente_nome": "Developer",
       "classe": "ml",
@@ -615,7 +627,7 @@
       "chiave": "ml",
       "nome": "Developer",
       "classe": "ml",
-      "ultima_ts": 1798304072
+      "ultima_ts": 1798304105
     },
     {
       "chiave": "rv",
