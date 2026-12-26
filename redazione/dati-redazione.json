@@ -1,12 +1,12 @@
 {
-  "generato": "2026-12-26T16:09:06+01:00",
+  "generato": "2026-12-26T16:10:34+01:00",
   "fuso": "Europe/Rome",
   "giorno": "sabato 26 dicembre",
   "eventi": [
     {
       "id": "02ED4",
-      "ts": 1798297745,
-      "ora": "16:09",
+      "ts": 1798297830,
+      "ora": "16:10",
       "inizio_ts": 1798297732,
       "inizio": "16:08",
       "agente": "ml",
@@ -17,8 +17,8 @@
     },
     {
       "id": "ED505",
-      "ts": 1798297742,
-      "ora": "16:09",
+      "ts": 1798297807,
+      "ora": "16:10",
       "inizio_ts": 1798297709,
       "inizio": "16:08",
       "agente": "r",
@@ -369,7 +369,7 @@
       "chiave": "r",
       "nome": "Regia",
       "classe": "r",
-      "ultima_ts": 1798297742
+      "ultima_ts": 1798297807
     },
     {
       "chiave": "s",
@@ -387,7 +387,7 @@
       "chiave": "ml",
       "nome": "Developer",
       "classe": "ml",
-      "ultima_ts": 1798297745
+      "ultima_ts": 1798297830
     },
     {
       "chiave": "rv",
@@ -464,7 +464,7 @@
       "stato": "Pronto",
       "gate": "via-libera",
       "stadi": {
-        "regia": "in-corso",
+        "regia": "fatto",
         "stratega": "fatto",
         "scrittore": "fatto",
         "ml": "fatto",
