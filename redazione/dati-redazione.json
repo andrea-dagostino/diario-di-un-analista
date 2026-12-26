@@ -1,12 +1,12 @@
 {
-  "generato": "2026-12-26T16:26:33+01:00",
+  "generato": "2026-12-26T16:27:06+01:00",
   "fuso": "Europe/Rome",
   "giorno": "sabato 26 dicembre",
   "eventi": [
     {
       "id": "7AC22",
-      "ts": 1798298793,
-      "ora": "16:26",
+      "ts": 1798298821,
+      "ora": "16:27",
       "inizio_ts": 1798298764,
       "inizio": "16:26",
       "agente": "rt",
@@ -423,7 +423,7 @@
       "chiave": "rt",
       "nome": "Revisore tecnico",
       "classe": "rt",
-      "ultima_ts": 1798298793
+      "ultima_ts": 1798298821
     },
     {
       "chiave": "d",
