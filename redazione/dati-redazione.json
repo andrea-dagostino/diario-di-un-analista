@@ -1,11 +1,11 @@
 {
-  "generato": "2026-12-26T15:18:33+01:00",
+  "generato": "2026-12-26T15:19:06+01:00",
   "fuso": "Europe/Rome",
   "giorno": "sabato 26 dicembre",
   "eventi": [
     {
-      "ts": 1798294713,
-      "ora": "15:18",
+      "ts": 1798294745,
+      "ora": "15:19",
       "agente": "s",
       "agente_nome": "Stratega",
       "classe": "s",
@@ -13,8 +13,8 @@
       "azione": "checklist SEO, giro 2"
     },
     {
-      "ts": 1798294674,
-      "ora": "15:17",
+      "ts": 1798294741,
+      "ora": "15:19",
       "agente": "ml",
       "agente_nome": "Developer",
       "classe": "ml",
@@ -114,7 +114,7 @@
       "chiave": "s",
       "nome": "Stratega",
       "classe": "s",
-      "ultima_ts": 1798294713
+      "ultima_ts": 1798294745
     },
     {
       "chiave": "sc",
@@ -126,7 +126,7 @@
       "chiave": "ml",
       "nome": "Developer",
       "classe": "ml",
-      "ultima_ts": 1798294674
+      "ultima_ts": 1798294741
     },
     {
       "chiave": "rv",
