@@ -1,11 +1,11 @@
 {
-  "generato": "2026-12-26T15:52:33+01:00",
+  "generato": "2026-12-26T15:53:06+01:00",
   "fuso": "Europe/Rome",
   "giorno": "sabato 26 dicembre",
   "eventi": [
     {
       "id": "028B0",
-      "ts": 1798296753,
+      "ts": 1798296764,
       "ora": "15:52",
       "inizio_ts": 1798296688,
       "inizio": "15:51",
@@ -17,7 +17,7 @@
     },
     {
       "id": "4ADA0",
-      "ts": 1798296752,
+      "ts": 1798296762,
       "ora": "15:52",
       "inizio_ts": 1798296626,
       "inizio": "15:50",
@@ -255,7 +255,7 @@
       "chiave": "s",
       "nome": "Stratega",
       "classe": "s",
-      "ultima_ts": 1798296753
+      "ultima_ts": 1798296764
     },
     {
       "chiave": "sc",
@@ -279,7 +279,7 @@
       "chiave": "rt",
       "nome": "Revisore tecnico",
       "classe": "rt",
-      "ultima_ts": 1798296752
+      "ultima_ts": 1798296762
     },
     {
       "chiave": "d",
@@ -349,7 +349,7 @@
         "scrittore": "fatto",
         "ml": "fatto",
         "revisore": "fatto",
-        "revisore-tecnico": "in-corso",
+        "revisore-tecnico": "fatto",
         "designer": "fatto"
       }
     },
