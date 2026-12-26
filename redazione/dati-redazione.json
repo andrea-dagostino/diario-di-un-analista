@@ -1,12 +1,12 @@
 {
-  "generato": "2026-12-26T15:59:06+01:00",
+  "generato": "2026-12-26T16:00:34+01:00",
   "fuso": "Europe/Rome",
   "giorno": "sabato 26 dicembre",
   "eventi": [
     {
       "id": "C4BCE",
-      "ts": 1798297146,
-      "ora": "15:59",
+      "ts": 1798297233,
+      "ora": "16:00",
       "inizio_ts": 1798297077,
       "inizio": "15:57",
       "agente": "rv",
@@ -14,6 +14,18 @@
       "classe": "rv",
       "pezzo": "skill efficienti claude code",
       "azione": "revisione, passaggio 4"
+    },
+    {
+      "id": "01EE7",
+      "ts": 1798297231,
+      "ora": "16:00",
+      "inizio_ts": 1798296841,
+      "inizio": "15:54",
+      "agente": "ml",
+      "agente_nome": "Developer",
+      "classe": "ml",
+      "pezzo": "graphrag python",
+      "azione": "sessione di lavoro"
     },
     {
       "id": "0006D",
@@ -26,18 +38,6 @@
       "classe": "sc",
       "pezzo": "skill efficienti claude code",
       "azione": "riscrittura, passaggio 6"
-    },
-    {
-      "id": "01EE7",
-      "ts": 1798296954,
-      "ora": "15:55",
-      "inizio_ts": 1798296841,
-      "inizio": "15:54",
-      "agente": "ml",
-      "agente_nome": "Developer",
-      "classe": "ml",
-      "pezzo": "graphrag python",
-      "azione": "sessione di lavoro"
     },
     {
       "id": "7FFA9",
@@ -315,13 +315,13 @@
       "chiave": "ml",
       "nome": "Developer",
       "classe": "ml",
-      "ultima_ts": 1798296954
+      "ultima_ts": 1798297231
     },
     {
       "chiave": "rv",
       "nome": "Revisore",
       "classe": "rv",
-      "ultima_ts": 1798297146
+      "ultima_ts": 1798297233
     },
     {
       "chiave": "rt",
