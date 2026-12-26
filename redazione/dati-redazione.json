@@ -1,12 +1,24 @@
 {
-  "generato": "2026-12-26T18:15:07+01:00",
+  "generato": "2026-12-26T18:16:37+01:00",
   "fuso": "Europe/Rome",
   "giorno": "sabato 26 dicembre",
   "eventi": [
     {
+      "id": "11907",
+      "ts": 1798305396,
+      "ora": "18:16",
+      "inizio_ts": 1798305198,
+      "inizio": "18:13",
+      "agente": "sc",
+      "agente_nome": "Scrittore",
+      "classe": "sc",
+      "pezzo": "graphrag python",
+      "azione": "stesura"
+    },
+    {
       "id": "CE0D8",
-      "ts": 1798305290,
-      "ora": "18:14",
+      "ts": 1798305361,
+      "ora": "18:16",
       "inizio_ts": 1798305198,
       "inizio": "18:13",
       "agente": "s",
@@ -14,6 +26,18 @@
       "classe": "s",
       "pezzo": "graphrag python",
       "azione": "sessione di lavoro"
+    },
+    {
+      "id": "4CF9C",
+      "ts": 1798305353,
+      "ora": "18:15",
+      "inizio_ts": 1798305319,
+      "inizio": "18:15",
+      "agente": "ml",
+      "agente_nome": "Developer",
+      "classe": "ml",
+      "pezzo": "graphrag python",
+      "azione": "esperimento su Kaggle"
     },
     {
       "id": "60785",
@@ -26,18 +50,6 @@
       "classe": "d",
       "pezzo": "graphrag python",
       "azione": "copertina"
-    },
-    {
-      "id": "11907",
-      "ts": 1798305252,
-      "ora": "18:14",
-      "inizio_ts": 1798305198,
-      "inizio": "18:13",
-      "agente": "sc",
-      "agente_nome": "Scrittore",
-      "classe": "sc",
-      "pezzo": "graphrag python",
-      "azione": "stesura"
     },
     {
       "id": "58B2C",
@@ -699,19 +711,19 @@
       "chiave": "s",
       "nome": "Stratega",
       "classe": "s",
-      "ultima_ts": 1798305290
+      "ultima_ts": 1798305361
     },
     {
       "chiave": "sc",
       "nome": "Scrittore",
       "classe": "sc",
-      "ultima_ts": 1798305252
+      "ultima_ts": 1798305396
     },
     {
       "chiave": "ml",
       "nome": "Developer",
       "classe": "ml",
-      "ultima_ts": 1798305034
+      "ultima_ts": 1798305353
     },
     {
       "chiave": "rv",
@@ -805,9 +817,9 @@
       "gate": "in-attesa",
       "stadi": {
         "regia": "fatto",
-        "stratega": "in-corso",
+        "stratega": "fatto",
         "scrittore": "in-corso",
-        "ml": "fatto",
+        "ml": "in-corso",
         "revisore": "da-fare",
         "revisore-tecnico": "fatto",
         "designer": "fatto"
