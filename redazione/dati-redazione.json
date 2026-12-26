@@ -1,8 +1,26 @@
 {
-  "generato": "2026-12-26T15:24:33+01:00",
+  "generato": "2026-12-26T15:26:33+01:00",
   "fuso": "Europe/Rome",
   "giorno": "sabato 26 dicembre",
   "eventi": [
+    {
+      "ts": 1798295181,
+      "ora": "15:26",
+      "agente": "rt",
+      "agente_nome": "Revisore tecnico",
+      "classe": "rt",
+      "pezzo": "skill efficienti claude code",
+      "azione": "conferma finale"
+    },
+    {
+      "ts": 1798295160,
+      "ora": "15:26",
+      "agente": "s",
+      "agente_nome": "Stratega",
+      "classe": "s",
+      "pezzo": "skill efficienti claude code",
+      "azione": "conferma finale"
+    },
     {
       "ts": 1798295055,
       "ora": "15:24",
@@ -132,7 +150,7 @@
       "chiave": "s",
       "nome": "Stratega",
       "classe": "s",
-      "ultima_ts": 1798294752
+      "ultima_ts": 1798295160
     },
     {
       "chiave": "sc",
@@ -156,7 +174,7 @@
       "chiave": "rt",
       "nome": "Revisore tecnico",
       "classe": "rt",
-      "ultima_ts": 1798294091
+      "ultima_ts": 1798295181
     },
     {
       "chiave": "d",
