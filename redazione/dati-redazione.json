@@ -1,12 +1,12 @@
 {
-  "generato": "2026-12-26T18:17:35+01:00",
+  "generato": "2026-12-26T18:19:34+01:00",
   "fuso": "Europe/Rome",
   "giorno": "sabato 26 dicembre",
   "eventi": [
     {
       "id": "11907",
-      "ts": 1798305446,
-      "ora": "18:17",
+      "ts": 1798305574,
+      "ora": "18:19",
       "inizio_ts": 1798305198,
       "inizio": "18:13",
       "agente": "sc",
@@ -14,6 +14,18 @@
       "classe": "sc",
       "pezzo": "graphrag python",
       "azione": "stesura"
+    },
+    {
+      "id": "4CF9C",
+      "ts": 1798305558,
+      "ora": "18:19",
+      "inizio_ts": 1798305319,
+      "inizio": "18:15",
+      "agente": "ml",
+      "agente_nome": "Developer",
+      "classe": "ml",
+      "pezzo": "graphrag python",
+      "azione": "esperimento su Kaggle"
     },
     {
       "id": "CE0D8",
@@ -26,18 +38,6 @@
       "classe": "s",
       "pezzo": "graphrag python",
       "azione": "sessione di lavoro"
-    },
-    {
-      "id": "4CF9C",
-      "ts": 1798305353,
-      "ora": "18:15",
-      "inizio_ts": 1798305319,
-      "inizio": "18:15",
-      "agente": "ml",
-      "agente_nome": "Developer",
-      "classe": "ml",
-      "pezzo": "graphrag python",
-      "azione": "esperimento su Kaggle"
     },
     {
       "id": "60785",
@@ -717,13 +717,13 @@
       "chiave": "sc",
       "nome": "Scrittore",
       "classe": "sc",
-      "ultima_ts": 1798305446
+      "ultima_ts": 1798305574
     },
     {
       "chiave": "ml",
       "nome": "Developer",
       "classe": "ml",
-      "ultima_ts": 1798305353
+      "ultima_ts": 1798305558
     },
     {
       "chiave": "rv",
