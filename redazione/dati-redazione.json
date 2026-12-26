@@ -1,11 +1,23 @@
 {
-  "generato": "2026-12-26T16:04:33+01:00",
+  "generato": "2026-12-26T16:05:06+01:00",
   "fuso": "Europe/Rome",
   "giorno": "sabato 26 dicembre",
   "eventi": [
     {
+      "id": "01EE7",
+      "ts": 1798297504,
+      "ora": "16:05",
+      "inizio_ts": 1798296841,
+      "inizio": "15:54",
+      "agente": "ml",
+      "agente_nome": "Developer",
+      "classe": "ml",
+      "pezzo": "graphrag python",
+      "azione": "sessione di lavoro"
+    },
+    {
       "id": "FAB8A",
-      "ts": 1798297473,
+      "ts": 1798297476,
       "ora": "16:04",
       "inizio_ts": 1798297452,
       "inizio": "16:04",
@@ -14,18 +26,6 @@
       "classe": "sc",
       "pezzo": "skill efficienti claude code",
       "azione": "riscrittura, passaggio 7"
-    },
-    {
-      "id": "01EE7",
-      "ts": 1798297451,
-      "ora": "16:04",
-      "inizio_ts": 1798296841,
-      "inizio": "15:54",
-      "agente": "ml",
-      "agente_nome": "Developer",
-      "classe": "ml",
-      "pezzo": "graphrag python",
-      "azione": "sessione di lavoro"
     },
     {
       "id": "C4BCE",
@@ -321,13 +321,13 @@
       "chiave": "sc",
       "nome": "Scrittore",
       "classe": "sc",
-      "ultima_ts": 1798297473
+      "ultima_ts": 1798297476
     },
     {
       "chiave": "ml",
       "nome": "Developer",
       "classe": "ml",
-      "ultima_ts": 1798297451
+      "ultima_ts": 1798297504
     },
     {
       "chiave": "rv",
@@ -406,7 +406,7 @@
       "stadi": {
         "regia": "fatto",
         "stratega": "fatto",
-        "scrittore": "in-corso",
+        "scrittore": "fatto",
         "ml": "fatto",
         "revisore": "fatto",
         "revisore-tecnico": "fatto",
