@@ -1,14 +1,26 @@
 {
-  "generato": "2026-12-26T20:27:35+01:00",
+  "generato": "2026-12-26T20:28:09+01:00",
   "fuso": "Europe/Rome",
   "giorno": "sabato 26 dicembre",
   "eventi": [
     {
       "id": "4CF9C",
-      "ts": 1798313224,
-      "ora": "20:27",
+      "ts": 1798313284,
+      "ora": "20:28",
       "inizio_ts": 1798305319,
       "inizio": "18:15",
+      "agente": "ml",
+      "agente_nome": "Developer",
+      "classe": "ml",
+      "pezzo": "graphrag python",
+      "azione": "esperimento su Kaggle"
+    },
+    {
+      "id": "22DB7",
+      "ts": 1798313280,
+      "ora": "20:28",
+      "inizio_ts": null,
+      "inizio": null,
       "agente": "ml",
       "agente_nome": "Developer",
       "classe": "ml",
@@ -783,7 +795,7 @@
       "chiave": "ml",
       "nome": "Developer",
       "classe": "ml",
-      "ultima_ts": 1798313224
+      "ultima_ts": 1798313284
     },
     {
       "chiave": "rv",
