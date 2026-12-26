@@ -1,8 +1,32 @@
 {
-  "generato": "2026-12-26T16:28:33+01:00",
+  "generato": "2026-12-26T16:30:33+01:00",
   "fuso": "Europe/Rome",
   "giorno": "sabato 26 dicembre",
   "eventi": [
+    {
+      "id": "44D3F",
+      "ts": 1798299033,
+      "ora": "16:30",
+      "inizio_ts": 1798299015,
+      "inizio": "16:30",
+      "agente": "rt",
+      "agente_nome": "Revisore tecnico",
+      "classe": "rt",
+      "pezzo": "skill efficienti claude code",
+      "azione": "sessione di lavoro"
+    },
+    {
+      "id": "767A7",
+      "ts": 1798299002,
+      "ora": "16:30",
+      "inizio_ts": 1798298958,
+      "inizio": "16:29",
+      "agente": "ml",
+      "agente_nome": "Developer",
+      "classe": "ml",
+      "pezzo": "skill efficienti claude code",
+      "azione": "correzione"
+    },
     {
       "id": "7AC22",
       "ts": 1798298901,
@@ -411,7 +435,7 @@
       "chiave": "ml",
       "nome": "Developer",
       "classe": "ml",
-      "ultima_ts": 1798298692
+      "ultima_ts": 1798299002
     },
     {
       "chiave": "rv",
@@ -423,7 +447,7 @@
       "chiave": "rt",
       "nome": "Revisore tecnico",
       "classe": "rt",
-      "ultima_ts": 1798298901
+      "ultima_ts": 1798299033
     },
     {
       "chiave": "d",
@@ -493,7 +517,7 @@
         "scrittore": "fatto",
         "ml": "fatto",
         "revisore": "fatto",
-        "revisore-tecnico": "fatto",
+        "revisore-tecnico": "in-corso",
         "designer": "fatto"
       }
     },
