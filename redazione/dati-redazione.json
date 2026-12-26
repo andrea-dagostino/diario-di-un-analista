@@ -1,8 +1,20 @@
 {
-  "generato": "2026-12-26T20:58:09+01:00",
+  "generato": "2026-12-26T20:59:35+01:00",
   "fuso": "Europe/Rome",
   "giorno": "sabato 26 dicembre",
   "eventi": [
+    {
+      "id": "D0DB4",
+      "ts": 1798315175,
+      "ora": "20:59",
+      "inizio_ts": 1798315140,
+      "inizio": "20:59",
+      "agente": "r",
+      "agente_nome": "Regia",
+      "classe": "r",
+      "pezzo": "graphrag python",
+      "azione": "pacchetto del venerdì"
+    },
     {
       "id": "578F8",
       "ts": 1798315067,
@@ -981,7 +993,7 @@
       "chiave": "r",
       "nome": "Regia",
       "classe": "r",
-      "ultima_ts": 1798300441
+      "ultima_ts": 1798315175
     },
     {
       "chiave": "s",
@@ -1092,7 +1104,7 @@
       "stato": "Da fare",
       "gate": "in-attesa",
       "stadi": {
-        "regia": "fatto",
+        "regia": "in-corso",
         "stratega": "fatto",
         "scrittore": "fatto",
         "ml": "fatto",
