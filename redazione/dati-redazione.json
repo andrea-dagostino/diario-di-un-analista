@@ -1,12 +1,12 @@
 {
-  "generato": "2026-12-26T18:32:09+01:00",
+  "generato": "2026-12-26T18:33:35+01:00",
   "fuso": "Europe/Rome",
   "giorno": "sabato 26 dicembre",
   "eventi": [
     {
       "id": "71655",
-      "ts": 1798306329,
-      "ora": "18:32",
+      "ts": 1798306403,
+      "ora": "18:33",
       "inizio_ts": 1798306038,
       "inizio": "18:27",
       "agente": "rv",
@@ -17,8 +17,8 @@
     },
     {
       "id": "4CF9C",
-      "ts": 1798306071,
-      "ora": "18:27",
+      "ts": 1798306398,
+      "ora": "18:33",
       "inizio_ts": 1798305319,
       "inizio": "18:15",
       "agente": "ml",
@@ -28,11 +28,11 @@
       "azione": "esperimento su Kaggle"
     },
     {
-      "id": "14406",
-      "ts": 1798306070,
-      "ora": "18:27",
-      "inizio_ts": 1798303605,
-      "inizio": "17:46",
+      "id": "283B7",
+      "ts": 1798306393,
+      "ora": "18:33",
+      "inizio_ts": 1798305875,
+      "inizio": "18:24",
       "agente": "ml",
       "agente_nome": "Developer",
       "classe": "ml",
@@ -40,11 +40,11 @@
       "azione": "esperimento su Kaggle"
     },
     {
-      "id": "283B7",
-      "ts": 1798306058,
-      "ora": "18:27",
-      "inizio_ts": 1798305875,
-      "inizio": "18:24",
+      "id": "14406",
+      "ts": 1798306391,
+      "ora": "18:33",
+      "inizio_ts": 1798303605,
+      "inizio": "17:46",
       "agente": "ml",
       "agente_nome": "Developer",
       "classe": "ml",
@@ -771,13 +771,13 @@
       "chiave": "ml",
       "nome": "Developer",
       "classe": "ml",
-      "ultima_ts": 1798306071
+      "ultima_ts": 1798306398
     },
     {
       "chiave": "rv",
       "nome": "Revisore",
       "classe": "rv",
-      "ultima_ts": 1798306329
+      "ultima_ts": 1798306403
     },
     {
       "chiave": "rt",
@@ -868,7 +868,7 @@
         "stratega": "fatto",
         "scrittore": "fatto",
         "ml": "in-corso",
-        "revisore": "in-corso",
+        "revisore": "fatto",
         "revisore-tecnico": "fatto",
         "designer": "fatto"
       }
