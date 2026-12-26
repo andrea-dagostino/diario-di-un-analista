@@ -1,12 +1,24 @@
 {
-  "generato": "2026-12-26T15:51:06+01:00",
+  "generato": "2026-12-26T15:52:33+01:00",
   "fuso": "Europe/Rome",
   "giorno": "sabato 26 dicembre",
   "eventi": [
     {
+      "id": "028B0",
+      "ts": 1798296753,
+      "ora": "15:52",
+      "inizio_ts": 1798296688,
+      "inizio": "15:51",
+      "agente": "s",
+      "agente_nome": "Stratega",
+      "classe": "s",
+      "pezzo": "graphrag python",
+      "azione": "brief SEO"
+    },
+    {
       "id": "4ADA0",
-      "ts": 1798296662,
-      "ora": "15:51",
+      "ts": 1798296752,
+      "ora": "15:52",
       "inizio_ts": 1798296626,
       "inizio": "15:50",
       "agente": "rt",
@@ -243,7 +255,7 @@
       "chiave": "s",
       "nome": "Stratega",
       "classe": "s",
-      "ultima_ts": 1798295160
+      "ultima_ts": 1798296753
     },
     {
       "chiave": "sc",
@@ -267,7 +279,7 @@
       "chiave": "rt",
       "nome": "Revisore tecnico",
       "classe": "rt",
-      "ultima_ts": 1798296662
+      "ultima_ts": 1798296752
     },
     {
       "chiave": "d",
@@ -348,8 +360,8 @@
       "stato": "Da fare",
       "gate": "in-attesa",
       "stadi": {
-        "regia": "in-corso",
-        "stratega": "da-fare",
+        "regia": "fatto",
+        "stratega": "in-corso",
         "scrittore": "da-fare",
         "ml": "da-fare",
         "revisore": "da-fare",
