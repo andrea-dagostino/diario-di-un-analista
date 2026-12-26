@@ -1,19 +1,31 @@
 {
-  "generato": "2026-12-26T16:52:34+01:00",
+  "generato": "2026-12-26T16:53:07+01:00",
   "fuso": "Europe/Rome",
   "giorno": "sabato 26 dicembre",
   "eventi": [
     {
       "id": "17F46",
-      "ts": 1798300351,
-      "ora": "16:52",
-      "inizio_ts": null,
-      "inizio": null,
+      "ts": 1798300385,
+      "ora": "16:53",
+      "inizio_ts": 1798300351,
+      "inizio": "16:52",
       "agente": "s",
       "agente_nome": "Stratega",
       "classe": "s",
       "pezzo": "skill efficienti claude code",
       "azione": "checklist SEO, passaggio 6"
+    },
+    {
+      "id": "02ED4",
+      "ts": 1798300381,
+      "ora": "16:53",
+      "inizio_ts": 1798297732,
+      "inizio": "16:08",
+      "agente": "ml",
+      "agente_nome": "Developer",
+      "classe": "ml",
+      "pezzo": "graphrag python",
+      "azione": "sessione di lavoro"
     },
     {
       "id": "BF7B3",
@@ -50,18 +62,6 @@
       "classe": "sc",
       "pezzo": "skill efficienti claude code",
       "azione": "riscrittura, passaggio 9"
-    },
-    {
-      "id": "02ED4",
-      "ts": 1798299880,
-      "ora": "16:44",
-      "inizio_ts": 1798297732,
-      "inizio": "16:08",
-      "agente": "ml",
-      "agente_nome": "Developer",
-      "classe": "ml",
-      "pezzo": "graphrag python",
-      "azione": "sessione di lavoro"
     },
     {
       "id": "8CCCB",
@@ -531,7 +531,7 @@
       "chiave": "s",
       "nome": "Stratega",
       "classe": "s",
-      "ultima_ts": 1798300351
+      "ultima_ts": 1798300385
     },
     {
       "chiave": "sc",
@@ -543,7 +543,7 @@
       "chiave": "ml",
       "nome": "Developer",
       "classe": "ml",
-      "ultima_ts": 1798300350
+      "ultima_ts": 1798300381
     },
     {
       "chiave": "rv",
