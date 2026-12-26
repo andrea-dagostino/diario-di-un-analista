@@ -1,23 +1,11 @@
 {
-  "generato": "2026-12-26T18:14:34+01:00",
+  "generato": "2026-12-26T18:15:07+01:00",
   "fuso": "Europe/Rome",
   "giorno": "sabato 26 dicembre",
   "eventi": [
     {
-      "id": "60785",
-      "ts": 1798305272,
-      "ora": "18:14",
-      "inizio_ts": 1798305198,
-      "inizio": "18:13",
-      "agente": "d",
-      "agente_nome": "Designer",
-      "classe": "d",
-      "pezzo": "graphrag python",
-      "azione": "copertina"
-    },
-    {
       "id": "CE0D8",
-      "ts": 1798305258,
+      "ts": 1798305290,
       "ora": "18:14",
       "inizio_ts": 1798305198,
       "inizio": "18:13",
@@ -26,6 +14,18 @@
       "classe": "s",
       "pezzo": "graphrag python",
       "azione": "sessione di lavoro"
+    },
+    {
+      "id": "60785",
+      "ts": 1798305275,
+      "ora": "18:14",
+      "inizio_ts": null,
+      "inizio": null,
+      "agente": "d",
+      "agente_nome": "Designer",
+      "classe": "d",
+      "pezzo": "graphrag python",
+      "azione": "copertina"
     },
     {
       "id": "11907",
@@ -699,7 +699,7 @@
       "chiave": "s",
       "nome": "Stratega",
       "classe": "s",
-      "ultima_ts": 1798305258
+      "ultima_ts": 1798305290
     },
     {
       "chiave": "sc",
@@ -729,7 +729,7 @@
       "chiave": "d",
       "nome": "Designer",
       "classe": "d",
-      "ultima_ts": 1798305272
+      "ultima_ts": 1798305275
     }
   ],
   "pezzi": [
@@ -810,7 +810,7 @@
         "ml": "fatto",
         "revisore": "da-fare",
         "revisore-tecnico": "fatto",
-        "designer": "in-corso"
+        "designer": "fatto"
       }
     }
   ],
