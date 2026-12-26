@@ -1,11 +1,11 @@
 {
-  "generato": "2026-12-26T15:23:07+01:00",
+  "generato": "2026-12-26T15:24:33+01:00",
   "fuso": "Europe/Rome",
   "giorno": "sabato 26 dicembre",
   "eventi": [
     {
-      "ts": 1798294987,
-      "ora": "15:23",
+      "ts": 1798295055,
+      "ora": "15:24",
       "agente": "rv",
       "agente_nome": "Revisore",
       "classe": "rv",
@@ -150,7 +150,7 @@
       "chiave": "rv",
       "nome": "Revisore",
       "classe": "rv",
-      "ultima_ts": 1798294987
+      "ultima_ts": 1798295055
     },
     {
       "chiave": "rt",
@@ -225,7 +225,7 @@
         "stratega": "fatto",
         "scrittore": "fatto",
         "ml": "fatto",
-        "revisore": "in-corso",
+        "revisore": "fatto",
         "revisore-tecnico": "fatto",
         "designer": "fatto"
       }
