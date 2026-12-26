@@ -1,0 +1,97 @@
+{
+  "per_method": [
+    {
+      "method": "basic",
+      "queries": 7,
+      "facts": 27,
+      "facts_total": 44,
+      "mean_prompt": 6131.428571428572,
+      "mean_completion": 799.4285714285714,
+      "mean_calls": 1.0,
+      "mean_seconds": 4.888571428571429,
+      "mean_cost": 0.00020257142857142856,
+      "total_cost": 0.001418,
+      "cost_per_fact": 5.3e-05
+    },
+    {
+      "method": "global",
+      "queries": 7,
+      "facts": 43,
+      "facts_total": 44,
+      "mean_prompt": 1134211.142857143,
+      "mean_completion": 49089.57142857143,
+      "mean_calls": 92.0,
+      "mean_seconds": 44.682857142857145,
+      "mean_cost": 0.027593285714285713,
+      "total_cost": 0.193153,
+      "cost_per_fact": 0.004492
+    },
+    {
+      "method": "local",
+      "queries": 1,
+      "facts": 6,
+      "facts_total": 6,
+      "mean_prompt": 12241.0,
+      "mean_completion": 1211.0,
+      "mean_calls": 1.0,
+      "mean_seconds": 4.9,
+      "mean_cost": 0.000366,
+      "total_cost": 0.000366,
+      "cost_per_fact": 6.1e-05
+    }
+  ],
+  "index": {
+    "index_cost_usd": 0.441,
+    "index_wall_seconds": 2472.0,
+    "index_chat_calls": 3856,
+    "index_embed_calls": 744,
+    "index_prompt_tokens": 7866676,
+    "index_completion_tokens": 2639335,
+    "index_embedding_tokens": 1978073,
+    "index_entities": 8821,
+    "index_relationships": 14714,
+    "index_communities": 1561,
+    "index_reports": 1561,
+    "community_levels": {
+      "0": 50,
+      "1": 411,
+      "2": 917,
+      "3": 177,
+      "4": 6
+    },
+    "entities_by_type": {
+      "SKILL": 3888,
+      "EVENT": 1702,
+      "ORGANIZATION": 1459,
+      "ROLE": 1038,
+      "GEO": 564,
+      "PERSON": 170
+    }
+  },
+  "global_levels": [
+    {
+      "level": 0,
+      "facts": 38,
+      "facts_total": 44,
+      "calls_mean": 7.0,
+      "cost_mean": 0.00186,
+      "seconds_mean": 12.4
+    },
+    {
+      "level": 1,
+      "facts": 42,
+      "facts_total": 44,
+      "calls_mean": 39.0,
+      "cost_mean": 0.01176,
+      "seconds_mean": 26.1
+    },
+    {
+      "level": 2,
+      "facts": 43,
+      "facts_total": 44,
+      "calls_mean": 92.0,
+      "cost_mean": 0.02759,
+      "seconds_mean": 44.7
+    }
+  ]
+}

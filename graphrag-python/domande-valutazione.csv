@@ -1,0 +1,8 @@
+question_id,topic,kind,question,frozen_at
+Q1,occupational_mix,global,What types of jobs make up this collection of job ads?,2026-12-26T15:11:42Z
+Q2,skills,global,Which skills and qualifications do employers request most often in these job ads?,2026-12-26T15:11:42Z
+Q3,working_conditions,global,What do the ads say about physical demands and working conditions?,2026-12-26T15:11:42Z
+Q4,benefits,global,Which benefits do employers mention in these job ads?,2026-12-26T15:11:42Z
+Q5,legal_context,global,What does the collection say about location and about equal opportunity or eligibility statements?,2026-12-26T15:11:42Z
+Q6,safety_compliance,global,"Which safety, compliance and licensing requirements recur across the ads?",2026-12-26T15:11:42Z
+Q7,entity_field_technician,entity,What duties and requirements are associated with the Field Technician role?,2026-12-26T15:11:42Z

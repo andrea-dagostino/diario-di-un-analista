@@ -1,0 +1,67 @@
+{
+  "index_cost_usd": 0.441,
+  "index_wall_seconds": 2472.0,
+  "index_chat_calls": 3856,
+  "index_embed_calls": 744,
+  "index_prompt_tokens": 7866676,
+  "index_completion_tokens": 2639335,
+  "index_embedding_tokens": 1978073,
+  "corpus": {
+    "documents": 372,
+    "chars": 1553291,
+    "tokens": 284851,
+    "chars_per_token": 5.45,
+    "text_units": 417,
+    "tokens_in_units": 289351,
+    "max_doc_tokens": 3006,
+    "docs_over_one_unit": 43
+  },
+  "index_entities": 8821,
+  "index_relationships": 14714,
+  "index_communities": 1561,
+  "index_reports": 1561,
+  "community_levels": {
+    "0": 50,
+    "1": 411,
+    "2": 917,
+    "3": 177,
+    "4": 6
+  },
+  "entities_by_type": {
+    "SKILL": 3888,
+    "EVENT": 1702,
+    "ORGANIZATION": 1459,
+    "ROLE": 1038,
+    "GEO": 564,
+    "PERSON": 170
+  },
+  "per_method": [
+    {
+      "method": "basic",
+      "queries": 7,
+      "mean_prompt_tokens": 6131.428571428572,
+      "mean_completion_tokens": 799.4285714285714,
+      "mean_cost_usd": 0.00020257142857142856,
+      "total_cost_usd": 0.001418,
+      "queries_per_1_usd": 4937.0
+    },
+    {
+      "method": "global",
+      "queries": 7,
+      "mean_prompt_tokens": 1134211.142857143,
+      "mean_completion_tokens": 49089.57142857143,
+      "mean_cost_usd": 0.027593285714285713,
+      "total_cost_usd": 0.193153,
+      "queries_per_1_usd": 36.0
+    },
+    {
+      "method": "local",
+      "queries": 1,
+      "mean_prompt_tokens": 12241.0,
+      "mean_completion_tokens": 1211.0,
+      "mean_cost_usd": 0.000366,
+      "total_cost_usd": 0.000366,
+      "queries_per_1_usd": 2732.0
+    }
+  ]
+}

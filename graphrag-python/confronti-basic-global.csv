@@ -1,0 +1,16 @@
+question_id,topic,method,facts_total,facts_covered,facts_missing,prompt_tokens,completion_tokens,llm_calls,seconds,cost_usd,answer_chars
+Q1,occupational_mix,basic,7,1,"nursing and healthcare roles; engineering roles; drivers, warehouse and logistics roles; food service roles; management and supervisory roles; education and teaching roles",6168,545,1,3.74,0.000178,2692
+Q1,occupational_mix,global,7,7,,1134884,65010,92,50.99,0.029199,7635
+Q2,skills,basic,7,6,customer service,5241,747,1,3.07,0.00018,3870
+Q2,skills,global,7,6,bachelor's degree,1134838,77688,92,64.62,0.030466,17263
+Q3,working_conditions,basic,6,6,,7494,976,1,4.99,0.000247,4712
+Q3,working_conditions,global,6,6,,1134922,42771,92,40.32,0.026976,10758
+Q4,benefits,basic,7,5,life insurance; tuition assistance,3816,757,1,6.51,0.000152,3651
+Q4,benefits,global,7,7,,1134975,28063,92,29.09,0.025506,7337
+Q5,legal_context,basic,5,5,,5566,744,1,4.91,0.000186,4125
+Q5,legal_context,global,5,5,,1134893,51992,92,40.05,0.027897,13965
+Q6,safety_compliance,basic,6,2,OSHA or safety training; CPR or first aid; HIPAA; CDL / commercial driver licence,6996,902,1,5.89,0.00023,4788
+Q6,safety_compliance,global,6,6,,1134873,62029,92,62.12,0.0289,13383
+Q7,entity_field_technician,basic,6,2,reports to the Shop Manager; FRA / AAR compliance; sandblasting or power washing; HAZWOPER / OSHA training,7639,925,1,5.11,0.000245,4511
+Q7,entity_field_technician,global,6,6,,1130093,16074,92,25.59,0.024209,10392
+Q7,entity_field_technician,local,6,6,,12241,1211,1,4.9,0.000366,5610

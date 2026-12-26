@@ -1,0 +1,45 @@
+fact_id,question_id,fact,match_regex,corpus_docs_matching,frozen_at
+F1-1,Q1,nursing and healthcare roles,\b(nurs\w*|health\s?care|cna|caregiver|medical assistant|clinical),73,2026-12-26T15:11:42Z
+F1-2,Q1,engineering roles,\bengineer(ing|s)?\b,67,2026-12-26T15:11:42Z
+F1-3,Q1,sales and customer service roles,\b(sales|customer service|cashier|account executive),114,2026-12-26T15:11:42Z
+F1-4,Q1,"drivers, warehouse and logistics roles",\b(driver|warehouse|forklift|delivery|logistic),155,2026-12-26T15:11:42Z
+F1-5,Q1,food service roles,\b(cook|deli|restaurant|food service|kitchen|dairy queen),156,2026-12-26T15:11:42Z
+F1-6,Q1,management and supervisory roles,\b(manager|supervisor|director),199,2026-12-26T15:11:42Z
+F1-7,Q1,education and teaching roles,\b(teacher|instructor|adjunct|tutor|faculty),16,2026-12-26T15:11:42Z
+F2-1,Q2,work experience,\bexperience\b,331,2026-12-26T15:11:42Z
+F2-2,Q2,Microsoft Excel / Office,(excel|microsoft office),205,2026-12-26T15:11:42Z
+F2-3,Q2,communication,\bcommunication,234,2026-12-26T15:11:42Z
+F2-4,Q2,customer service,customer service,87,2026-12-26T15:11:42Z
+F2-5,Q2,high school diploma or GED,(high school|ged\b),152,2026-12-26T15:11:42Z
+F2-6,Q2,bachelor's degree,bachelor,98,2026-12-26T15:11:42Z
+F2-7,Q2,driver's license,driver'?s? licen[cs]e,28,2026-12-26T15:11:42Z
+F3-1,Q3,lifting (up to 50 lbs),\b(lift\w*|50 lbs|pounds),146,2026-12-26T15:11:42Z
+F3-2,Q3,standing or prolonged periods,(standing|prolonged),146,2026-12-26T15:11:42Z
+F3-3,Q3,"shifts, nights, weekends, overtime",\b(shift|night|weekend|overtime),141,2026-12-26T15:11:42Z
+F3-4,Q3,outdoor work and weather,\b(outdoor|weather),44,2026-12-26T15:11:42Z
+F3-5,Q3,travel,\btravel,89,2026-12-26T15:11:42Z
+F3-6,Q3,"climbing, heights, confined space",(confined|heights|climb),61,2026-12-26T15:11:42Z
+F4-1,Q4,paid time off or vacation,(paid time off|\bpto\b|vacation),131,2026-12-26T15:11:42Z
+F4-2,Q4,401(k) or retirement,(401\(?k\)?|retirement),147,2026-12-26T15:11:42Z
+F4-3,Q4,health or medical insurance,"(health insurance|medical insurance|health benefits|health, dental)",55,2026-12-26T15:11:42Z
+F4-4,Q4,dental and vision insurance,\b(dental|vision)\b,168,2026-12-26T15:11:42Z
+F4-5,Q4,life insurance,life insurance,66,2026-12-26T15:11:42Z
+F4-6,Q4,tuition assistance,tuition,30,2026-12-26T15:11:42Z
+F4-7,Q4,bonus,\bbonus(es)?\b,62,2026-12-26T15:11:42Z
+F5-1,Q5,United States,(united states|u\.s\.|usa\b|nationwide),70,2026-12-26T15:11:42Z
+F5-2,Q5,equal opportunity employer,(equal opportunity|\beeo\b|non-?discriminat),102,2026-12-26T15:11:42Z
+F5-3,Q5,background check,background check,44,2026-12-26T15:11:42Z
+F5-4,Q5,drug screen or drug test,drug (screen|test),36,2026-12-26T15:11:42Z
+F5-5,Q5,work authorization or sponsorship,(work authorization|sponsor|citizenship|eligible to work),40,2026-12-26T15:11:42Z
+F6-1,Q6,OSHA or safety training,\bosha\b,16,2026-12-26T15:11:42Z
+F6-2,Q6,CPR or first aid,(cpr|first aid),23,2026-12-26T15:11:42Z
+F6-3,Q6,HIPAA,hipaa,6,2026-12-26T15:11:42Z
+F6-4,Q6,CDL / commercial driver licence,\bcdl\b|commercial driver,13,2026-12-26T15:11:42Z
+F6-5,Q6,professional licence,\blicen[cs]e,118,2026-12-26T15:11:42Z
+F6-6,Q6,certification,certif,140,2026-12-26T15:11:42Z
+F7-1,Q7,railcar / tank car cleaning,(railcar|rail car|tank car|hopper car),1,2026-12-26T15:11:42Z
+F7-2,Q7,confined space entry,confined space,9,2026-12-26T15:11:42Z
+F7-3,Q7,reports to the Shop Manager,shop manager,1,2026-12-26T15:11:42Z
+F7-4,Q7,FRA / AAR compliance,\b(fra|aar)\b,1,2026-12-26T15:11:42Z
+F7-5,Q7,sandblasting or power washing,(sandblast|power wash),3,2026-12-26T15:11:42Z
+F7-6,Q7,HAZWOPER / OSHA training,(hazwoper|osha),16,2026-12-26T15:11:42Z

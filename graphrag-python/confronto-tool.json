@@ -1,0 +1,144 @@
+{
+  "estimate_default": {
+    "tokens": 284851,
+    "text_units": 417,
+    "low": {
+      "reports": 298,
+      "llm_calls": 2585,
+      "prompt_tokens": 4649617,
+      "completion_tokens": 1893819,
+      "cost_usd": 0.2939,
+      "wall_minutes": 19.4
+    },
+    "high": {
+      "reports": 1674,
+      "llm_calls": 3961,
+      "prompt_tokens": 8119889,
+      "completion_tokens": 2708411,
+      "cost_usd": 0.4448,
+      "wall_minutes": 29.7
+    }
+  },
+  "estimate_observed_reports": {
+    "reports": 1561,
+    "low": {
+      "reports": 1561,
+      "llm_calls": 3848,
+      "prompt_tokens": 7834903,
+      "completion_tokens": 2641515,
+      "cost_usd": 0.4324,
+      "wall_minutes": 28.9
+    },
+    "high": {
+      "reports": 1561,
+      "llm_calls": 3848,
+      "prompt_tokens": 7834903,
+      "completion_tokens": 2641515,
+      "cost_usd": 0.4324,
+      "wall_minutes": 28.9
+    }
+  },
+  "measured": {
+    "tokens": 284851,
+    "text_units": 417,
+    "llm_calls": 3856,
+    "prompt_tokens": 7866676,
+    "completion_tokens": 2639335,
+    "embedding_tokens": 1978073,
+    "cost_usd": 0.441,
+    "reports": 1561
+  },
+  "decision": {
+    "senza_strumento": "nessuna stima di costo: il budget non e verificabile",
+    "con_strumento": "si paga",
+    "measured_cost_usd": 0.441,
+    "cap_usd": 5.0,
+    "interval_covers_measured": true
+  },
+  "rows": [
+    {
+      "arm": "senza strumento",
+      "metric": "tokens",
+      "estimate": 388323,
+      "measured": 284851,
+      "error_pct": 36.32
+    },
+    {
+      "arm": "con strumento",
+      "metric": "tokens",
+      "estimate": 284851,
+      "measured": 284851,
+      "error_pct": 0.0
+    },
+    {
+      "arm": "senza strumento",
+      "metric": "text_units",
+      "estimate": null,
+      "measured": 417,
+      "error_pct": null
+    },
+    {
+      "arm": "con strumento",
+      "metric": "text_units",
+      "estimate": 417,
+      "measured": 417,
+      "error_pct": 0.0
+    },
+    {
+      "arm": "senza strumento",
+      "metric": "llm_calls",
+      "estimate": null,
+      "measured": 3856,
+      "error_pct": null
+    },
+    {
+      "arm": "con strumento",
+      "metric": "llm_calls_low",
+      "estimate": 2585,
+      "measured": 3856,
+      "error_pct": -32.96
+    },
+    {
+      "arm": "con strumento",
+      "metric": "llm_calls_high",
+      "estimate": 3961,
+      "measured": 3856,
+      "error_pct": 2.72
+    },
+    {
+      "arm": "con strumento",
+      "metric": "llm_calls_observed_reports",
+      "estimate": 3848,
+      "measured": 3856,
+      "error_pct": -0.21
+    },
+    {
+      "arm": "senza strumento",
+      "metric": "cost_usd",
+      "estimate": 0.0078,
+      "measured": 0.441,
+      "error_pct": -98.23
+    },
+    {
+      "arm": "con strumento",
+      "metric": "cost_usd_low",
+      "estimate": 0.2939,
+      "measured": 0.441,
+      "error_pct": -33.36
+    },
+    {
+      "arm": "con strumento",
+      "metric": "cost_usd_high",
+      "estimate": 0.4448,
+      "measured": 0.441,
+      "error_pct": 0.86
+    },
+    {
+      "arm": "con strumento",
+      "metric": "cost_usd_observed_reports",
+      "estimate": 0.4324,
+      "measured": 0.441,
+      "error_pct": -1.95
+    }
+  ]
+}
