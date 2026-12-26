@@ -1,14 +1,26 @@
 {
-  "generato": "2026-12-26T20:28:09+01:00",
+  "generato": "2026-12-26T20:29:35+01:00",
   "fuso": "Europe/Rome",
   "giorno": "sabato 26 dicembre",
   "eventi": [
     {
       "id": "4CF9C",
-      "ts": 1798313284,
+      "ts": 1798313331,
       "ora": "20:28",
       "inizio_ts": 1798305319,
       "inizio": "18:15",
+      "agente": "ml",
+      "agente_nome": "Developer",
+      "classe": "ml",
+      "pezzo": "graphrag python",
+      "azione": "esperimento su Kaggle"
+    },
+    {
+      "id": "14406",
+      "ts": 1798313326,
+      "ora": "20:28",
+      "inizio_ts": 1798303605,
+      "inizio": "17:46",
       "agente": "ml",
       "agente_nome": "Developer",
       "classe": "ml",
@@ -33,18 +45,6 @@
       "ora": "19:39",
       "inizio_ts": 1798305875,
       "inizio": "18:24",
-      "agente": "ml",
-      "agente_nome": "Developer",
-      "classe": "ml",
-      "pezzo": "graphrag python",
-      "azione": "esperimento su Kaggle"
-    },
-    {
-      "id": "14406",
-      "ts": 1798310374,
-      "ora": "19:39",
-      "inizio_ts": 1798303605,
-      "inizio": "17:46",
       "agente": "ml",
       "agente_nome": "Developer",
       "classe": "ml",
@@ -795,7 +795,7 @@
       "chiave": "ml",
       "nome": "Developer",
       "classe": "ml",
-      "ultima_ts": 1798313284
+      "ultima_ts": 1798313331
     },
     {
       "chiave": "rv",
@@ -891,7 +891,7 @@
         "regia": "fatto",
         "stratega": "fatto",
         "scrittore": "fatto",
-        "ml": "in-corso",
+        "ml": "fatto",
         "revisore": "fatto",
         "revisore-tecnico": "fatto",
         "designer": "fatto"
