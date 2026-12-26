@@ -1,14 +1,14 @@
 {
-  "generato": "2026-12-26T19:39:35+01:00",
+  "generato": "2026-12-26T19:40:09+01:00",
   "fuso": "Europe/Rome",
   "giorno": "sabato 26 dicembre",
   "eventi": [
     {
-      "id": "14406",
-      "ts": 1798310374,
+      "id": "4CF9C",
+      "ts": 1798310389,
       "ora": "19:39",
-      "inizio_ts": 1798303605,
-      "inizio": "17:46",
+      "inizio_ts": 1798305319,
+      "inizio": "18:15",
       "agente": "ml",
       "agente_nome": "Developer",
       "classe": "ml",
@@ -16,11 +16,23 @@
       "azione": "esperimento su Kaggle"
     },
     {
-      "id": "4CF9C",
-      "ts": 1798310372,
+      "id": "283B7",
+      "ts": 1798310375,
       "ora": "19:39",
-      "inizio_ts": 1798305319,
-      "inizio": "18:15",
+      "inizio_ts": 1798305875,
+      "inizio": "18:24",
+      "agente": "ml",
+      "agente_nome": "Developer",
+      "classe": "ml",
+      "pezzo": "graphrag python",
+      "azione": "esperimento su Kaggle"
+    },
+    {
+      "id": "14406",
+      "ts": 1798310374,
+      "ora": "19:39",
+      "inizio_ts": 1798303605,
+      "inizio": "17:46",
       "agente": "ml",
       "agente_nome": "Developer",
       "classe": "ml",
@@ -50,18 +62,6 @@
       "classe": "rv",
       "pezzo": "graphrag python",
       "azione": "revisione, passaggio 1"
-    },
-    {
-      "id": "283B7",
-      "ts": 1798306393,
-      "ora": "18:33",
-      "inizio_ts": 1798305875,
-      "inizio": "18:24",
-      "agente": "ml",
-      "agente_nome": "Developer",
-      "classe": "ml",
-      "pezzo": "graphrag python",
-      "azione": "esperimento su Kaggle"
     },
     {
       "id": "F19DC",
@@ -783,7 +783,7 @@
       "chiave": "ml",
       "nome": "Developer",
       "classe": "ml",
-      "ultima_ts": 1798310374
+      "ultima_ts": 1798310389
     },
     {
       "chiave": "rv",
