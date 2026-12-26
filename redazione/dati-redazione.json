@@ -1,11 +1,35 @@
 {
-  "generato": "2026-12-26T16:07:06+01:00",
+  "generato": "2026-12-26T16:08:33+01:00",
   "fuso": "Europe/Rome",
   "giorno": "sabato 26 dicembre",
   "eventi": [
     {
+      "id": "ED505",
+      "ts": 1798297713,
+      "ora": "16:08",
+      "inizio_ts": 1798297709,
+      "inizio": "16:08",
+      "agente": "r",
+      "agente_nome": "Regia",
+      "classe": "r",
+      "pezzo": "skill efficienti claude code",
+      "azione": "coordinamento, passaggio 4"
+    },
+    {
+      "id": "40C43",
+      "ts": 1798297706,
+      "ora": "16:08",
+      "inizio_ts": 1798297629,
+      "inizio": "16:07",
+      "agente": "s",
+      "agente_nome": "Stratega",
+      "classe": "s",
+      "pezzo": "skill efficienti claude code",
+      "azione": "checklist SEO, passaggio 4"
+    },
+    {
       "id": "01EE7",
-      "ts": 1798297624,
+      "ts": 1798297632,
       "ora": "16:07",
       "inizio_ts": 1798296841,
       "inizio": "15:54",
@@ -333,13 +357,13 @@
       "chiave": "r",
       "nome": "Regia",
       "classe": "r",
-      "ultima_ts": 1798295338
+      "ultima_ts": 1798297713
     },
     {
       "chiave": "s",
       "nome": "Stratega",
       "classe": "s",
-      "ultima_ts": 1798296828
+      "ultima_ts": 1798297706
     },
     {
       "chiave": "sc",
@@ -351,7 +375,7 @@
       "chiave": "ml",
       "nome": "Developer",
       "classe": "ml",
-      "ultima_ts": 1798297624
+      "ultima_ts": 1798297632
     },
     {
       "chiave": "rv",
@@ -428,7 +452,7 @@
       "stato": "Pronto",
       "gate": "via-libera",
       "stadi": {
-        "regia": "fatto",
+        "regia": "in-corso",
         "stratega": "fatto",
         "scrittore": "fatto",
         "ml": "fatto",
@@ -447,7 +471,7 @@
         "regia": "fatto",
         "stratega": "fatto",
         "scrittore": "da-fare",
-        "ml": "in-corso",
+        "ml": "fatto",
         "revisore": "da-fare",
         "revisore-tecnico": "da-fare",
         "designer": "da-fare"
