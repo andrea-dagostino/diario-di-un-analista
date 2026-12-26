@@ -1,12 +1,12 @@
 {
-  "generato": "2026-12-26T17:15:05+01:00",
+  "generato": "2026-12-26T17:17:05+01:00",
   "fuso": "Europe/Rome",
   "giorno": "sabato 26 dicembre",
   "eventi": [
     {
       "id": "EC084",
-      "ts": 1798301703,
-      "ora": "17:15",
+      "ts": 1798301817,
+      "ora": "17:16",
       "inizio_ts": 1798300442,
       "inizio": "16:54",
       "agente": "ml",
@@ -17,8 +17,8 @@
     },
     {
       "id": "02ED4",
-      "ts": 1798301203,
-      "ora": "17:06",
+      "ts": 1798301811,
+      "ora": "17:16",
       "inizio_ts": 1798297732,
       "inizio": "16:08",
       "agente": "ml",
@@ -567,7 +567,7 @@
       "chiave": "ml",
       "nome": "Developer",
       "classe": "ml",
-      "ultima_ts": 1798301703
+      "ultima_ts": 1798301817
     },
     {
       "chiave": "rv",
