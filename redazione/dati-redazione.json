@@ -1,12 +1,24 @@
 {
-  "generato": "2026-12-26T16:39:06+01:00",
+  "generato": "2026-12-26T16:40:33+01:00",
   "fuso": "Europe/Rome",
   "giorno": "sabato 26 dicembre",
   "eventi": [
     {
+      "id": "8CCCB",
+      "ts": 1798299632,
+      "ora": "16:40",
+      "inizio_ts": 1798299610,
+      "inizio": "16:40",
+      "agente": "r",
+      "agente_nome": "Regia",
+      "classe": "r",
+      "pezzo": "skill efficienti claude code",
+      "azione": "coordinamento, passaggio 5"
+    },
+    {
       "id": "4B4AD",
-      "ts": 1798299544,
-      "ora": "16:39",
+      "ts": 1798299603,
+      "ora": "16:40",
       "inizio_ts": 1798299536,
       "inizio": "16:38",
       "agente": "s",
@@ -14,6 +26,18 @@
       "classe": "s",
       "pezzo": "skill efficienti claude code",
       "azione": "checklist SEO, passaggio 5"
+    },
+    {
+      "id": "02ED4",
+      "ts": 1798299576,
+      "ora": "16:39",
+      "inizio_ts": 1798297732,
+      "inizio": "16:08",
+      "agente": "ml",
+      "agente_nome": "Developer",
+      "classe": "ml",
+      "pezzo": "graphrag python",
+      "azione": "sessione di lavoro"
     },
     {
       "id": "C0C2F",
@@ -38,18 +62,6 @@
       "classe": "rt",
       "pezzo": "skill efficienti claude code",
       "azione": "conferma finale"
-    },
-    {
-      "id": "02ED4",
-      "ts": 1798299153,
-      "ora": "16:32",
-      "inizio_ts": 1798297732,
-      "inizio": "16:08",
-      "agente": "ml",
-      "agente_nome": "Developer",
-      "classe": "ml",
-      "pezzo": "graphrag python",
-      "azione": "sessione di lavoro"
     },
     {
       "id": "52192",
@@ -465,13 +477,13 @@
       "chiave": "r",
       "nome": "Regia",
       "classe": "r",
-      "ultima_ts": 1798297807
+      "ultima_ts": 1798299632
     },
     {
       "chiave": "s",
       "nome": "Stratega",
       "classe": "s",
-      "ultima_ts": 1798299544
+      "ultima_ts": 1798299603
     },
     {
       "chiave": "sc",
@@ -483,7 +495,7 @@
       "chiave": "ml",
       "nome": "Developer",
       "classe": "ml",
-      "ultima_ts": 1798299153
+      "ultima_ts": 1798299576
     },
     {
       "chiave": "rv",
@@ -560,8 +572,8 @@
       "stato": "Pronto",
       "gate": "via-libera",
       "stadi": {
-        "regia": "fatto",
-        "stratega": "in-corso",
+        "regia": "in-corso",
+        "stratega": "fatto",
         "scrittore": "fatto",
         "ml": "fatto",
         "revisore": "fatto",
