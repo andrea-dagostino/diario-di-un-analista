@@ -1,12 +1,24 @@
 {
-  "generato": "2026-12-26T16:03:06+01:00",
+  "generato": "2026-12-26T16:04:33+01:00",
   "fuso": "Europe/Rome",
   "giorno": "sabato 26 dicembre",
   "eventi": [
     {
+      "id": "FAB8A",
+      "ts": 1798297473,
+      "ora": "16:04",
+      "inizio_ts": 1798297452,
+      "inizio": "16:04",
+      "agente": "sc",
+      "agente_nome": "Scrittore",
+      "classe": "sc",
+      "pezzo": "skill efficienti claude code",
+      "azione": "riscrittura, passaggio 7"
+    },
+    {
       "id": "01EE7",
-      "ts": 1798297359,
-      "ora": "16:02",
+      "ts": 1798297451,
+      "ora": "16:04",
       "inizio_ts": 1798296841,
       "inizio": "15:54",
       "agente": "ml",
@@ -17,8 +29,8 @@
     },
     {
       "id": "C4BCE",
-      "ts": 1798297353,
-      "ora": "16:02",
+      "ts": 1798297422,
+      "ora": "16:03",
       "inizio_ts": 1798297077,
       "inizio": "15:57",
       "agente": "rv",
@@ -309,19 +321,19 @@
       "chiave": "sc",
       "nome": "Scrittore",
       "classe": "sc",
-      "ultima_ts": 1798296959
+      "ultima_ts": 1798297473
     },
     {
       "chiave": "ml",
       "nome": "Developer",
       "classe": "ml",
-      "ultima_ts": 1798297359
+      "ultima_ts": 1798297451
     },
     {
       "chiave": "rv",
       "nome": "Revisore",
       "classe": "rv",
-      "ultima_ts": 1798297353
+      "ultima_ts": 1798297422
     },
     {
       "chiave": "rt",
@@ -394,9 +406,9 @@
       "stadi": {
         "regia": "fatto",
         "stratega": "fatto",
-        "scrittore": "fatto",
+        "scrittore": "in-corso",
         "ml": "fatto",
-        "revisore": "in-corso",
+        "revisore": "fatto",
         "revisore-tecnico": "fatto",
         "designer": "fatto"
       }
