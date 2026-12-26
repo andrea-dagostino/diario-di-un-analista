@@ -1,25 +1,25 @@
 {
-  "generato": "2026-12-26T15:01:06+01:00",
+  "generato": "2026-12-26T15:02:33+01:00",
   "fuso": "Europe/Rome",
   "giorno": "sabato 26 dicembre",
   "eventi": [
     {
-      "ts": 1798293666,
-      "ora": "15:01",
-      "agente": "rt",
-      "agente_nome": "Revisore tecnico",
-      "classe": "rt",
-      "pezzo": "skill efficienti claude code",
-      "azione": "controllo tecnico, passaggio 2b"
-    },
-    {
-      "ts": 1798293665,
-      "ora": "15:01",
+      "ts": 1798293753,
+      "ora": "15:02",
       "agente": "s",
       "agente_nome": "Stratega",
       "classe": "s",
       "pezzo": "skill efficienti claude code",
       "azione": "checklist SEO, passaggio 3"
+    },
+    {
+      "ts": 1798293753,
+      "ora": "15:02",
+      "agente": "rt",
+      "agente_nome": "Revisore tecnico",
+      "classe": "rt",
+      "pezzo": "skill efficienti claude code",
+      "azione": "controllo tecnico, passaggio 2b"
     },
     {
       "ts": 1798293495,
@@ -60,7 +60,7 @@
       "chiave": "s",
       "nome": "Stratega",
       "classe": "s",
-      "ultima_ts": 1798293665
+      "ultima_ts": 1798293753
     },
     {
       "chiave": "sc",
@@ -84,7 +84,7 @@
       "chiave": "rt",
       "nome": "Revisore tecnico",
       "classe": "rt",
-      "ultima_ts": 1798293666
+      "ultima_ts": 1798293753
     },
     {
       "chiave": "d",
