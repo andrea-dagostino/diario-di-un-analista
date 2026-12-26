@@ -1,11 +1,14 @@
 {
-  "generato": "2026-12-26T15:40:33+01:00",
+  "generato": "2026-12-26T15:42:33+01:00",
   "fuso": "Europe/Rome",
   "giorno": "sabato 26 dicembre",
   "eventi": [
     {
-      "ts": 1798295982,
-      "ora": "15:39",
+      "id": "A3A9A",
+      "ts": 1798296104,
+      "ora": "15:41",
+      "inizio_ts": 1798295897,
+      "inizio": "15:38",
       "agente": "ml",
       "agente_nome": "Developer",
       "classe": "ml",
@@ -13,8 +16,11 @@
       "azione": "controllo del codice, passaggio 9"
     },
     {
+      "id": "89CDC",
       "ts": 1798295881,
       "ora": "15:38",
+      "inizio_ts": 1798295779,
+      "inizio": "15:36",
       "agente": "ml",
       "agente_nome": "Developer",
       "classe": "ml",
@@ -22,8 +28,11 @@
       "azione": "controllo del codice, passaggio 8"
     },
     {
+      "id": "A5794",
       "ts": 1798295338,
       "ora": "15:28",
+      "inizio_ts": 1798295245,
+      "inizio": "15:27",
       "agente": "r",
       "agente_nome": "Regia",
       "classe": "r",
@@ -31,8 +40,11 @@
       "azione": "coordinamento, passaggio 3"
     },
     {
+      "id": "6EA76",
       "ts": 1798295181,
       "ora": "15:26",
+      "inizio_ts": 1798295108,
+      "inizio": "15:25",
       "agente": "rt",
       "agente_nome": "Revisore tecnico",
       "classe": "rt",
@@ -40,8 +52,11 @@
       "azione": "conferma finale"
     },
     {
+      "id": "548CE",
       "ts": 1798295160,
       "ora": "15:26",
+      "inizio_ts": 1798295108,
+      "inizio": "15:25",
       "agente": "s",
       "agente_nome": "Stratega",
       "classe": "s",
@@ -49,8 +64,11 @@
       "azione": "conferma finale"
     },
     {
+      "id": "ED1FF",
       "ts": 1798295055,
       "ora": "15:24",
+      "inizio_ts": 1798294973,
+      "inizio": "15:22",
       "agente": "rv",
       "agente_nome": "Revisore",
       "classe": "rv",
@@ -58,8 +76,11 @@
       "azione": "sessione di lavoro"
     },
     {
+      "id": "13BD6",
       "ts": 1798294886,
       "ora": "15:21",
+      "inizio_ts": 1798294822,
+      "inizio": "15:20",
       "agente": "sc",
       "agente_nome": "Scrittore",
       "classe": "sc",
@@ -67,8 +88,11 @@
       "azione": "riscrittura, passaggio 5"
     },
     {
+      "id": "36FAD",
       "ts": 1798294757,
       "ora": "15:19",
+      "inizio_ts": 1798294656,
+      "inizio": "15:17",
       "agente": "ml",
       "agente_nome": "Developer",
       "classe": "ml",
@@ -76,8 +100,11 @@
       "azione": "controllo del codice, passaggio 7"
     },
     {
+      "id": "FC899",
       "ts": 1798294752,
       "ora": "15:19",
+      "inizio_ts": 1798294666,
+      "inizio": "15:17",
       "agente": "s",
       "agente_nome": "Stratega",
       "classe": "s",
@@ -85,8 +112,11 @@
       "azione": "checklist SEO, giro 2"
     },
     {
+      "id": "80D17",
       "ts": 1798294548,
       "ora": "15:15",
+      "inizio_ts": 1798294106,
+      "inizio": "15:08",
       "agente": "rv",
       "agente_nome": "Revisore",
       "classe": "rv",
@@ -94,8 +124,11 @@
       "azione": "revisione, passaggio 3"
     },
     {
+      "id": "6EDE6",
       "ts": 1798294091,
       "ora": "15:08",
+      "inizio_ts": 1798294035,
+      "inizio": "15:07",
       "agente": "rt",
       "agente_nome": "Revisore tecnico",
       "classe": "rt",
@@ -103,8 +136,11 @@
       "azione": "sessione di lavoro"
     },
     {
+      "id": "9DE77",
       "ts": 1798294001,
       "ora": "15:06",
+      "inizio_ts": 1798293945,
+      "inizio": "15:05",
       "agente": "ml",
       "agente_nome": "Developer",
       "classe": "ml",
@@ -112,8 +148,11 @@
       "azione": "controllo del codice, passaggio 6"
     },
     {
+      "id": "0D49C",
       "ts": 1798293981,
       "ora": "15:06",
+      "inizio_ts": 1798293599,
+      "inizio": "14:59",
       "agente": "rt",
       "agente_nome": "Revisore tecnico",
       "classe": "rt",
@@ -121,8 +160,11 @@
       "azione": "controllo tecnico, passaggio 2b"
     },
     {
+      "id": "AD48E",
       "ts": 1798293965,
       "ora": "15:06",
+      "inizio_ts": 1798293945,
+      "inizio": "15:05",
       "agente": "sc",
       "agente_nome": "Scrittore",
       "classe": "sc",
@@ -130,8 +172,11 @@
       "azione": "riscrittura, passaggio 4"
     },
     {
+      "id": "90391",
       "ts": 1798293764,
       "ora": "15:02",
+      "inizio_ts": 1798293607,
+      "inizio": "15:00",
       "agente": "s",
       "agente_nome": "Stratega",
       "classe": "s",
@@ -139,8 +184,11 @@
       "azione": "checklist SEO, passaggio 3"
     },
     {
+      "id": "7007D",
       "ts": 1798293495,
       "ora": "14:58",
+      "inizio_ts": 1798293357,
+      "inizio": "14:55",
       "agente": "sc",
       "agente_nome": "Scrittore",
       "classe": "sc",
@@ -148,8 +196,11 @@
       "azione": "riscrittura, passaggio 3"
     },
     {
+      "id": "D6CE6",
       "ts": 1798293300,
       "ora": "14:55",
+      "inizio_ts": 1798293208,
+      "inizio": "14:53",
       "agente": "ml",
       "agente_nome": "Developer",
       "classe": "ml",
@@ -157,8 +208,11 @@
       "azione": "controllo del codice, passaggio 5"
     },
     {
+      "id": "FCE2E",
       "ts": 1798293129,
       "ora": "14:52",
+      "inizio_ts": 1798292931,
+      "inizio": "14:48",
       "agente": "ml",
       "agente_nome": "Developer",
       "classe": "ml",
@@ -189,7 +243,7 @@
       "chiave": "ml",
       "nome": "Developer",
       "classe": "ml",
-      "ultima_ts": 1798295982
+      "ultima_ts": 1798296104
     },
     {
       "chiave": "rv",
