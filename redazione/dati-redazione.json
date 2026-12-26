@@ -1,8 +1,26 @@
 {
-  "generato": "2026-12-26T15:16:33+01:00",
+  "generato": "2026-12-26T15:18:33+01:00",
   "fuso": "Europe/Rome",
   "giorno": "sabato 26 dicembre",
   "eventi": [
+    {
+      "ts": 1798294713,
+      "ora": "15:18",
+      "agente": "s",
+      "agente_nome": "Stratega",
+      "classe": "s",
+      "pezzo": "skill efficienti claude code",
+      "azione": "checklist SEO, giro 2"
+    },
+    {
+      "ts": 1798294674,
+      "ora": "15:17",
+      "agente": "ml",
+      "agente_nome": "Developer",
+      "classe": "ml",
+      "pezzo": "skill efficienti claude code",
+      "azione": "controllo del codice, passaggio 7"
+    },
     {
       "ts": 1798294548,
       "ora": "15:15",
@@ -96,7 +114,7 @@
       "chiave": "s",
       "nome": "Stratega",
       "classe": "s",
-      "ultima_ts": 1798293764
+      "ultima_ts": 1798294713
     },
     {
       "chiave": "sc",
@@ -108,7 +126,7 @@
       "chiave": "ml",
       "nome": "Developer",
       "classe": "ml",
-      "ultima_ts": 1798294001
+      "ultima_ts": 1798294674
     },
     {
       "chiave": "rv",
@@ -186,9 +204,9 @@
       "gate": "via-libera",
       "stadi": {
         "regia": "fatto",
-        "stratega": "fatto",
+        "stratega": "in-corso",
         "scrittore": "fatto",
-        "ml": "fatto",
+        "ml": "in-corso",
         "revisore": "fatto",
         "revisore-tecnico": "fatto",
         "designer": "fatto"
