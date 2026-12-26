@@ -1,8 +1,44 @@
 {
-  "generato": "2026-12-26T18:11:07+01:00",
+  "generato": "2026-12-26T18:14:34+01:00",
   "fuso": "Europe/Rome",
   "giorno": "sabato 26 dicembre",
   "eventi": [
+    {
+      "id": "60785",
+      "ts": 1798305272,
+      "ora": "18:14",
+      "inizio_ts": 1798305198,
+      "inizio": "18:13",
+      "agente": "d",
+      "agente_nome": "Designer",
+      "classe": "d",
+      "pezzo": "graphrag python",
+      "azione": "copertina"
+    },
+    {
+      "id": "CE0D8",
+      "ts": 1798305258,
+      "ora": "18:14",
+      "inizio_ts": 1798305198,
+      "inizio": "18:13",
+      "agente": "s",
+      "agente_nome": "Stratega",
+      "classe": "s",
+      "pezzo": "graphrag python",
+      "azione": "sessione di lavoro"
+    },
+    {
+      "id": "11907",
+      "ts": 1798305252,
+      "ora": "18:14",
+      "inizio_ts": 1798305198,
+      "inizio": "18:13",
+      "agente": "sc",
+      "agente_nome": "Scrittore",
+      "classe": "sc",
+      "pezzo": "graphrag python",
+      "azione": "stesura"
+    },
     {
       "id": "58B2C",
       "ts": 1798305034,
@@ -663,13 +699,13 @@
       "chiave": "s",
       "nome": "Stratega",
       "classe": "s",
-      "ultima_ts": 1798300391
+      "ultima_ts": 1798305258
     },
     {
       "chiave": "sc",
       "nome": "Scrittore",
       "classe": "sc",
-      "ultima_ts": 1798304609
+      "ultima_ts": 1798305252
     },
     {
       "chiave": "ml",
@@ -693,7 +729,7 @@
       "chiave": "d",
       "nome": "Designer",
       "classe": "d",
-      "ultima_ts": null
+      "ultima_ts": 1798305272
     }
   ],
   "pezzi": [
@@ -769,12 +805,12 @@
       "gate": "in-attesa",
       "stadi": {
         "regia": "fatto",
-        "stratega": "fatto",
-        "scrittore": "da-fare",
+        "stratega": "in-corso",
+        "scrittore": "in-corso",
         "ml": "fatto",
         "revisore": "da-fare",
         "revisore-tecnico": "fatto",
-        "designer": "da-fare"
+        "designer": "in-corso"
       }
     }
   ],
