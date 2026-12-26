@@ -1,11 +1,23 @@
 {
-  "generato": "2026-12-26T15:49:06+01:00",
+  "generato": "2026-12-26T15:50:34+01:00",
   "fuso": "Europe/Rome",
   "giorno": "sabato 26 dicembre",
   "eventi": [
     {
+      "id": "4ADA0",
+      "ts": 1798296633,
+      "ora": "15:50",
+      "inizio_ts": 1798296626,
+      "inizio": "15:50",
+      "agente": "rt",
+      "agente_nome": "Revisore tecnico",
+      "classe": "rt",
+      "pezzo": "skill efficienti claude code",
+      "azione": "controllo tecnico, passaggio 3"
+    },
+    {
       "id": "A3A9A",
-      "ts": 1798296543,
+      "ts": 1798296588,
       "ora": "15:49",
       "inizio_ts": 1798295897,
       "inizio": "15:38",
@@ -243,7 +255,7 @@
       "chiave": "ml",
       "nome": "Developer",
       "classe": "ml",
-      "ultima_ts": 1798296543
+      "ultima_ts": 1798296588
     },
     {
       "chiave": "rv",
@@ -255,7 +267,7 @@
       "chiave": "rt",
       "nome": "Revisore tecnico",
       "classe": "rt",
-      "ultima_ts": 1798295181
+      "ultima_ts": 1798296633
     },
     {
       "chiave": "d",
@@ -323,10 +335,26 @@
         "regia": "fatto",
         "stratega": "fatto",
         "scrittore": "fatto",
-        "ml": "in-corso",
+        "ml": "fatto",
         "revisore": "fatto",
-        "revisore-tecnico": "fatto",
+        "revisore-tecnico": "in-corso",
         "designer": "fatto"
+      }
+    },
+    {
+      "id": "graphrag-python",
+      "data": "mar 23 feb 2027",
+      "titolo": "GraphRAG in Python",
+      "stato": "Da fare",
+      "gate": "in-attesa",
+      "stadi": {
+        "regia": "in-corso",
+        "stratega": "da-fare",
+        "scrittore": "da-fare",
+        "ml": "da-fare",
+        "revisore": "da-fare",
+        "revisore-tecnico": "da-fare",
+        "designer": "da-fare"
       }
     }
   ],
