@@ -1,8 +1,32 @@
 {
-  "generato": "2026-12-26T20:47:35+01:00",
+  "generato": "2026-12-26T20:48:09+01:00",
   "fuso": "Europe/Rome",
   "giorno": "sabato 26 dicembre",
   "eventi": [
+    {
+      "id": "44A2E",
+      "ts": 1798314488,
+      "ora": "20:48",
+      "inizio_ts": 1798314469,
+      "inizio": "20:47",
+      "agente": "s",
+      "agente_nome": "Stratega",
+      "classe": "s",
+      "pezzo": "graphrag python",
+      "azione": "checklist SEO, v5"
+    },
+    {
+      "id": "01702",
+      "ts": 1798314488,
+      "ora": "20:48",
+      "inizio_ts": 1798314469,
+      "inizio": "20:47",
+      "agente": "sc",
+      "agente_nome": "Scrittore",
+      "classe": "sc",
+      "pezzo": "graphrag python",
+      "azione": "sessione di lavoro"
+    },
     {
       "id": "81486",
       "ts": 1798314443,
@@ -879,13 +903,13 @@
       "chiave": "s",
       "nome": "Stratega",
       "classe": "s",
-      "ultima_ts": 1798314235
+      "ultima_ts": 1798314488
     },
     {
       "chiave": "sc",
       "nome": "Scrittore",
       "classe": "sc",
-      "ultima_ts": 1798314289
+      "ultima_ts": 1798314488
     },
     {
       "chiave": "ml",
@@ -985,7 +1009,7 @@
       "gate": "in-attesa",
       "stadi": {
         "regia": "fatto",
-        "stratega": "fatto",
+        "stratega": "in-corso",
         "scrittore": "fatto",
         "ml": "fatto",
         "revisore": "fatto",
