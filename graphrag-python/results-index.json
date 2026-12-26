@@ -14,7 +14,12 @@
     "text_units": 417,
     "tokens_in_units": 289351,
     "max_doc_tokens": 3006,
-    "docs_over_one_unit": 43
+    "docs_over_one_unit": 43,
+    "units_per_doc": {
+      "1": 329,
+      "2": 41,
+      "3": 2
+    }
   },
   "index_entities": 8821,
   "index_relationships": 14714,
