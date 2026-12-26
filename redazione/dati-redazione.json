@@ -1,8 +1,32 @@
 {
-  "generato": "2026-12-26T18:00:34+01:00",
+  "generato": "2026-12-26T18:04:34+01:00",
   "fuso": "Europe/Rome",
   "giorno": "sabato 26 dicembre",
   "eventi": [
+    {
+      "id": "4B3A3",
+      "ts": 1798304673,
+      "ora": "18:04",
+      "inizio_ts": 1798304636,
+      "inizio": "18:03",
+      "agente": "rv",
+      "agente_nome": "Revisore",
+      "classe": "rv",
+      "pezzo": "skill efficienti claude code",
+      "azione": "sessione di lavoro"
+    },
+    {
+      "id": "D8F95",
+      "ts": 1798304609,
+      "ora": "18:03",
+      "inizio_ts": 1798304595,
+      "inizio": "18:03",
+      "agente": "sc",
+      "agente_nome": "Scrittore",
+      "classe": "sc",
+      "pezzo": "skill efficienti claude code",
+      "azione": "correzione"
+    },
     {
       "id": "34264",
       "ts": 1798304426,
@@ -633,7 +657,7 @@
       "chiave": "sc",
       "nome": "Scrittore",
       "classe": "sc",
-      "ultima_ts": 1798304426
+      "ultima_ts": 1798304609
     },
     {
       "chiave": "ml",
@@ -645,7 +669,7 @@
       "chiave": "rv",
       "nome": "Revisore",
       "classe": "rv",
-      "ultima_ts": 1798300327
+      "ultima_ts": 1798304673
     },
     {
       "chiave": "rt",
@@ -720,7 +744,7 @@
         "stratega": "fatto",
         "scrittore": "fatto",
         "ml": "fatto",
-        "revisore": "fatto",
+        "revisore": "in-corso",
         "revisore-tecnico": "fatto",
         "designer": "fatto"
       }
@@ -737,7 +761,7 @@
         "scrittore": "da-fare",
         "ml": "fatto",
         "revisore": "da-fare",
-        "revisore-tecnico": "in-corso",
+        "revisore-tecnico": "fatto",
         "designer": "da-fare"
       }
     }
