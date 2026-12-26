@@ -1,8 +1,20 @@
 {
-  "generato": "2026-12-26T16:50:34+01:00",
+  "generato": "2026-12-26T16:51:07+01:00",
   "fuso": "Europe/Rome",
   "giorno": "sabato 26 dicembre",
   "eventi": [
+    {
+      "id": "9088F",
+      "ts": 1798300264,
+      "ora": "16:51",
+      "inizio_ts": null,
+      "inizio": null,
+      "agente": "rv",
+      "agente_nome": "Revisore",
+      "classe": "rv",
+      "pezzo": "skill efficienti claude code",
+      "azione": "sessione di lavoro"
+    },
     {
       "id": "C74BC",
       "ts": 1798300233,
@@ -513,7 +525,7 @@
       "chiave": "rv",
       "nome": "Revisore",
       "classe": "rv",
-      "ultima_ts": 1798299450
+      "ultima_ts": 1798300264
     },
     {
       "chiave": "rt",
@@ -586,9 +598,9 @@
       "stadi": {
         "regia": "fatto",
         "stratega": "fatto",
-        "scrittore": "in-corso",
+        "scrittore": "fatto",
         "ml": "fatto",
-        "revisore": "fatto",
+        "revisore": "in-corso",
         "revisore-tecnico": "fatto",
         "designer": "fatto"
       }
