@@ -1,11 +1,20 @@
 {
-  "generato": "2026-12-26T15:37:06+01:00",
+  "generato": "2026-12-26T15:38:33+01:00",
   "fuso": "Europe/Rome",
   "giorno": "sabato 26 dicembre",
   "eventi": [
     {
-      "ts": 1798295824,
-      "ora": "15:37",
+      "ts": 1798295909,
+      "ora": "15:38",
+      "agente": "ml",
+      "agente_nome": "Developer",
+      "classe": "ml",
+      "pezzo": "skill efficienti claude code",
+      "azione": "controllo del codice, passaggio 9"
+    },
+    {
+      "ts": 1798295881,
+      "ora": "15:38",
       "agente": "ml",
       "agente_nome": "Developer",
       "classe": "ml",
@@ -180,7 +189,7 @@
       "chiave": "ml",
       "nome": "Developer",
       "classe": "ml",
-      "ultima_ts": 1798295824
+      "ultima_ts": 1798295909
     },
     {
       "chiave": "rv",
