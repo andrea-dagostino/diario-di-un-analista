@@ -1,11 +1,11 @@
 {
-  "generato": "2026-12-26T18:23:27+01:00",
+  "generato": "2026-12-26T18:23:35+01:00",
   "fuso": "Europe/Rome",
   "giorno": "sabato 26 dicembre",
   "eventi": [
     {
       "id": "11907",
-      "ts": 1798305807,
+      "ts": 1798305814,
       "ora": "18:23",
       "inizio_ts": 1798305198,
       "inizio": "18:13",
@@ -729,7 +729,7 @@
       "chiave": "sc",
       "nome": "Scrittore",
       "classe": "sc",
-      "ultima_ts": 1798305807
+      "ultima_ts": 1798305814
     },
     {
       "chiave": "ml",
