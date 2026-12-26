@@ -1,12 +1,12 @@
 {
-  "generato": "2026-12-26T15:58:33+01:00",
+  "generato": "2026-12-26T15:59:06+01:00",
   "fuso": "Europe/Rome",
   "giorno": "sabato 26 dicembre",
   "eventi": [
     {
       "id": "C4BCE",
-      "ts": 1798297113,
-      "ora": "15:58",
+      "ts": 1798297146,
+      "ora": "15:59",
       "inizio_ts": 1798297077,
       "inizio": "15:57",
       "agente": "rv",
@@ -321,7 +321,7 @@
       "chiave": "rv",
       "nome": "Revisore",
       "classe": "rv",
-      "ultima_ts": 1798297113
+      "ultima_ts": 1798297146
     },
     {
       "chiave": "rt",
