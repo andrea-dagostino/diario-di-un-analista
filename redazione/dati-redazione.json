@@ -1,12 +1,12 @@
 {
-  "generato": "2026-12-27T02:00:51+01:00",
+  "generato": "2026-12-27T02:02:17+01:00",
   "fuso": "Europe/Rome",
   "giorno": "domenica 27 dicembre",
   "eventi": [
     {
       "id": "A1433",
-      "ts": 1798333251,
-      "ora": "02:00",
+      "ts": 1798333337,
+      "ora": "02:02",
       "inizio_ts": 1798333220,
       "inizio": "02:00",
       "agente": "rv",
@@ -141,7 +141,7 @@
       "chiave": "rv",
       "nome": "Revisore",
       "classe": "rv",
-      "ultima_ts": 1798333251
+      "ultima_ts": 1798333337
     },
     {
       "chiave": "rt",
