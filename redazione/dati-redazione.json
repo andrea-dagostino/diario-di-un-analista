@@ -1,17 +1,53 @@
 {
-  "generato": "2026-12-27T02:10:51+01:00",
+  "generato": "2026-12-27T02:12:17+01:00",
   "fuso": "Europe/Rome",
   "giorno": "domenica 27 dicembre",
   "eventi": [
     {
+      "id": "18A5F",
+      "ts": 1798333937,
+      "ora": "02:12",
+      "inizio_ts": 1798333883,
+      "inizio": "02:11",
+      "agente": "rt",
+      "agente_nome": "Revisore tecnico",
+      "classe": "rt",
+      "pezzo": "Dati sintetici · Ollama",
+      "azione": "conferma tecnica"
+    },
+    {
+      "id": "B7419",
+      "ts": 1798333906,
+      "ora": "02:11",
+      "inizio_ts": 1798333887,
+      "inizio": "02:11",
+      "agente": "s",
+      "agente_nome": "Stratega",
+      "classe": "s",
+      "pezzo": "Dati sintetici · Ollama",
+      "azione": "sessione di lavoro"
+    },
+    {
       "id": "A29C5",
-      "ts": 1798333851,
-      "ora": "02:10",
+      "ts": 1798333883,
+      "ora": "02:11",
       "inizio_ts": 1798333829,
       "inizio": "02:10",
       "agente": "s",
       "agente_nome": "Stratega",
       "classe": "s",
+      "pezzo": "Dati sintetici · Ollama",
+      "azione": "sessione di lavoro"
+    },
+    {
+      "id": "120B6",
+      "ts": 1798333875,
+      "ora": "02:11",
+      "inizio_ts": 1798333861,
+      "inizio": "02:11",
+      "agente": "rv",
+      "agente_nome": "Revisore",
+      "classe": "rv",
       "pezzo": "Dati sintetici · Ollama",
       "azione": "sessione di lavoro"
     },
@@ -171,7 +207,7 @@
       "chiave": "s",
       "nome": "Stratega",
       "classe": "s",
-      "ultima_ts": 1798333851
+      "ultima_ts": 1798333906
     },
     {
       "chiave": "sc",
@@ -189,13 +225,13 @@
       "chiave": "rv",
       "nome": "Revisore",
       "classe": "rv",
-      "ultima_ts": 1798333823
+      "ultima_ts": 1798333875
     },
     {
       "chiave": "rt",
       "nome": "Revisore tecnico",
       "classe": "rt",
-      "ultima_ts": 1798332734
+      "ultima_ts": 1798333937
     },
     {
       "chiave": "d",
@@ -293,11 +329,11 @@
       "gate": "in-attesa",
       "stadi": {
         "regia": "fatto",
-        "stratega": "in-corso",
+        "stratega": "fatto",
         "scrittore": "fatto",
         "ml": "fatto",
         "revisore": "fatto",
-        "revisore-tecnico": "fatto",
+        "revisore-tecnico": "in-corso",
         "designer": "fatto"
       }
     }
