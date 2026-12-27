@@ -1,11 +1,11 @@
 {
-  "generato": "2026-12-27T01:34:17+01:00",
+  "generato": "2026-12-27T01:34:51+01:00",
   "fuso": "Europe/Rome",
   "giorno": "domenica 27 dicembre",
   "eventi": [
     {
       "id": "70552",
-      "ts": 1798331656,
+      "ts": 1798331691,
       "ora": "01:34",
       "inizio_ts": 1798331260,
       "inizio": "01:27",
@@ -63,7 +63,7 @@
       "chiave": "rt",
       "nome": "Revisore tecnico",
       "classe": "rt",
-      "ultima_ts": 1798331656
+      "ultima_ts": 1798331691
     },
     {
       "chiave": "d",
