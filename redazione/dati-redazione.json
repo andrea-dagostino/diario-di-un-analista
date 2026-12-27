@@ -1,8 +1,20 @@
 {
-  "generato": "2026-12-27T01:50:17+01:00",
+  "generato": "2026-12-27T01:50:51+01:00",
   "fuso": "Europe/Rome",
   "giorno": "domenica 27 dicembre",
   "eventi": [
+    {
+      "id": "61CEC",
+      "ts": 1798332651,
+      "ora": "01:50",
+      "inizio_ts": 1798332632,
+      "inizio": "01:50",
+      "agente": "rt",
+      "agente_nome": "Revisore tecnico",
+      "classe": "rt",
+      "pezzo": "Dati sintetici · Ollama",
+      "azione": "controllo tecnico, passaggio 2"
+    },
     {
       "id": "55146",
       "ts": 1798332535,
@@ -99,7 +111,7 @@
       "chiave": "rt",
       "nome": "Revisore tecnico",
       "classe": "rt",
-      "ultima_ts": 1798331856
+      "ultima_ts": 1798332651
     },
     {
       "chiave": "d",
@@ -201,7 +213,7 @@
         "scrittore": "fatto",
         "ml": "fatto",
         "revisore": "fatto",
-        "revisore-tecnico": "fatto",
+        "revisore-tecnico": "in-corso",
         "designer": "fatto"
       }
     }
