@@ -1,24 +1,12 @@
 {
-  "generato": "2026-12-27T01:30:54+01:00",
+  "generato": "2026-12-27T01:32:17+01:00",
   "fuso": "Europe/Rome",
   "giorno": "domenica 27 dicembre",
   "eventi": [
     {
-      "id": "158AB",
-      "ts": 1798331454,
-      "ora": "01:30",
-      "inizio_ts": 1798331260,
-      "inizio": "01:27",
-      "agente": "rv",
-      "agente_nome": "Revisore",
-      "classe": "rv",
-      "pezzo": "Dati sintetici · Ollama",
-      "azione": "revisione, passaggio 11"
-    },
-    {
       "id": "70552",
-      "ts": 1798331374,
-      "ora": "01:29",
+      "ts": 1798331537,
+      "ora": "01:32",
       "inizio_ts": 1798331260,
       "inizio": "01:27",
       "agente": "rt",
@@ -26,6 +14,18 @@
       "classe": "rt",
       "pezzo": "Dati sintetici · Ollama",
       "azione": "controllo tecnico, passaggio 1"
+    },
+    {
+      "id": "158AB",
+      "ts": 1798331537,
+      "ora": "01:32",
+      "inizio_ts": 1798331260,
+      "inizio": "01:27",
+      "agente": "rv",
+      "agente_nome": "Revisore",
+      "classe": "rv",
+      "pezzo": "Dati sintetici · Ollama",
+      "azione": "revisione, passaggio 11"
     }
   ],
   "bot": [
@@ -57,13 +57,13 @@
       "chiave": "rv",
       "nome": "Revisore",
       "classe": "rv",
-      "ultima_ts": 1798331454
+      "ultima_ts": 1798331537
     },
     {
       "chiave": "rt",
       "nome": "Revisore tecnico",
       "classe": "rt",
-      "ultima_ts": 1798331374
+      "ultima_ts": 1798331537
     },
     {
       "chiave": "d",
