@@ -1,8 +1,32 @@
 {
-  "generato": "2026-12-27T01:40:17+01:00",
+  "generato": "2026-12-27T01:42:17+01:00",
   "fuso": "Europe/Rome",
   "giorno": "domenica 27 dicembre",
   "eventi": [
+    {
+      "id": "55146",
+      "ts": 1798332137,
+      "ora": "01:42",
+      "inizio_ts": 1798332098,
+      "inizio": "01:41",
+      "agente": "ml",
+      "agente_nome": "Developer",
+      "classe": "ml",
+      "pezzo": "Dati sintetici · Ollama",
+      "azione": "correzione"
+    },
+    {
+      "id": "A8A0E",
+      "ts": 1798332137,
+      "ora": "01:42",
+      "inizio_ts": 1798332098,
+      "inizio": "01:41",
+      "agente": "d",
+      "agente_nome": "Designer",
+      "classe": "d",
+      "pezzo": "Dati sintetici · Ollama",
+      "azione": "sessione di lavoro"
+    },
     {
       "id": "48AD5",
       "ts": 1798331939,
@@ -63,7 +87,7 @@
       "chiave": "ml",
       "nome": "Developer",
       "classe": "ml",
-      "ultima_ts": null
+      "ultima_ts": 1798332137
     },
     {
       "chiave": "rv",
@@ -81,7 +105,7 @@
       "chiave": "d",
       "nome": "Designer",
       "classe": "d",
-      "ultima_ts": null
+      "ultima_ts": 1798332137
     }
   ],
   "pezzi": [
@@ -175,10 +199,10 @@
         "regia": "fatto",
         "stratega": "fatto",
         "scrittore": "fatto",
-        "ml": "fatto",
+        "ml": "in-corso",
         "revisore": "fatto",
         "revisore-tecnico": "fatto",
-        "designer": "da-fare"
+        "designer": "in-corso"
       }
     }
   ],
