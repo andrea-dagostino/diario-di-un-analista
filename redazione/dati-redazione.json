@@ -1,12 +1,24 @@
 {
-  "generato": "2026-12-27T02:20:51+01:00",
+  "generato": "2026-12-27T02:22:17+01:00",
   "fuso": "Europe/Rome",
   "giorno": "domenica 27 dicembre",
   "eventi": [
     {
+      "id": "88861",
+      "ts": 1798334537,
+      "ora": "02:22",
+      "inizio_ts": 1798334502,
+      "inizio": "02:21",
+      "agente": "sc",
+      "agente_nome": "Scrittore",
+      "classe": "sc",
+      "pezzo": "Dati sintetici · Ollama",
+      "azione": "sessione di lavoro"
+    },
+    {
       "id": "8EB8A",
-      "ts": 1798334451,
-      "ora": "02:20",
+      "ts": 1798334492,
+      "ora": "02:21",
       "inizio_ts": 1798334420,
       "inizio": "02:20",
       "agente": "rv",
@@ -285,7 +297,7 @@
       "chiave": "sc",
       "nome": "Scrittore",
       "classe": "sc",
-      "ultima_ts": 1798334403
+      "ultima_ts": 1798334537
     },
     {
       "chiave": "ml",
@@ -297,7 +309,7 @@
       "chiave": "rv",
       "nome": "Revisore",
       "classe": "rv",
-      "ultima_ts": 1798334451
+      "ultima_ts": 1798334492
     },
     {
       "chiave": "rt",
@@ -402,9 +414,9 @@
       "stadi": {
         "regia": "fatto",
         "stratega": "fatto",
-        "scrittore": "fatto",
+        "scrittore": "in-corso",
         "ml": "fatto",
-        "revisore": "in-corso",
+        "revisore": "fatto",
         "revisore-tecnico": "fatto",
         "designer": "fatto"
       }
