@@ -1,8 +1,33 @@
 {
-  "generato": "2026-12-27T00:18:17+01:00",
+  "generato": "2026-12-27T01:28:17+01:00",
   "fuso": "Europe/Rome",
   "giorno": "domenica 27 dicembre",
-  "eventi": [],
+  "eventi": [
+    {
+      "id": "70552",
+      "ts": 1798331297,
+      "ora": "01:28",
+      "inizio_ts": 1798331260,
+      "inizio": "01:27",
+      "agente": "rt",
+      "agente_nome": "Revisore tecnico",
+      "classe": "rt",
+      "pezzo": "Dati sintetici · Ollama",
+      "azione": "controllo tecnico, passaggio 1"
+    },
+    {
+      "id": "158AB",
+      "ts": 1798331297,
+      "ora": "01:28",
+      "inizio_ts": 1798331260,
+      "inizio": "01:27",
+      "agente": "rv",
+      "agente_nome": "Revisore",
+      "classe": "rv",
+      "pezzo": "Dati sintetici · Ollama",
+      "azione": "revisione, passaggio 11"
+    }
+  ],
   "bot": [
     {
       "chiave": "r",
@@ -32,13 +57,13 @@
       "chiave": "rv",
       "nome": "Revisore",
       "classe": "rv",
-      "ultima_ts": null
+      "ultima_ts": 1798331297
     },
     {
       "chiave": "rt",
       "nome": "Revisore tecnico",
       "classe": "rt",
-      "ultima_ts": null
+      "ultima_ts": 1798331297
     },
     {
       "chiave": "d",
@@ -126,6 +151,22 @@
         "revisore": "fatto",
         "revisore-tecnico": "fatto",
         "designer": "fatto"
+      }
+    },
+    {
+      "id": "generazione-dati-sintetici-ollama",
+      "data": "lun 21 dic 2026",
+      "titolo": "Generazione dati sintetici con Ollama via server MCP",
+      "stato": "Uscito",
+      "gate": "in-attesa",
+      "stadi": {
+        "regia": "fatto",
+        "stratega": "fatto",
+        "scrittore": "fatto",
+        "ml": "fatto",
+        "revisore": "in-corso",
+        "revisore-tecnico": "in-corso",
+        "designer": "da-fare"
       }
     }
   ],
