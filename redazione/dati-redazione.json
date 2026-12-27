@@ -1,8 +1,20 @@
 {
-  "generato": "2026-12-27T02:00:17+01:00",
+  "generato": "2026-12-27T02:00:51+01:00",
   "fuso": "Europe/Rome",
   "giorno": "domenica 27 dicembre",
   "eventi": [
+    {
+      "id": "A1433",
+      "ts": 1798333251,
+      "ora": "02:00",
+      "inizio_ts": 1798333220,
+      "inizio": "02:00",
+      "agente": "rv",
+      "agente_nome": "Revisore",
+      "classe": "rv",
+      "pezzo": "Dati sintetici · Ollama",
+      "azione": "revisione, passaggio 12"
+    },
     {
       "id": "735E0",
       "ts": 1798333192,
@@ -129,7 +141,7 @@
       "chiave": "rv",
       "nome": "Revisore",
       "classe": "rv",
-      "ultima_ts": 1798331939
+      "ultima_ts": 1798333251
     },
     {
       "chiave": "rt",
@@ -236,7 +248,7 @@
         "stratega": "fatto",
         "scrittore": "fatto",
         "ml": "fatto",
-        "revisore": "fatto",
+        "revisore": "in-corso",
         "revisore-tecnico": "fatto",
         "designer": "fatto"
       }
