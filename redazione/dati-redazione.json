@@ -1,8 +1,20 @@
 {
-  "generato": "2026-12-27T01:58:17+01:00",
+  "generato": "2026-12-27T01:58:51+01:00",
   "fuso": "Europe/Rome",
   "giorno": "domenica 27 dicembre",
   "eventi": [
+    {
+      "id": "735E0",
+      "ts": 1798333131,
+      "ora": "01:58",
+      "inizio_ts": 1798333117,
+      "inizio": "01:58",
+      "agente": "s",
+      "agente_nome": "Stratega",
+      "classe": "s",
+      "pezzo": "Dati sintetici · Ollama",
+      "azione": "checklist SEO, v12"
+    },
     {
       "id": "C9A7F",
       "ts": 1798333055,
@@ -99,7 +111,7 @@
       "chiave": "s",
       "nome": "Stratega",
       "classe": "s",
-      "ultima_ts": null
+      "ultima_ts": 1798333131
     },
     {
       "chiave": "sc",
@@ -221,7 +233,7 @@
       "gate": "in-attesa",
       "stadi": {
         "regia": "fatto",
-        "stratega": "fatto",
+        "stratega": "in-corso",
         "scrittore": "fatto",
         "ml": "fatto",
         "revisore": "fatto",
