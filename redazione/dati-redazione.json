@@ -1,12 +1,12 @@
 {
-  "generato": "2026-12-27T02:16:50+01:00",
+  "generato": "2026-12-27T02:18:17+01:00",
   "fuso": "Europe/Rome",
   "giorno": "domenica 27 dicembre",
   "eventi": [
     {
       "id": "F7CC5",
-      "ts": 1798334210,
-      "ora": "02:16",
+      "ts": 1798334262,
+      "ora": "02:17",
       "inizio_ts": 1798334190,
       "inizio": "02:16",
       "agente": "sc",
@@ -261,7 +261,7 @@
       "chiave": "sc",
       "nome": "Scrittore",
       "classe": "sc",
-      "ultima_ts": 1798334210
+      "ultima_ts": 1798334262
     },
     {
       "chiave": "ml",
@@ -378,7 +378,7 @@
       "stadi": {
         "regia": "fatto",
         "stratega": "fatto",
-        "scrittore": "in-corso",
+        "scrittore": "fatto",
         "ml": "fatto",
         "revisore": "fatto",
         "revisore-tecnico": "fatto",
