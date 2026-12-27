@@ -1,5 +1,5 @@
 {
-  "generato": "2026-12-27T02:24:17+01:00",
+  "generato": "2026-12-27T10:00:22+01:00",
   "fuso": "Europe/Rome",
   "giorno": "domenica 27 dicembre",
   "eventi": [
@@ -357,7 +357,7 @@
       "id": "algoritmi-e-strutture-dati-per-la-data-science-in-python-parte-2",
       "data": "dom 27 dic 2026",
       "titolo": "Algoritmi e strutture dati per la data science in Python · Parte 2",
-      "stato": "In uscita",
+      "stato": "Uscito",
       "gate": "via-libera",
       "stadi": {
         "regia": "fatto",
@@ -451,7 +451,7 @@
       "mese": "Dicembre 2026",
       "quando": "27 dic",
       "titolo": "Algoritmi e strutture dati · Parte 2",
-      "stato": "In uscita"
+      "stato": "Uscito"
     },
     {
       "mese": "Gennaio 2027",
