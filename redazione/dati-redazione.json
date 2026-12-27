@@ -1,12 +1,12 @@
 {
-  "generato": "2026-12-28T00:54:46+01:00",
+  "generato": "2026-12-28T00:56:12+01:00",
   "fuso": "Europe/Rome",
   "giorno": "lunedì 28 dicembre",
   "eventi": [
     {
       "id": "FEA29",
-      "ts": 1798415686,
-      "ora": "00:54",
+      "ts": 1798415769,
+      "ora": "00:56",
       "inizio_ts": 1798415642,
       "inizio": "00:54",
       "agente": "ml",
@@ -75,7 +75,7 @@
       "chiave": "ml",
       "nome": "Developer",
       "classe": "ml",
-      "ultima_ts": 1798415686
+      "ultima_ts": 1798415769
     },
     {
       "chiave": "rv",
