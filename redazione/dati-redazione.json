@@ -1,11 +1,11 @@
 {
-  "generato": "2026-12-27T01:42:17+01:00",
+  "generato": "2026-12-27T01:42:51+01:00",
   "fuso": "Europe/Rome",
   "giorno": "domenica 27 dicembre",
   "eventi": [
     {
       "id": "55146",
-      "ts": 1798332137,
+      "ts": 1798332171,
       "ora": "01:42",
       "inizio_ts": 1798332098,
       "inizio": "01:41",
@@ -17,7 +17,7 @@
     },
     {
       "id": "A8A0E",
-      "ts": 1798332137,
+      "ts": 1798332167,
       "ora": "01:42",
       "inizio_ts": 1798332098,
       "inizio": "01:41",
@@ -87,7 +87,7 @@
       "chiave": "ml",
       "nome": "Developer",
       "classe": "ml",
-      "ultima_ts": 1798332137
+      "ultima_ts": 1798332171
     },
     {
       "chiave": "rv",
@@ -105,7 +105,7 @@
       "chiave": "d",
       "nome": "Designer",
       "classe": "d",
-      "ultima_ts": 1798332137
+      "ultima_ts": 1798332167
     }
   ],
   "pezzi": [
