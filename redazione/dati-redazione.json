@@ -1,8 +1,20 @@
 {
-  "generato": "2026-12-28T00:50:12+01:00",
+  "generato": "2026-12-28T00:54:12+01:00",
   "fuso": "Europe/Rome",
   "giorno": "lunedì 28 dicembre",
   "eventi": [
+    {
+      "id": "FEA29",
+      "ts": 1798415647,
+      "ora": "00:54",
+      "inizio_ts": 1798415642,
+      "inizio": "00:54",
+      "agente": "ml",
+      "agente_nome": "Developer",
+      "classe": "ml",
+      "pezzo": "Algoritmi · Parte 2",
+      "azione": "sessione di lavoro"
+    },
     {
       "id": "9835C",
       "ts": 1798415356,
@@ -63,7 +75,7 @@
       "chiave": "ml",
       "nome": "Developer",
       "classe": "ml",
-      "ultima_ts": 1798415356
+      "ultima_ts": 1798415647
     },
     {
       "chiave": "rv",
