@@ -1,11 +1,11 @@
 {
-  "generato": "2026-12-27T01:32:17+01:00",
+  "generato": "2026-12-27T01:32:51+01:00",
   "fuso": "Europe/Rome",
   "giorno": "domenica 27 dicembre",
   "eventi": [
     {
       "id": "70552",
-      "ts": 1798331537,
+      "ts": 1798331571,
       "ora": "01:32",
       "inizio_ts": 1798331260,
       "inizio": "01:27",
@@ -17,7 +17,7 @@
     },
     {
       "id": "158AB",
-      "ts": 1798331537,
+      "ts": 1798331550,
       "ora": "01:32",
       "inizio_ts": 1798331260,
       "inizio": "01:27",
@@ -57,13 +57,13 @@
       "chiave": "rv",
       "nome": "Revisore",
       "classe": "rv",
-      "ultima_ts": 1798331537
+      "ultima_ts": 1798331550
     },
     {
       "chiave": "rt",
       "nome": "Revisore tecnico",
       "classe": "rt",
-      "ultima_ts": 1798331537
+      "ultima_ts": 1798331571
     },
     {
       "chiave": "d",
