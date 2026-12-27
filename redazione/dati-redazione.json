@@ -1,12 +1,12 @@
 {
-  "generato": "2026-12-27T01:58:51+01:00",
+  "generato": "2026-12-27T02:00:17+01:00",
   "fuso": "Europe/Rome",
   "giorno": "domenica 27 dicembre",
   "eventi": [
     {
       "id": "735E0",
-      "ts": 1798333131,
-      "ora": "01:58",
+      "ts": 1798333192,
+      "ora": "01:59",
       "inizio_ts": 1798333117,
       "inizio": "01:58",
       "agente": "s",
@@ -111,7 +111,7 @@
       "chiave": "s",
       "nome": "Stratega",
       "classe": "s",
-      "ultima_ts": 1798333131
+      "ultima_ts": 1798333192
     },
     {
       "chiave": "sc",
@@ -233,7 +233,7 @@
       "gate": "in-attesa",
       "stadi": {
         "regia": "fatto",
-        "stratega": "in-corso",
+        "stratega": "fatto",
         "scrittore": "fatto",
         "ml": "fatto",
         "revisore": "fatto",
