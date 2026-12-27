@@ -1,11 +1,23 @@
 {
-  "generato": "2026-12-28T00:46:12+01:00",
+  "generato": "2026-12-28T00:46:46+01:00",
   "fuso": "Europe/Rome",
   "giorno": "lunedì 28 dicembre",
   "eventi": [
     {
+      "id": "3ED4D",
+      "ts": 1798415204,
+      "ora": "00:46",
+      "inizio_ts": 1798415187,
+      "inizio": "00:46",
+      "agente": "ml",
+      "agente_nome": "Developer",
+      "classe": "ml",
+      "pezzo": "Algoritmi · Parte 2",
+      "azione": "sessione di lavoro"
+    },
+    {
       "id": "9835C",
-      "ts": 1798415172,
+      "ts": 1798415186,
       "ora": "00:46",
       "inizio_ts": 1798415115,
       "inizio": "00:45",
@@ -51,7 +63,7 @@
       "chiave": "ml",
       "nome": "Developer",
       "classe": "ml",
-      "ultima_ts": 1798415172
+      "ultima_ts": 1798415204
     },
     {
       "chiave": "rv",
