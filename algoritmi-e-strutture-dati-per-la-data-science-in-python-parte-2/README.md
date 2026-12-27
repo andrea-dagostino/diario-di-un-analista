@@ -8,7 +8,7 @@ Ricorsione, tabelle hash e grafi in Python, con codice eseguito e tempi misurati
 
 ## File
 
-- `notebook.ipynb` — il notebook (38 celle, 21 di codice, più la cella finale di markdown con le soluzioni degli esercizi), solo libreria standard e Plotly.
+- `notebook.ipynb` — il notebook (43 celle, 26 di codice, più la cella finale di markdown con le soluzioni degli esercizi), solo libreria standard e Plotly.
 - `link-graph.csv` — il grafo dei link interni congelato: 200 archi `source,target` tra i 108 post pubblicati del blog.
 - `link-graph-meta.json` — data dell'export (2026-12-21), elenco dei 108 post con titolo e URL, nodi isolati e gradi.
 - `export_link_graph.py` — lo script che rigenera i due file via Ghost Admin API (`limit=100`, paginazione, solo `status:published`).
@@ -17,4 +17,4 @@ Ricorsione, tabelle hash e grafi in Python, con codice eseguito e tempi misurati
 
 ## Ambiente
 
-CPU, nessuna GPU, nessun dataset esterno: Colab o Kaggle vanno bene così. La run dell'articolo è in locale su Linux x86_64, 2 CPU (Python 3.14.9, Plotly 7.2.0, circa 90 secondi). I tempi assoluti dipendono dalla macchina e non sono confrontabili con altre. Se `link-graph.csv` e `link-graph-meta.json` non sono nella cartella di lavoro, il notebook li scarica da questo repository.
+CPU, nessuna GPU, nessun dataset esterno: Colab o Kaggle vanno bene così. La run dell'articolo è in locale su Linux x86_64, 2 CPU AMD EPYC (Python 3.14.9, Plotly 7.2.0, circa 160 secondi; la run precedente su Intel Xeon impiegava circa 90 secondi e i tempi assoluti sono cambiati di conseguenza). I tempi assoluti dipendono dalla macchina e non sono confrontabili con altre. Se `link-graph.csv` e `link-graph-meta.json` non sono nella cartella di lavoro, il notebook li scarica da questo repository.

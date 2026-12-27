@@ -1,4 +1,4 @@
 struttura,us_per_1000_ricerche_assenti
-lista non ordinata (index + except),68720.2
-lista ordinata + bisect,96.8
-dict (in),37.3
+lista non ordinata (index + except),49859.4
+lista ordinata + bisect,71.2
+dict (in),17.0
