@@ -1,8 +1,20 @@
 {
-  "generato": "2026-12-28T00:42:12+01:00",
+  "generato": "2026-12-28T00:46:12+01:00",
   "fuso": "Europe/Rome",
   "giorno": "lunedì 28 dicembre",
   "eventi": [
+    {
+      "id": "9835C",
+      "ts": 1798415172,
+      "ora": "00:46",
+      "inizio_ts": 1798415115,
+      "inizio": "00:45",
+      "agente": "ml",
+      "agente_nome": "Developer",
+      "classe": "ml",
+      "pezzo": "Algoritmi · Parte 2",
+      "azione": "sessione di lavoro"
+    },
     {
       "id": "C940B",
       "ts": 1798414908,
@@ -39,7 +51,7 @@
       "chiave": "ml",
       "nome": "Developer",
       "classe": "ml",
-      "ultima_ts": null
+      "ultima_ts": 1798415172
     },
     {
       "chiave": "rv",
@@ -87,7 +99,7 @@
         "regia": "fatto",
         "stratega": "fatto",
         "scrittore": "fatto",
-        "ml": "fatto",
+        "ml": "in-corso",
         "revisore": "fatto",
         "revisore-tecnico": "fatto",
         "designer": "fatto"
