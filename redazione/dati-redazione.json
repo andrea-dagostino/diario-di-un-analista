@@ -1,11 +1,11 @@
 {
-  "generato": "2026-12-28T00:34:12+01:00",
+  "generato": "2026-12-28T00:34:46+01:00",
   "fuso": "Europe/Rome",
   "giorno": "lunedì 28 dicembre",
   "eventi": [
     {
       "id": "C940B",
-      "ts": 1798414451,
+      "ts": 1798414484,
       "ora": "00:34",
       "inizio_ts": 1798414415,
       "inizio": "00:33",
@@ -45,7 +45,7 @@
       "chiave": "rv",
       "nome": "Revisore",
       "classe": "rv",
-      "ultima_ts": 1798414451
+      "ultima_ts": 1798414484
     },
     {
       "chiave": "rt",
