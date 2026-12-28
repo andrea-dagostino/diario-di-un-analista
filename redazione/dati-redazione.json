@@ -1,11 +1,23 @@
 {
-  "generato": "2026-12-28T01:18:14+01:00",
+  "generato": "2026-12-28T01:18:49+01:00",
   "fuso": "Europe/Rome",
   "giorno": "lunedì 28 dicembre",
   "eventi": [
     {
+      "id": "24EAB",
+      "ts": 1798417129,
+      "ora": "01:18",
+      "inizio_ts": null,
+      "inizio": null,
+      "agente": "sc",
+      "agente_nome": "Scrittore",
+      "classe": "sc",
+      "pezzo": "Algoritmi · Parte 2",
+      "azione": "sessione di lavoro"
+    },
+    {
       "id": "1C4EF",
-      "ts": 1798417094,
+      "ts": 1798417110,
       "ora": "01:18",
       "inizio_ts": 1798416591,
       "inizio": "01:09",
@@ -117,7 +129,7 @@
       "chiave": "sc",
       "nome": "Scrittore",
       "classe": "sc",
-      "ultima_ts": 1798416564
+      "ultima_ts": 1798417129
     },
     {
       "chiave": "ml",
@@ -129,7 +141,7 @@
       "chiave": "rv",
       "nome": "Revisore",
       "classe": "rv",
-      "ultima_ts": 1798417094
+      "ultima_ts": 1798417110
     },
     {
       "chiave": "rt",
@@ -172,7 +184,7 @@
         "stratega": "fatto",
         "scrittore": "fatto",
         "ml": "fatto",
-        "revisore": "in-corso",
+        "revisore": "fatto",
         "revisore-tecnico": "fatto",
         "designer": "fatto"
       }
