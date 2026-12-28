@@ -1,8 +1,32 @@
 {
-  "generato": "2026-12-28T11:02:39+01:00",
+  "generato": "2026-12-28T11:04:04+01:00",
   "fuso": "Europe/Rome",
   "giorno": "lunedì 28 dicembre",
   "eventi": [
+    {
+      "id": "2014F",
+      "ts": 1798452231,
+      "ora": "11:03",
+      "inizio_ts": 1798452197,
+      "inizio": "11:03",
+      "agente": "rt",
+      "agente_nome": "Revisore tecnico",
+      "classe": "rt",
+      "pezzo": "Dati sintetici · Ollama",
+      "azione": "conferma tecnica"
+    },
+    {
+      "id": "49651",
+      "ts": 1798452189,
+      "ora": "11:03",
+      "inizio_ts": 1798452167,
+      "inizio": "11:02",
+      "agente": "rv",
+      "agente_nome": "Revisore",
+      "classe": "rv",
+      "pezzo": "Dati sintetici · Ollama",
+      "azione": "sessione di lavoro"
+    },
     {
       "id": "881F1",
       "ts": 1798452155,
@@ -681,13 +705,13 @@
       "chiave": "rv",
       "nome": "Revisore",
       "classe": "rv",
-      "ultima_ts": 1798452126
+      "ultima_ts": 1798452189
     },
     {
       "chiave": "rt",
       "nome": "Revisore tecnico",
       "classe": "rt",
-      "ultima_ts": 1798451605
+      "ultima_ts": 1798452231
     },
     {
       "chiave": "d",
