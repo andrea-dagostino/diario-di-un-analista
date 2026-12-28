@@ -1,11 +1,23 @@
 {
-  "generato": "2026-12-28T11:02:04+01:00",
+  "generato": "2026-12-28T11:02:39+01:00",
   "fuso": "Europe/Rome",
   "giorno": "lunedì 28 dicembre",
   "eventi": [
     {
+      "id": "881F1",
+      "ts": 1798452155,
+      "ora": "11:02",
+      "inizio_ts": 1798452134,
+      "inizio": "11:02",
+      "agente": "sc",
+      "agente_nome": "Scrittore",
+      "classe": "sc",
+      "pezzo": "Dati sintetici · Ollama",
+      "azione": "sessione di lavoro"
+    },
+    {
       "id": "CBF02",
-      "ts": 1798452124,
+      "ts": 1798452126,
       "ora": "11:02",
       "inizio_ts": 1798452041,
       "inizio": "11:00",
@@ -657,7 +669,7 @@
       "chiave": "sc",
       "nome": "Scrittore",
       "classe": "sc",
-      "ultima_ts": 1798452023
+      "ultima_ts": 1798452155
     },
     {
       "chiave": "ml",
@@ -669,7 +681,7 @@
       "chiave": "rv",
       "nome": "Revisore",
       "classe": "rv",
-      "ultima_ts": 1798452124
+      "ultima_ts": 1798452126
     },
     {
       "chiave": "rt",
@@ -776,7 +788,7 @@
         "stratega": "fatto",
         "scrittore": "fatto",
         "ml": "fatto",
-        "revisore": "in-corso",
+        "revisore": "fatto",
         "revisore-tecnico": "fatto",
         "designer": "fatto"
       }
