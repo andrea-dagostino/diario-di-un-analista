@@ -1,24 +1,12 @@
 {
-  "generato": "2026-12-28T01:22:46+01:00",
+  "generato": "2026-12-28T01:24:12+01:00",
   "fuso": "Europe/Rome",
   "giorno": "lunedì 28 dicembre",
   "eventi": [
     {
-      "id": "ECF82",
-      "ts": 1798417364,
-      "ora": "01:22",
-      "inizio_ts": 1798417266,
-      "inizio": "01:21",
-      "agente": "rv",
-      "agente_nome": "Revisore",
-      "classe": "rv",
-      "pezzo": "Algoritmi · Parte 2",
-      "azione": "revisione, passaggio 12"
-    },
-    {
       "id": "3B34F",
-      "ts": 1798417364,
-      "ora": "01:22",
+      "ts": 1798417451,
+      "ora": "01:24",
       "inizio_ts": 1798417317,
       "inizio": "01:21",
       "agente": "r",
@@ -26,6 +14,30 @@
       "classe": "r",
       "pezzo": "Algoritmi · Parte 2",
       "azione": "sessione di lavoro"
+    },
+    {
+      "id": "B67F9",
+      "ts": 1798417419,
+      "ora": "01:23",
+      "inizio_ts": 1798417408,
+      "inizio": "01:23",
+      "agente": "sc",
+      "agente_nome": "Scrittore",
+      "classe": "sc",
+      "pezzo": "Algoritmi · Parte 2",
+      "azione": "sessione di lavoro"
+    },
+    {
+      "id": "ECF82",
+      "ts": 1798417400,
+      "ora": "01:23",
+      "inizio_ts": 1798417266,
+      "inizio": "01:21",
+      "agente": "rv",
+      "agente_nome": "Revisore",
+      "classe": "rv",
+      "pezzo": "Algoritmi · Parte 2",
+      "azione": "revisione, passaggio 12"
     },
     {
       "id": "C39DF",
@@ -165,7 +177,7 @@
       "chiave": "r",
       "nome": "Regia",
       "classe": "r",
-      "ultima_ts": 1798417364
+      "ultima_ts": 1798417451
     },
     {
       "chiave": "s",
@@ -177,7 +189,7 @@
       "chiave": "sc",
       "nome": "Scrittore",
       "classe": "sc",
-      "ultima_ts": 1798417219
+      "ultima_ts": 1798417419
     },
     {
       "chiave": "ml",
@@ -189,7 +201,7 @@
       "chiave": "rv",
       "nome": "Revisore",
       "classe": "rv",
-      "ultima_ts": 1798417364
+      "ultima_ts": 1798417400
     },
     {
       "chiave": "rt",
@@ -232,7 +244,7 @@
         "stratega": "fatto",
         "scrittore": "fatto",
         "ml": "fatto",
-        "revisore": "in-corso",
+        "revisore": "fatto",
         "revisore-tecnico": "fatto",
         "designer": "fatto"
       }
