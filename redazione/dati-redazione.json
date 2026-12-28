@@ -1,11 +1,11 @@
 {
-  "generato": "2026-12-28T01:22:12+01:00",
+  "generato": "2026-12-28T01:22:46+01:00",
   "fuso": "Europe/Rome",
   "giorno": "lunedì 28 dicembre",
   "eventi": [
     {
       "id": "ECF82",
-      "ts": 1798417331,
+      "ts": 1798417364,
       "ora": "01:22",
       "inizio_ts": 1798417266,
       "inizio": "01:21",
@@ -17,7 +17,7 @@
     },
     {
       "id": "3B34F",
-      "ts": 1798417331,
+      "ts": 1798417364,
       "ora": "01:22",
       "inizio_ts": 1798417317,
       "inizio": "01:21",
@@ -165,7 +165,7 @@
       "chiave": "r",
       "nome": "Regia",
       "classe": "r",
-      "ultima_ts": 1798417331
+      "ultima_ts": 1798417364
     },
     {
       "chiave": "s",
@@ -189,7 +189,7 @@
       "chiave": "rv",
       "nome": "Revisore",
       "classe": "rv",
-      "ultima_ts": 1798417331
+      "ultima_ts": 1798417364
     },
     {
       "chiave": "rt",
