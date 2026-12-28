@@ -1,11 +1,11 @@
 {
-  "generato": "2026-12-28T11:00:04+01:00",
+  "generato": "2026-12-28T11:00:39+01:00",
   "fuso": "Europe/Rome",
   "giorno": "lunedì 28 dicembre",
   "eventi": [
     {
       "id": "5094D",
-      "ts": 1798452004,
+      "ts": 1798452023,
       "ora": "11:00",
       "inizio_ts": 1798451791,
       "inizio": "10:56",
@@ -645,7 +645,7 @@
       "chiave": "sc",
       "nome": "Scrittore",
       "classe": "sc",
-      "ultima_ts": 1798452004
+      "ultima_ts": 1798452023
     },
     {
       "chiave": "ml",
@@ -762,7 +762,7 @@
       "stadi": {
         "regia": "fatto",
         "stratega": "fatto",
-        "scrittore": "in-corso",
+        "scrittore": "fatto",
         "ml": "fatto",
         "revisore": "fatto",
         "revisore-tecnico": "fatto",
