@@ -1,11 +1,11 @@
 {
-  "generato": "2026-12-28T01:26:12+01:00",
+  "generato": "2026-12-28T01:26:46+01:00",
   "fuso": "Europe/Rome",
   "giorno": "lunedì 28 dicembre",
   "eventi": [
     {
       "id": "17FD7",
-      "ts": 1798417572,
+      "ts": 1798417606,
       "ora": "01:26",
       "inizio_ts": 1798417523,
       "inizio": "01:25",
@@ -17,7 +17,7 @@
     },
     {
       "id": "20261",
-      "ts": 1798417571,
+      "ts": 1798417606,
       "ora": "01:26",
       "inizio_ts": 1798417504,
       "inizio": "01:25",
@@ -225,7 +225,7 @@
       "chiave": "r",
       "nome": "Regia",
       "classe": "r",
-      "ultima_ts": 1798417572
+      "ultima_ts": 1798417606
     },
     {
       "chiave": "s",
@@ -255,7 +255,7 @@
       "chiave": "rt",
       "nome": "Revisore tecnico",
       "classe": "rt",
-      "ultima_ts": 1798417571
+      "ultima_ts": 1798417606
     },
     {
       "chiave": "d",
