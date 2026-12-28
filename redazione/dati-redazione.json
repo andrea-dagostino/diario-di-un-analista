@@ -1,12 +1,12 @@
 {
-  "generato": "2026-12-28T10:28:39+01:00",
+  "generato": "2026-12-28T10:30:04+01:00",
   "fuso": "Europe/Rome",
   "giorno": "lunedì 28 dicembre",
   "eventi": [
     {
       "id": "D341E",
-      "ts": 1798450119,
-      "ora": "10:28",
+      "ts": 1798450204,
+      "ora": "10:30",
       "inizio_ts": 1798449990,
       "inizio": "10:26",
       "agente": "rv",
@@ -14,6 +14,30 @@
       "classe": "rv",
       "pezzo": "graphrag python",
       "azione": "revisione, passaggio 4"
+    },
+    {
+      "id": "0C3C9",
+      "ts": 1798450204,
+      "ora": "10:30",
+      "inizio_ts": 1798450194,
+      "inizio": "10:29",
+      "agente": "sc",
+      "agente_nome": "Scrittore",
+      "classe": "sc",
+      "pezzo": "Dati sintetici · Ollama",
+      "azione": "sessione di lavoro"
+    },
+    {
+      "id": "604BE",
+      "ts": 1798450188,
+      "ora": "10:29",
+      "inizio_ts": 1798450157,
+      "inizio": "10:29",
+      "agente": "sc",
+      "agente_nome": "Scrittore",
+      "classe": "sc",
+      "pezzo": "Dati sintetici · Ollama",
+      "azione": "sessione di lavoro"
     },
     {
       "id": "E7213",
@@ -441,7 +465,7 @@
       "chiave": "sc",
       "nome": "Scrittore",
       "classe": "sc",
-      "ultima_ts": 1798449930
+      "ultima_ts": 1798450204
     },
     {
       "chiave": "ml",
@@ -453,7 +477,7 @@
       "chiave": "rv",
       "nome": "Revisore",
       "classe": "rv",
-      "ultima_ts": 1798450119
+      "ultima_ts": 1798450204
     },
     {
       "chiave": "rt",
@@ -558,7 +582,7 @@
       "stadi": {
         "regia": "fatto",
         "stratega": "fatto",
-        "scrittore": "fatto",
+        "scrittore": "in-corso",
         "ml": "fatto",
         "revisore": "fatto",
         "revisore-tecnico": "fatto",
