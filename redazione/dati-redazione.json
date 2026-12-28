@@ -1,11 +1,23 @@
 {
-  "generato": "2026-12-28T10:22:39+01:00",
+  "generato": "2026-12-28T10:24:04+01:00",
   "fuso": "Europe/Rome",
   "giorno": "lunedì 28 dicembre",
   "eventi": [
     {
+      "id": "E7213",
+      "ts": 1798449842,
+      "ora": "10:24",
+      "inizio_ts": 1798449779,
+      "inizio": "10:22",
+      "agente": "sc",
+      "agente_nome": "Scrittore",
+      "classe": "sc",
+      "pezzo": "graphrag python",
+      "azione": "sessione di lavoro"
+    },
+    {
       "id": "A480C",
-      "ts": 1798449759,
+      "ts": 1798449774,
       "ora": "10:22",
       "inizio_ts": 1798449745,
       "inizio": "10:22",
@@ -411,13 +423,13 @@
       "chiave": "s",
       "nome": "Stratega",
       "classe": "s",
-      "ultima_ts": 1798449759
+      "ultima_ts": 1798449774
     },
     {
       "chiave": "sc",
       "nome": "Scrittore",
       "classe": "sc",
-      "ultima_ts": 1798419852
+      "ultima_ts": 1798449842
     },
     {
       "chiave": "ml",
@@ -518,7 +530,7 @@
       "stadi": {
         "regia": "fatto",
         "stratega": "fatto",
-        "scrittore": "fatto",
+        "scrittore": "in-corso",
         "ml": "fatto",
         "revisore": "fatto",
         "revisore-tecnico": "fatto",
@@ -533,7 +545,7 @@
       "gate": "in-attesa",
       "stadi": {
         "regia": "fatto",
-        "stratega": "in-corso",
+        "stratega": "fatto",
         "scrittore": "fatto",
         "ml": "fatto",
         "revisore": "fatto",
