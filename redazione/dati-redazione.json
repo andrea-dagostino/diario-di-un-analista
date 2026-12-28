@@ -1,12 +1,36 @@
 {
-  "generato": "2026-12-28T10:30:39+01:00",
+  "generato": "2026-12-28T10:32:04+01:00",
   "fuso": "Europe/Rome",
   "giorno": "lunedì 28 dicembre",
   "eventi": [
     {
+      "id": "9F1F6",
+      "ts": 1798450306,
+      "ora": "10:31",
+      "inizio_ts": 1798450298,
+      "inizio": "10:31",
+      "agente": "sc",
+      "agente_nome": "Scrittore",
+      "classe": "sc",
+      "pezzo": "Dati sintetici · Ollama",
+      "azione": "sessione di lavoro"
+    },
+    {
+      "id": "6E8EB",
+      "ts": 1798450293,
+      "ora": "10:31",
+      "inizio_ts": 1798450250,
+      "inizio": "10:30",
+      "agente": "rv",
+      "agente_nome": "Revisore",
+      "classe": "rv",
+      "pezzo": "Dati sintetici · Ollama",
+      "azione": "sessione di lavoro"
+    },
+    {
       "id": "D341E",
-      "ts": 1798450239,
-      "ora": "10:30",
+      "ts": 1798450293,
+      "ora": "10:31",
       "inizio_ts": 1798449990,
       "inizio": "10:26",
       "agente": "rv",
@@ -477,7 +501,7 @@
       "chiave": "sc",
       "nome": "Scrittore",
       "classe": "sc",
-      "ultima_ts": 1798450235
+      "ultima_ts": 1798450306
     },
     {
       "chiave": "ml",
@@ -489,7 +513,7 @@
       "chiave": "rv",
       "nome": "Revisore",
       "classe": "rv",
-      "ultima_ts": 1798450239
+      "ultima_ts": 1798450293
     },
     {
       "chiave": "rt",
@@ -580,7 +604,7 @@
         "stratega": "fatto",
         "scrittore": "fatto",
         "ml": "fatto",
-        "revisore": "in-corso",
+        "revisore": "fatto",
         "revisore-tecnico": "fatto",
         "designer": "fatto"
       }
