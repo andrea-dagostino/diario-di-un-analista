@@ -1,11 +1,23 @@
 {
-  "generato": "2026-12-28T10:32:39+01:00",
+  "generato": "2026-12-28T10:34:04+01:00",
   "fuso": "Europe/Rome",
   "giorno": "lunedì 28 dicembre",
   "eventi": [
     {
+      "id": "9C2D7",
+      "ts": 1798450433,
+      "ora": "10:33",
+      "inizio_ts": 1798450333,
+      "inizio": "10:32",
+      "agente": "sc",
+      "agente_nome": "Scrittore",
+      "classe": "sc",
+      "pezzo": "graphrag python",
+      "azione": "sessione di lavoro"
+    },
+    {
       "id": "A029A",
-      "ts": 1798450359,
+      "ts": 1798450360,
       "ora": "10:32",
       "inizio_ts": 1798450333,
       "inizio": "10:32",
@@ -14,18 +26,6 @@
       "classe": "s",
       "pezzo": "graphrag python",
       "azione": "checklist SEO, v7"
-    },
-    {
-      "id": "9C2D7",
-      "ts": 1798450359,
-      "ora": "10:32",
-      "inizio_ts": 1798450333,
-      "inizio": "10:32",
-      "agente": "sc",
-      "agente_nome": "Scrittore",
-      "classe": "sc",
-      "pezzo": "graphrag python",
-      "azione": "sessione di lavoro"
     },
     {
       "id": "9F1F6",
@@ -519,13 +519,13 @@
       "chiave": "s",
       "nome": "Stratega",
       "classe": "s",
-      "ultima_ts": 1798450359
+      "ultima_ts": 1798450360
     },
     {
       "chiave": "sc",
       "nome": "Scrittore",
       "classe": "sc",
-      "ultima_ts": 1798450359
+      "ultima_ts": 1798450433
     },
     {
       "chiave": "ml",
@@ -625,8 +625,8 @@
       "gate": "via-libera",
       "stadi": {
         "regia": "fatto",
-        "stratega": "in-corso",
-        "scrittore": "in-corso",
+        "stratega": "fatto",
+        "scrittore": "fatto",
         "ml": "fatto",
         "revisore": "fatto",
         "revisore-tecnico": "fatto",
