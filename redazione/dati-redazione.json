@@ -1,11 +1,11 @@
 {
-  "generato": "2026-12-28T10:30:04+01:00",
+  "generato": "2026-12-28T10:30:39+01:00",
   "fuso": "Europe/Rome",
   "giorno": "lunedì 28 dicembre",
   "eventi": [
     {
       "id": "D341E",
-      "ts": 1798450204,
+      "ts": 1798450239,
       "ora": "10:30",
       "inizio_ts": 1798449990,
       "inizio": "10:26",
@@ -16,8 +16,20 @@
       "azione": "revisione, passaggio 4"
     },
     {
+      "id": "22263",
+      "ts": 1798450235,
+      "ora": "10:30",
+      "inizio_ts": 1798450222,
+      "inizio": "10:30",
+      "agente": "sc",
+      "agente_nome": "Scrittore",
+      "classe": "sc",
+      "pezzo": "Dati sintetici · Ollama",
+      "azione": "sessione di lavoro"
+    },
+    {
       "id": "0C3C9",
-      "ts": 1798450204,
+      "ts": 1798450206,
       "ora": "10:30",
       "inizio_ts": 1798450194,
       "inizio": "10:29",
@@ -465,7 +477,7 @@
       "chiave": "sc",
       "nome": "Scrittore",
       "classe": "sc",
-      "ultima_ts": 1798450204
+      "ultima_ts": 1798450235
     },
     {
       "chiave": "ml",
@@ -477,7 +489,7 @@
       "chiave": "rv",
       "nome": "Revisore",
       "classe": "rv",
-      "ultima_ts": 1798450204
+      "ultima_ts": 1798450239
     },
     {
       "chiave": "rt",
@@ -582,7 +594,7 @@
       "stadi": {
         "regia": "fatto",
         "stratega": "fatto",
-        "scrittore": "in-corso",
+        "scrittore": "fatto",
         "ml": "fatto",
         "revisore": "fatto",
         "revisore-tecnico": "fatto",
