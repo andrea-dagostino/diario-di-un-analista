@@ -1,23 +1,11 @@
 {
-  "generato": "2026-12-28T01:56:12+01:00",
+  "generato": "2026-12-28T01:56:46+01:00",
   "fuso": "Europe/Rome",
   "giorno": "lunedì 28 dicembre",
   "eventi": [
     {
-      "id": "6E794",
-      "ts": 1798419372,
-      "ora": "01:56",
-      "inizio_ts": 1798419352,
-      "inizio": "01:55",
-      "agente": "s",
-      "agente_nome": "Stratega",
-      "classe": "s",
-      "pezzo": "Algoritmi · Parte 2",
-      "azione": "checklist SEO, v14"
-    },
-    {
       "id": "ED5A4",
-      "ts": 1798419372,
+      "ts": 1798419392,
       "ora": "01:56",
       "inizio_ts": 1798419348,
       "inizio": "01:55",
@@ -26,6 +14,18 @@
       "classe": "r",
       "pezzo": "Algoritmi · Parte 2",
       "azione": "pacchetto del venerdì, v14"
+    },
+    {
+      "id": "6E794",
+      "ts": 1798419388,
+      "ora": "01:56",
+      "inizio_ts": 1798419352,
+      "inizio": "01:55",
+      "agente": "s",
+      "agente_nome": "Stratega",
+      "classe": "s",
+      "pezzo": "Algoritmi · Parte 2",
+      "azione": "checklist SEO, v14"
     },
     {
       "id": "73E97",
@@ -345,13 +345,13 @@
       "chiave": "r",
       "nome": "Regia",
       "classe": "r",
-      "ultima_ts": 1798419372
+      "ultima_ts": 1798419392
     },
     {
       "chiave": "s",
       "nome": "Stratega",
       "classe": "s",
-      "ultima_ts": 1798419372
+      "ultima_ts": 1798419388
     },
     {
       "chiave": "sc",
@@ -408,8 +408,8 @@
       "stato": "Uscito",
       "gate": "via-libera",
       "stadi": {
-        "regia": "in-corso",
-        "stratega": "in-corso",
+        "regia": "fatto",
+        "stratega": "fatto",
         "scrittore": "fatto",
         "ml": "fatto",
         "revisore": "fatto",
