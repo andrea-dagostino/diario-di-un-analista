@@ -1,14 +1,38 @@
 {
-  "generato": "2026-12-28T01:18:49+01:00",
+  "generato": "2026-12-28T01:20:12+01:00",
   "fuso": "Europe/Rome",
   "giorno": "lunedì 28 dicembre",
   "eventi": [
     {
-      "id": "24EAB",
-      "ts": 1798417129,
-      "ora": "01:18",
+      "id": "C39DF",
+      "ts": 1798417208,
+      "ora": "01:20",
+      "inizio_ts": 1798417134,
+      "inizio": "01:18",
+      "agente": "s",
+      "agente_nome": "Stratega",
+      "classe": "s",
+      "pezzo": "Algoritmi · Parte 2",
+      "azione": "sessione di lavoro"
+    },
+    {
+      "id": "4AE6E",
+      "ts": 1798417208,
+      "ora": "01:20",
       "inizio_ts": null,
       "inizio": null,
+      "agente": "sc",
+      "agente_nome": "Scrittore",
+      "classe": "sc",
+      "pezzo": "Algoritmi · Parte 2",
+      "azione": "sessione di lavoro"
+    },
+    {
+      "id": "24EAB",
+      "ts": 1798417183,
+      "ora": "01:19",
+      "inizio_ts": 1798417129,
+      "inizio": "01:18",
       "agente": "sc",
       "agente_nome": "Scrittore",
       "classe": "sc",
@@ -123,13 +147,13 @@
       "chiave": "s",
       "nome": "Stratega",
       "classe": "s",
-      "ultima_ts": null
+      "ultima_ts": 1798417208
     },
     {
       "chiave": "sc",
       "nome": "Scrittore",
       "classe": "sc",
-      "ultima_ts": 1798417129
+      "ultima_ts": 1798417208
     },
     {
       "chiave": "ml",
@@ -181,8 +205,8 @@
       "gate": "via-libera",
       "stadi": {
         "regia": "fatto",
-        "stratega": "fatto",
-        "scrittore": "fatto",
+        "stratega": "in-corso",
+        "scrittore": "in-corso",
         "ml": "fatto",
         "revisore": "fatto",
         "revisore-tecnico": "fatto",
