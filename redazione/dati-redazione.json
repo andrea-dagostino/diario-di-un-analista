@@ -1,12 +1,12 @@
 {
-  "generato": "2026-12-28T12:42:39+01:00",
+  "generato": "2026-12-28T12:44:04+01:00",
   "fuso": "Europe/Rome",
   "giorno": "lunedì 28 dicembre",
   "eventi": [
     {
       "id": "8BAEE",
-      "ts": 1798458159,
-      "ora": "12:42",
+      "ts": 1798458180,
+      "ora": "12:43",
       "inizio_ts": 1798458139,
       "inizio": "12:42",
       "agente": "s",
@@ -17,8 +17,8 @@
     },
     {
       "id": "19344",
-      "ts": 1798458150,
-      "ora": "12:42",
+      "ts": 1798458180,
+      "ora": "12:43",
       "inizio_ts": 1798458139,
       "inizio": "12:42",
       "agente": "r",
@@ -885,13 +885,13 @@
       "chiave": "r",
       "nome": "Regia",
       "classe": "r",
-      "ultima_ts": 1798458150
+      "ultima_ts": 1798458180
     },
     {
       "chiave": "s",
       "nome": "Stratega",
       "classe": "s",
-      "ultima_ts": 1798458159
+      "ultima_ts": 1798458180
     },
     {
       "chiave": "sc",
@@ -996,8 +996,8 @@
       "stato": "Pronto",
       "gate": "via-libera",
       "stadi": {
-        "regia": "in-corso",
-        "stratega": "in-corso",
+        "regia": "fatto",
+        "stratega": "fatto",
         "scrittore": "fatto",
         "ml": "fatto",
         "revisore": "fatto",
