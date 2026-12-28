@@ -1,8 +1,20 @@
 {
-  "generato": "2026-12-28T01:28:12+01:00",
+  "generato": "2026-12-28T01:28:46+01:00",
   "fuso": "Europe/Rome",
   "giorno": "lunedì 28 dicembre",
   "eventi": [
+    {
+      "id": "0622F",
+      "ts": 1798417725,
+      "ora": "01:28",
+      "inizio_ts": 1798417694,
+      "inizio": "01:28",
+      "agente": "r",
+      "agente_nome": "Regia",
+      "classe": "r",
+      "pezzo": "Algoritmi · Parte 2",
+      "azione": "pacchetto del venerdì"
+    },
     {
       "id": "20261",
       "ts": 1798417683,
@@ -225,7 +237,7 @@
       "chiave": "r",
       "nome": "Regia",
       "classe": "r",
-      "ultima_ts": 1798417622
+      "ultima_ts": 1798417725
     },
     {
       "chiave": "s",
@@ -288,7 +300,7 @@
       "stato": "Uscito",
       "gate": "via-libera",
       "stadi": {
-        "regia": "fatto",
+        "regia": "in-corso",
         "stratega": "fatto",
         "scrittore": "fatto",
         "ml": "fatto",
