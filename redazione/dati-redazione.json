@@ -1,12 +1,12 @@
 {
-  "generato": "2026-12-28T10:26:39+01:00",
+  "generato": "2026-12-28T10:28:04+01:00",
   "fuso": "Europe/Rome",
   "giorno": "lunedì 28 dicembre",
   "eventi": [
     {
       "id": "D341E",
-      "ts": 1798449995,
-      "ora": "10:26",
+      "ts": 1798450079,
+      "ora": "10:27",
       "inizio_ts": 1798449990,
       "inizio": "10:26",
       "agente": "rv",
@@ -453,7 +453,7 @@
       "chiave": "rv",
       "nome": "Revisore",
       "classe": "rv",
-      "ultima_ts": 1798449995
+      "ultima_ts": 1798450079
     },
     {
       "chiave": "rt",
