@@ -1,8 +1,20 @@
 {
-  "generato": "2026-12-28T02:04:12+01:00",
+  "generato": "2026-12-28T02:04:46+01:00",
   "fuso": "Europe/Rome",
   "giorno": "lunedì 28 dicembre",
   "eventi": [
+    {
+      "id": "04DD6",
+      "ts": 1798419883,
+      "ora": "02:04",
+      "inizio_ts": null,
+      "inizio": null,
+      "agente": "s",
+      "agente_nome": "Stratega",
+      "classe": "s",
+      "pezzo": "Algoritmi · Parte 2",
+      "azione": "chiusura del lavoro"
+    },
     {
       "id": "967D5",
       "ts": 1798419852,
@@ -363,7 +375,7 @@
       "chiave": "s",
       "nome": "Stratega",
       "classe": "s",
-      "ultima_ts": 1798419388
+      "ultima_ts": 1798419883
     },
     {
       "chiave": "sc",
@@ -421,8 +433,8 @@
       "gate": "via-libera",
       "stadi": {
         "regia": "fatto",
-        "stratega": "fatto",
-        "scrittore": "in-corso",
+        "stratega": "in-corso",
+        "scrittore": "fatto",
         "ml": "fatto",
         "revisore": "fatto",
         "revisore-tecnico": "fatto",
