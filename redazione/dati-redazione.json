@@ -1,12 +1,12 @@
 {
-  "generato": "2026-12-28T10:20:38+01:00",
+  "generato": "2026-12-28T10:22:04+01:00",
   "fuso": "Europe/Rome",
   "giorno": "lunedì 28 dicembre",
   "eventi": [
     {
       "id": "CC494",
-      "ts": 1798449637,
-      "ora": "10:20",
+      "ts": 1798449692,
+      "ora": "10:21",
       "inizio_ts": 1798449606,
       "inizio": "10:20",
       "agente": "rv",
@@ -417,7 +417,7 @@
       "chiave": "rv",
       "nome": "Revisore",
       "classe": "rv",
-      "ultima_ts": 1798449637
+      "ultima_ts": 1798449692
     },
     {
       "chiave": "rt",
