@@ -1,8 +1,20 @@
 {
-  "generato": "2026-12-28T11:04:04+01:00",
+  "generato": "2026-12-28T11:38:04+01:00",
   "fuso": "Europe/Rome",
   "giorno": "lunedì 28 dicembre",
   "eventi": [
+    {
+      "id": "DD76D",
+      "ts": 1798454272,
+      "ora": "11:37",
+      "inizio_ts": 1798454206,
+      "inizio": "11:36",
+      "agente": "s",
+      "agente_nome": "Stratega",
+      "classe": "s",
+      "pezzo": "Dati sintetici · Ollama",
+      "azione": "sessione di lavoro"
+    },
     {
       "id": "2014F",
       "ts": 1798452231,
@@ -687,7 +699,7 @@
       "chiave": "s",
       "nome": "Stratega",
       "classe": "s",
-      "ultima_ts": 1798450730
+      "ultima_ts": 1798454272
     },
     {
       "chiave": "sc",
