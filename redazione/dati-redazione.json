@@ -1,24 +1,12 @@
 {
-  "generato": "2026-12-28T01:26:46+01:00",
+  "generato": "2026-12-28T01:28:12+01:00",
   "fuso": "Europe/Rome",
   "giorno": "lunedì 28 dicembre",
   "eventi": [
     {
-      "id": "17FD7",
-      "ts": 1798417606,
-      "ora": "01:26",
-      "inizio_ts": 1798417523,
-      "inizio": "01:25",
-      "agente": "r",
-      "agente_nome": "Regia",
-      "classe": "r",
-      "pezzo": "Dati sintetici · Ollama",
-      "azione": "sessione di lavoro"
-    },
-    {
       "id": "20261",
-      "ts": 1798417606,
-      "ora": "01:26",
+      "ts": 1798417683,
+      "ora": "01:28",
       "inizio_ts": 1798417504,
       "inizio": "01:25",
       "agente": "rt",
@@ -26,6 +14,18 @@
       "classe": "rt",
       "pezzo": "Algoritmi · Parte 2",
       "azione": "controllo tecnico, passaggio 2"
+    },
+    {
+      "id": "17FD7",
+      "ts": 1798417622,
+      "ora": "01:27",
+      "inizio_ts": 1798417523,
+      "inizio": "01:25",
+      "agente": "r",
+      "agente_nome": "Regia",
+      "classe": "r",
+      "pezzo": "Dati sintetici · Ollama",
+      "azione": "sessione di lavoro"
     },
     {
       "id": "8F85E",
@@ -225,7 +225,7 @@
       "chiave": "r",
       "nome": "Regia",
       "classe": "r",
-      "ultima_ts": 1798417606
+      "ultima_ts": 1798417622
     },
     {
       "chiave": "s",
@@ -255,7 +255,7 @@
       "chiave": "rt",
       "nome": "Revisore tecnico",
       "classe": "rt",
-      "ultima_ts": 1798417606
+      "ultima_ts": 1798417683
     },
     {
       "chiave": "d",
@@ -293,7 +293,7 @@
         "scrittore": "fatto",
         "ml": "fatto",
         "revisore": "fatto",
-        "revisore-tecnico": "in-corso",
+        "revisore-tecnico": "fatto",
         "designer": "fatto"
       }
     },
@@ -352,7 +352,7 @@
       "stato": "Uscito",
       "gate": "in-attesa",
       "stadi": {
-        "regia": "in-corso",
+        "regia": "fatto",
         "stratega": "fatto",
         "scrittore": "fatto",
         "ml": "fatto",
