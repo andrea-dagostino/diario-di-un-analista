@@ -1,12 +1,24 @@
 {
-  "generato": "2026-12-28T10:22:04+01:00",
+  "generato": "2026-12-28T10:22:39+01:00",
   "fuso": "Europe/Rome",
   "giorno": "lunedì 28 dicembre",
   "eventi": [
     {
+      "id": "A480C",
+      "ts": 1798449759,
+      "ora": "10:22",
+      "inizio_ts": 1798449745,
+      "inizio": "10:22",
+      "agente": "s",
+      "agente_nome": "Stratega",
+      "classe": "s",
+      "pezzo": "Dati sintetici · Ollama",
+      "azione": "sessione di lavoro"
+    },
+    {
       "id": "CC494",
-      "ts": 1798449692,
-      "ora": "10:21",
+      "ts": 1798449736,
+      "ora": "10:22",
       "inizio_ts": 1798449606,
       "inizio": "10:20",
       "agente": "rv",
@@ -399,7 +411,7 @@
       "chiave": "s",
       "nome": "Stratega",
       "classe": "s",
-      "ultima_ts": 1798419924
+      "ultima_ts": 1798449759
     },
     {
       "chiave": "sc",
@@ -417,7 +429,7 @@
       "chiave": "rv",
       "nome": "Revisore",
       "classe": "rv",
-      "ultima_ts": 1798449692
+      "ultima_ts": 1798449736
     },
     {
       "chiave": "rt",
@@ -521,10 +533,10 @@
       "gate": "in-attesa",
       "stadi": {
         "regia": "fatto",
-        "stratega": "fatto",
+        "stratega": "in-corso",
         "scrittore": "fatto",
         "ml": "fatto",
-        "revisore": "in-corso",
+        "revisore": "fatto",
         "revisore-tecnico": "fatto",
         "designer": "fatto"
       }
