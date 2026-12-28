@@ -1,12 +1,36 @@
 {
-  "generato": "2026-12-28T01:54:46+01:00",
+  "generato": "2026-12-28T01:56:12+01:00",
   "fuso": "Europe/Rome",
   "giorno": "lunedì 28 dicembre",
   "eventi": [
     {
+      "id": "6E794",
+      "ts": 1798419372,
+      "ora": "01:56",
+      "inizio_ts": 1798419352,
+      "inizio": "01:55",
+      "agente": "s",
+      "agente_nome": "Stratega",
+      "classe": "s",
+      "pezzo": "Algoritmi · Parte 2",
+      "azione": "checklist SEO, v14"
+    },
+    {
+      "id": "ED5A4",
+      "ts": 1798419372,
+      "ora": "01:56",
+      "inizio_ts": 1798419348,
+      "inizio": "01:55",
+      "agente": "r",
+      "agente_nome": "Regia",
+      "classe": "r",
+      "pezzo": "Algoritmi · Parte 2",
+      "azione": "pacchetto del venerdì, v14"
+    },
+    {
       "id": "73E97",
-      "ts": 1798419286,
-      "ora": "01:54",
+      "ts": 1798419332,
+      "ora": "01:55",
       "inizio_ts": 1798419268,
       "inizio": "01:54",
       "agente": "rt",
@@ -321,13 +345,13 @@
       "chiave": "r",
       "nome": "Regia",
       "classe": "r",
-      "ultima_ts": 1798417752
+      "ultima_ts": 1798419372
     },
     {
       "chiave": "s",
       "nome": "Stratega",
       "classe": "s",
-      "ultima_ts": 1798417504
+      "ultima_ts": 1798419372
     },
     {
       "chiave": "sc",
@@ -351,7 +375,7 @@
       "chiave": "rt",
       "nome": "Revisore tecnico",
       "classe": "rt",
-      "ultima_ts": 1798419286
+      "ultima_ts": 1798419332
     },
     {
       "chiave": "d",
@@ -384,12 +408,12 @@
       "stato": "Uscito",
       "gate": "via-libera",
       "stadi": {
-        "regia": "fatto",
-        "stratega": "fatto",
+        "regia": "in-corso",
+        "stratega": "in-corso",
         "scrittore": "fatto",
         "ml": "fatto",
         "revisore": "fatto",
-        "revisore-tecnico": "in-corso",
+        "revisore-tecnico": "fatto",
         "designer": "fatto"
       }
     },
