@@ -1,8 +1,20 @@
 {
-  "generato": "2026-12-28T01:52:12+01:00",
+  "generato": "2026-12-28T01:52:46+01:00",
   "fuso": "Europe/Rome",
   "giorno": "lunedì 28 dicembre",
   "eventi": [
+    {
+      "id": "DC661",
+      "ts": 1798419166,
+      "ora": "01:52",
+      "inizio_ts": 1798419133,
+      "inizio": "01:52",
+      "agente": "sc",
+      "agente_nome": "Scrittore",
+      "classe": "sc",
+      "pezzo": "Algoritmi · Parte 2",
+      "azione": "sessione di lavoro"
+    },
     {
       "id": "48B1E",
       "ts": 1798419125,
@@ -297,7 +309,7 @@
       "chiave": "sc",
       "nome": "Scrittore",
       "classe": "sc",
-      "ultima_ts": 1798418861
+      "ultima_ts": 1798419166
     },
     {
       "chiave": "ml",
@@ -350,7 +362,7 @@
       "stadi": {
         "regia": "fatto",
         "stratega": "fatto",
-        "scrittore": "fatto",
+        "scrittore": "in-corso",
         "ml": "fatto",
         "revisore": "fatto",
         "revisore-tecnico": "fatto",
