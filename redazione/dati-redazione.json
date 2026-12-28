@@ -1,12 +1,12 @@
 {
-  "generato": "2026-12-28T01:44:47+01:00",
+  "generato": "2026-12-28T01:46:12+01:00",
   "fuso": "Europe/Rome",
   "giorno": "lunedì 28 dicembre",
   "eventi": [
     {
       "id": "92ADA",
-      "ts": 1798418687,
-      "ora": "01:44",
+      "ts": 1798418771,
+      "ora": "01:46",
       "inizio_ts": 1798418643,
       "inizio": "01:44",
       "agente": "sc",
@@ -261,7 +261,7 @@
       "chiave": "sc",
       "nome": "Scrittore",
       "classe": "sc",
-      "ultima_ts": 1798418687
+      "ultima_ts": 1798418771
     },
     {
       "chiave": "ml",
