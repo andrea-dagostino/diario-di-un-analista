@@ -1,8 +1,20 @@
 {
-  "generato": "2026-12-29T22:33:24+01:00",
+  "generato": "2026-12-29T22:34:50+01:00",
   "fuso": "Europe/Rome",
   "giorno": "martedì 29 dicembre",
   "eventi": [
+    {
+      "id": "97025",
+      "ts": 1798580072,
+      "ora": "22:34",
+      "inizio_ts": 1798580007,
+      "inizio": "22:33",
+      "agente": "ml",
+      "agente_nome": "Developer",
+      "classe": "ml",
+      "pezzo": "ollama vs llama cpp",
+      "azione": "sessione di lavoro"
+    },
     {
       "id": "14F1A",
       "ts": 1798579975,
@@ -351,7 +363,7 @@
       "chiave": "ml",
       "nome": "Developer",
       "classe": "ml",
-      "ultima_ts": 1798579059
+      "ultima_ts": 1798580072
     },
     {
       "chiave": "rv",
