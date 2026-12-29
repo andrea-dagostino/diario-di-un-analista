@@ -1,11 +1,11 @@
 {
-  "generato": "2026-12-29T10:51:00+01:00",
+  "generato": "2026-12-29T10:51:35+01:00",
   "fuso": "Europe/Rome",
   "giorno": "martedì 29 dicembre",
   "eventi": [
     {
       "id": "9D175",
-      "ts": 1798537860,
+      "ts": 1798537890,
       "ora": "10:51",
       "inizio_ts": 1798537809,
       "inizio": "10:50",
@@ -27,7 +27,7 @@
       "chiave": "s",
       "nome": "Stratega",
       "classe": "s",
-      "ultima_ts": 1798537860
+      "ultima_ts": 1798537890
     },
     {
       "chiave": "sc",
