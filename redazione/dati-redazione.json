@@ -1,8 +1,20 @@
 {
-  "generato": "2026-12-29T12:15:50+01:00",
+  "generato": "2026-12-29T13:27:15+01:00",
   "fuso": "Europe/Rome",
   "giorno": "martedì 29 dicembre",
   "eventi": [
+    {
+      "id": "7883E",
+      "ts": 1798547199,
+      "ora": "13:26",
+      "inizio_ts": 1798547183,
+      "inizio": "13:26",
+      "agente": "ml",
+      "agente_nome": "Developer",
+      "classe": "ml",
+      "pezzo": "ollama vs llama cpp",
+      "azione": "prova rapida del modello"
+    },
     {
       "id": "1AD70",
       "ts": 1798542932,
@@ -111,7 +123,7 @@
       "chiave": "ml",
       "nome": "Developer",
       "classe": "ml",
-      "ultima_ts": 1798542730
+      "ultima_ts": 1798547199
     },
     {
       "chiave": "rv",
