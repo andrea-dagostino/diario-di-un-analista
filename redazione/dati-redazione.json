@@ -1,11 +1,11 @@
 {
-  "generato": "2026-12-29T11:51:48+01:00",
+  "generato": "2026-12-29T11:53:15+01:00",
   "fuso": "Europe/Rome",
   "giorno": "martedì 29 dicembre",
   "eventi": [
     {
       "id": "E4323",
-      "ts": 1798541508,
+      "ts": 1798541509,
       "ora": "11:51",
       "inizio_ts": 1798541500,
       "inizio": "11:51",
@@ -87,7 +87,7 @@
       "chiave": "ml",
       "nome": "Developer",
       "classe": "ml",
-      "ultima_ts": 1798541508
+      "ultima_ts": 1798541509
     },
     {
       "chiave": "rv",
