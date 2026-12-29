@@ -1,0 +1,149 @@
+[{"stream_name":"stderr","time":8.857582239,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.85762356,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.857628109,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.857630829,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.497056272,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.497089866,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.497093671,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.497096378,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":10.728681065,"data":"nvidia-smi -L: ['GPU 0: Tesla T4 (UUID: GPU-8cb9236a-2fba-bfc2-73a8-d8af5eeca15f)', 'GPU 1: Tesla T4 (UUID: GPU-dcadcedb-9cbd-1bfe-e0b1-7f5c9354254d)']\n"}
+,{"stream_name":"stdout","time":10.728725387,"data":"python: 3.13.16 | uv: /usr/local/bin/uv\n"}
+,{"stream_name":"stdout","time":10.738886955,"data":"$ curl -L --fail -o /kaggle/working/models/Qwen2.5-7B-Instruct-Q4_K_M.gguf https://huggingface.co/bartowski/Qwen2.5-7B-Instruct-GGUF/resolve/main/Qwen2.5-7B-Instruct-Q4_K_M.gguf\n"}
+,{"stream_name":"stdout","time":54.311507365,"data":"  112M      0  0:00:39  0:00:32  0:00:07  112M\n"}
+,{"stream_name":"stdout","time":54.311540121,"data":" 85 4466M   85 3806M    0     0   111M      0  0:00:39  0:00:33  0:00:06  112M\n"}
+,{"stream_name":"stdout","time":54.31154689,"data":" 88 4466M   88 3931M    0     0   112M      0  0:00:39  0:00:34  0:00:05  115M\n"}
+,{"stream_name":"stdout","time":54.311551984,"data":" 90 4466M   90 4060M    0     0   112M      0  0:00:39  0:00:35  0:00:04  116M\n"}
+,{"stream_name":"stdout","time":54.311558464,"data":" 93 4466M   93 4155M    0     0   112M      0  0:00:39  0:00:36  0:00:03  116M\n"}
+,{"stream_name":"stdout","time":54.311563808,"data":" 95 4466M   95 4278M    0     0   112M      0  0:00:39  0:00:37  0:00:02  115M\n"}
+,{"stream_name":"stdout","time":54.311569353,"data":" 98 4466M   98 4411M    0     0   113M      0  0:00:39  0:00:38  0:00:01  120M\n"}
+,{"stream_name":"stdout","time":54.311574346,"data":"100 4466M  100 4466M    0     0   113M      0  0:00:39  0:00:39 --:--:--  121M\n"}
+,{"stream_name":"stdout","time":54.311579843,"data":"\n"}
+,{"stream_name":"stdout","time":54.312617549,"data":"gguf size GB: 4.68 | download_s: 43.6\n"}
+,{"stream_name":"stdout","time":54.32714557,"data":"$ curl -L --fail -o /kaggle/working/llama.tar.gz https://github.com/ggml-org/llama.cpp/releases/download/b13793/llama-b13793-bin-ubuntu-cuda-12.8-x64.tar.gz\n"}
+,{"stream_name":"stdout","time":56.19051904,"data":"  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current\n"}
+,{"stream_name":"stdout","time":56.190551459,"data":"                                 Dload  Upload   Total   Spent    Left  Speed\n"}
+,{"stream_name":"stdout","time":56.190558565,"data":"\n"}
+,{"stream_name":"stdout","time":56.19056384,"data":"  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\n"}
+,{"stream_name":"stdout","time":56.190569701,"data":"  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\n"}
+,{"stream_name":"stdout","time":56.190575025,"data":"\n"}
+,{"stream_name":"stdout","time":56.190580398,"data":" 18  233M   18 43.4M    0     0  82.1M      0  0:00:02 --:--:--  0:00:02 82.1M\n"}
+,{"stream_name":"stdout","time":56.190598487,"data":" 85  233M   85  198M    0     0   130M      0  0:00:01  0:00:01 --:--:--  155M\n"}
+,{"stream_name":"stdout","time":56.190603093,"data":"100  233M  100  233M    0     0   126M      0  0:00:01  0:00:01 --:--:--  143M\n"}
+,{"stream_name":"stdout","time":56.190607478,"data":"\n"}
+,{"stream_name":"stdout","time":56.191472025,"data":"$ curl -L --fail -o /kaggle/working/cudart.tar.gz https://github.com/ggml-org/llama.cpp/releases/download/b13793/cudart-llama-b13793-bin-ubuntu-cuda-12.8-x64.tar.gz\n"}
+,{"stream_name":"stdout","time":61.653654678,"data":"    0      0 --:--:-- --:--:-- --:--:--     0\n"}
+,{"stream_name":"stdout","time":61.653686253000004,"data":"  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\n"}
+,{"stream_name":"stdout","time":61.65369234,"data":"\n"}
+,{"stream_name":"stdout","time":61.653697211,"data":" 10  566M   10 57.4M    0     0  86.4M      0  0:00:06 --:--:--  0:00:06 86.4M\n"}
+,{"stream_name":"stdout","time":61.65370173,"data":" 35  566M   35  198M    0     0   119M      0  0:00:04  0:00:01  0:00:03  141M\n"}
+,{"stream_name":"stdout","time":61.653705917,"data":" 61  566M   61  347M    0     0   130M      0  0:00:04  0:00:02  0:00:02  144M\n"}
+,{"stream_name":"stdout","time":61.653709946,"data":" 78  566M   78  447M    0     0   121M      0  0:00:04  0:00:03  0:00:01  129M\n"}
+,{"stream_name":"stdout","time":61.653713943,"data":" 91  566M   91  517M    0     0   110M      0  0:00:05  0:00:04  0:00:01  114M\n"}
+,{"stream_name":"stdout","time":61.653717977,"data":"100  566M  100  566M    0     0   104M      0  0:00:05  0:00:05 --:--:--  106M\n"}
+,{"stream_name":"stdout","time":61.653722122,"data":"\n"}
+,{"stream_name":"stdout","time":61.654523482,"data":"$ tar -xzf /kaggle/working/llama.tar.gz -C /kaggle/working/llama.cpp\n"}
+,{"stream_name":"stdout","time":64.140074538,"data":"$ tar -xzf /kaggle/working/cudart.tar.gz -C /kaggle/working/llama.cpp\n"}
+,{"stream_name":"stdout","time":72.474492352,"data":"llama-server: /kaggle/working/llama.cpp/llama-b13793/llama-server\n"}
+,{"stream_name":"stdout","time":72.474525033,"data":"CUDA_VISIBLE_DEVICES = 0 | lib dirs: ['/kaggle/working/llama.cpp/cudart-llama-b13793-bin-ubuntu-cuda-12.8-x64', '/kaggle/working/llama.cpp/llama-b13793']\n"}
+,{"stream_name":"stdout","time":72.474529554,"data":"start: /kaggle/working/llama.cpp/llama-b13793/llama-server -m /kaggle/working/models/Qwen2.5-7B-Instruct-Q4_K_M.gguf --alias qwen25-7b-q4km --host 127.0.0.1 --port 8081 -ngl 99 -c 32768 -np 32 --no-warmup --verbose -\u003e llama-server.log\n"}
+,{"stream_name":"stdout","time":142.64662645,"data":"CUDA devices seen by llama.cpp: ['CUDA0']\n"}
+,{"stream_name":"stdout","time":142.64666113,"data":"0.00.521.186 I cmn  common_param:   - CUDA0   : Tesla T4 (14911 MiB, 14806 MiB free)\n"}
+,{"stream_name":"stdout","time":142.646666908,"data":"0.00.521.212 I cmn  common_param:   - CPU     : Intel(R) Xeon(R) CPU @ 2.00GHz (32098 MiB, 32098 MiB free)\n"}
+,{"stream_name":"stdout","time":142.64667316,"data":"0.00.521.316 I cmn  common_param: system_info: n_threads = 2 (n_threads_batch = 2) / 4 | CUDA : ARCHS = 500,610,700,750,800,860,890,900,1200 | USE_GRAPHS = 1 | FA_QUANTS = q4_0-q4_0,q8_0-q8_0,f16-f16,bf16-bf16,f8_e4m3-f8_e4m3 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | AVX512 = 1 | LLAMAFILE = 1 | OPENMP = 1 | REPACK = 1 | \n"}
+,{"stream_name":"stdout","time":142.646681459,"data":"gpu memory right after ready: ['0, 6177 MiB', '1, 0 MiB']\n"}
+,{"stream_name":"stdout","time":142.657154113,"data":"$ uvx --from git+https://github.com/andrea-dagostino/diario-di-un-analista-tools@8c497c9cc550347885a447f2fc6dfeab0e025885#subdirectory=local-llm-bench local-llm-bench --base-url http://127.0.0.1:8081/v1 --model qwen25-7b-q4km --label llama-cpp-np32 --concurrency 1,4,8,32 --repeats 3 --max-tokens 64 --temperature 0 --prompt Spiega in italiano, in un paragrafo, perché il cielo è blu. --warmup --out /kaggle/working/results/llama-cpp-np32.csv --json-out /kaggle/working/results/llama-cpp-np32.json\n"}
+,{"stream_name":"stdout","time":258.754974041,"data":"k=4/4 tok/s=70.83 ttft_med=0.05 vram=6.05\n"}
+,{"stream_name":"stdout","time":258.755010333,"data":"  conc= 8 rep=3 ok=8/8 tok/s=95.53 ttft_med=0.087 vram=6.05\n"}
+,{"stream_name":"stdout","time":258.755016768,"data":"  conc=32 rep=3 ok=32/32 tok/s=480.48 ttft_med=0.108 vram=6.05\n"}
+,{"stream_name":"stdout","time":258.755021434,"data":"warmup: ok=True tokens=64 elapsed_s=68.431 error=None\n"}
+,{"stream_name":"stdout","time":258.755027161,"data":"conc rep   ok/req    tok/s req tok/s TTFT med TTFT max VRAM GB\n"}
+,{"stream_name":"stdout","time":258.755032107,"data":"--------------------------------------------------------------\n"}
+,{"stream_name":"stdout","time":258.755036781,"data":"   1   1      1/1    35.02     35.72    0.027    0.027   6.036\n"}
+,{"stream_name":"stdout","time":258.755041877,"data":"   4   1      4/4    78.14     19.73    0.135    0.135   6.038\n"}
+,{"stream_name":"stdout","time":258.755047199,"data":"   8   1      8/8   104.18     13.12    0.176    0.177   6.038\n"}
+,{"stream_name":"stdout","time":258.755051691,"data":"  32   1    32/32   419.73     13.31    0.975    0.991   6.050\n"}
+,{"stream_name":"stdout","time":258.755056444,"data":"   1   2      1/1    32.44     32.97    0.035    0.035   6.050\n"}
+,{"stream_name":"stdout","time":258.755061699,"data":"   4   2      4/4    73.71     18.61    0.037    0.038   6.050\n"}
+,{"stream_name":"stdout","time":258.755067003,"data":"   8   2      8/8    98.09     12.35    0.096    0.097   6.050\n"}
+,{"stream_name":"stdout","time":258.755072097,"data":"  32   2    32/32   496.24     15.72    0.099    0.109   6.050\n"}
+,{"stream_name":"stdout","time":258.755076669,"data":"   1   3      1/1    30.46     30.95    0.029    0.029   6.050\n"}
+,{"stream_name":"stdout","time":258.755081131,"data":"   4   3      4/4    70.83     17.88    0.050    0.050   6.050\n"}
+,{"stream_name":"stdout","time":258.755085607,"data":"   8   3      8/8    95.53     12.02    0.087    0.089   6.050\n"}
+,{"stream_name":"stdout","time":258.755090161,"data":"  32   3    32/32   480.48     15.21    0.108    0.118   6.050\n"}
+,{"stream_name":"stdout","time":258.755094593,"data":"wrote /kaggle/working/results/llama-cpp-np32.csv\n"}
+,{"stream_name":"stdout","time":258.755099097,"data":"wrote /kaggle/working/results/llama-cpp-np32.json\n"}
+,{"stream_name":"stdout","time":258.75510371,"data":"   Building local-llm-bench @ git+https://github.com/andrea-dagostino/diario-di-un-analista-tools@8c497c9cc550347885a447f2fc6dfeab0e025885#subdirectory=local-llm-bench\n"}
+,{"stream_name":"stdout","time":258.755108741,"data":"      Built local-llm-bench @ git+https://github.com/andrea-dagostino/diario-di-un-analista-tools@8c497c9cc550347885a447f2fc6dfeab0e025885#subdirectory=local-llm-bench\n"}
+,{"stream_name":"stdout","time":258.755113704,"data":"Installed 1 package in 3ms\n"}
+,{"stream_name":"stdout","time":258.755118194,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stdout","time":258.755129789,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stdout","time":258.755152291,"data":"\n"}
+,{"stream_name":"stdout","time":258.756034284,"data":"llama-cpp-np32 tool rc: 0 wall: 116.1\n"}
+,{"stream_name":"stdout","time":258.953428661,"data":"0.00.521.186 I cmn  common_param:   - CUDA0   : Tesla T4 (14911 MiB, 14806 MiB free)\n"}
+,{"stream_name":"stdout","time":258.953490873,"data":"0.00.521.316 I cmn  common_param: system_info: n_threads = 2 (n_threads_batch = 2) / 4 | CUDA : ARCHS = 500,610,700,750,800,860,890,900,1200 | USE_GRAPHS = 1 | FA_QUANTS = q4_0-q4_0,q8_0-q8_0,f16-f16,bf16-bf16,f8_e4m3-f8_e4m3 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | AVX512 = 1 | LLAMAFILE = 1 | OPENMP = 1 | REPACK = 1 | \n"}
+,{"stream_name":"stdout","time":258.953497451,"data":"0.00.625.315 I llama_prepare_model_devices: using device CUDA0 (Tesla T4) (0000:00:04.0) - 14806 MiB free\n"}
+,{"stream_name":"stdout","time":258.953501067,"data":"0.00.758.871 D load_tensors: layer   0 assigned to device CUDA0, is_swa = 0\n"}
+,{"stream_name":"stdout","time":258.953504543,"data":"0.00.758.876 D load_tensors: layer   1 assigned to device CUDA0, is_swa = 0\n"}
+,{"stream_name":"stdout","time":258.953508176,"data":"0.00.758.877 D load_tensors: layer   2 assigned to device CUDA0, is_swa = 0\n"}
+,{"stream_name":"stdout","time":258.953512184,"data":"0.00.758.877 D load_tensors: layer   3 assigned to device CUDA0, is_swa = 0\n"}
+,{"stream_name":"stdout","time":258.953515476,"data":"0.00.758.878 D load_tensors: layer   4 assigned to device CUDA0, is_swa = 0\n"}
+,{"stream_name":"stdout","time":258.953518645,"data":"0.00.758.878 D load_tensors: layer   5 assigned to device CUDA0, is_swa = 0\n"}
+,{"stream_name":"stdout","time":258.953522191,"data":"0.00.758.878 D load_tensors: layer   6 assigned to device CUDA0, is_swa = 0\n"}
+,{"stream_name":"stdout","time":258.953525611,"data":"0.00.758.879 D load_tensors: layer   7 assigned to device CUDA0, is_swa = 0\n"}
+,{"stream_name":"stdout","time":258.953529184,"data":"0.00.758.880 D load_tensors: layer   8 assigned to device CUDA0, is_swa = 0\n"}
+,{"stream_name":"stdout","time":258.953532609,"data":"0.00.758.880 D load_tensors: layer   9 assigned to device CUDA0, is_swa = 0\n"}
+,{"stream_name":"stdout","time":258.953535986,"data":"0.00.758.880 D load_tensors: layer  10 assigned to device CUDA0, is_swa = 0\n"}
+,{"stream_name":"stdout","time":258.953539126,"data":"0.00.758.881 D load_tensors: layer  11 assigned to device CUDA0, is_swa = 0\n"}
+,{"stream_name":"stdout","time":258.953542623,"data":"0.00.758.881 D load_tensors: layer  12 assigned to device CUDA0, is_swa = 0\n"}
+,{"stream_name":"stdout","time":258.953546028,"data":"0.00.758.882 D load_tensors: layer  13 assigned to device CUDA0, is_swa = 0\n"}
+,{"stream_name":"stdout","time":258.953549481,"data":"0.00.758.882 D load_tensors: layer  14 assigned to device CUDA0, is_swa = 0\n"}
+,{"stream_name":"stdout","time":258.953552537,"data":"0.00.758.882 D load_tensors: layer  15 assigned to device CUDA0, is_swa = 0\n"}
+,{"stream_name":"stdout","time":258.953556035,"data":"0.00.758.883 D load_tensors: layer  16 assigned to device CUDA0, is_swa = 0\n"}
+,{"stream_name":"stdout","time":258.953559289,"data":"0.00.758.883 D load_tensors: layer  17 assigned to device CUDA0, is_swa = 0\n"}
+,{"stream_name":"stdout","time":258.953562498,"data":"0.00.758.883 D load_tensors: layer  18 assigned to device CUDA0, is_swa = 0\n"}
+,{"stream_name":"stdout","time":258.953567179,"data":"0.00.758.884 D load_tensors: layer  19 assigned to device CUDA0, is_swa = 0\n"}
+,{"stream_name":"stdout","time":258.953570611,"data":"0.00.758.884 D load_tensors: layer  20 assigned to device CUDA0, is_swa = 0\n"}
+,{"stream_name":"stdout","time":258.95357385,"data":"0.00.758.885 D load_tensors: layer  21 assigned to device CUDA0, is_swa = 0\n"}
+,{"stream_name":"stdout","time":258.953577366,"data":"{\n"}
+,{"stream_name":"stdout","time":258.953580735,"data":"  \"nvidia_smi_L\": [\n"}
+,{"stream_name":"stdout","time":258.953584129,"data":"    \"GPU 0: Tesla T4 (UUID: GPU-8cb9236a-2fba-bfc2-73a8-d8af5eeca15f)\",\n"}
+,{"stream_name":"stdout","time":258.953590873,"data":"    \"GPU 1: Tesla T4 (UUID: GPU-dcadcedb-9cbd-1bfe-e0b1-7f5c9354254d)\"\n"}
+,{"stream_name":"stdout","time":258.953594604,"data":"  ],\n"}
+,{"stream_name":"stdout","time":258.953597908,"data":"  \"cuda_visible_devices\": \"0\",\n"}
+,{"stream_name":"stdout","time":258.953601485,"data":"  \"cuda_devices_seen_by_llama_cpp\": [\n"}
+,{"stream_name":"stdout","time":258.953604951,"data":"    \"CUDA0\"\n"}
+,{"stream_name":"stdout","time":258.953608518,"data":"  ],\n"}
+,{"stream_name":"stdout","time":258.953611821,"data":"  \"single_cuda_device\": true,\n"}
+,{"stream_name":"stdout","time":258.953615453,"data":"  \"gpu_memory_after_ready\": [\n"}
+,{"stream_name":"stdout","time":258.953618843,"data":"    \"0, 6177 MiB\",\n"}
+,{"stream_name":"stdout","time":258.953622061,"data":"    \"1, 0 MiB\"\n"}
+,{"stream_name":"stdout","time":258.953625321,"data":"  ],\n"}
+,{"stream_name":"stdout","time":258.953628443,"data":"  \"gpu_memory_after_grid\": [\n"}
+,{"stream_name":"stdout","time":258.953631956,"data":"    \"0, 6195 MiB\",\n"}
+,{"stream_name":"stdout","time":258.953635396,"data":"    \"1, 0 MiB\"\n"}
+,{"stream_name":"stdout","time":258.953638732,"data":"  ],\n"}
+,{"stream_name":"stdout","time":258.953642258,"data":"  \"layers_assigned_cuda0\": 58,\n"}
+,{"stream_name":"stdout","time":258.953645476,"data":"  \"layers_assigned_cuda1\": 0,\n"}
+,{"stream_name":"stdout","time":258.953648925,"data":"  \"layers_assigned_cpu\": 0,\n"}
+,{"stream_name":"stdout","time":258.953652381,"data":"  \"offloaded_line\": \"0.00.767.853 I load_tensors: offloaded 29/29 layers to GPU\",\n"}
+,{"stream_name":"stdout","time":258.953655988,"data":"  \"model_buffer_lines\": [\n"}
+,{"stream_name":"stdout","time":258.953659333,"data":"    \"0.00.767.861 I load_tensors:        CUDA0 model buffer size =     0.00 MiB\",\n"}
+,{"stream_name":"stdout","time":258.953663051,"data":"    \"0.00.767.862 I load_tensors:    CUDA_Host model buffer size =     0.00 MiB\",\n"}
+,{"stream_name":"stdout","time":258.953666654,"data":"    \"0.01.302.258 I load_tensors:   CPU_Mapped model buffer size =   292.36 MiB\",\n"}
+,{"stream_name":"stdout","time":258.953670271,"data":"    \"0.01.302.259 I load_tensors:        CUDA0 model buffer size =  4168.09 MiB\"\n"}
+,{"stream_name":"stdout","time":258.953673861,"data":"  ]\n"}
+,{"stream_name":"stdout","time":258.953677689,"data":"}\n"}
+,{"stream_name":"stdout","time":263.000732832,"data":"gpu-visibility.json               952 bytes\n"}
+,{"stream_name":"stdout","time":263.00076364,"data":"llama-cpp-np32.csv                964 bytes\n"}
+,{"stream_name":"stdout","time":263.000768122,"data":"llama-cpp-np32.json             29765 bytes\n"}
+,{"stream_name":"stdout","time":263.00077184,"data":"llama-cpp-offload.txt          274692 bytes\n"}
+,{"stream_name":"stdout","time":263.000775503,"data":"run-meta.json                     823 bytes\n"}
+,{"stream_name":"stderr","time":265.576831611,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":265.576870958,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":265.737448833,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":265.737477376,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":266.488777628,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":266.566168268,"data":"[NbConvertApp] Writing 26608 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":269.113148694,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":269.648868638,"data":"[NbConvertApp] Writing 332310 bytes to __results__.html\n"}
+]

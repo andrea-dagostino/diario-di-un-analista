@@ -1,0 +1,29 @@
+{
+  "nvidia_smi_L": [
+    "GPU 0: Tesla T4 (UUID: GPU-8cb9236a-2fba-bfc2-73a8-d8af5eeca15f)",
+    "GPU 1: Tesla T4 (UUID: GPU-dcadcedb-9cbd-1bfe-e0b1-7f5c9354254d)"
+  ],
+  "cuda_visible_devices": "0",
+  "cuda_devices_seen_by_llama_cpp": [
+    "CUDA0"
+  ],
+  "single_cuda_device": true,
+  "gpu_memory_after_ready": [
+    "0, 6177 MiB",
+    "1, 0 MiB"
+  ],
+  "gpu_memory_after_grid": [
+    "0, 6195 MiB",
+    "1, 0 MiB"
+  ],
+  "layers_assigned_cuda0": 58,
+  "layers_assigned_cuda1": 0,
+  "layers_assigned_cpu": 0,
+  "offloaded_line": "0.00.767.853 I load_tensors: offloaded 29/29 layers to GPU",
+  "model_buffer_lines": [
+    "0.00.767.861 I load_tensors:        CUDA0 model buffer size =     0.00 MiB",
+    "0.00.767.862 I load_tensors:    CUDA_Host model buffer size =     0.00 MiB",
+    "0.01.302.258 I load_tensors:   CPU_Mapped model buffer size =   292.36 MiB",
+    "0.01.302.259 I load_tensors:        CUDA0 model buffer size =  4168.09 MiB"
+  ]
+}

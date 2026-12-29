@@ -1,0 +1,33 @@
+{
+  "purpose": "B1 rerun: llama.cpp b13793 on a single visible GPU (CUDA_VISIBLE_DEVICES=0)",
+  "tool_sha": "8c497c9cc550347885a447f2fc6dfeab0e025885",
+  "versions": {
+    "llama_cpp": "b13793"
+  },
+  "prompt": "Spiega in italiano, in un paragrafo, perch\u00e9 il cielo \u00e8 blu.",
+  "max_tokens": 64,
+  "temperature": 0,
+  "concurrency": [
+    1,
+    4,
+    8,
+    32
+  ],
+  "repeats": 3,
+  "flags": "-ngl 99 -c 32768 -np 32 --no-warmup --verbose",
+  "env": {
+    "CUDA_VISIBLE_DEVICES": "0"
+  },
+  "single_cuda_device": true,
+  "timings_s": {
+    "download_gguf_s": 43.6,
+    "llama_download_extract_s": 18.1,
+    "llama_ready_s": 70.1,
+    "vram_after_ready_mib": [
+      "0, 6177 MiB",
+      "1, 0 MiB"
+    ],
+    "grid_wall_s": 116.1
+  },
+  "gpu": "Tesla T4, 15360 MiB, 580.178.04\nTesla T4, 15360 MiB, 580.178.04"
+}

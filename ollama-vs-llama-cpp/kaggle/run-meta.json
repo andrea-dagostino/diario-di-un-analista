@@ -34,5 +34,28 @@
   ],
   "repeats": 3,
   "gguf": "bartowski/Qwen2.5-7B-Instruct-GGUF Qwen2.5-7B-Instruct-Q4_K_M.gguf (4.68 GB)",
-  "vllm_model": "Qwen/Qwen2.5-7B-Instruct-AWQ"
+  "vllm_model": "Qwen/Qwen2.5-7B-Instruct-AWQ",
+  "llama_cpp_single_gpu_rerun": {
+    "kernel": "tangelus/runtime-llama-single-gpu",
+    "completed_at_utc": "2026-12-29T21:13:00Z",
+    "single_cuda_device": true,
+    "cuda_devices_seen_by_llama_cpp": [
+      "CUDA0"
+    ],
+    "gpu_memory_after_grid": [
+      "0, 6195 MiB",
+      "1, 0 MiB"
+    ],
+    "timings_s": {
+      "download_gguf_s": 43.6,
+      "llama_download_extract_s": 18.1,
+      "llama_ready_s": 70.1,
+      "vram_after_ready_mib": [
+        "0, 6177 MiB",
+        "1, 0 MiB"
+      ],
+      "grid_wall_s": 116.1
+    },
+    "note": "Braccio llama.cpp rifatto con CUDA_VISIBLE_DEVICES=0 (una T4 sola). Ollama e vLLM venivano dalla run v3 (una GPU ciascuno). vram_peak_gb per llama.cpp ora e' il totale della sua unica GPU."
+  }
 }
