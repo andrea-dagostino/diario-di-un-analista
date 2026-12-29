@@ -1,12 +1,12 @@
 {
-  "generato": "2026-12-29T22:37:25+01:00",
+  "generato": "2026-12-29T22:38:50+01:00",
   "fuso": "Europe/Rome",
   "giorno": "martedì 29 dicembre",
   "eventi": [
     {
       "id": "DA0F5",
-      "ts": 1798580245,
-      "ora": "22:37",
+      "ts": 1798580287,
+      "ora": "22:38",
       "inizio_ts": 1798580101,
       "inizio": "22:35",
       "agente": "sc",
@@ -369,7 +369,7 @@
       "chiave": "sc",
       "nome": "Scrittore",
       "classe": "sc",
-      "ultima_ts": 1798580245
+      "ultima_ts": 1798580287
     },
     {
       "chiave": "ml",
@@ -502,7 +502,7 @@
       "stadi": {
         "regia": "fatto",
         "stratega": "fatto",
-        "scrittore": "in-corso",
+        "scrittore": "fatto",
         "ml": "fatto",
         "revisore": "fatto",
         "revisore-tecnico": "fatto",
