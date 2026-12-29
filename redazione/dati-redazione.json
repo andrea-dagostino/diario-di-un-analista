@@ -1,8 +1,20 @@
 {
-  "generato": "2026-12-29T22:25:24+01:00",
+  "generato": "2026-12-29T22:28:49+01:00",
   "fuso": "Europe/Rome",
   "giorno": "martedì 29 dicembre",
   "eventi": [
+    {
+      "id": "14F1A",
+      "ts": 1798579729,
+      "ora": "22:28",
+      "inizio_ts": 1798579645,
+      "inizio": "22:27",
+      "agente": "rv",
+      "agente_nome": "Revisore",
+      "classe": "rv",
+      "pezzo": "ollama vs llama cpp",
+      "azione": "revisione, passaggio 1"
+    },
     {
       "id": "79EF0",
       "ts": 1798579514,
@@ -345,7 +357,7 @@
       "chiave": "rv",
       "nome": "Revisore",
       "classe": "rv",
-      "ultima_ts": null
+      "ultima_ts": 1798579729
     },
     {
       "chiave": "rt",
@@ -468,7 +480,7 @@
         "stratega": "fatto",
         "scrittore": "fatto",
         "ml": "fatto",
-        "revisore": "da-fare",
+        "revisore": "in-corso",
         "revisore-tecnico": "fatto",
         "designer": "fatto"
       }
