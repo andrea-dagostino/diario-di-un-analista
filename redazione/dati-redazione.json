@@ -1,12 +1,12 @@
 {
-  "generato": "2026-12-29T22:46:50+01:00",
+  "generato": "2026-12-29T22:47:25+01:00",
   "fuso": "Europe/Rome",
   "giorno": "martedì 29 dicembre",
   "eventi": [
     {
       "id": "4E46D",
-      "ts": 1798580809,
-      "ora": "22:46",
+      "ts": 1798580844,
+      "ora": "22:47",
       "inizio_ts": 1798580696,
       "inizio": "22:44",
       "agente": "rv",
@@ -417,7 +417,7 @@
       "chiave": "rv",
       "nome": "Revisore",
       "classe": "rv",
-      "ultima_ts": 1798580809
+      "ultima_ts": 1798580844
     },
     {
       "chiave": "rt",
