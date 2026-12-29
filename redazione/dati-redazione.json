@@ -1,8 +1,20 @@
 {
-  "generato": "2026-12-29T10:53:35+01:00",
+  "generato": "2026-12-29T10:55:00+01:00",
   "fuso": "Europe/Rome",
   "giorno": "martedì 29 dicembre",
   "eventi": [
+    {
+      "id": "76BC1",
+      "ts": 1798538095,
+      "ora": "10:54",
+      "inizio_ts": 1798538024,
+      "inizio": "10:53",
+      "agente": "ml",
+      "agente_nome": "Developer",
+      "classe": "ml",
+      "pezzo": "runtime locali confronto ollama llama cpp",
+      "azione": "prova rapida del modello"
+    },
     {
       "id": "9D175",
       "ts": 1798537981,
@@ -39,7 +51,7 @@
       "chiave": "ml",
       "nome": "Developer",
       "classe": "ml",
-      "ultima_ts": null
+      "ultima_ts": 1798538095
     },
     {
       "chiave": "rv",
@@ -167,7 +179,7 @@
         "regia": "da-fare",
         "stratega": "fatto",
         "scrittore": "da-fare",
-        "ml": "da-fare",
+        "ml": "in-corso",
         "revisore": "da-fare",
         "revisore-tecnico": "da-fare",
         "designer": "da-fare"
