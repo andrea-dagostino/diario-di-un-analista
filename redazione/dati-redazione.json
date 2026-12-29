@@ -1,12 +1,12 @@
 {
-  "generato": "2026-12-29T12:13:51+01:00",
+  "generato": "2026-12-29T12:15:15+01:00",
   "fuso": "Europe/Rome",
   "giorno": "martedì 29 dicembre",
   "eventi": [
     {
       "id": "B016D",
-      "ts": 1798542827,
-      "ora": "12:13",
+      "ts": 1798542914,
+      "ora": "12:15",
       "inizio_ts": 1798542806,
       "inizio": "12:13",
       "agente": "r",
@@ -93,7 +93,7 @@
       "chiave": "r",
       "nome": "Regia",
       "classe": "r",
-      "ultima_ts": 1798542827
+      "ultima_ts": 1798542914
     },
     {
       "chiave": "s",
