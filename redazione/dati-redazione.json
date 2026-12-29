@@ -1,12 +1,12 @@
 {
-  "generato": "2026-12-29T15:47:24+01:00",
+  "generato": "2026-12-29T15:48:50+01:00",
   "fuso": "Europe/Rome",
   "giorno": "martedì 29 dicembre",
   "eventi": [
     {
       "id": "58505",
-      "ts": 1798555641,
-      "ora": "15:47",
+      "ts": 1798555723,
+      "ora": "15:48",
       "inizio_ts": 1798555536,
       "inizio": "15:45",
       "agente": "ml",
@@ -14,6 +14,30 @@
       "classe": "ml",
       "pezzo": "ollama vs llama cpp",
       "azione": "notebook"
+    },
+    {
+      "id": "1C703",
+      "ts": 1798555679,
+      "ora": "15:47",
+      "inizio_ts": 1798555655,
+      "inizio": "15:47",
+      "agente": "s",
+      "agente_nome": "Stratega",
+      "classe": "s",
+      "pezzo": "ollama vs llama cpp",
+      "azione": "sessione di lavoro"
+    },
+    {
+      "id": "70D3F",
+      "ts": 1798555670,
+      "ora": "15:47",
+      "inizio_ts": 1798555655,
+      "inizio": "15:47",
+      "agente": "r",
+      "agente_nome": "Regia",
+      "classe": "r",
+      "pezzo": "ollama vs llama cpp",
+      "azione": "sessione di lavoro"
     },
     {
       "id": "015DC",
@@ -165,13 +189,13 @@
       "chiave": "r",
       "nome": "Regia",
       "classe": "r",
-      "ultima_ts": 1798555596
+      "ultima_ts": 1798555670
     },
     {
       "chiave": "s",
       "nome": "Stratega",
       "classe": "s",
-      "ultima_ts": 1798555472
+      "ultima_ts": 1798555679
     },
     {
       "chiave": "sc",
@@ -183,7 +207,7 @@
       "chiave": "ml",
       "nome": "Developer",
       "classe": "ml",
-      "ultima_ts": 1798555641
+      "ultima_ts": 1798555723
     },
     {
       "chiave": "rv",
