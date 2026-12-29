@@ -1,8 +1,20 @@
 {
-  "generato": "2026-12-29T11:01:00+01:00",
+  "generato": "2026-12-29T11:03:00+01:00",
   "fuso": "Europe/Rome",
   "giorno": "martedì 29 dicembre",
   "eventi": [
+    {
+      "id": "DE7B7",
+      "ts": 1798538576,
+      "ora": "11:02",
+      "inizio_ts": null,
+      "inizio": null,
+      "agente": "s",
+      "agente_nome": "Stratega",
+      "classe": "s",
+      "pezzo": "runtime locali confronto ollama llama cpp",
+      "azione": "sessione di lavoro"
+    },
     {
       "id": "76BC1",
       "ts": 1798538444,
@@ -39,7 +51,7 @@
       "chiave": "s",
       "nome": "Stratega",
       "classe": "s",
-      "ultima_ts": 1798537981
+      "ultima_ts": 1798538576
     },
     {
       "chiave": "sc",
@@ -177,7 +189,7 @@
       "gate": "in-attesa",
       "stadi": {
         "regia": "da-fare",
-        "stratega": "fatto",
+        "stratega": "in-corso",
         "scrittore": "da-fare",
         "ml": "in-corso",
         "revisore": "da-fare",
