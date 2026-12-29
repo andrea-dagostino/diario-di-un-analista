@@ -1,0 +1,38 @@
+{
+  "tool_sha": "8c497c9cc550347885a447f2fc6dfeab0e025885",
+  "versions": {
+    "ollama": "0.40.26",
+    "llama_cpp": "b13793",
+    "vllm": "0.36.0"
+  },
+  "timings_s": {
+    "download_gguf_s": 52.0,
+    "ollama_install_s": 58.8,
+    "ollama_serve_default_ready_s": 9.0,
+    "ollama_create_s": 39.1,
+    "vram_after_ollama_default_s": 0.0,
+    "ollama_serve_np32_ready_s": 9.0,
+    "vram_after_ollama_np32_s": 0.0,
+    "llama_download_extract_s": 17.8,
+    "llama_ready_s": 68.0,
+    "compare_without_s": 64.3,
+    "compare_with_s": 34.4,
+    "vram_after_llama_s": 0.0,
+    "vllm_install_s": 121.9,
+    "vllm_ready_s": 150.0,
+    "vram_after_vllm_s": 0.0
+  },
+  "gpu": "Tesla T4, 15360 MiB, 580.178.04\nTesla T4, 15360 MiB, 580.178.04",
+  "prompt": "Spiega in italiano, in un paragrafo, perch\u00e9 il cielo \u00e8 blu.",
+  "max_tokens": 64,
+  "temperature": 0,
+  "levels": [
+    1,
+    4,
+    8,
+    32
+  ],
+  "repeats": 3,
+  "gguf": "bartowski/Qwen2.5-7B-Instruct-GGUF Qwen2.5-7B-Instruct-Q4_K_M.gguf (4.68 GB)",
+  "vllm_model": "Qwen/Qwen2.5-7B-Instruct-AWQ"
+}

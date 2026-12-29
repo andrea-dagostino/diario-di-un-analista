@@ -1,0 +1,28 @@
+{
+  "levels": [
+    1,
+    4,
+    8,
+    32
+  ],
+  "requests_per_level": 12,
+  "max_tokens": 64,
+  "total_cells": 12,
+  "cells_correct_without": 4,
+  "cells_correct_with": 12,
+  "tokens_without": 3072,
+  "tokens_with": 3072,
+  "wall_without_s": 64.3,
+  "wall_with_s": 34.4,
+  "wall_recheck_s": 12.4,
+  "recheck": {
+    "concurrency": 4,
+    "tokens_run1": "768",
+    "tokens_run2": "768",
+    "agg_tok_s_run1": "100.84",
+    "agg_tok_s_run2": "63.59",
+    "ttft_median_s_run1": "0.056",
+    "ttft_median_s_run2": "0.073",
+    "tokens_equal": true
+  }
+}

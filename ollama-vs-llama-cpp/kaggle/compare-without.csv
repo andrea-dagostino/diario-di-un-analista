@@ -1,0 +1,5 @@
+runtime,concurrency,requested,completed,failed,elapsed_s,total_tokens,agg_tok_s
+llama-cpp-np32,1,12,12,0,16.225,768,47.33
+llama-cpp-np32,4,12,12,0,15.982,768,48.05
+llama-cpp-np32,8,12,12,0,15.945,768,48.17
+llama-cpp-np32,32,12,12,0,16.032,768,47.9

@@ -1,0 +1,7 @@
+runtime,repeat,concurrency,requested,completed,failed,elapsed_s,total_tokens,agg_tok_s,per_req_tok_s_median,ttft_median_s,ttft_max_s,vram_peak_gb,error_sample
+ollama-default-np,1,1,1,1,0,1.969,64,32.51,33.16,0.03,0.03,4.435,
+ollama-default-np,1,32,32,32,0,77.916,2048,26.28,1.78,33.571,75.339,4.435,
+ollama-default-np,2,1,1,1,0,2.483,64,25.77,26.13,0.027,0.027,4.435,
+ollama-default-np,2,32,32,32,0,80.755,2048,25.36,1.61,37.201,78.288,4.435,
+ollama-default-np,3,1,1,1,0,2.409,64,26.57,26.96,0.027,0.027,4.435,
+ollama-default-np,3,32,32,32,0,81.336,2048,25.18,1.54,39.102,78.783,4.435,

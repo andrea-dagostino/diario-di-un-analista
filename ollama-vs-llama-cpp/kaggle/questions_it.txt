@@ -1,0 +1,12 @@
+Spiega in italiano, in poche frasi, perché il cielo è blu.
+Elenca tre vantaggi dell'inferenza locale di un modello linguistico.
+Che cos'è la quantizzazione di un modello linguistico? Rispondi in italiano.
+Spiega la differenza tra Ollama e llama.cpp in italiano.
+Descrivi in italiano che cosa fa un server di inferenza.
+Spiega in italiano a cosa serve il formato GGUF.
+Qual è la differenza tra GPU e CPU nell'esecuzione di un modello? Rispondi in italiano.
+Spiega in italiano che cos'è una richiesta HTTP in streaming.
+Elenca tre misure utili per valutare la velocità di un LLM locale.
+Spiega in italiano perché la memoria della GPU è un vincolo.
+Dai una definizione semplice di token in italiano.
+Spiega in italiano quando conviene usare vLLM invece di un server singolo.
