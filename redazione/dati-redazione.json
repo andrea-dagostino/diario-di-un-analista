@@ -1,12 +1,12 @@
 {
-  "generato": "2026-12-29T14:41:24+01:00",
+  "generato": "2026-12-29T14:42:50+01:00",
   "fuso": "Europe/Rome",
   "giorno": "martedì 29 dicembre",
   "eventi": [
     {
       "id": "B25E1",
-      "ts": 1798551666,
-      "ora": "14:41",
+      "ts": 1798551724,
+      "ora": "14:42",
       "inizio_ts": 1798551641,
       "inizio": "14:40",
       "agente": "ml",
@@ -147,7 +147,7 @@
       "chiave": "ml",
       "nome": "Developer",
       "classe": "ml",
-      "ultima_ts": 1798551666
+      "ultima_ts": 1798551724
     },
     {
       "chiave": "rv",
@@ -275,7 +275,7 @@
         "regia": "in-corso",
         "stratega": "fatto",
         "scrittore": "da-fare",
-        "ml": "in-corso",
+        "ml": "fatto",
         "revisore": "da-fare",
         "revisore-tecnico": "da-fare",
         "designer": "da-fare"
