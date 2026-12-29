@@ -1,8 +1,20 @@
 {
-  "generato": "2026-12-29T21:44:49+01:00",
+  "generato": "2026-12-29T21:45:24+01:00",
   "fuso": "Europe/Rome",
   "giorno": "martedì 29 dicembre",
   "eventi": [
+    {
+      "id": "82BC5",
+      "ts": 1798577124,
+      "ora": "21:45",
+      "inizio_ts": 1798577093,
+      "inizio": "21:44",
+      "agente": "rt",
+      "agente_nome": "Revisore tecnico",
+      "classe": "rt",
+      "pezzo": "ollama vs llama cpp",
+      "azione": "controllo tecnico, passaggio 1"
+    },
     {
       "id": "E6358",
       "ts": 1798577049,
@@ -255,7 +267,7 @@
       "chiave": "rt",
       "nome": "Revisore tecnico",
       "classe": "rt",
-      "ultima_ts": null
+      "ultima_ts": 1798577124
     },
     {
       "chiave": "d",
@@ -373,7 +385,7 @@
         "scrittore": "da-fare",
         "ml": "fatto",
         "revisore": "da-fare",
-        "revisore-tecnico": "da-fare",
+        "revisore-tecnico": "in-corso",
         "designer": "da-fare"
       }
     },
