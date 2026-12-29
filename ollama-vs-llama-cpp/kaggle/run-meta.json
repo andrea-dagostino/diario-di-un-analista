@@ -54,7 +54,9 @@
         "0, 6177 MiB",
         "1, 0 MiB"
       ],
-      "grid_wall_s": 116.1
+      "warmup_s": 68.4,
+      "grid_measured_s": 45.0,
+      "tool_wall_s": 116.1
     },
     "note": "Braccio llama.cpp rifatto con CUDA_VISIBLE_DEVICES=0 (una T4 sola). Ollama e vLLM venivano dalla run v3 (una GPU ciascuno). vram_peak_gb per llama.cpp ora e' il totale della sua unica GPU."
   }
