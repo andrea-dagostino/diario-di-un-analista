@@ -1,22 +1,22 @@
 {
-  "generato": "2026-12-29T12:15:15+01:00",
+  "generato": "2026-12-29T12:15:50+01:00",
   "fuso": "Europe/Rome",
   "giorno": "martedì 29 dicembre",
   "eventi": [
     {
-      "id": "B016D",
-      "ts": 1798542914,
+      "id": "1AD70",
+      "ts": 1798542932,
       "ora": "12:15",
       "inizio_ts": 1798542806,
       "inizio": "12:13",
       "agente": "r",
       "agente_nome": "Regia",
       "classe": "r",
-      "pezzo": "runtime locali confronto ollama llama cpp",
+      "pezzo": "ollama vs llama cpp",
       "azione": "sessione di lavoro"
     },
     {
-      "id": "1BA98",
+      "id": "A8FE3",
       "ts": 1798542730,
       "ora": "12:12",
       "inizio_ts": 1798541678,
@@ -24,11 +24,11 @@
       "agente": "ml",
       "agente_nome": "Developer",
       "classe": "ml",
-      "pezzo": "runtime locali confronto ollama llama cpp",
+      "pezzo": "ollama vs llama cpp",
       "azione": "prova rapida del modello"
     },
     {
-      "id": "76BC1",
+      "id": "6A246",
       "ts": 1798542722,
       "ora": "12:12",
       "inizio_ts": 1798538024,
@@ -36,11 +36,11 @@
       "agente": "ml",
       "agente_nome": "Developer",
       "classe": "ml",
-      "pezzo": "runtime locali confronto ollama llama cpp",
+      "pezzo": "ollama vs llama cpp",
       "azione": "prova rapida del modello"
     },
     {
-      "id": "E4323",
+      "id": "4318A",
       "ts": 1798541509,
       "ora": "11:51",
       "inizio_ts": 1798541500,
@@ -48,11 +48,11 @@
       "agente": "ml",
       "agente_nome": "Developer",
       "classe": "ml",
-      "pezzo": "runtime locali confronto ollama llama cpp",
+      "pezzo": "ollama vs llama cpp",
       "azione": "prova rapida del modello"
     },
     {
-      "id": "72001",
+      "id": "340A0",
       "ts": 1798539535,
       "ora": "11:18",
       "inizio_ts": 1798539514,
@@ -60,11 +60,11 @@
       "agente": "s",
       "agente_nome": "Stratega",
       "classe": "s",
-      "pezzo": "runtime locali confronto ollama llama cpp",
+      "pezzo": "ollama vs llama cpp",
       "azione": "sessione di lavoro"
     },
     {
-      "id": "DE7B7",
+      "id": "5F6BC",
       "ts": 1798538671,
       "ora": "11:04",
       "inizio_ts": 1798538576,
@@ -72,11 +72,11 @@
       "agente": "s",
       "agente_nome": "Stratega",
       "classe": "s",
-      "pezzo": "runtime locali confronto ollama llama cpp",
+      "pezzo": "ollama vs llama cpp",
       "azione": "sessione di lavoro"
     },
     {
-      "id": "9D175",
+      "id": "A695D",
       "ts": 1798537981,
       "ora": "10:53",
       "inizio_ts": 1798537809,
@@ -84,7 +84,7 @@
       "agente": "s",
       "agente_nome": "Stratega",
       "classe": "s",
-      "pezzo": "runtime locali confronto ollama llama cpp",
+      "pezzo": "ollama vs llama cpp",
       "azione": "brief SEO"
     }
   ],
@@ -93,7 +93,7 @@
       "chiave": "r",
       "nome": "Regia",
       "classe": "r",
-      "ultima_ts": 1798542914
+      "ultima_ts": 1798542932
     },
     {
       "chiave": "s",
@@ -230,16 +230,16 @@
       }
     },
     {
-      "id": "runtime-locali-confronto-ollama-llama-cpp",
+      "id": "ollama-vs-llama-cpp",
       "data": "mar 2 mar 2027",
-      "titolo": "Runtime locali a confronto: Ollama vs llama.cpp vs LM Studio vs vLLM",
+      "titolo": "Ollama vs llama.cpp, LM Studio e vLLM: il confronto misurato",
       "stato": "Da fare",
       "gate": "in-attesa",
       "stadi": {
         "regia": "in-corso",
         "stratega": "fatto",
         "scrittore": "da-fare",
-        "ml": "fatto",
+        "ml": "in-corso",
         "revisore": "da-fare",
         "revisore-tecnico": "da-fare",
         "designer": "da-fare"
@@ -342,7 +342,7 @@
     {
       "mese": "Marzo 2027",
       "quando": "2 mar",
-      "titolo": "Runtime locali a confronto: Ollama vs llama.cpp vs LM Studio vs vLLM",
+      "titolo": "Ollama vs llama.cpp, LM Studio e vLLM: il confronto misurato",
       "stato": "Da fare"
     },
     {
