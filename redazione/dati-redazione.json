@@ -1,5 +1,5 @@
 {
-  "generato": "2026-12-29T10:06:58+01:00",
+  "generato": "2026-12-29T10:47:00+01:00",
   "fuso": "Europe/Rome",
   "giorno": "martedì 29 dicembre",
   "eventi": [],
@@ -143,6 +143,54 @@
         "revisore-tecnico": "fatto",
         "designer": "fatto"
       }
+    },
+    {
+      "id": "runtime-locali-confronto-ollama-llama-cpp",
+      "data": "mar 2 mar 2027",
+      "titolo": "Runtime locali a confronto: Ollama vs llama.cpp vs LM Studio vs vLLM",
+      "stato": "Da fare",
+      "gate": "in-attesa",
+      "stadi": {
+        "regia": "da-fare",
+        "stratega": "da-fare",
+        "scrittore": "da-fare",
+        "ml": "da-fare",
+        "revisore": "da-fare",
+        "revisore-tecnico": "da-fare",
+        "designer": "da-fare"
+      }
+    },
+    {
+      "id": "llm-italiani-open-locale",
+      "data": "mar 16 mar 2027",
+      "titolo": "LLM italiani open source in locale: Minerva, Velvet, Domyn",
+      "stato": "Da fare",
+      "gate": "in-attesa",
+      "stadi": {
+        "regia": "da-fare",
+        "stratega": "da-fare",
+        "scrittore": "da-fare",
+        "ml": "da-fare",
+        "revisore": "da-fare",
+        "revisore-tecnico": "da-fare",
+        "designer": "da-fare"
+      }
+    },
+    {
+      "id": "valutare-rag-ragas",
+      "data": "mar 4 mag 2027",
+      "titolo": "Valutare un RAG con Ragas: quattro metriche su un corpus italiano",
+      "stato": "Da fare",
+      "gate": "in-attesa",
+      "stadi": {
+        "regia": "da-fare",
+        "stratega": "da-fare",
+        "scrittore": "da-fare",
+        "ml": "da-fare",
+        "revisore": "da-fare",
+        "revisore-tecnico": "da-fare",
+        "designer": "da-fare"
+      }
     }
   ],
   "calendario": [
@@ -205,6 +253,24 @@
       "quando": "30 mar",
       "titolo": "Aggiornamento «Rappresentazioni vettoriali»",
       "stato": "Riserva"
+    },
+    {
+      "mese": "Marzo 2027",
+      "quando": "2 mar",
+      "titolo": "Runtime locali a confronto: Ollama vs llama.cpp vs LM Studio vs vLLM",
+      "stato": "Da fare"
+    },
+    {
+      "mese": "Marzo 2027",
+      "quando": "16 mar",
+      "titolo": "LLM italiani open source in locale: Minerva, Velvet, Domyn",
+      "stato": "Da fare"
+    },
+    {
+      "mese": "Maggio 2027",
+      "quando": "4 mag",
+      "titolo": "Valutare un RAG con Ragas: quattro metriche su un corpus italiano",
+      "stato": "Da fare"
     }
   ]
 }
