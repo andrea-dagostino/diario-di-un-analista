@@ -1,12 +1,12 @@
 {
-  "generato": "2026-12-29T22:22:49+01:00",
+  "generato": "2026-12-29T22:23:24+01:00",
   "fuso": "Europe/Rome",
   "giorno": "martedì 29 dicembre",
   "eventi": [
     {
       "id": "1C688",
-      "ts": 1798579369,
-      "ora": "22:22",
+      "ts": 1798579404,
+      "ora": "22:23",
       "inizio_ts": 1798579123,
       "inizio": "22:18",
       "agente": "sc",
@@ -321,7 +321,7 @@
       "chiave": "sc",
       "nome": "Scrittore",
       "classe": "sc",
-      "ultima_ts": 1798579369
+      "ultima_ts": 1798579404
     },
     {
       "chiave": "ml",
