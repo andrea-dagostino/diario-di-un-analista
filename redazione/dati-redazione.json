@@ -1,12 +1,12 @@
 {
-  "generato": "2026-12-29T11:05:00+01:00",
+  "generato": "2026-12-29T11:11:00+01:00",
   "fuso": "Europe/Rome",
   "giorno": "martedì 29 dicembre",
   "eventi": [
     {
       "id": "76BC1",
-      "ts": 1798538688,
-      "ora": "11:04",
+      "ts": 1798538992,
+      "ora": "11:09",
       "inizio_ts": 1798538024,
       "inizio": "10:53",
       "agente": "ml",
@@ -63,7 +63,7 @@
       "chiave": "ml",
       "nome": "Developer",
       "classe": "ml",
-      "ultima_ts": 1798538688
+      "ultima_ts": 1798538992
     },
     {
       "chiave": "rv",
