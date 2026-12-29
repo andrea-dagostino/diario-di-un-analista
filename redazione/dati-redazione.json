@@ -1,11 +1,23 @@
 {
-  "generato": "2026-12-29T22:53:24+01:00",
+  "generato": "2026-12-29T22:54:50+01:00",
   "fuso": "Europe/Rome",
   "giorno": "martedì 29 dicembre",
   "eventi": [
     {
+      "id": "FD43B",
+      "ts": 1798581284,
+      "ora": "22:54",
+      "inizio_ts": 1798581244,
+      "inizio": "22:54",
+      "agente": "r",
+      "agente_nome": "Regia",
+      "classe": "r",
+      "pezzo": "ollama vs llama cpp",
+      "azione": "pacchetto del venerdì"
+    },
+    {
       "id": "F9599",
-      "ts": 1798581204,
+      "ts": 1798581221,
       "ora": "22:53",
       "inizio_ts": 1798581199,
       "inizio": "22:53",
@@ -441,7 +453,7 @@
       "chiave": "r",
       "nome": "Regia",
       "classe": "r",
-      "ultima_ts": 1798555670
+      "ultima_ts": 1798581284
     },
     {
       "chiave": "s",
@@ -471,7 +483,7 @@
       "chiave": "rt",
       "nome": "Revisore tecnico",
       "classe": "rt",
-      "ultima_ts": 1798581204
+      "ultima_ts": 1798581221
     },
     {
       "chiave": "d",
@@ -584,12 +596,12 @@
       "stato": "Da fare",
       "gate": "in-attesa",
       "stadi": {
-        "regia": "fatto",
+        "regia": "in-corso",
         "stratega": "fatto",
         "scrittore": "fatto",
         "ml": "fatto",
         "revisore": "fatto",
-        "revisore-tecnico": "in-corso",
+        "revisore-tecnico": "fatto",
         "designer": "fatto"
       }
     },
