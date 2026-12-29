@@ -1,12 +1,12 @@
 {
-  "generato": "2026-12-29T21:45:24+01:00",
+  "generato": "2026-12-29T21:46:50+01:00",
   "fuso": "Europe/Rome",
   "giorno": "martedì 29 dicembre",
   "eventi": [
     {
       "id": "82BC5",
-      "ts": 1798577124,
-      "ora": "21:45",
+      "ts": 1798577196,
+      "ora": "21:46",
       "inizio_ts": 1798577093,
       "inizio": "21:44",
       "agente": "rt",
@@ -267,7 +267,7 @@
       "chiave": "rt",
       "nome": "Revisore tecnico",
       "classe": "rt",
-      "ultima_ts": 1798577124
+      "ultima_ts": 1798577196
     },
     {
       "chiave": "d",
