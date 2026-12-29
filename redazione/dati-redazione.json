@@ -1,11 +1,23 @@
 {
-  "generato": "2026-12-29T22:23:24+01:00",
+  "generato": "2026-12-29T22:24:49+01:00",
   "fuso": "Europe/Rome",
   "giorno": "martedì 29 dicembre",
   "eventi": [
     {
+      "id": "79EF0",
+      "ts": 1798579488,
+      "ora": "22:24",
+      "inizio_ts": 1798579448,
+      "inizio": "22:24",
+      "agente": "d",
+      "agente_nome": "Designer",
+      "classe": "d",
+      "pezzo": "ollama vs llama cpp",
+      "azione": "copertina"
+    },
+    {
       "id": "1C688",
-      "ts": 1798579404,
+      "ts": 1798579417,
       "ora": "22:23",
       "inizio_ts": 1798579123,
       "inizio": "22:18",
@@ -321,7 +333,7 @@
       "chiave": "sc",
       "nome": "Scrittore",
       "classe": "sc",
-      "ultima_ts": 1798579404
+      "ultima_ts": 1798579417
     },
     {
       "chiave": "ml",
@@ -345,7 +357,7 @@
       "chiave": "d",
       "nome": "Designer",
       "classe": "d",
-      "ultima_ts": null
+      "ultima_ts": 1798579488
     }
   ],
   "pezzi": [
@@ -454,11 +466,11 @@
       "stadi": {
         "regia": "fatto",
         "stratega": "fatto",
-        "scrittore": "in-corso",
+        "scrittore": "fatto",
         "ml": "fatto",
         "revisore": "da-fare",
         "revisore-tecnico": "fatto",
-        "designer": "da-fare"
+        "designer": "in-corso"
       }
     },
     {
