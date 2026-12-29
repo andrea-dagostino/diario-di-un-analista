@@ -1,5 +1,5 @@
 {
-  "generato": "2026-12-29T01:07:21+01:00",
+  "generato": "2026-12-29T10:06:58+01:00",
   "fuso": "Europe/Rome",
   "giorno": "martedì 29 dicembre",
   "eventi": [],
@@ -100,7 +100,7 @@
       "id": "skill-efficienti-claude-code",
       "data": "mar 29 dic 2026",
       "titolo": "Come scrivere skill efficienti per Claude Code (e per gli altri agenti)",
-      "stato": "In uscita",
+      "stato": "Uscito",
       "gate": "via-libera",
       "stadi": {
         "regia": "fatto",
@@ -174,7 +174,7 @@
       "mese": "Dicembre 2026",
       "quando": "29 dic",
       "titolo": "Come scrivere skill efficienti per Claude Code",
-      "stato": "In uscita"
+      "stato": "Uscito"
     },
     {
       "mese": "Gennaio 2027",
