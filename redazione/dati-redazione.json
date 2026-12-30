@@ -1,12 +1,12 @@
 {
-  "generato": "2026-12-30T17:29:24+01:00",
+  "generato": "2026-12-30T17:30:49+01:00",
   "fuso": "Europe/Rome",
   "giorno": "mercoledì 30 dicembre",
   "eventi": [
     {
       "id": "820F1",
-      "ts": 1798648151,
-      "ora": "17:29",
+      "ts": 1798648210,
+      "ora": "17:30",
       "inizio_ts": 1798648059,
       "inizio": "17:27",
       "agente": "ml",
@@ -387,7 +387,7 @@
       "chiave": "ml",
       "nome": "Developer",
       "classe": "ml",
-      "ultima_ts": 1798648151
+      "ultima_ts": 1798648210
     },
     {
       "chiave": "rv",
@@ -515,7 +515,7 @@
         "regia": "fatto",
         "stratega": "fatto",
         "scrittore": "fatto",
-        "ml": "in-corso",
+        "ml": "fatto",
         "revisore": "fatto",
         "revisore-tecnico": "fatto",
         "designer": "fatto"
