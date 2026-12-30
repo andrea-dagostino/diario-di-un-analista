@@ -1,12 +1,12 @@
 {
-  "generato": "2026-12-30T15:42:49+01:00",
+  "generato": "2026-12-30T15:43:24+01:00",
   "fuso": "Europe/Rome",
   "giorno": "mercoledì 30 dicembre",
   "eventi": [
     {
       "id": "499BA",
-      "ts": 1798641769,
-      "ora": "15:42",
+      "ts": 1798641804,
+      "ora": "15:43",
       "inizio_ts": 1798641757,
       "inizio": "15:42",
       "agente": "rt",
@@ -17,8 +17,8 @@
     },
     {
       "id": "74B1E",
-      "ts": 1798641768,
-      "ora": "15:42",
+      "ts": 1798641784,
+      "ora": "15:43",
       "inizio_ts": 1798641757,
       "inizio": "15:42",
       "agente": "r",
@@ -93,7 +93,7 @@
       "chiave": "r",
       "nome": "Regia",
       "classe": "r",
-      "ultima_ts": 1798641768
+      "ultima_ts": 1798641784
     },
     {
       "chiave": "s",
@@ -123,7 +123,7 @@
       "chiave": "rt",
       "nome": "Revisore tecnico",
       "classe": "rt",
-      "ultima_ts": 1798641769
+      "ultima_ts": 1798641804
     },
     {
       "chiave": "d",
@@ -233,14 +233,14 @@
       "id": "ollama-vs-llama-cpp",
       "data": "mar 2 mar 2027",
       "titolo": "Ollama vs llama.cpp vs vLLM: il confronto misurato",
-      "stato": "Pronto",
-      "gate": "via-libera",
+      "stato": "Da fare",
+      "gate": "in-attesa",
       "stadi": {
-        "regia": "in-corso",
+        "regia": "fatto",
         "stratega": "fatto",
-        "scrittore": "fatto",
-        "ml": "fatto",
-        "revisore": "fatto",
+        "scrittore": "da-fare",
+        "ml": "da-fare",
+        "revisore": "da-fare",
         "revisore-tecnico": "in-corso",
         "designer": "fatto"
       }
@@ -343,7 +343,7 @@
       "mese": "Marzo 2027",
       "quando": "2 mar",
       "titolo": "Ollama vs llama.cpp vs vLLM: il confronto misurato",
-      "stato": "Pronto"
+      "stato": "Da fare"
     },
     {
       "mese": "Marzo 2027",
