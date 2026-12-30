@@ -1,0 +1,465 @@
+time=2026-12-30T15:23:50.538Z level=INFO source=routes.go:2533 msg="server config" env="map[CUDA_VISIBLE_DEVICES:0 GGML_VK_VISIBLE_DEVICES: GPU_DEVICE_ORDINAL: HIP_VISIBLE_DEVICES: HSA_OVERRIDE_GFX_VERSION: HTTPS_PROXY: HTTP_PROXY: LLAMA_ARG_FIT: LLAMA_ARG_FIT_TARGET: NO_PROXY: OLLAMA_CONTEXT_LENGTH:2048 OLLAMA_CREATE_REMOTE:false OLLAMA_DEBUG:INFO OLLAMA_DEBUG_LOG_REQUESTS:false OLLAMA_EDITOR: OLLAMA_FLASH_ATTENTION:false OLLAMA_GO_TEMPLATE:true OLLAMA_GPU_OVERHEAD:0 OLLAMA_HOST:http://127.0.0.1:11434 OLLAMA_IGPU_ENABLE: OLLAMA_KEEP_ALIVE:5m0s OLLAMA_KV_CACHE_DIR: OLLAMA_KV_CACHE_DISK_SIZE: OLLAMA_KV_CACHE_DISK_TTL: OLLAMA_KV_CACHE_POLICY: OLLAMA_KV_CACHE_TYPE: OLLAMA_LLM_LIBRARY: OLLAMA_LOAD_TIMEOUT:5m0s OLLAMA_MAX_LOADED_MODELS:1 OLLAMA_MAX_QUEUE:512 OLLAMA_MAX_TRANSFER_STREAMS:4 OLLAMA_MODELS:/root/.ollama/models OLLAMA_NOHISTORY:false OLLAMA_NOPRUNE:false OLLAMA_NO_CLOUD:false OLLAMA_NUM_PARALLEL:0 OLLAMA_ORIGINS:[http://localhost https://localhost http://localhost:* https://localhost:* http://127.0.0.1 https://127.0.0.1 http://127.0.0.1:* https://127.0.0.1:* http://0.0.0.0 https://0.0.0.0 http://0.0.0.0:* https://0.0.0.0:* app://* file://* tauri://* vscode-webview://* vscode-file://*] OLLAMA_REMOTES:[ollama.com] OLLAMA_SCHED_SPREAD:false OLLAMA_VULKAN:true ROCR_VISIBLE_DEVICES: http_proxy: https_proxy: no_proxy:]"
+time=2026-12-30T15:24:52.042Z level=INFO source=sched.go:1272 msg="disabling mmap for llama-server load due to host memory pressure" model=/root/.ollama/models/blobs/sha256-65b8fcd92af6b4fefa935c625d1ac27ea29dcb6ee14589c55a8f115ceaaa1423 model_size="4.4 GiB" loaded_mmap_size="0 B" headroom="7.5 GiB" system_free="6.8 GiB" system_total="30.0 GiB" predicted_vram="4.5 GiB" available_vram="14.5 GiB"
+time=2026-12-30T15:24:52.043Z level=INFO source=sched.go:676 msg="system memory" total="30.0 GiB" free="6.8 GiB" free_swap="0 B"
+time=2026-12-30T15:24:52.043Z level=INFO source=sched.go:683 msg="gpu memory" id=0 library=CUDA available="14.0 GiB" free="14.5 GiB" minimum="457.0 MiB" overhead="0 B"
+cmn  common_fit_a: fitting params to device memory ...
+common_params_fit_impl: getting device memory data for initial parameters:
+common_memory_breakdown_print: | memory breakdown [MiB] | total    free    self   model   context   compute    unaccounted |
+common_memory_breakdown_print: |   - CUDA0 (T4)         | 14911 = 14806 + (4421 =  4168 +     112 +     141) +       -4316 |
+common_memory_breakdown_print: |   - Host               |                   322 =   292 +       0 +      30                |
+common_params_fit_impl: projected to use 4421 MiB of device memory vs. 14806 MiB of free device memory
+common_params_fit_impl: will leave 10385 >= 1024 MiB of free device memory, no changes needed
+common_fit_params: successfully fit params to free device memory
+common_fit_params: fitting params to free memory took 0.30 seconds
+llama_model_loader: Dumping metadata keys/values. Note: KV overrides do not apply in this output.
+llama_model_loader: - kv   0:                       general.architecture str              = qwen2
+llama_model_loader: - kv   1:                               general.type str              = model
+llama_model_loader: - kv   2:                               general.name str              = Qwen2.5 7B Instruct
+llama_model_loader: - kv   3:                           general.finetune str              = Instruct
+llama_model_loader: - kv   4:                           general.basename str              = Qwen2.5
+llama_model_loader: - kv   5:                         general.size_label str              = 7B
+llama_model_loader: - kv   6:                            general.license str              = apache-2.0
+llama_model_loader: - kv   7:                       general.license.link str              = https://huggingface.co/Qwen/Qwen2.5-7...
+llama_model_loader: - kv   8:                   general.base_model.count u32              = 1
+llama_model_loader: - kv   9:                  general.base_model.0.name str              = Qwen2.5 7B
+llama_model_loader: - kv  10:          general.base_model.0.organization str              = Qwen
+llama_model_loader: - kv  11:              general.base_model.0.repo_url str              = https://huggingface.co/Qwen/Qwen2.5-7B
+llama_model_loader: - kv  12:                               general.tags arr[str,2]       = ["chat", "text-generation"]
+llama_model_loader: - kv  13:                          general.languages arr[str,1]       = ["en"]
+llama_model_loader: - kv  14:                          qwen2.block_count u32              = 28
+llama_model_loader: - kv  15:                       qwen2.context_length u32              = 32768
+llama_model_loader: - kv  16:                     qwen2.embedding_length u32              = 3584
+llama_model_loader: - kv  17:                  qwen2.feed_forward_length u32              = 18944
+llama_model_loader: - kv  18:                 qwen2.attention.head_count u32              = 28
+llama_model_loader: - kv  19:              qwen2.attention.head_count_kv u32              = 4
+llama_model_loader: - kv  20:                       qwen2.rope.freq_base f32              = 1000000.000000
+llama_model_loader: - kv  21:     qwen2.attention.layer_norm_rms_epsilon f32              = 0.000001
+llama_model_loader: - kv  22:                          general.file_type u32              = 15
+llama_model_loader: - kv  23:                       tokenizer.ggml.model str              = gpt2
+llama_model_loader: - kv  24:                         tokenizer.ggml.pre str              = qwen2
+llama_model_loader: - kv  25:                      tokenizer.ggml.tokens arr[str,152064]  = ["!", "\"", "#", "$", "%", "&", "'", ...
+llama_model_loader: - kv  26:                  tokenizer.ggml.token_type arr[i32,152064]  = [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, ...
+llama_model_loader: - kv  27:                      tokenizer.ggml.merges arr[str,151387]  = ["Ġ Ġ", "ĠĠ ĠĠ", "i n", "Ġ t",...
+llama_model_loader: - kv  28:                tokenizer.ggml.eos_token_id u32              = 151645
+llama_model_loader: - kv  29:            tokenizer.ggml.padding_token_id u32              = 151643
+llama_model_loader: - kv  30:                tokenizer.ggml.bos_token_id u32              = 151643
+llama_model_loader: - kv  31:               tokenizer.ggml.add_bos_token bool             = false
+llama_model_loader: - kv  32:                    tokenizer.chat_template str              = {%- if tools %}\n    {{- '<|im_start|>...
+llama_model_loader: - kv  33:               general.quantization_version u32              = 2
+llama_model_loader: - kv  34:                      quantize.imatrix.file str              = /models_out/Qwen2.5-7B-Instruct-GGUF/...
+llama_model_loader: - kv  35:                   quantize.imatrix.dataset str              = /training_dir/calibration_datav3.txt
+llama_model_loader: - kv  36:             quantize.imatrix.entries_count i32              = 196
+llama_model_loader: - kv  37:              quantize.imatrix.chunks_count i32              = 128
+print_info: n_ctx_train           = 32768
+print_info: n_head_kv             = 4
+print_info: n_ctx_orig_yarn       = 32768
+load_tensors:        CUDA0 model buffer size =  4168.09 MiB
+load_tensors:    CUDA_Host model buffer size =   292.36 MiB
+llama_context: n_ctx                 = 2048
+llama_context: n_ctx_seq             = 2048
+llama_context: kv_unified            = false
+llama_context: n_ctx_seq (2048) < n_ctx_train (32768) -- the full capacity of the model will not be utilized
+llama_kv_cache:      CUDA0 KV buffer size =   112.00 MiB
+llama_kv_cache: size =  112.00 MiB (  2048 cells,  28 layers,  1/1 seqs), K (f16):   56.00 MiB, V (f16):   56.00 MiB
+llama_kv_cache: n_rot_k = 0, n_embd_head_k_all = 128
+llama_kv_cache: n_rot_v = 0, n_embd_head_k_all = 128
+srv    load_model: initializing, n_slots = 1, n_ctx_slot = 2048, kv_unified = 'false'
+slot   load_model: id  0 | task -1 | new slot, n_ctx = 2048
+slot   operator(): id  0 | task 0 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 49
+slot   operator(): id  0 | task 0 | cached n_tokens = 0, memory_seq_rm [0, end)
+slot   operator(): id  0 | task 65 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 49
+slot   operator(): id  0 | task 65 | cached n_tokens = 48, memory_seq_rm [48, end)
+slot   operator(): id  0 | task 130 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 48
+slot   operator(): id  0 | task 130 | cached n_tokens = 24, memory_seq_rm [24, end)
+slot   operator(): id  0 | task 195 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 50
+slot   operator(): id  0 | task 195 | cached n_tokens = 24, memory_seq_rm [24, end)
+slot   operator(): id  0 | task 260 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 45
+slot   operator(): id  0 | task 260 | cached n_tokens = 24, memory_seq_rm [24, end)
+slot   operator(): id  0 | task 325 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 43
+slot   operator(): id  0 | task 325 | cached n_tokens = 24, memory_seq_rm [24, end)
+slot   operator(): id  0 | task 390 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 42
+slot   operator(): id  0 | task 390 | cached n_tokens = 29, memory_seq_rm [29, end)
+slot   operator(): id  0 | task 455 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 53
+slot   operator(): id  0 | task 455 | cached n_tokens = 24, memory_seq_rm [24, end)
+slot   operator(): id  0 | task 520 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 45
+slot   operator(): id  0 | task 520 | cached n_tokens = 29, memory_seq_rm [29, end)
+slot   operator(): id  0 | task 585 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 50
+slot   operator(): id  0 | task 585 | cached n_tokens = 28, memory_seq_rm [28, end)
+slot   operator(): id  0 | task 650 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 44
+slot   operator(): id  0 | task 650 | cached n_tokens = 29, memory_seq_rm [29, end)
+slot   operator(): id  0 | task 715 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 49
+slot   operator(): id  0 | task 715 | cached n_tokens = 29, memory_seq_rm [29, end)
+slot   operator(): id  0 | task 780 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 48
+slot   operator(): id  0 | task 780 | cached n_tokens = 24, memory_seq_rm [24, end)
+slot   operator(): id  0 | task 845 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 50
+slot   operator(): id  0 | task 845 | cached n_tokens = 49, memory_seq_rm [49, end)
+slot   operator(): id  0 | task 910 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 45
+slot   operator(): id  0 | task 910 | cached n_tokens = 44, memory_seq_rm [44, end)
+slot   operator(): id  0 | task 975 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 43
+slot   operator(): id  0 | task 975 | cached n_tokens = 42, memory_seq_rm [42, end)
+slot   operator(): id  0 | task 1040 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 42
+slot   operator(): id  0 | task 1040 | cached n_tokens = 29, memory_seq_rm [29, end)
+slot   operator(): id  0 | task 1105 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 53
+slot   operator(): id  0 | task 1105 | cached n_tokens = 52, memory_seq_rm [52, end)
+slot   operator(): id  0 | task 1170 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 45
+slot   operator(): id  0 | task 1170 | cached n_tokens = 29, memory_seq_rm [29, end)
+slot   operator(): id  0 | task 1235 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 50
+slot   operator(): id  0 | task 1235 | cached n_tokens = 49, memory_seq_rm [49, end)
+slot   operator(): id  0 | task 1300 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 44
+slot   operator(): id  0 | task 1300 | cached n_tokens = 29, memory_seq_rm [29, end)
+slot   operator(): id  0 | task 1365 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 49
+slot   operator(): id  0 | task 1365 | cached n_tokens = 29, memory_seq_rm [29, end)
+slot   operator(): id  0 | task 1430 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 48
+slot   operator(): id  0 | task 1430 | cached n_tokens = 47, memory_seq_rm [47, end)
+slot   operator(): id  0 | task 1495 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 50
+slot   operator(): id  0 | task 1495 | cached n_tokens = 49, memory_seq_rm [49, end)
+slot   operator(): id  0 | task 1560 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 45
+slot   operator(): id  0 | task 1560 | cached n_tokens = 44, memory_seq_rm [44, end)
+slot   operator(): id  0 | task 1625 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 43
+slot   operator(): id  0 | task 1625 | cached n_tokens = 42, memory_seq_rm [42, end)
+slot   operator(): id  0 | task 1690 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 42
+slot   operator(): id  0 | task 1690 | cached n_tokens = 29, memory_seq_rm [29, end)
+slot   operator(): id  0 | task 1755 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 53
+slot   operator(): id  0 | task 1755 | cached n_tokens = 52, memory_seq_rm [52, end)
+slot   operator(): id  0 | task 1820 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 45
+slot   operator(): id  0 | task 1820 | cached n_tokens = 29, memory_seq_rm [29, end)
+slot   operator(): id  0 | task 1885 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 50
+slot   operator(): id  0 | task 1885 | cached n_tokens = 49, memory_seq_rm [49, end)
+slot   operator(): id  0 | task 1950 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 44
+slot   operator(): id  0 | task 1950 | cached n_tokens = 29, memory_seq_rm [29, end)
+slot   operator(): id  0 | task 2015 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 50
+slot   operator(): id  0 | task 2015 | cached n_tokens = 49, memory_seq_rm [49, end)
+slot   operator(): id  0 | task 2080 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 48
+slot   operator(): id  0 | task 2080 | cached n_tokens = 47, memory_seq_rm [47, end)
+slot   operator(): id  0 | task 2145 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 49
+slot   operator(): id  0 | task 2145 | cached n_tokens = 29, memory_seq_rm [29, end)
+slot   operator(): id  0 | task 2210 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 45
+slot   operator(): id  0 | task 2210 | cached n_tokens = 44, memory_seq_rm [44, end)
+slot   operator(): id  0 | task 2275 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 43
+slot   operator(): id  0 | task 2275 | cached n_tokens = 42, memory_seq_rm [42, end)
+slot   operator(): id  0 | task 2340 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 42
+slot   operator(): id  0 | task 2340 | cached n_tokens = 29, memory_seq_rm [29, end)
+slot   operator(): id  0 | task 2405 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 53
+slot   operator(): id  0 | task 2405 | cached n_tokens = 52, memory_seq_rm [52, end)
+slot   operator(): id  0 | task 2470 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 45
+slot   operator(): id  0 | task 2470 | cached n_tokens = 29, memory_seq_rm [29, end)
+slot   operator(): id  0 | task 2535 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 50
+slot   operator(): id  0 | task 2535 | cached n_tokens = 49, memory_seq_rm [49, end)
+slot   operator(): id  0 | task 2600 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 44
+slot   operator(): id  0 | task 2600 | cached n_tokens = 29, memory_seq_rm [29, end)
+slot   operator(): id  0 | task 2665 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 41
+slot   operator(): id  0 | task 2665 | cached n_tokens = 24, memory_seq_rm [24, end)
+slot   operator(): id  0 | task 2730 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 50
+slot   operator(): id  0 | task 2730 | cached n_tokens = 29, memory_seq_rm [29, end)
+slot   operator(): id  0 | task 2795 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 49
+slot   operator(): id  0 | task 2795 | cached n_tokens = 29, memory_seq_rm [29, end)
+slot   operator(): id  0 | task 2860 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 45
+slot   operator(): id  0 | task 2860 | cached n_tokens = 44, memory_seq_rm [44, end)
+slot   operator(): id  0 | task 2925 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 48
+slot   operator(): id  0 | task 2925 | cached n_tokens = 47, memory_seq_rm [47, end)
+slot   operator(): id  0 | task 2990 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 50
+slot   operator(): id  0 | task 2990 | cached n_tokens = 49, memory_seq_rm [49, end)
+slot   operator(): id  0 | task 3055 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 43
+slot   operator(): id  0 | task 3055 | cached n_tokens = 42, memory_seq_rm [42, end)
+slot   operator(): id  0 | task 3120 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 42
+slot   operator(): id  0 | task 3120 | cached n_tokens = 29, memory_seq_rm [29, end)
+slot   operator(): id  0 | task 3185 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 53
+slot   operator(): id  0 | task 3185 | cached n_tokens = 52, memory_seq_rm [52, end)
+slot   operator(): id  0 | task 3250 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 45
+slot   operator(): id  0 | task 3250 | cached n_tokens = 29, memory_seq_rm [29, end)
+slot   operator(): id  0 | task 3315 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 50
+slot   operator(): id  0 | task 3315 | cached n_tokens = 49, memory_seq_rm [49, end)
+slot   operator(): id  0 | task 3380 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 44
+slot   operator(): id  0 | task 3380 | cached n_tokens = 29, memory_seq_rm [29, end)
+slot   operator(): id  0 | task 3445 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 41
+slot   operator(): id  0 | task 3445 | cached n_tokens = 40, memory_seq_rm [40, end)
+slot   operator(): id  0 | task 3510 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 50
+slot   operator(): id  0 | task 3510 | cached n_tokens = 29, memory_seq_rm [29, end)
+slot   operator(): id  0 | task 3575 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 48
+slot   operator(): id  0 | task 3575 | cached n_tokens = 47, memory_seq_rm [47, end)
+slot   operator(): id  0 | task 3640 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 45
+slot   operator(): id  0 | task 3640 | cached n_tokens = 44, memory_seq_rm [44, end)
+slot   operator(): id  0 | task 3705 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 49
+slot   operator(): id  0 | task 3705 | cached n_tokens = 29, memory_seq_rm [29, end)
+slot   operator(): id  0 | task 3770 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 50
+slot   operator(): id  0 | task 3770 | cached n_tokens = 49, memory_seq_rm [49, end)
+slot   operator(): id  0 | task 3835 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 43
+slot   operator(): id  0 | task 3835 | cached n_tokens = 42, memory_seq_rm [42, end)
+slot   operator(): id  0 | task 3900 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 42
+slot   operator(): id  0 | task 3900 | cached n_tokens = 29, memory_seq_rm [29, end)
+slot   operator(): id  0 | task 3965 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 53
+slot   operator(): id  0 | task 3965 | cached n_tokens = 52, memory_seq_rm [52, end)
+slot   operator(): id  0 | task 4030 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 45
+slot   operator(): id  0 | task 4030 | cached n_tokens = 29, memory_seq_rm [29, end)
+slot   operator(): id  0 | task 4095 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 50
+slot   operator(): id  0 | task 4095 | cached n_tokens = 49, memory_seq_rm [49, end)
+slot   operator(): id  0 | task 4160 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 44
+slot   operator(): id  0 | task 4160 | cached n_tokens = 29, memory_seq_rm [29, end)
+slot   operator(): id  0 | task 4225 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 41
+slot   operator(): id  0 | task 4225 | cached n_tokens = 40, memory_seq_rm [40, end)
+slot   operator(): id  0 | task 4290 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 50
+slot   operator(): id  0 | task 4290 | cached n_tokens = 29, memory_seq_rm [29, end)
+slot   operator(): id  0 | task 4355 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 53
+slot   operator(): id  0 | task 4355 | cached n_tokens = 52, memory_seq_rm [52, end)
+slot   operator(): id  0 | task 4420 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 49
+slot   operator(): id  0 | task 4420 | cached n_tokens = 29, memory_seq_rm [29, end)
+slot   operator(): id  0 | task 4485 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 48
+slot   operator(): id  0 | task 4485 | cached n_tokens = 47, memory_seq_rm [47, end)
+slot   operator(): id  0 | task 4550 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 42
+slot   operator(): id  0 | task 4550 | cached n_tokens = 29, memory_seq_rm [29, end)
+slot   operator(): id  0 | task 4615 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 50
+slot   operator(): id  0 | task 4615 | cached n_tokens = 49, memory_seq_rm [49, end)
+slot   operator(): id  0 | task 4680 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 43
+slot   operator(): id  0 | task 4680 | cached n_tokens = 42, memory_seq_rm [42, end)
+slot   operator(): id  0 | task 4745 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 45
+slot   operator(): id  0 | task 4745 | cached n_tokens = 44, memory_seq_rm [44, end)
+slot   operator(): id  0 | task 4810 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 45
+slot   operator(): id  0 | task 4810 | cached n_tokens = 29, memory_seq_rm [29, end)
+slot   operator(): id  0 | task 4875 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 50
+slot   operator(): id  0 | task 4875 | cached n_tokens = 49, memory_seq_rm [49, end)
+slot   operator(): id  0 | task 4940 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 44
+slot   operator(): id  0 | task 4940 | cached n_tokens = 29, memory_seq_rm [29, end)
+slot   operator(): id  0 | task 5005 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 41
+slot   operator(): id  0 | task 5005 | cached n_tokens = 40, memory_seq_rm [40, end)
+slot   operator(): id  0 | task 5070 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 50
+slot   operator(): id  0 | task 5070 | cached n_tokens = 29, memory_seq_rm [29, end)
+slot   operator(): id  0 | task 5135 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 49
+slot   operator(): id  0 | task 5135 | cached n_tokens = 29, memory_seq_rm [29, end)
+slot   operator(): id  0 | task 5200 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 48
+slot   operator(): id  0 | task 5200 | cached n_tokens = 47, memory_seq_rm [47, end)
+slot   operator(): id  0 | task 5265 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 50
+slot   operator(): id  0 | task 5265 | cached n_tokens = 49, memory_seq_rm [49, end)
+slot   operator(): id  0 | task 5330 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 45
+slot   operator(): id  0 | task 5330 | cached n_tokens = 44, memory_seq_rm [44, end)
+slot   operator(): id  0 | task 5395 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 42
+slot   operator(): id  0 | task 5395 | cached n_tokens = 41, memory_seq_rm [41, end)
+slot   operator(): id  0 | task 5460 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 53
+slot   operator(): id  0 | task 5460 | cached n_tokens = 52, memory_seq_rm [52, end)
+slot   operator(): id  0 | task 5525 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 45
+slot   operator(): id  0 | task 5525 | cached n_tokens = 44, memory_seq_rm [44, end)
+slot   operator(): id  0 | task 5590 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 43
+slot   operator(): id  0 | task 5590 | cached n_tokens = 42, memory_seq_rm [42, end)
+slot   operator(): id  0 | task 5655 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 50
+slot   operator(): id  0 | task 5655 | cached n_tokens = 49, memory_seq_rm [49, end)
+slot   operator(): id  0 | task 5720 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 44
+slot   operator(): id  0 | task 5720 | cached n_tokens = 43, memory_seq_rm [43, end)
+slot   operator(): id  0 | task 5785 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 41
+slot   operator(): id  0 | task 5785 | cached n_tokens = 40, memory_seq_rm [40, end)
+slot   operator(): id  0 | task 5850 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 50
+slot   operator(): id  0 | task 5850 | cached n_tokens = 49, memory_seq_rm [49, end)
+slot   operator(): id  0 | task 5915 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 50
+slot   operator(): id  0 | task 5915 | cached n_tokens = 49, memory_seq_rm [49, end)
+slot   operator(): id  0 | task 5980 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 48
+slot   operator(): id  0 | task 5980 | cached n_tokens = 47, memory_seq_rm [47, end)
+slot   operator(): id  0 | task 6045 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 49
+slot   operator(): id  0 | task 6045 | cached n_tokens = 48, memory_seq_rm [48, end)
+slot   operator(): id  0 | task 6110 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 45
+slot   operator(): id  0 | task 6110 | cached n_tokens = 44, memory_seq_rm [44, end)
+slot   operator(): id  0 | task 6175 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 53
+slot   operator(): id  0 | task 6175 | cached n_tokens = 52, memory_seq_rm [52, end)
+slot   operator(): id  0 | task 6240 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 45
+slot   operator(): id  0 | task 6240 | cached n_tokens = 44, memory_seq_rm [44, end)
+slot   operator(): id  0 | task 6305 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 43
+slot   operator(): id  0 | task 6305 | cached n_tokens = 42, memory_seq_rm [42, end)
+slot   operator(): id  0 | task 6370 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 42
+slot   operator(): id  0 | task 6370 | cached n_tokens = 41, memory_seq_rm [41, end)
+slot   operator(): id  0 | task 6435 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 50
+slot   operator(): id  0 | task 6435 | cached n_tokens = 49, memory_seq_rm [49, end)
+slot   operator(): id  0 | task 6500 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 44
+slot   operator(): id  0 | task 6500 | cached n_tokens = 43, memory_seq_rm [43, end)
+slot   operator(): id  0 | task 6565 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 41
+slot   operator(): id  0 | task 6565 | cached n_tokens = 40, memory_seq_rm [40, end)
+slot   operator(): id  0 | task 6630 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 50
+slot   operator(): id  0 | task 6630 | cached n_tokens = 49, memory_seq_rm [49, end)
+slot   operator(): id  0 | task 6695 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 48
+slot   operator(): id  0 | task 6695 | cached n_tokens = 47, memory_seq_rm [47, end)
+slot   operator(): id  0 | task 6760 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 50
+slot   operator(): id  0 | task 6760 | cached n_tokens = 49, memory_seq_rm [49, end)
+slot   operator(): id  0 | task 6825 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 42
+slot   operator(): id  0 | task 6825 | cached n_tokens = 41, memory_seq_rm [41, end)
+slot   operator(): id  0 | task 6890 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 50
+slot   operator(): id  0 | task 6890 | cached n_tokens = 49, memory_seq_rm [49, end)
+slot   operator(): id  0 | task 6955 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 48
+slot   operator(): id  0 | task 6955 | cached n_tokens = 47, memory_seq_rm [47, end)
+slot   operator(): id  0 | task 7020 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 53
+slot   operator(): id  0 | task 7020 | cached n_tokens = 52, memory_seq_rm [52, end)
+slot   operator(): id  0 | task 7085 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 43
+slot   operator(): id  0 | task 7085 | cached n_tokens = 42, memory_seq_rm [42, end)
+slot   operator(): id  0 | task 7150 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 44
+slot   operator(): id  0 | task 7150 | cached n_tokens = 43, memory_seq_rm [43, end)
+slot   operator(): id  0 | task 7215 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 53
+slot   operator(): id  0 | task 7215 | cached n_tokens = 52, memory_seq_rm [52, end)
+slot   operator(): id  0 | task 7280 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 50
+slot   operator(): id  0 | task 7280 | cached n_tokens = 49, memory_seq_rm [49, end)
+slot   operator(): id  0 | task 7345 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 41
+slot   operator(): id  0 | task 7345 | cached n_tokens = 40, memory_seq_rm [40, end)
+slot   operator(): id  0 | task 7410 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 41
+slot   operator(): id  0 | task 7410 | cached n_tokens = 40, memory_seq_rm [40, end)
+slot   operator(): id  0 | task 7475 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 50
+slot   operator(): id  0 | task 7475 | cached n_tokens = 49, memory_seq_rm [49, end)
+slot   operator(): id  0 | task 7540 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 45
+slot   operator(): id  0 | task 7540 | cached n_tokens = 44, memory_seq_rm [44, end)
+slot   operator(): id  0 | task 7605 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 49
+slot   operator(): id  0 | task 7605 | cached n_tokens = 48, memory_seq_rm [48, end)
+slot   operator(): id  0 | task 7670 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 45
+slot   operator(): id  0 | task 7670 | cached n_tokens = 44, memory_seq_rm [44, end)
+slot   operator(): id  0 | task 7735 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 45
+slot   operator(): id  0 | task 7735 | cached n_tokens = 44, memory_seq_rm [44, end)
+slot   operator(): id  0 | task 7800 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 50
+slot   operator(): id  0 | task 7800 | cached n_tokens = 49, memory_seq_rm [49, end)
+slot   operator(): id  0 | task 7865 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 49
+slot   operator(): id  0 | task 7865 | cached n_tokens = 48, memory_seq_rm [48, end)
+slot   operator(): id  0 | task 7930 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 43
+slot   operator(): id  0 | task 7930 | cached n_tokens = 42, memory_seq_rm [42, end)
+slot   operator(): id  0 | task 7995 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 44
+slot   operator(): id  0 | task 7995 | cached n_tokens = 43, memory_seq_rm [43, end)
+slot   operator(): id  0 | task 8060 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 43
+slot   operator(): id  0 | task 8060 | cached n_tokens = 42, memory_seq_rm [42, end)
+slot   operator(): id  0 | task 8125 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 45
+slot   operator(): id  0 | task 8125 | cached n_tokens = 44, memory_seq_rm [44, end)
+slot   operator(): id  0 | task 8190 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 50
+slot   operator(): id  0 | task 8190 | cached n_tokens = 49, memory_seq_rm [49, end)
+slot   operator(): id  0 | task 8255 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 42
+slot   operator(): id  0 | task 8255 | cached n_tokens = 41, memory_seq_rm [41, end)
+slot   operator(): id  0 | task 8320 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 42
+slot   operator(): id  0 | task 8320 | cached n_tokens = 41, memory_seq_rm [41, end)
+slot   operator(): id  0 | task 8385 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 53
+slot   operator(): id  0 | task 8385 | cached n_tokens = 52, memory_seq_rm [52, end)
+slot   operator(): id  0 | task 8450 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 50
+slot   operator(): id  0 | task 8450 | cached n_tokens = 49, memory_seq_rm [49, end)
+slot   operator(): id  0 | task 8515 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 45
+slot   operator(): id  0 | task 8515 | cached n_tokens = 44, memory_seq_rm [44, end)
+slot   operator(): id  0 | task 8580 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 49
+slot   operator(): id  0 | task 8580 | cached n_tokens = 48, memory_seq_rm [48, end)
+slot   operator(): id  0 | task 8645 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 48
+slot   operator(): id  0 | task 8645 | cached n_tokens = 47, memory_seq_rm [47, end)
+slot   operator(): id  0 | task 8710 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 45
+slot   operator(): id  0 | task 8710 | cached n_tokens = 44, memory_seq_rm [44, end)
+slot   operator(): id  0 | task 8775 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 49
+slot   operator(): id  0 | task 8775 | cached n_tokens = 48, memory_seq_rm [48, end)
+slot   operator(): id  0 | task 8840 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 48
+slot   operator(): id  0 | task 8840 | cached n_tokens = 47, memory_seq_rm [47, end)
+slot   operator(): id  0 | task 8905 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 43
+slot   operator(): id  0 | task 8905 | cached n_tokens = 42, memory_seq_rm [42, end)
+slot   operator(): id  0 | task 8970 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 42
+slot   operator(): id  0 | task 8970 | cached n_tokens = 41, memory_seq_rm [41, end)
+slot   operator(): id  0 | task 9035 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 50
+slot   operator(): id  0 | task 9035 | cached n_tokens = 49, memory_seq_rm [49, end)
+slot   operator(): id  0 | task 9100 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 45
+slot   operator(): id  0 | task 9100 | cached n_tokens = 44, memory_seq_rm [44, end)
+slot   operator(): id  0 | task 9165 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 50
+slot   operator(): id  0 | task 9165 | cached n_tokens = 49, memory_seq_rm [49, end)
+slot   operator(): id  0 | task 9230 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 45
+slot   operator(): id  0 | task 9230 | cached n_tokens = 44, memory_seq_rm [44, end)
+slot   operator(): id  0 | task 9295 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 44
+slot   operator(): id  0 | task 9295 | cached n_tokens = 43, memory_seq_rm [43, end)
+slot   operator(): id  0 | task 9360 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 49
+slot   operator(): id  0 | task 9360 | cached n_tokens = 48, memory_seq_rm [48, end)
+slot   operator(): id  0 | task 9425 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 41
+slot   operator(): id  0 | task 9425 | cached n_tokens = 40, memory_seq_rm [40, end)
+slot   operator(): id  0 | task 9490 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 50
+slot   operator(): id  0 | task 9490 | cached n_tokens = 49, memory_seq_rm [49, end)
+slot   operator(): id  0 | task 9555 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 48
+slot   operator(): id  0 | task 9555 | cached n_tokens = 47, memory_seq_rm [47, end)
+slot   operator(): id  0 | task 9620 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 50
+slot   operator(): id  0 | task 9620 | cached n_tokens = 49, memory_seq_rm [49, end)
+slot   operator(): id  0 | task 9685 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 53
+slot   operator(): id  0 | task 9685 | cached n_tokens = 52, memory_seq_rm [52, end)
+slot   operator(): id  0 | task 9750 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 45
+slot   operator(): id  0 | task 9750 | cached n_tokens = 44, memory_seq_rm [44, end)
+slot   operator(): id  0 | task 9815 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 42
+slot   operator(): id  0 | task 9815 | cached n_tokens = 41, memory_seq_rm [41, end)
+slot   operator(): id  0 | task 9880 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 43
+slot   operator(): id  0 | task 9880 | cached n_tokens = 42, memory_seq_rm [42, end)
+slot   operator(): id  0 | task 9945 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 53
+slot   operator(): id  0 | task 9945 | cached n_tokens = 52, memory_seq_rm [52, end)
+slot   operator(): id  0 | task 10010 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 50
+slot   operator(): id  0 | task 10010 | cached n_tokens = 49, memory_seq_rm [49, end)
+slot   operator(): id  0 | task 10075 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 45
+slot   operator(): id  0 | task 10075 | cached n_tokens = 44, memory_seq_rm [44, end)
+slot   operator(): id  0 | task 10140 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 44
+slot   operator(): id  0 | task 10140 | cached n_tokens = 43, memory_seq_rm [43, end)
+slot   operator(): id  0 | task 10205 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 41
+slot   operator(): id  0 | task 10205 | cached n_tokens = 40, memory_seq_rm [40, end)
+slot   operator(): id  0 | task 10270 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 49
+slot   operator(): id  0 | task 10270 | cached n_tokens = 48, memory_seq_rm [48, end)
+slot   operator(): id  0 | task 10335 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 50
+slot   operator(): id  0 | task 10335 | cached n_tokens = 49, memory_seq_rm [49, end)
+slot   operator(): id  0 | task 10400 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 48
+slot   operator(): id  0 | task 10400 | cached n_tokens = 47, memory_seq_rm [47, end)
+slot   operator(): id  0 | task 10465 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 50
+slot   operator(): id  0 | task 10465 | cached n_tokens = 49, memory_seq_rm [49, end)
+slot   operator(): id  0 | task 10530 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 43
+slot   operator(): id  0 | task 10530 | cached n_tokens = 42, memory_seq_rm [42, end)
+slot   operator(): id  0 | task 10595 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 45
+slot   operator(): id  0 | task 10595 | cached n_tokens = 44, memory_seq_rm [44, end)
+slot   operator(): id  0 | task 10660 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 45
+slot   operator(): id  0 | task 10660 | cached n_tokens = 44, memory_seq_rm [44, end)
+slot   operator(): id  0 | task 10725 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 42
+slot   operator(): id  0 | task 10725 | cached n_tokens = 41, memory_seq_rm [41, end)
+slot   operator(): id  0 | task 10790 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 53
+slot   operator(): id  0 | task 10790 | cached n_tokens = 52, memory_seq_rm [52, end)
+slot   operator(): id  0 | task 10855 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 49
+slot   operator(): id  0 | task 10855 | cached n_tokens = 48, memory_seq_rm [48, end)
+slot   operator(): id  0 | task 10920 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 45
+slot   operator(): id  0 | task 10920 | cached n_tokens = 44, memory_seq_rm [44, end)
+slot   operator(): id  0 | task 10985 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 48
+slot   operator(): id  0 | task 10985 | cached n_tokens = 47, memory_seq_rm [47, end)
+slot   operator(): id  0 | task 11050 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 53
+slot   operator(): id  0 | task 11050 | cached n_tokens = 52, memory_seq_rm [52, end)
+slot   operator(): id  0 | task 11115 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 42
+slot   operator(): id  0 | task 11115 | cached n_tokens = 41, memory_seq_rm [41, end)
+slot   operator(): id  0 | task 11180 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 43
+slot   operator(): id  0 | task 11180 | cached n_tokens = 42, memory_seq_rm [42, end)
+slot   operator(): id  0 | task 11245 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 50
+slot   operator(): id  0 | task 11245 | cached n_tokens = 49, memory_seq_rm [49, end)
+slot   operator(): id  0 | task 11310 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 44
+slot   operator(): id  0 | task 11310 | cached n_tokens = 43, memory_seq_rm [43, end)
+slot   operator(): id  0 | task 11375 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 45
+slot   operator(): id  0 | task 11375 | cached n_tokens = 44, memory_seq_rm [44, end)
+slot   operator(): id  0 | task 11440 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 41
+slot   operator(): id  0 | task 11440 | cached n_tokens = 40, memory_seq_rm [40, end)
+slot   operator(): id  0 | task 11505 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 50
+slot   operator(): id  0 | task 11505 | cached n_tokens = 49, memory_seq_rm [49, end)
+slot   operator(): id  0 | task 11570 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 50
+slot   operator(): id  0 | task 11570 | cached n_tokens = 49, memory_seq_rm [49, end)
+slot   operator(): id  0 | task 11635 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 48
+slot   operator(): id  0 | task 11635 | cached n_tokens = 47, memory_seq_rm [47, end)
+slot   operator(): id  0 | task 11700 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 49
+slot   operator(): id  0 | task 11700 | cached n_tokens = 48, memory_seq_rm [48, end)
+slot   operator(): id  0 | task 11765 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 45
+slot   operator(): id  0 | task 11765 | cached n_tokens = 44, memory_seq_rm [44, end)
+slot   operator(): id  0 | task 11830 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 50
+slot   operator(): id  0 | task 11830 | cached n_tokens = 49, memory_seq_rm [49, end)
+slot   operator(): id  0 | task 11895 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 43
+slot   operator(): id  0 | task 11895 | cached n_tokens = 42, memory_seq_rm [42, end)
+slot   operator(): id  0 | task 11960 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 42
+slot   operator(): id  0 | task 11960 | cached n_tokens = 41, memory_seq_rm [41, end)
+slot   operator(): id  0 | task 12025 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 53
+slot   operator(): id  0 | task 12025 | cached n_tokens = 52, memory_seq_rm [52, end)
+slot   operator(): id  0 | task 12090 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 45
+slot   operator(): id  0 | task 12090 | cached n_tokens = 44, memory_seq_rm [44, end)
+slot   operator(): id  0 | task 12155 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 41
+slot   operator(): id  0 | task 12155 | cached n_tokens = 40, memory_seq_rm [40, end)
+slot   operator(): id  0 | task 12220 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 44
+slot   operator(): id  0 | task 12220 | cached n_tokens = 43, memory_seq_rm [43, end)
+slot   operator(): id  0 | task 12285 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 50
+slot   operator(): id  0 | task 12285 | cached n_tokens = 49, memory_seq_rm [49, end)
+slot   operator(): id  0 | task 12350 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 50
+slot   operator(): id  0 | task 12350 | cached n_tokens = 49, memory_seq_rm [49, end)
+slot   operator(): id  0 | task 12415 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 45
+slot   operator(): id  0 | task 12415 | cached n_tokens = 44, memory_seq_rm [44, end)
+slot   operator(): id  0 | task 12480 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 50
+slot   operator(): id  0 | task 12480 | cached n_tokens = 49, memory_seq_rm [49, end)
+slot   operator(): id  0 | task 12545 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 49
+slot   operator(): id  0 | task 12545 | cached n_tokens = 48, memory_seq_rm [48, end)
+slot   operator(): id  0 | task 12610 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 48
+slot   operator(): id  0 | task 12610 | cached n_tokens = 47, memory_seq_rm [47, end)
+slot   operator(): id  0 | task 12675 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 43
+slot   operator(): id  0 | task 12675 | cached n_tokens = 42, memory_seq_rm [42, end)
+slot   operator(): id  0 | task 12740 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 42
+slot   operator(): id  0 | task 12740 | cached n_tokens = 41, memory_seq_rm [41, end)
+slot   operator(): id  0 | task 12805 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 53
+slot   operator(): id  0 | task 12805 | cached n_tokens = 52, memory_seq_rm [52, end)
+slot   operator(): id  0 | task 12870 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 45
+slot   operator(): id  0 | task 12870 | cached n_tokens = 44, memory_seq_rm [44, end)

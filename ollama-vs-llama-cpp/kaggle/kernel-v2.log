@@ -1,0 +1,480 @@
+[{"stream_name":"stderr","time":7.9697945820000005,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.969835745,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.969855148,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.96986001,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.570925567,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.570955915999999,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.570966388,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.570969095,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":9.751090774,"data":"0, Tesla T4, 15360 MiB, 580.178.04\n"}
+,{"stream_name":"stdout","time":9.751119087,"data":"1, Tesla T4, 15360 MiB, 580.178.04\n"}
+,{"stream_name":"stdout","time":9.751123783,"data":"python: 3.13.16 | cwd: /kaggle/working\n"}
+,{"stream_name":"stdout","time":9.751127268,"data":"uv: /usr/local/bin/uv | curl: /usr/bin/curl\n"}
+,{"stream_name":"stdout","time":9.765875507,"data":"$ curl -L --fail -o /kaggle/working/models/Qwen2.5-7B-Instruct-Q4_K_M.gguf https://huggingface.co/bartowski/Qwen2.5-7B-Instruct-GGUF/resolve/main/Qwen2.5-7B-Instruct-Q4_K_M.gguf\n"}
+,{"stream_name":"stdout","time":53.758949663,"data":":11 95.5M\n"}
+,{"stream_name":"stdout","time":53.758994521,"data":" 78 4466M   78 3484M    0     0  99.8M      0  0:00:44  0:00:34  0:00:10 92.2M\n"}
+,{"stream_name":"stdout","time":53.759002103,"data":" 79 4466M   79 3557M    0     0  99.1M      0  0:00:45  0:00:35  0:00:10 90.3M\n"}
+,{"stream_name":"stdout","time":53.759007909,"data":" 82 4466M   82 3666M    0     0  99.4M      0  0:00:44  0:00:36  0:00:08 92.1M\n"}
+,{"stream_name":"stdout","time":53.759013286,"data":" 84 4466M   84 3757M    0     0  99.2M      0  0:00:45  0:00:37  0:00:08 89.7M\n"}
+,{"stream_name":"stdout","time":53.759017887,"data":" 86 4466M   86 3856M    0     0  99.1M      0  0:00:45  0:00:38  0:00:07 88.4M\n"}
+,{"stream_name":"stdout","time":53.759022418,"data":" 89 4466M   89 3979M    0     0  99.7M      0  0:00:44  0:00:39  0:00:05 99.0M\n"}
+,{"stream_name":"stdout","time":53.759026944,"data":" 91 4466M   91 4084M    0     0  99.9M      0  0:00:44  0:00:40  0:00:04  105M\n"}
+,{"stream_name":"stdout","time":53.759049974,"data":" 93 4466M   93 4173M    0     0  99.6M      0  0:00:44  0:00:41  0:00:03  101M\n"}
+,{"stream_name":"stdout","time":53.759054944,"data":" 96 4466M   96 4325M    0     0   100M      0  0:00:44  0:00:42  0:00:02  113M\n"}
+,{"stream_name":"stdout","time":53.759059949,"data":"100 4466M  100 4466M    0     0   101M      0  0:00:43  0:00:43 --:--:--  122M\n"}
+,{"stream_name":"stdout","time":53.759065006,"data":"\n"}
+,{"stream_name":"stdout","time":53.759935243,"data":"gguf size GB: 4.68 | download_s: 44.0\n"}
+,{"stream_name":"stdout","time":53.759949328,"data":"domande: 12\n"}
+,{"stream_name":"stdout","time":53.780454445,"data":"$ bash -c apt-get update -qq \u0026\u0026 apt-get install -y -qq zstd \u003e/dev/null 2\u003e\u00261\n"}
+,{"stream_name":"stdout","time":69.054847159,"data":"W: Skipping acquire of configured file 'main/source/Sources' as repository 'https://r2u.stat.illinois.edu/ubuntu noble InRelease' does not seem to provide it (sources.list entry misspelt?)\n"}
+,{"stream_name":"stdout","time":69.055034775,"data":"\n"}
+,{"stream_name":"stdout","time":69.055686603,"data":"$ bash -c curl -fsSL https://ollama.com/install.sh | OLLAMA_VERSION=0.40.26 sh\n"}
+,{"stream_name":"stdout","time":79.041967045,"data":"\u001b[1m\u001b[31mWARNING:\u001b[m systemd is not running\n"}
+,{"stream_name":"stdout","time":79.041993583,"data":"\u001b[1m\u001b[31mWARNING:\u001b[m Unable to detect NVIDIA/AMD GPU. Install lspci or lshw to automatically detect and install GPU dependencies.\n"}
+,{"stream_name":"stdout","time":79.041998495,"data":"#########################################        91.8%\n"}
+,{"stream_name":"stdout","time":79.042002116,"data":"###################################################################       93.9%\n"}
+,{"stream_name":"stdout","time":79.042005586,"data":"####################################################################      95.4%\n"}
+,{"stream_name":"stdout","time":79.042009479,"data":"#####################################################################     95.9%\n"}
+,{"stream_name":"stdout","time":79.04201291,"data":"#####################################################################     96.8%\n"}
+,{"stream_name":"stdout","time":79.042016366,"data":"#######################################################################   99.0%\n"}
+,{"stream_name":"stdout","time":79.04201967,"data":"######################################################################## 100.0%\n"}
+,{"stream_name":"stdout","time":79.042023154,"data":"\u003e\u003e\u003e Creating ollama user...\n"}
+,{"stream_name":"stdout","time":79.042026495,"data":"\u003e\u003e\u003e Adding ollama user to video group...\n"}
+,{"stream_name":"stdout","time":79.042031543,"data":"\u003e\u003e\u003e Adding current user to ollama group...\n"}
+,{"stream_name":"stdout","time":79.042039111,"data":"\u003e\u003e\u003e Creating ollama systemd service...\n"}
+,{"stream_name":"stdout","time":79.042041583,"data":"\u003e\u003e\u003e The Ollama API is now available at 127.0.0.1:11434.\n"}
+,{"stream_name":"stdout","time":79.042043978,"data":"\u003e\u003e\u003e Install complete. Run \"ollama\" from the command line.\n"}
+,{"stream_name":"stdout","time":79.042046606,"data":"\n"}
+,{"stream_name":"stdout","time":79.085348382,"data":"ollama: Warning: could not connect to a running Ollama instance\n"}
+,{"stream_name":"stdout","time":79.085372433,"data":"Warning: client version is 0.40.26\n"}
+,{"stream_name":"stdout","time":79.104258577,"data":"start: ollama serve -\u003e ollama-default.log\n"}
+,{"stream_name":"stdout","time":95.207216788,"data":"$ ollama create qwen25-7b-q4km -f /kaggle/working/Modelfile\n"}
+,{"stream_name":"stdout","time":128.885943545,"data":"026l\u001b[?2026h\u001b[?25l\u001b[A\u001b[A\u001b[1Ggathering model components \u001b[K\n"}
+,{"stream_name":"stdout","time":128.885984248,"data":"copying file sha256:65b8fcd92af6b4fefa935c625d1ac27ea29dcb6ee14589c55a8f115ceaaa1423 100% \u001b[K\n"}
+,{"stream_name":"stdout","time":128.885997591,"data":"parsing GGUF ⠹ \u001b[K\u001b[?25h\u001b[?2026l\u001b[?2026h\u001b[?25l\u001b[A\u001b[A\u001b[1Ggathering model components \u001b[K\n"}
+,{"stream_name":"stdout","time":128.886002649,"data":"copying file sha256:65b8fcd92af6b4fefa935c625d1ac27ea29dcb6ee14589c55a8f115ceaaa1423 100% \u001b[K\n"}
+,{"stream_name":"stdout","time":128.88600602100001,"data":"parsing GGUF \u001b[K\n"}
+,{"stream_name":"stdout","time":128.886009265,"data":"using existing layer sha256:65b8fcd92af6b4fefa935c625d1ac27ea29dcb6ee14589c55a8f115ceaaa1423 \u001b[K\n"}
+,{"stream_name":"stdout","time":128.886012702,"data":"writing manifest ⠋ \u001b[K\u001b[?25h\u001b[?2026l\u001b[?2026h\u001b[?25l\u001b[A\u001b[A\u001b[A\u001b[A\u001b[1Ggathering model components \u001b[K\n"}
+,{"stream_name":"stdout","time":128.88602265,"data":"copying file sha256:65b8fcd92af6b4fefa935c625d1ac27ea29dcb6ee14589c55a8f115ceaaa1423 100% \u001b[K\n"}
+,{"stream_name":"stdout","time":128.886025385,"data":"parsing GGUF \u001b[K\n"}
+,{"stream_name":"stdout","time":128.886032609,"data":"using existing layer sha256:65b8fcd92af6b4fefa935c625d1ac27ea29dcb6ee14589c55a8f115ceaaa1423 \u001b[K\n"}
+,{"stream_name":"stdout","time":128.886062747,"data":"writing manifest \u001b[K\n"}
+,{"stream_name":"stdout","time":128.886065425,"data":"success \u001b[K\u001b[?25h\u001b[?2026l\n"}
+,{"stream_name":"stdout","time":128.886067932,"data":"\n"}
+,{"stream_name":"stdout","time":128.886939106,"data":"$ uvx --from git+https://github.com/andrea-dagostino/diario-di-un-analista-tools@8c497c9cc550347885a447f2fc6dfeab0e025885#subdirectory=local-llm-bench local-llm-bench --base-url http://127.0.0.1:11434/v1 --model qwen25-7b-q4km --label ollama-default-np --concurrency 1 --requests 10 --repeats 3 --max-tokens 64 --temperature 0 --prompt-file /kaggle/working/results/questions_it.txt --out /kaggle/working/results/_tmp_ollama-default-np_1.csv --json-out /kaggle/working/results/_tmp_ollama-default-np_1.json --warmup\n"}
+,{"stream_name":"stdout","time":348.730530073,"data":"local-llm-bench 0.1.0: http://127.0.0.1:11434/v1 model=qwen25-7b-q4km levels=[1] repeats=3 max_tokens=64\n"}
+,{"stream_name":"stdout","time":348.730569694,"data":"  conc= 1 rep=1 ok=10/10 tok/s=35.28 ttft_med=0.056 vram=4.435\n"}
+,{"stream_name":"stdout","time":348.730578041,"data":"  conc= 1 rep=2 ok=10/10 tok/s=32.58 ttft_med=0.042 vram=4.435\n"}
+,{"stream_name":"stdout","time":348.73058474,"data":"  conc= 1 rep=3 ok=10/10 tok/s=31.47 ttft_med=0.038 vram=4.435\n"}
+,{"stream_name":"stdout","time":348.730590524,"data":"warmup: ok=True tokens=64 elapsed_s=151.525 error=None\n"}
+,{"stream_name":"stdout","time":348.730596014,"data":"conc rep   ok/req    tok/s req tok/s TTFT med TTFT max VRAM GB\n"}
+,{"stream_name":"stdout","time":348.730601826,"data":"--------------------------------------------------------------\n"}
+,{"stream_name":"stdout","time":348.730607776,"data":"   1   1    10/10    35.28     35.16    0.056    0.064   4.435\n"}
+,{"stream_name":"stdout","time":348.730613746,"data":"   1   2    10/10    32.58     32.76    0.042    0.058   4.435\n"}
+,{"stream_name":"stdout","time":348.730619564,"data":"   1   3    10/10    31.47     31.07    0.038    0.055   4.435\n"}
+,{"stream_name":"stdout","time":348.730625682,"data":"wrote /kaggle/working/results/_tmp_ollama-default-np_1.csv\n"}
+,{"stream_name":"stdout","time":348.730631258,"data":"wrote /kaggle/working/results/_tmp_ollama-default-np_1.json\n"}
+,{"stream_name":"stdout","time":348.730637019,"data":"   Building local-llm-bench @ git+https://github.com/andrea-dagostino/diario-di-un-analista-tools@8c497c9cc550347885a447f2fc6dfeab0e025885#subdirectory=local-llm-bench\n"}
+,{"stream_name":"stdout","time":348.730643154,"data":"      Built local-llm-bench @ git+https://github.com/andrea-dagostino/diario-di-un-analista-tools@8c497c9cc550347885a447f2fc6dfeab0e025885#subdirectory=local-llm-bench\n"}
+,{"stream_name":"stdout","time":348.730648475,"data":"Installed 1 package in 2ms\n"}
+,{"stream_name":"stdout","time":348.730653251,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stdout","time":348.730658344,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stdout","time":348.730663629,"data":"\n"}
+,{"stream_name":"stdout","time":348.73147207,"data":"ollama-default-np c1: rc=0 wall=219.8 s\n"}
+,{"stream_name":"stdout","time":348.732337181,"data":"$ uvx --from git+https://github.com/andrea-dagostino/diario-di-un-analista-tools@8c497c9cc550347885a447f2fc6dfeab0e025885#subdirectory=local-llm-bench local-llm-bench --base-url http://127.0.0.1:11434/v1 --model qwen25-7b-q4km --label ollama-default-np --concurrency 4 --requests 12 --repeats 3 --max-tokens 64 --temperature 0 --prompt-file /kaggle/working/results/questions_it.txt --out /kaggle/working/results/_tmp_ollama-default-np_4.csv --json-out /kaggle/working/results/_tmp_ollama-default-np_4.json\n"}
+,{"stream_name":"stdout","time":417.500737623,"data":"local-llm-bench 0.1.0: http://127.0.0.1:11434/v1 model=qwen25-7b-q4km levels=[4] repeats=3 max_tokens=64\n"}
+,{"stream_name":"stdout","time":417.500770799,"data":"  conc= 4 rep=1 ok=12/12 tok/s=33.97 ttft_med=5.634 vram=4.435\n"}
+,{"stream_name":"stdout","time":417.500776753,"data":"  conc= 4 rep=2 ok=12/12 tok/s=34.31 ttft_med=5.602 vram=4.435\n"}
+,{"stream_name":"stdout","time":417.500781855,"data":"  conc= 4 rep=3 ok=12/12 tok/s=32.88 ttft_med=5.852 vram=4.435\n"}
+,{"stream_name":"stdout","time":417.500786329,"data":"conc rep   ok/req    tok/s req tok/s TTFT med TTFT max VRAM GB\n"}
+,{"stream_name":"stdout","time":417.500790553,"data":"--------------------------------------------------------------\n"}
+,{"stream_name":"stdout","time":417.500795213,"data":"   4   1    12/12    33.97      8.60    5.634    5.825   4.435\n"}
+,{"stream_name":"stdout","time":417.500799609,"data":"   4   2    12/12    34.31      8.61    5.602    5.693   4.435\n"}
+,{"stream_name":"stdout","time":417.500803856,"data":"   4   3    12/12    32.88      8.25    5.852    5.959   4.435\n"}
+,{"stream_name":"stdout","time":417.500808583,"data":"wrote /kaggle/working/results/_tmp_ollama-default-np_4.csv\n"}
+,{"stream_name":"stdout","time":417.500812894,"data":"wrote /kaggle/working/results/_tmp_ollama-default-np_4.json\n"}
+,{"stream_name":"stdout","time":417.500817296,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stdout","time":417.500822464,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stdout","time":417.500827045,"data":"\n"}
+,{"stream_name":"stdout","time":417.501577446,"data":"ollama-default-np c4: rc=0 wall=68.8 s\n"}
+,{"stream_name":"stdout","time":417.502289181,"data":"$ uvx --from git+https://github.com/andrea-dagostino/diario-di-un-analista-tools@8c497c9cc550347885a447f2fc6dfeab0e025885#subdirectory=local-llm-bench local-llm-bench --base-url http://127.0.0.1:11434/v1 --model qwen25-7b-q4km --label ollama-default-np --concurrency 8 --requests 12 --repeats 3 --max-tokens 64 --temperature 0 --prompt-file /kaggle/working/results/questions_it.txt --out /kaggle/working/results/_tmp_ollama-default-np_8.csv --json-out /kaggle/working/results/_tmp_ollama-default-np_8.json\n"}
+,{"stream_name":"stdout","time":487.438862707,"data":"local-llm-bench 0.1.0: http://127.0.0.1:11434/v1 model=qwen25-7b-q4km levels=[8] repeats=3 max_tokens=64\n"}
+,{"stream_name":"stdout","time":487.43889366,"data":"  conc= 8 rep=1 ok=12/12 tok/s=32.55 ttft_med=10.928 vram=4.435\n"}
+,{"stream_name":"stdout","time":487.43889936,"data":"  conc= 8 rep=2 ok=12/12 tok/s=33.41 ttft_med=10.604 vram=4.435\n"}
+,{"stream_name":"stdout","time":487.438904929,"data":"  conc= 8 rep=3 ok=12/12 tok/s=33.43 ttft_med=10.494 vram=4.435\n"}
+,{"stream_name":"stdout","time":487.438909243,"data":"conc rep   ok/req    tok/s req tok/s TTFT med TTFT max VRAM GB\n"}
+,{"stream_name":"stdout","time":487.438913757,"data":"--------------------------------------------------------------\n"}
+,{"stream_name":"stdout","time":487.43891847,"data":"   8   1    12/12    32.55      5.01   10.928   13.864   4.435\n"}
+,{"stream_name":"stdout","time":487.43892309,"data":"   8   2    12/12    33.41      5.16   10.604   13.467   4.435\n"}
+,{"stream_name":"stdout","time":487.438927342,"data":"   8   3    12/12    33.43      5.20   10.494   13.448   4.435\n"}
+,{"stream_name":"stdout","time":487.438940307,"data":"wrote /kaggle/working/results/_tmp_ollama-default-np_8.csv\n"}
+,{"stream_name":"stdout","time":487.438943713,"data":"wrote /kaggle/working/results/_tmp_ollama-default-np_8.json\n"}
+,{"stream_name":"stdout","time":487.438946856,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stdout","time":487.438950245,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stdout","time":487.438953724,"data":"\n"}
+,{"stream_name":"stdout","time":487.439740935,"data":"ollama-default-np c8: rc=0 wall=69.9 s\n"}
+,{"stream_name":"stdout","time":487.440529403,"data":"$ uvx --from git+https://github.com/andrea-dagostino/diario-di-un-analista-tools@8c497c9cc550347885a447f2fc6dfeab0e025885#subdirectory=local-llm-bench local-llm-bench --base-url http://127.0.0.1:11434/v1 --model qwen25-7b-q4km --label ollama-default-np --concurrency 32 --requests 32 --repeats 3 --max-tokens 64 --temperature 0 --prompt-file /kaggle/working/results/questions_it.txt --out /kaggle/working/results/_tmp_ollama-default-np_32.csv --json-out /kaggle/working/results/_tmp_ollama-default-np_32.json\n"}
+,{"stream_name":"stdout","time":673.144010388,"data":"local-llm-bench 0.1.0: http://127.0.0.1:11434/v1 model=qwen25-7b-q4km levels=[32] repeats=3 max_tokens=64\n"}
+,{"stream_name":"stdout","time":673.144044145,"data":"  conc=32 rep=1 ok=32/32 tok/s=32.89 ttft_med=30.516 vram=4.435\n"}
+,{"stream_name":"stdout","time":673.144049736,"data":"  conc=32 rep=2 ok=32/32 tok/s=33.37 ttft_med=29.67 vram=4.435\n"}
+,{"stream_name":"stdout","time":673.144058873,"data":"  conc=32 rep=3 ok=32/32 tok/s=33.22 ttft_med=29.823 vram=4.435\n"}
+,{"stream_name":"stdout","time":673.144073723,"data":"conc rep   ok/req    tok/s req tok/s TTFT med TTFT max VRAM GB\n"}
+,{"stream_name":"stdout","time":673.144079059,"data":"--------------------------------------------------------------\n"}
+,{"stream_name":"stdout","time":673.144084139,"data":"  32   1    32/32    32.89      1.98   30.516   60.230   4.435\n"}
+,{"stream_name":"stdout","time":673.144089791,"data":"  32   2    32/32    33.37      2.03   29.670   59.401   4.435\n"}
+,{"stream_name":"stdout","time":673.144094574,"data":"  32   3    32/32    33.22      2.02   29.823   59.669   4.435\n"}
+,{"stream_name":"stdout","time":673.144098823,"data":"wrote /kaggle/working/results/_tmp_ollama-default-np_32.csv\n"}
+,{"stream_name":"stdout","time":673.144102968,"data":"wrote /kaggle/working/results/_tmp_ollama-default-np_32.json\n"}
+,{"stream_name":"stdout","time":673.144107058,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stdout","time":673.144111294,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stdout","time":673.144115452,"data":"\n"}
+,{"stream_name":"stdout","time":673.145174839,"data":"ollama-default-np c32: rc=0 wall=185.7 s\n"}
+,{"stream_name":"stdout","time":673.339979783,"data":"ollama-default-np: righe=12, fallite=0, wall=544.2 s\n"}
+,{"stream_name":"stdout","time":673.469018796,"data":"start: ollama serve -\u003e ollama-np32.log\n"}
+,{"stream_name":"stdout","time":677.784747289,"data":"$ uvx --from git+https://github.com/andrea-dagostino/diario-di-un-analista-tools@8c497c9cc550347885a447f2fc6dfeab0e025885#subdirectory=local-llm-bench local-llm-bench --base-url http://127.0.0.1:11434/v1 --model qwen25-7b-q4km --label ollama-np32 --concurrency 1 --requests 10 --repeats 3 --max-tokens 64 --temperature 0 --prompt-file /kaggle/working/results/questions_it.txt --out /kaggle/working/results/_tmp_ollama-np32_1.csv --json-out /kaggle/working/results/_tmp_ollama-np32_1.json --warmup\n"}
+,{"stream_name":"stdout","time":742.281853556,"data":"local-llm-bench 0.1.0: http://127.0.0.1:11434/v1 model=qwen25-7b-q4km levels=[1] repeats=3 max_tokens=64\n"}
+,{"stream_name":"stdout","time":742.281903166,"data":"  conc= 1 rep=1 ok=10/10 tok/s=32.88 ttft_med=0.058 vram=8.222\n"}
+,{"stream_name":"stdout","time":742.281910196,"data":"  conc= 1 rep=2 ok=10/10 tok/s=32.33 ttft_med=0.042 vram=8.222\n"}
+,{"stream_name":"stdout","time":742.281914999,"data":"  conc= 1 rep=3 ok=10/10 tok/s=33.27 ttft_med=0.039 vram=8.222\n"}
+,{"stream_name":"stdout","time":742.281919736,"data":"warmup: ok=True tokens=64 elapsed_s=5.617 error=None\n"}
+,{"stream_name":"stdout","time":742.281924509,"data":"conc rep   ok/req    tok/s req tok/s TTFT med TTFT max VRAM GB\n"}
+,{"stream_name":"stdout","time":742.281929194,"data":"--------------------------------------------------------------\n"}
+,{"stream_name":"stdout","time":742.28193347,"data":"   1   1    10/10    32.88     32.97    0.058    0.066   8.222\n"}
+,{"stream_name":"stdout","time":742.281937835,"data":"   1   2    10/10    32.33     32.43    0.042    0.059   8.222\n"}
+,{"stream_name":"stdout","time":742.281942446,"data":"   1   3    10/10    33.27     33.39    0.039    0.053   8.222\n"}
+,{"stream_name":"stdout","time":742.281947784,"data":"wrote /kaggle/working/results/_tmp_ollama-np32_1.csv\n"}
+,{"stream_name":"stdout","time":742.281952931,"data":"wrote /kaggle/working/results/_tmp_ollama-np32_1.json\n"}
+,{"stream_name":"stdout","time":742.281957258,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stdout","time":742.28196214,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stdout","time":742.281967162,"data":"\n"}
+,{"stream_name":"stdout","time":742.282802557,"data":"ollama-np32 c1: rc=0 wall=64.5 s\n"}
+,{"stream_name":"stdout","time":742.283704158,"data":"$ uvx --from git+https://github.com/andrea-dagostino/diario-di-un-analista-tools@8c497c9cc550347885a447f2fc6dfeab0e025885#subdirectory=local-llm-bench local-llm-bench --base-url http://127.0.0.1:11434/v1 --model qwen25-7b-q4km --label ollama-np32 --concurrency 4 --requests 12 --repeats 3 --max-tokens 64 --temperature 0 --prompt-file /kaggle/working/results/questions_it.txt --out /kaggle/working/results/_tmp_ollama-np32_4.csv --json-out /kaggle/working/results/_tmp_ollama-np32_4.json\n"}
+,{"stream_name":"stdout","time":772.593513857,"data":"local-llm-bench 0.1.0: http://127.0.0.1:11434/v1 model=qwen25-7b-q4km levels=[4] repeats=3 max_tokens=64\n"}
+,{"stream_name":"stdout","time":772.593545634,"data":"  conc= 4 rep=1 ok=12/12 tok/s=75.99 ttft_med=0.157 vram=8.222\n"}
+,{"stream_name":"stdout","time":772.593551104,"data":"  conc= 4 rep=2 ok=12/12 tok/s=77.54 ttft_med=0.062 vram=8.222\n"}
+,{"stream_name":"stdout","time":772.593555448,"data":"  conc= 4 rep=3 ok=12/12 tok/s=77.41 ttft_med=0.06 vram=8.222\n"}
+,{"stream_name":"stdout","time":772.593559761,"data":"conc rep   ok/req    tok/s req tok/s TTFT med TTFT max VRAM GB\n"}
+,{"stream_name":"stdout","time":772.593564278,"data":"--------------------------------------------------------------\n"}
+,{"stream_name":"stdout","time":772.593568394,"data":"   4   1    12/12    75.99     19.01    0.157    0.190   8.222\n"}
+,{"stream_name":"stdout","time":772.593572316,"data":"   4   2    12/12    77.54     19.37    0.062    0.067   8.222\n"}
+,{"stream_name":"stdout","time":772.593576561,"data":"   4   3    12/12    77.41     19.43    0.060    0.063   8.222\n"}
+,{"stream_name":"stdout","time":772.593580505,"data":"wrote /kaggle/working/results/_tmp_ollama-np32_4.csv\n"}
+,{"stream_name":"stdout","time":772.593584201,"data":"wrote /kaggle/working/results/_tmp_ollama-np32_4.json\n"}
+,{"stream_name":"stdout","time":772.593588101,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stdout","time":772.593601809,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stdout","time":772.593605324,"data":"\n"}
+,{"stream_name":"stdout","time":772.594348737,"data":"ollama-np32 c4: rc=0 wall=30.3 s\n"}
+,{"stream_name":"stdout","time":772.595084574,"data":"$ uvx --from git+https://github.com/andrea-dagostino/diario-di-un-analista-tools@8c497c9cc550347885a447f2fc6dfeab0e025885#subdirectory=local-llm-bench local-llm-bench --base-url http://127.0.0.1:11434/v1 --model qwen25-7b-q4km --label ollama-np32 --concurrency 8 --requests 12 --repeats 3 --max-tokens 64 --temperature 0 --prompt-file /kaggle/working/results/questions_it.txt --out /kaggle/working/results/_tmp_ollama-np32_8.csv --json-out /kaggle/working/results/_tmp_ollama-np32_8.json\n"}
+,{"stream_name":"stdout","time":798.279080686,"data":"local-llm-bench 0.1.0: http://127.0.0.1:11434/v1 model=qwen25-7b-q4km levels=[8] repeats=3 max_tokens=64\n"}
+,{"stream_name":"stdout","time":798.279116238,"data":"  conc= 8 rep=1 ok=12/12 tok/s=89.49 ttft_med=0.228 vram=8.222\n"}
+,{"stream_name":"stdout","time":798.279122598,"data":"  conc= 8 rep=2 ok=12/12 tok/s=91.58 ttft_med=0.094 vram=8.222\n"}
+,{"stream_name":"stdout","time":798.279127266,"data":"  conc= 8 rep=3 ok=12/12 tok/s=92.30 ttft_med=0.087 vram=8.222\n"}
+,{"stream_name":"stdout","time":798.279132173,"data":"conc rep   ok/req    tok/s req tok/s TTFT med TTFT max VRAM GB\n"}
+,{"stream_name":"stdout","time":798.279136607,"data":"--------------------------------------------------------------\n"}
+,{"stream_name":"stdout","time":798.279141069,"data":"   8   1    12/12    89.49     12.48    0.228    0.361   8.222\n"}
+,{"stream_name":"stdout","time":798.279145305,"data":"   8   2    12/12    91.58     12.78    0.094    0.101   8.222\n"}
+,{"stream_name":"stdout","time":798.279150055,"data":"   8   3    12/12    92.30     12.86    0.087    0.094   8.222\n"}
+,{"stream_name":"stdout","time":798.279154443,"data":"wrote /kaggle/working/results/_tmp_ollama-np32_8.csv\n"}
+,{"stream_name":"stdout","time":798.279158541,"data":"wrote /kaggle/working/results/_tmp_ollama-np32_8.json\n"}
+,{"stream_name":"stdout","time":798.279162653,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stdout","time":798.27916696,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stdout","time":798.279171367,"data":"\n"}
+,{"stream_name":"stdout","time":798.280297722,"data":"ollama-np32 c8: rc=0 wall=25.7 s\n"}
+,{"stream_name":"stdout","time":798.280953311,"data":"$ uvx --from git+https://github.com/andrea-dagostino/diario-di-un-analista-tools@8c497c9cc550347885a447f2fc6dfeab0e025885#subdirectory=local-llm-bench local-llm-bench --base-url http://127.0.0.1:11434/v1 --model qwen25-7b-q4km --label ollama-np32 --concurrency 32 --requests 32 --repeats 3 --max-tokens 64 --temperature 0 --prompt-file /kaggle/working/results/questions_it.txt --out /kaggle/working/results/_tmp_ollama-np32_32.csv --json-out /kaggle/working/results/_tmp_ollama-np32_32.json\n"}
+,{"stream_name":"stdout","time":815.259741763,"data":"local-llm-bench 0.1.0: http://127.0.0.1:11434/v1 model=qwen25-7b-q4km levels=[32] repeats=3 max_tokens=64\n"}
+,{"stream_name":"stdout","time":815.259791611,"data":"  conc=32 rep=1 ok=32/32 tok/s=306.58 ttft_med=1.882 vram=8.228\n"}
+,{"stream_name":"stdout","time":815.259812693,"data":"  conc=32 rep=2 ok=32/32 tok/s=409.94 ttft_med=0.272 vram=8.228\n"}
+,{"stream_name":"stdout","time":815.259819021,"data":"  conc=32 rep=3 ok=32/32 tok/s=417.72 ttft_med=0.174 vram=8.228\n"}
+,{"stream_name":"stdout","time":815.259824797,"data":"conc rep   ok/req    tok/s req tok/s TTFT med TTFT max VRAM GB\n"}
+,{"stream_name":"stdout","time":815.259830536,"data":"--------------------------------------------------------------\n"}
+,{"stream_name":"stdout","time":815.25984483,"data":"  32   1    32/32   306.58      9.77    1.882    1.973   8.228\n"}
+,{"stream_name":"stdout","time":815.259848812,"data":"  32   2    32/32   409.94     12.99    0.272    0.292   8.228\n"}
+,{"stream_name":"stdout","time":815.259852427,"data":"  32   3    32/32   417.72     13.23    0.174    0.198   8.228\n"}
+,{"stream_name":"stdout","time":815.259856292,"data":"wrote /kaggle/working/results/_tmp_ollama-np32_32.csv\n"}
+,{"stream_name":"stdout","time":815.259866164,"data":"wrote /kaggle/working/results/_tmp_ollama-np32_32.json\n"}
+,{"stream_name":"stdout","time":815.25986887,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stdout","time":815.259871444,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stdout","time":815.259874137,"data":"\n"}
+,{"stream_name":"stdout","time":815.260851586,"data":"ollama-np32 c32: rc=0 wall=17.0 s\n"}
+,{"stream_name":"stdout","time":815.489897031,"data":"ollama-np32: righe=12, fallite=0, wall=137.5 s\n"}
+,{"stream_name":"stdout","time":815.830020737,"data":"$ curl -L --fail -o /kaggle/working/llama.tar.gz https://github.com/ggml-org/llama.cpp/releases/download/b13793/llama-b13793-bin-ubuntu-cuda-12.8-x64.tar.gz\n"}
+,{"stream_name":"stdout","time":817.062222189,"data":"  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current\n"}
+,{"stream_name":"stdout","time":817.062251048,"data":"                                 Dload  Upload   Total   Spent    Left  Speed\n"}
+,{"stream_name":"stdout","time":817.062255964,"data":"\n"}
+,{"stream_name":"stdout","time":817.062259796,"data":"  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\n"}
+,{"stream_name":"stdout","time":817.062263336,"data":"  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\n"}
+,{"stream_name":"stdout","time":817.062266492,"data":"\n"}
+,{"stream_name":"stdout","time":817.062270073,"data":" 68  233M   68  160M    0     0   165M      0  0:00:01 --:--:--  0:00:01  165M\n"}
+,{"stream_name":"stdout","time":817.062273701,"data":"100  233M  100  233M    0     0   199M      0  0:00:01  0:00:01 --:--:--  359M\n"}
+,{"stream_name":"stdout","time":817.062277263,"data":"\n"}
+,{"stream_name":"stdout","time":817.063043821,"data":"$ curl -L --fail -o /kaggle/working/cudart.tar.gz https://github.com/ggml-org/llama.cpp/releases/download/b13793/cudart-llama-b13793-bin-ubuntu-cuda-12.8-x64.tar.gz\n"}
+,{"stream_name":"stdout","time":820.093693628,"data":"  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current\n"}
+,{"stream_name":"stdout","time":820.093724172,"data":"                                 Dload  Upload   Total   Spent    Left  Speed\n"}
+,{"stream_name":"stdout","time":820.093728304,"data":"\n"}
+,{"stream_name":"stdout","time":820.093730756,"data":"  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\n"}
+,{"stream_name":"stdout","time":820.093733273,"data":"  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\n"}
+,{"stream_name":"stdout","time":820.093735651,"data":"\n"}
+,{"stream_name":"stdout","time":820.093737803,"data":" 19  566M   19  111M    0     0   144M      0  0:00:03 --:--:--  0:00:03  144M\n"}
+,{"stream_name":"stdout","time":820.093740104,"data":" 52  566M   52  295M    0     0   169M      0  0:00:03  0:00:01  0:00:02  188M\n"}
+,{"stream_name":"stdout","time":820.093742432,"data":" 84  566M   84  477M    0     0   173M      0  0:00:03  0:00:02  0:00:01  185M\n"}
+,{"stream_name":"stdout","time":820.093744699,"data":"100  566M  100  566M    0     0   187M      0  0:00:03  0:00:03 --:--:--  202M\n"}
+,{"stream_name":"stdout","time":820.093771211,"data":"\n"}
+,{"stream_name":"stdout","time":820.094117782,"data":"$ tar -xzf /kaggle/working/llama.tar.gz -C /kaggle/working/llama.cpp\n"}
+,{"stream_name":"stdout","time":822.539236936,"data":"$ tar -xzf /kaggle/working/cudart.tar.gz -C /kaggle/working/llama.cpp\n"}
+,{"stream_name":"stdout","time":830.919240835,"data":"llama-server: /kaggle/working/llama.cpp/llama-b13793/llama-server\n"}
+,{"stream_name":"stdout","time":830.919280652,"data":"CUDA_VISIBLE_DEVICES = 0 | lib dirs: ['/kaggle/working/llama.cpp/cudart-llama-b13793-bin-ubuntu-cuda-12.8-x64', '/kaggle/working/llama.cpp/llama-b13793']\n"}
+,{"stream_name":"stdout","time":830.919285882,"data":"start: /kaggle/working/llama.cpp/llama-b13793/llama-server -m /kaggle/working/models/Qwen2.5-7B-Instruct-Q4_K_M.gguf --alias qwen25-7b-q4km --host 127.0.0.1 --port 8081 -ngl 99 -c 65536 -np 32 --no-warmup --verbose -\u003e llama-server.log\n"}
+,{"stream_name":"stdout","time":899.003624746,"data":"CUDA devices seen by llama.cpp: ['CUDA0']\n"}
+,{"stream_name":"stdout","time":899.00371165,"data":"0.00.496.415 I cmn  common_param:   - CUDA0   : Tesla T4 (14911 MiB, 14806 MiB free)\n"}
+,{"stream_name":"stdout","time":899.003721162,"data":"gpu memory right after ready: ['0, 7969 MiB', '1, 0 MiB']\n"}
+,{"stream_name":"stdout","time":899.003730152,"data":"$ uvx --from git+https://github.com/andrea-dagostino/diario-di-un-analista-tools@8c497c9cc550347885a447f2fc6dfeab0e025885#subdirectory=local-llm-bench local-llm-bench --base-url http://127.0.0.1:8081/v1 --model qwen25-7b-q4km --label llama-cpp-np32 --concurrency 1 --requests 10 --repeats 3 --max-tokens 64 --temperature 0 --prompt-file /kaggle/working/results/questions_it.txt --out /kaggle/working/results/_tmp_llama-cpp-np32_1.csv --json-out /kaggle/working/results/_tmp_llama-cpp-np32_1.json --warmup\n"}
+,{"stream_name":"stdout","time":1033.091940844,"data":"local-llm-bench 0.1.0: http://127.0.0.1:8081/v1 model=qwen25-7b-q4km levels=[1] repeats=3 max_tokens=64\n"}
+,{"stream_name":"stdout","time":1033.091981043,"data":"  conc= 1 rep=1 ok=10/10 tok/s=31.14 ttft_med=0.058 vram=7.786\n"}
+,{"stream_name":"stdout","time":1033.091988202,"data":"  conc= 1 rep=2 ok=10/10 tok/s=32.05 ttft_med=0.04 vram=7.786\n"}
+,{"stream_name":"stdout","time":1033.091994014,"data":"  conc= 1 rep=3 ok=10/10 tok/s=34.63 ttft_med=0.034 vram=7.786\n"}
+,{"stream_name":"stdout","time":1033.091999417,"data":"warmup: ok=True tokens=64 elapsed_s=74.582 error=None\n"}
+,{"stream_name":"stdout","time":1033.092004777,"data":"conc rep   ok/req    tok/s req tok/s TTFT med TTFT max VRAM GB\n"}
+,{"stream_name":"stdout","time":1033.092010519,"data":"--------------------------------------------------------------\n"}
+,{"stream_name":"stdout","time":1033.092015656,"data":"   1   1    10/10    31.14     31.09    0.058    0.067   7.786\n"}
+,{"stream_name":"stdout","time":1033.092020418,"data":"   1   2    10/10    32.05     32.29    0.040    0.059   7.786\n"}
+,{"stream_name":"stdout","time":1033.092025458,"data":"   1   3    10/10    34.63     34.68    0.034    0.053   7.786\n"}
+,{"stream_name":"stdout","time":1033.09203042,"data":"wrote /kaggle/working/results/_tmp_llama-cpp-np32_1.csv\n"}
+,{"stream_name":"stdout","time":1033.092035396,"data":"wrote /kaggle/working/results/_tmp_llama-cpp-np32_1.json\n"}
+,{"stream_name":"stdout","time":1033.092040358,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stdout","time":1033.09204559,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stdout","time":1033.092050829,"data":"\n"}
+,{"stream_name":"stdout","time":1033.092945882,"data":"llama-cpp-np32 c1: rc=0 wall=134.1 s\n"}
+,{"stream_name":"stdout","time":1033.093910875,"data":"$ uvx --from git+https://github.com/andrea-dagostino/diario-di-un-analista-tools@8c497c9cc550347885a447f2fc6dfeab0e025885#subdirectory=local-llm-bench local-llm-bench --base-url http://127.0.0.1:8081/v1 --model qwen25-7b-q4km --label llama-cpp-np32 --concurrency 4 --requests 12 --repeats 3 --max-tokens 64 --temperature 0 --prompt-file /kaggle/working/results/questions_it.txt --out /kaggle/working/results/_tmp_llama-cpp-np32_4.csv --json-out /kaggle/working/results/_tmp_llama-cpp-np32_4.json\n"}
+,{"stream_name":"stdout","time":1062.923181761,"data":"local-llm-bench 0.1.0: http://127.0.0.1:8081/v1 model=qwen25-7b-q4km levels=[4] repeats=3 max_tokens=64\n"}
+,{"stream_name":"stdout","time":1062.923213115,"data":"  conc= 4 rep=1 ok=12/12 tok/s=78.21 ttft_med=0.145 vram=7.788\n"}
+,{"stream_name":"stdout","time":1062.923218822,"data":"  conc= 4 rep=2 ok=12/12 tok/s=79.10 ttft_med=0.056 vram=7.788\n"}
+,{"stream_name":"stdout","time":1062.923222848,"data":"  conc= 4 rep=3 ok=12/12 tok/s=77.51 ttft_med=0.056 vram=7.788\n"}
+,{"stream_name":"stdout","time":1062.923227049,"data":"conc rep   ok/req    tok/s req tok/s TTFT med TTFT max VRAM GB\n"}
+,{"stream_name":"stdout","time":1062.923230756,"data":"--------------------------------------------------------------\n"}
+,{"stream_name":"stdout","time":1062.923234607,"data":"   4   1    12/12    78.21     19.49    0.145    0.189   7.788\n"}
+,{"stream_name":"stdout","time":1062.923238876,"data":"   4   2    12/12    79.10     19.84    0.056    0.057   7.788\n"}
+,{"stream_name":"stdout","time":1062.923243356,"data":"   4   3    12/12    77.51     19.44    0.056    0.058   7.788\n"}
+,{"stream_name":"stdout","time":1062.923247772,"data":"wrote /kaggle/working/results/_tmp_llama-cpp-np32_4.csv\n"}
+,{"stream_name":"stdout","time":1062.923251615,"data":"wrote /kaggle/working/results/_tmp_llama-cpp-np32_4.json\n"}
+,{"stream_name":"stdout","time":1062.923271347,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stdout","time":1062.923279117,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stdout","time":1062.923283906,"data":"\n"}
+,{"stream_name":"stdout","time":1062.924255231,"data":"llama-cpp-np32 c4: rc=0 wall=29.8 s\n"}
+,{"stream_name":"stdout","time":1062.925214141,"data":"$ uvx --from git+https://github.com/andrea-dagostino/diario-di-un-analista-tools@8c497c9cc550347885a447f2fc6dfeab0e025885#subdirectory=local-llm-bench local-llm-bench --base-url http://127.0.0.1:8081/v1 --model qwen25-7b-q4km --label llama-cpp-np32 --concurrency 8 --requests 12 --repeats 3 --max-tokens 64 --temperature 0 --prompt-file /kaggle/working/results/questions_it.txt --out /kaggle/working/results/_tmp_llama-cpp-np32_8.csv --json-out /kaggle/working/results/_tmp_llama-cpp-np32_8.json\n"}
+,{"stream_name":"stdout","time":1092.902713862,"data":"local-llm-bench 0.1.0: http://127.0.0.1:8081/v1 model=qwen25-7b-q4km levels=[8] repeats=3 max_tokens=64\n"}
+,{"stream_name":"stdout","time":1092.902749187,"data":"  conc= 8 rep=1 ok=12/12 tok/s=76.88 ttft_med=0.237 vram=7.788\n"}
+,{"stream_name":"stdout","time":1092.902755953,"data":"  conc= 8 rep=2 ok=12/12 tok/s=78.19 ttft_med=0.079 vram=7.788\n"}
+,{"stream_name":"stdout","time":1092.902761899,"data":"  conc= 8 rep=3 ok=12/12 tok/s=78.62 ttft_med=0.084 vram=7.788\n"}
+,{"stream_name":"stdout","time":1092.902767901,"data":"conc rep   ok/req    tok/s req tok/s TTFT med TTFT max VRAM GB\n"}
+,{"stream_name":"stdout","time":1092.902773093,"data":"--------------------------------------------------------------\n"}
+,{"stream_name":"stdout","time":1092.902778366,"data":"   8   1    12/12    76.88     12.52    0.237    0.248   7.788\n"}
+,{"stream_name":"stdout","time":1092.902784499,"data":"   8   2    12/12    78.19     12.86    0.079    0.080   7.788\n"}
+,{"stream_name":"stdout","time":1092.902799179,"data":"   8   3    12/12    78.62     12.91    0.084    0.088   7.788\n"}
+,{"stream_name":"stdout","time":1092.902804019,"data":"wrote /kaggle/working/results/_tmp_llama-cpp-np32_8.csv\n"}
+,{"stream_name":"stdout","time":1092.902808624,"data":"wrote /kaggle/working/results/_tmp_llama-cpp-np32_8.json\n"}
+,{"stream_name":"stdout","time":1092.902813155,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stdout","time":1092.902817409,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stdout","time":1092.902822072,"data":"\n"}
+,{"stream_name":"stdout","time":1092.903809581,"data":"llama-cpp-np32 c8: rc=0 wall=30.0 s\n"}
+,{"stream_name":"stdout","time":1092.904788905,"data":"$ uvx --from git+https://github.com/andrea-dagostino/diario-di-un-analista-tools@8c497c9cc550347885a447f2fc6dfeab0e025885#subdirectory=local-llm-bench local-llm-bench --base-url http://127.0.0.1:8081/v1 --model qwen25-7b-q4km --label llama-cpp-np32 --concurrency 32 --requests 32 --repeats 3 --max-tokens 64 --temperature 0 --prompt-file /kaggle/working/results/questions_it.txt --out /kaggle/working/results/_tmp_llama-cpp-np32_32.csv --json-out /kaggle/working/results/_tmp_llama-cpp-np32_32.json\n"}
+,{"stream_name":"stdout","time":1107.883064456,"data":"local-llm-bench 0.1.0: http://127.0.0.1:8081/v1 model=qwen25-7b-q4km levels=[32] repeats=3 max_tokens=64\n"}
+,{"stream_name":"stdout","time":1107.883114502,"data":"  conc=32 rep=1 ok=32/32 tok/s=332.52 ttft_med=2.068 vram=7.8\n"}
+,{"stream_name":"stdout","time":1107.883119586,"data":"  conc=32 rep=2 ok=32/32 tok/s=481.92 ttft_med=0.162 vram=7.8\n"}
+,{"stream_name":"stdout","time":1107.88312395,"data":"  conc=32 rep=3 ok=32/32 tok/s=491.66 ttft_med=0.116 vram=7.8\n"}
+,{"stream_name":"stdout","time":1107.883127812,"data":"conc rep   ok/req    tok/s req tok/s TTFT med TTFT max VRAM GB\n"}
+,{"stream_name":"stdout","time":1107.883131648,"data":"--------------------------------------------------------------\n"}
+,{"stream_name":"stdout","time":1107.883135459,"data":"  32   1    32/32   332.52     10.54    2.068    2.107   7.800\n"}
+,{"stream_name":"stdout","time":1107.883139608,"data":"  32   2    32/32   481.92     15.26    0.162    0.174   7.800\n"}
+,{"stream_name":"stdout","time":1107.88314431,"data":"  32   3    32/32   491.66     15.58    0.116    0.127   7.800\n"}
+,{"stream_name":"stdout","time":1107.883148335,"data":"wrote /kaggle/working/results/_tmp_llama-cpp-np32_32.csv\n"}
+,{"stream_name":"stdout","time":1107.88315236,"data":"wrote /kaggle/working/results/_tmp_llama-cpp-np32_32.json\n"}
+,{"stream_name":"stdout","time":1107.883157024,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stdout","time":1107.88316098,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stdout","time":1107.883164848,"data":"\n"}
+,{"stream_name":"stdout","time":1107.884059029,"data":"llama-cpp-np32 c32: rc=0 wall=15.0 s\n"}
+,{"stream_name":"stdout","time":1108.093238176,"data":"llama-cpp-np32: righe=12, fallite=0, wall=208.9 s\n"}
+,{"stream_name":"stdout","time":1110.168852393,"data":"0.00.302.901 I cmn  common_param: device_info:\n"}
+,{"stream_name":"stdout","time":1110.168884351,"data":"0.00.496.415 I cmn  common_param:   - CUDA0   : Tesla T4 (14911 MiB, 14806 MiB free)\n"}
+,{"stream_name":"stdout","time":1110.168893538,"data":"0.00.496.609 I cmn  common_param: system_info: n_threads = 2 (n_threads_batch = 2) / 4 | CUDA : ARCHS = 500,610,700,750,800,860,890,900,1200 | USE_GRAPHS = 1 | FA_QUANTS = q4_0-q4_0,q8_0-q8_0,f16-f16,bf16-bf16,f8_e4m3-f8_e4m3 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | AVX512 = 1 | LLAMAFILE = 1 | OPENMP = 1 | REPACK = 1 | \n"}
+,{"stream_name":"stdout","time":1110.168916986,"data":"0.00.554.728 I cmn  common_fit_a: fitting params to device memory ...\n"}
+,{"stream_name":"stdout","time":1110.168921127,"data":"0.00.554.768 I common_params_fit_impl: getting device memory data for initial parameters:\n"}
+,{"stream_name":"stdout","time":1110.168925143,"data":"0.00.599.143 I llama_model_loader: Dumping metadata keys/values. Note: KV overrides do not apply in this output.\n"}
+,{"stream_name":"stdout","time":1110.168929228,"data":"0.00.599.163 I llama_model_loader: - kv   0:                       general.architecture str              = qwen2\n"}
+,{"stream_name":"stdout","time":1110.168933286,"data":"0.00.599.166 I llama_model_loader: - kv   1:                               general.type str              = model\n"}
+,{"stream_name":"stdout","time":1110.168954093,"data":"0.00.599.169 I llama_model_loader: - kv   2:                               general.name str              = Qwen2.5 7B Instruct\n"}
+,{"stream_name":"stdout","time":1110.168958507,"data":"0.00.599.173 I llama_model_loader: - kv   3:                           general.finetune str              = Instruct\n"}
+,{"stream_name":"stdout","time":1110.168962915,"data":"0.00.599.174 I llama_model_loader: - kv   4:                           general.basename str              = Qwen2.5\n"}
+,{"stream_name":"stdout","time":1110.168967296,"data":"0.00.599.177 I llama_model_loader: - kv   5:                         general.size_label str              = 7B\n"}
+,{"stream_name":"stdout","time":1110.168971696,"data":"0.00.599.178 I llama_model_loader: - kv   6:                            general.license str              = apache-2.0\n"}
+,{"stream_name":"stdout","time":1110.168976151,"data":"0.00.599.182 I llama_model_loader: - kv   7:                       general.license.link str              = https://huggingface.co/Qwen/Qwen2.5-7...\n"}
+,{"stream_name":"stdout","time":1110.168980693,"data":"0.00.599.189 I llama_model_loader: - kv   8:                   general.base_model.count u32              = 1\n"}
+,{"stream_name":"stdout","time":1110.168985001,"data":"0.00.599.190 I llama_model_loader: - kv   9:                  general.base_model.0.name str              = Qwen2.5 7B\n"}
+,{"stream_name":"stdout","time":1110.168990733,"data":"0.00.599.192 I llama_model_loader: - kv  10:          general.base_model.0.organization str              = Qwen\n"}
+,{"stream_name":"stdout","time":1110.168995208,"data":"0.00.599.195 I llama_model_loader: - kv  11:              general.base_model.0.repo_url str              = https://huggingface.co/Qwen/Qwen2.5-7B\n"}
+,{"stream_name":"stdout","time":1110.168999619,"data":"0.00.599.204 I llama_model_loader: - kv  12:                               general.tags arr[str,2]       = [\"chat\", \"text-generation\"]\n"}
+,{"stream_name":"stdout","time":1110.169004438,"data":"0.00.599.207 I llama_model_loader: - kv  13:                          general.languages arr[str,1]       = [\"en\"]\n"}
+,{"stream_name":"stdout","time":1110.169008813,"data":"0.00.599.209 I llama_model_loader: - kv  14:                          qwen2.block_count u32              = 28\n"}
+,{"stream_name":"stdout","time":1110.169013149,"data":"0.00.599.211 I llama_model_loader: - kv  15:                       qwen2.context_length u32              = 32768\n"}
+,{"stream_name":"stdout","time":1110.169017483,"data":"0.00.599.212 I llama_model_loader: - kv  16:                     qwen2.embedding_length u32              = 3584\n"}
+,{"stream_name":"stdout","time":1110.169021789,"data":"0.00.599.214 I llama_model_loader: - kv  17:                  qwen2.feed_forward_length u32              = 18944\n"}
+,{"stream_name":"stdout","time":1110.169026121,"data":"0.00.599.216 I llama_model_loader: - kv  18:                 qwen2.attention.head_count u32              = 28\n"}
+,{"stream_name":"stdout","time":1110.447938466,"data":"$ uv pip install --system vllm==0.36.0\n"}
+,{"stream_name":"stdout","time":1164.637156229,"data":"tlines-core==0.2.14\n"}
+,{"stream_name":"stdout","time":1164.637186215,"data":" + partial-json-parser==0.2.1.1.post7\n"}
+,{"stream_name":"stdout","time":1164.637191981,"data":" + portalocker==4.5.0\n"}
+,{"stream_name":"stdout","time":1164.637197547,"data":" + prometheus-fastapi-instrumentator==8.1.1\n"}
+,{"stream_name":"stdout","time":1164.637201926,"data":" + pybase64==1.6.0\n"}
+,{"stream_name":"stdout","time":1164.637205899,"data":" + pycountry==26.2.16\n"}
+,{"stream_name":"stdout","time":1164.637210368,"data":" + pydantic-extra-types==2.11.1\n"}
+,{"stream_name":"stdout","time":1164.637214689,"data":" + pynvvideocodec==3.0.0\n"}
+,{"stream_name":"stdout","time":1164.637219286,"data":" + quack-kernels==0.6.5\n"}
+,{"stream_name":"stdout","time":1164.637223588,"data":" + rich-toolkit==0.20.6\n"}
+,{"stream_name":"stdout","time":1164.637227817,"data":" + rignore==0.8.1\n"}
+,{"stream_name":"stdout","time":1164.637232453,"data":" + setproctitle==1.3.8\n"}
+,{"stream_name":"stdout","time":1164.637236752,"data":" - setuptools==81.0.0\n"}
+,{"stream_name":"stdout","time":1164.637241041,"data":" + setuptools==80.10.2\n"}
+,{"stream_name":"stdout","time":1164.637245669,"data":" + sse-starlette==5.0.1\n"}
+,{"stream_name":"stdout","time":1164.637250401,"data":" + supervisor==4.3.0\n"}
+,{"stream_name":"stdout","time":1164.637254722,"data":" + tilelang==0.1.12\n"}
+,{"stream_name":"stdout","time":1164.637258637,"data":" + tokenspeed-mla==2.0.3\n"}
+,{"stream_name":"stdout","time":1164.637262731,"data":" + tokenspeed-triton==3.9.10.post20261216\n"}
+,{"stream_name":"stdout","time":1164.637266897,"data":" - torch==2.11.0+cu130\n"}
+,{"stream_name":"stdout","time":1164.637271218,"data":" + torch==2.14.0\n"}
+,{"stream_name":"stdout","time":1164.637275368,"data":" + torch-c-dlpack-ext==0.1.5\n"}
+,{"stream_name":"stdout","time":1164.63727962,"data":" - torchaudio==2.11.0+cu130\n"}
+,{"stream_name":"stdout","time":1164.637283863,"data":" + torchaudio==2.11.1\n"}
+,{"stream_name":"stdout","time":1164.637288002,"data":" - torchcodec==0.11.0+cu130\n"}
+,{"stream_name":"stdout","time":1164.637292891,"data":" + torchcodec==1.0.0\n"}
+,{"stream_name":"stdout","time":1164.637297241,"data":" - torchvision==0.26.0+cu130\n"}
+,{"stream_name":"stdout","time":1164.637302364,"data":" + torchvision==0.29.2\n"}
+,{"stream_name":"stdout","time":1164.637306786,"data":" - triton==3.6.0\n"}
+,{"stream_name":"stdout","time":1164.637310934,"data":" + triton==3.8.0\n"}
+,{"stream_name":"stdout","time":1164.637334731,"data":" + vllm==0.36.0\n"}
+,{"stream_name":"stdout","time":1164.637340007,"data":" + xgrammar==0.2.9\n"}
+,{"stream_name":"stdout","time":1164.637344626,"data":" + z3-solver==4.15.4.0\n"}
+,{"stream_name":"stdout","time":1164.637348849,"data":"\n"}
+,{"stream_name":"stdout","time":1164.63807793,"data":"$ python3 -c import vllm; print(vllm.__version__)\n"}
+,{"stream_name":"stdout","time":1176.034832319,"data":"0.36.0\n"}
+,{"stream_name":"stdout","time":1176.034871013,"data":"\n"}
+,{"stream_name":"stdout","time":1176.036683934,"data":"vllm version: 0.36.0\n"}
+,{"stream_name":"stdout","time":1176.036743073,"data":"start: vllm serve Qwen/Qwen2.5-7B-Instruct-AWQ --served-model-name qwen25-7b --host 127.0.0.1 --port 8000 --max-model-len 2048 --kv-cache-memory-bytes 4294967296 --enforce-eager -\u003e vllm-awq.log\n"}
+,{"stream_name":"stdout","time":1316.095350669,"data":"(EngineCore pid=7109) INFO 12-30 15:44:22 [gpu_worker.py:803] Initial free memory 14.39 GiB, reserved 4.0 GiB memory for KV Cache as specified by kv_cache_memory_bytes config and skipped memory profiling. This does not respect the gpu_memory_utilization config. Only use kv_cache_memory_bytes config when you want manual control of KV cache memory size. If OOM'ed, check the difference of initial free memory between the current run and the previous run where kv_cache_memory_bytes is suggested and update it correspondingly.\n"}
+,{"stream_name":"stdout","time":1316.095414026,"data":"(EngineCore pid=7109) INFO 12-30 15:44:22 [kv_cache_utils.py:1200] GPU KV cache size: 74,880 tokens, Maximum concurrency for 2,048 tokens per request: 36.56x\n"}
+,{"stream_name":"stdout","time":1316.095422072,"data":"Maximum concurrency nel log vLLM: True\n"}
+,{"stream_name":"stdout","time":1316.095427154,"data":"$ uvx --from git+https://github.com/andrea-dagostino/diario-di-un-analista-tools@8c497c9cc550347885a447f2fc6dfeab0e025885#subdirectory=local-llm-bench local-llm-bench --base-url http://127.0.0.1:8000/v1 --model qwen25-7b --label vllm-awq --concurrency 1 --requests 10 --repeats 3 --max-tokens 64 --temperature 0 --prompt-file /kaggle/working/results/questions_it.txt --out /kaggle/working/results/_tmp_vllm-awq_1.csv --json-out /kaggle/working/results/_tmp_vllm-awq_1.json --warmup\n"}
+,{"stream_name":"stdout","time":1441.396573688,"data":"local-llm-bench 0.1.0: http://127.0.0.1:8000/v1 model=qwen25-7b levels=[1] repeats=3 max_tokens=64\n"}
+,{"stream_name":"stdout","time":1441.396623147,"data":"  conc= 1 rep=1 ok=10/10 tok/s=16.32 ttft_med=0.131 vram=11.29\n"}
+,{"stream_name":"stdout","time":1441.3966314,"data":"  conc= 1 rep=2 ok=10/10 tok/s=16.22 ttft_med=0.128 vram=11.29\n"}
+,{"stream_name":"stdout","time":1441.396638277,"data":"  conc= 1 rep=3 ok=10/10 tok/s=16.24 ttft_med=0.129 vram=11.29\n"}
+,{"stream_name":"stdout","time":1441.396644992,"data":"warmup: ok=True tokens=64 elapsed_s=6.770 error=None\n"}
+,{"stream_name":"stdout","time":1441.396650331,"data":"conc rep   ok/req    tok/s req tok/s TTFT med TTFT max VRAM GB\n"}
+,{"stream_name":"stdout","time":1441.396655806,"data":"--------------------------------------------------------------\n"}
+,{"stream_name":"stdout","time":1441.3966631,"data":"   1   1    10/10    16.32     16.43    0.131    0.196  11.290\n"}
+,{"stream_name":"stdout","time":1441.396669537,"data":"   1   2    10/10    16.22     16.03    0.128    0.132  11.290\n"}
+,{"stream_name":"stdout","time":1441.396676103,"data":"   1   3    10/10    16.24     16.28    0.129    0.141  11.290\n"}
+,{"stream_name":"stdout","time":1441.396681812,"data":"wrote /kaggle/working/results/_tmp_vllm-awq_1.csv\n"}
+,{"stream_name":"stdout","time":1441.396687482,"data":"wrote /kaggle/working/results/_tmp_vllm-awq_1.json\n"}
+,{"stream_name":"stdout","time":1441.396694256,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stdout","time":1441.396699602,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stdout","time":1441.396704978,"data":"\n"}
+,{"stream_name":"stdout","time":1441.397674707,"data":"vllm-awq c1: rc=0 wall=125.3 s\n"}
+,{"stream_name":"stdout","time":1441.398595449,"data":"$ uvx --from git+https://github.com/andrea-dagostino/diario-di-un-analista-tools@8c497c9cc550347885a447f2fc6dfeab0e025885#subdirectory=local-llm-bench local-llm-bench --base-url http://127.0.0.1:8000/v1 --model qwen25-7b --label vllm-awq --concurrency 4 --requests 12 --repeats 3 --max-tokens 64 --temperature 0 --prompt-file /kaggle/working/results/questions_it.txt --out /kaggle/working/results/_tmp_vllm-awq_4.csv --json-out /kaggle/working/results/_tmp_vllm-awq_4.json\n"}
+,{"stream_name":"stdout","time":1480.806703649,"data":"local-llm-bench 0.1.0: http://127.0.0.1:8000/v1 model=qwen25-7b levels=[4] repeats=3 max_tokens=64\n"}
+,{"stream_name":"stdout","time":1480.806744207,"data":"  conc= 4 rep=1 ok=12/12 tok/s=53.11 ttft_med=0.199 vram=11.292\n"}
+,{"stream_name":"stdout","time":1480.806761884,"data":"  conc= 4 rep=2 ok=12/12 tok/s=63.69 ttft_med=0.198 vram=11.292\n"}
+,{"stream_name":"stdout","time":1480.8067664,"data":"  conc= 4 rep=3 ok=12/12 tok/s=61.67 ttft_med=0.2 vram=11.292\n"}
+,{"stream_name":"stdout","time":1480.806770109,"data":"conc rep   ok/req    tok/s req tok/s TTFT med TTFT max VRAM GB\n"}
+,{"stream_name":"stdout","time":1480.806773756,"data":"--------------------------------------------------------------\n"}
+,{"stream_name":"stdout","time":1480.806777694,"data":"   4   1    12/12    53.11     15.74    0.199    2.579  11.292\n"}
+,{"stream_name":"stdout","time":1480.806781419,"data":"   4   2    12/12    63.69     15.94    0.198    0.206  11.292\n"}
+,{"stream_name":"stdout","time":1480.806785194,"data":"   4   3    12/12    61.67     15.43    0.200    0.212  11.292\n"}
+,{"stream_name":"stdout","time":1480.806789313,"data":"wrote /kaggle/working/results/_tmp_vllm-awq_4.csv\n"}
+,{"stream_name":"stdout","time":1480.806793146,"data":"wrote /kaggle/working/results/_tmp_vllm-awq_4.json\n"}
+,{"stream_name":"stdout","time":1480.806797038,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stdout","time":1480.80680082,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stdout","time":1480.806804474,"data":"\n"}
+,{"stream_name":"stdout","time":1480.807714654,"data":"vllm-awq c4: rc=0 wall=39.4 s\n"}
+,{"stream_name":"stdout","time":1480.808593583,"data":"$ uvx --from git+https://github.com/andrea-dagostino/diario-di-un-analista-tools@8c497c9cc550347885a447f2fc6dfeab0e025885#subdirectory=local-llm-bench local-llm-bench --base-url http://127.0.0.1:8000/v1 --model qwen25-7b --label vllm-awq --concurrency 8 --requests 12 --repeats 3 --max-tokens 64 --temperature 0 --prompt-file /kaggle/working/results/questions_it.txt --out /kaggle/working/results/_tmp_vllm-awq_8.csv --json-out /kaggle/working/results/_tmp_vllm-awq_8.json\n"}
+,{"stream_name":"stdout","time":1506.486677414,"data":"local-llm-bench 0.1.0: http://127.0.0.1:8000/v1 model=qwen25-7b levels=[8] repeats=3 max_tokens=64\n"}
+,{"stream_name":"stdout","time":1506.486713472,"data":"  conc= 8 rep=1 ok=12/12 tok/s=88.53 ttft_med=0.5 vram=11.292\n"}
+,{"stream_name":"stdout","time":1506.486719451,"data":"  conc= 8 rep=2 ok=12/12 tok/s=91.76 ttft_med=0.323 vram=11.292\n"}
+,{"stream_name":"stdout","time":1506.486723668,"data":"  conc= 8 rep=3 ok=12/12 tok/s=94.04 ttft_med=0.325 vram=11.292\n"}
+,{"stream_name":"stdout","time":1506.486727925,"data":"conc rep   ok/req    tok/s req tok/s TTFT med TTFT max VRAM GB\n"}
+,{"stream_name":"stdout","time":1506.486732245,"data":"--------------------------------------------------------------\n"}
+,{"stream_name":"stdout","time":1506.486736547,"data":"   8   1    12/12    88.53     14.28    0.500    0.514  11.292\n"}
+,{"stream_name":"stdout","time":1506.486740814,"data":"   8   2    12/12    91.76     14.92    0.323    0.327  11.292\n"}
+,{"stream_name":"stdout","time":1506.486744502,"data":"   8   3    12/12    94.04     15.33    0.325    0.330  11.292\n"}
+,{"stream_name":"stdout","time":1506.486748153,"data":"wrote /kaggle/working/results/_tmp_vllm-awq_8.csv\n"}
+,{"stream_name":"stdout","time":1506.486751789,"data":"wrote /kaggle/working/results/_tmp_vllm-awq_8.json\n"}
+,{"stream_name":"stdout","time":1506.486755543,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stdout","time":1506.486759325,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stdout","time":1506.486762988,"data":"\n"}
+,{"stream_name":"stdout","time":1506.487824432,"data":"vllm-awq c8: rc=0 wall=25.7 s\n"}
+,{"stream_name":"stdout","time":1506.48874635,"data":"$ uvx --from git+https://github.com/andrea-dagostino/diario-di-un-analista-tools@8c497c9cc550347885a447f2fc6dfeab0e025885#subdirectory=local-llm-bench local-llm-bench --base-url http://127.0.0.1:8000/v1 --model qwen25-7b --label vllm-awq --concurrency 32 --requests 32 --repeats 3 --max-tokens 64 --temperature 0 --prompt-file /kaggle/working/results/questions_it.txt --out /kaggle/working/results/_tmp_vllm-awq_32.csv --json-out /kaggle/working/results/_tmp_vllm-awq_32.json\n"}
+,{"stream_name":"stdout","time":1524.249010271,"data":"local-llm-bench 0.1.0: http://127.0.0.1:8000/v1 model=qwen25-7b levels=[32] repeats=3 max_tokens=64\n"}
+,{"stream_name":"stdout","time":1524.24904145,"data":"  conc=32 rep=1 ok=32/32 tok/s=304.31 ttft_med=1.452 vram=11.292\n"}
+,{"stream_name":"stdout","time":1524.249047897,"data":"  conc=32 rep=2 ok=32/32 tok/s=384.64 ttft_med=1.077 vram=11.292\n"}
+,{"stream_name":"stdout","time":1524.249053441,"data":"  conc=32 rep=3 ok=32/32 tok/s=392.07 ttft_med=1.09 vram=11.292\n"}
+,{"stream_name":"stdout","time":1524.249058741,"data":"conc rep   ok/req    tok/s req tok/s TTFT med TTFT max VRAM GB\n"}
+,{"stream_name":"stdout","time":1524.249063991,"data":"--------------------------------------------------------------\n"}
+,{"stream_name":"stdout","time":1524.249069107,"data":"  32   1    32/32   304.31      9.65    1.452    2.629  11.292\n"}
+,{"stream_name":"stdout","time":1524.249074159,"data":"  32   2    32/32   384.64     12.15    1.077    1.085  11.292\n"}
+,{"stream_name":"stdout","time":1524.2490792,"data":"  32   3    32/32   392.07     12.39    1.090    1.100  11.292\n"}
+,{"stream_name":"stdout","time":1524.249084269,"data":"wrote /kaggle/working/results/_tmp_vllm-awq_32.csv\n"}
+,{"stream_name":"stdout","time":1524.249089317,"data":"wrote /kaggle/working/results/_tmp_vllm-awq_32.json\n"}
+,{"stream_name":"stdout","time":1524.249094337,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stdout","time":1524.249099451,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stdout","time":1524.249104572,"data":"\n"}
+,{"stream_name":"stdout","time":1524.250463734,"data":"vllm-awq c32: rc=0 wall=17.8 s\n"}
+,{"stream_name":"stdout","time":1524.440851946,"data":"vllm-awq: righe=12, fallite=0, wall=208.1 s\n"}
+,{"stream_name":"stdout","time":1525.648768607,"data":"runtime            conc  tok/s med         min-max  TTFT med  VRAM GB  ok tot\n"}
+,{"stream_name":"stdout","time":1525.648801045,"data":"ollama-default-np     1      32.58   31.47-35.28       0.042    4.435   30/30\n"}
+,{"stream_name":"stdout","time":1525.648808782,"data":"ollama-default-np     4      33.97   32.88-34.31       5.634    4.435   36/36\n"}
+,{"stream_name":"stdout","time":1525.648817981,"data":"ollama-default-np     8      33.41   32.55-33.43      10.604    4.435   36/36\n"}
+,{"stream_name":"stdout","time":1525.648821835,"data":"ollama-default-np    32      33.22   32.89-33.37      29.823    4.435   96/96\n"}
+,{"stream_name":"stdout","time":1525.648825432,"data":"ollama-np32           1      32.88   32.33-33.27       0.042    8.222   30/30\n"}
+,{"stream_name":"stdout","time":1525.648828905,"data":"ollama-np32           4      77.41   75.99-77.54       0.062    8.222   36/36\n"}
+,{"stream_name":"stdout","time":1525.648832301,"data":"ollama-np32           8      91.58   89.49-92.30       0.094    8.222   36/36\n"}
+,{"stream_name":"stdout","time":1525.648835673,"data":"ollama-np32          32     409.94  306.58-417.72      0.272    8.228   96/96\n"}
+,{"stream_name":"stdout","time":1525.648838967,"data":"llama-cpp-np32        1      32.05   31.14-34.63       0.040    7.786   30/30\n"}
+,{"stream_name":"stdout","time":1525.648842281,"data":"llama-cpp-np32        4      78.21   77.51-79.10       0.056    7.788   36/36\n"}
+,{"stream_name":"stdout","time":1525.648855598,"data":"llama-cpp-np32        8      78.19   76.88-78.62       0.084    7.788   36/36\n"}
+,{"stream_name":"stdout","time":1525.648858535,"data":"llama-cpp-np32       32     481.92  332.52-491.66      0.162    7.800   96/96\n"}
+,{"stream_name":"stdout","time":1525.648861155,"data":"vllm-awq              1      16.24   16.22-16.32       0.129   11.290   30/30\n"}
+,{"stream_name":"stdout","time":1525.648863733,"data":"vllm-awq              4      61.67   53.11-63.69       0.199   11.292   36/36\n"}
+,{"stream_name":"stdout","time":1525.648866317,"data":"vllm-awq              8      91.76   88.53-94.04       0.325   11.292   36/36\n"}
+,{"stream_name":"stdout","time":1525.648868982,"data":"vllm-awq             32     384.64  304.31-392.07      1.090   11.292   96/96\n"}
+,{"stream_name":"stdout","time":1525.648871652,"data":"scritto summary.csv, righe: 16\n"}
+,{"stream_name":"stdout","time":1526.250672439,"data":"scritto throughput.html\n"}
+,{"stream_name":"stdout","time":1526.25070422,"data":"scritto ttft.html\n"}
+,{"stream_name":"stdout","time":1527.108193262,"data":"llama-cpp-np32.csv                988 bytes\n"}
+,{"stream_name":"stdout","time":1527.108228452,"data":"llama-cpp-np32.json             41293 bytes\n"}
+,{"stream_name":"stdout","time":1527.108234567,"data":"llama-cpp-offload.txt          510383 bytes\n"}
+,{"stream_name":"stdout","time":1527.108238811,"data":"ollama-default-config.txt       44978 bytes\n"}
+,{"stream_name":"stdout","time":1527.108242659,"data":"ollama-default-np.csv            1041 bytes\n"}
+,{"stream_name":"stdout","time":1527.108246529,"data":"ollama-default-np.json          41194 bytes\n"}
+,{"stream_name":"stdout","time":1527.108252274,"data":"ollama-default.log             961037 bytes\n"}
+,{"stream_name":"stdout","time":1527.108256084,"data":"ollama-np32-config.txt          46802 bytes\n"}
+,{"stream_name":"stdout","time":1527.10826468,"data":"ollama-np32.csv                   960 bytes\n"}
+,{"stream_name":"stdout","time":1527.108267292,"data":"ollama-np32.json                41277 bytes\n"}
+,{"stream_name":"stdout","time":1527.108269812,"data":"ollama-np32.log               1936946 bytes\n"}
+,{"stream_name":"stdout","time":1527.108272484,"data":"questions_it.txt                  780 bytes\n"}
+,{"stream_name":"stdout","time":1527.108275076,"data":"run-meta.json                    1525 bytes\n"}
+,{"stream_name":"stdout","time":1527.10827766,"data":"summary.csv                      1574 bytes\n"}
+,{"stream_name":"stdout","time":1527.108280329,"data":"throughput.html                 13713 bytes\n"}
+,{"stream_name":"stdout","time":1527.108282867,"data":"ttft.html                       13688 bytes\n"}
+,{"stream_name":"stdout","time":1527.108285344,"data":"vllm-awq.csv                      928 bytes\n"}
+,{"stream_name":"stdout","time":1527.108287828,"data":"vllm-awq.json                   41103 bytes\n"}
+,{"stream_name":"stdout","time":1527.108290301,"data":"vllm-awq.log                    39394 bytes\n"}
+,{"stream_name":"stdout","time":1527.108292842,"data":"vllm-config.txt                   684 bytes\n"}
+,{"stream_name":"stdout","time":1527.108295741,"data":"righe summary: 16 | righe griglia totale: 48\n"}
+,{"stream_name":"stderr","time":1529.881421498,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1529.881474899,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1530.077293041,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1530.077351901,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1531.117273603,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":1531.260410158,"data":"[NbConvertApp] Writing 84428 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":1534.249076682,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1535.263662295,"data":"[NbConvertApp] Writing 451216 bytes to __results__.html\n"}
+]

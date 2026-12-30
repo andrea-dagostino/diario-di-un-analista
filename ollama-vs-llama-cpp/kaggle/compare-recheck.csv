@@ -1,2 +1,0 @@
-runtime,repeat,concurrency,requested,completed,failed,elapsed_s,total_tokens,agg_tok_s,per_req_tok_s_median,ttft_median_s,ttft_max_s,vram_peak_gb,error_sample
-llama-cpp-np32,1,4,12,12,0,12.077,768,63.59,14.18,0.073,0.156,3.188,
