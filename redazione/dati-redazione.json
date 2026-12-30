@@ -1,8 +1,20 @@
 {
-  "generato": "2026-12-30T17:14:49+01:00",
+  "generato": "2026-12-30T17:15:24+01:00",
   "fuso": "Europe/Rome",
   "giorno": "mercoledì 30 dicembre",
   "eventi": [
+    {
+      "id": "7E07C",
+      "ts": 1798647323,
+      "ora": "17:15",
+      "inizio_ts": 1798647293,
+      "inizio": "17:14",
+      "agente": "r",
+      "agente_nome": "Regia",
+      "classe": "r",
+      "pezzo": "ollama vs llama cpp",
+      "azione": "pacchetto del venerdì"
+    },
     {
       "id": "ED8FE",
       "ts": 1798647272,
@@ -345,7 +357,7 @@
       "chiave": "r",
       "nome": "Regia",
       "classe": "r",
-      "ultima_ts": 1798642115
+      "ultima_ts": 1798647323
     },
     {
       "chiave": "s",
@@ -488,7 +500,7 @@
       "stato": "Da fare",
       "gate": "in-attesa",
       "stadi": {
-        "regia": "fatto",
+        "regia": "in-corso",
         "stratega": "fatto",
         "scrittore": "fatto",
         "ml": "fatto",
