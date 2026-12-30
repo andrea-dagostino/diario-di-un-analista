@@ -1,12 +1,12 @@
 {
-  "generato": "2026-12-30T15:47:24+01:00",
+  "generato": "2026-12-30T15:48:49+01:00",
   "fuso": "Europe/Rome",
   "giorno": "mercoledì 30 dicembre",
   "eventi": [
     {
       "id": "E0681",
-      "ts": 1798642044,
-      "ora": "15:47",
+      "ts": 1798642118,
+      "ora": "15:48",
       "inizio_ts": 1798641958,
       "inizio": "15:45",
       "agente": "sc",
@@ -14,6 +14,30 @@
       "classe": "sc",
       "pezzo": "ollama vs llama cpp",
       "azione": "riscrittura, passaggio 5"
+    },
+    {
+      "id": "ACFC3",
+      "ts": 1798642116,
+      "ora": "15:48",
+      "inizio_ts": 1798642095,
+      "inizio": "15:48",
+      "agente": "ml",
+      "agente_nome": "Developer",
+      "classe": "ml",
+      "pezzo": "ollama vs llama cpp",
+      "azione": "sessione di lavoro"
+    },
+    {
+      "id": "DD79C",
+      "ts": 1798642115,
+      "ora": "15:48",
+      "inizio_ts": 1798642100,
+      "inizio": "15:48",
+      "agente": "r",
+      "agente_nome": "Regia",
+      "classe": "r",
+      "pezzo": "ollama vs llama cpp",
+      "azione": "sessione di lavoro"
     },
     {
       "id": "499BA",
@@ -105,7 +129,7 @@
       "chiave": "r",
       "nome": "Regia",
       "classe": "r",
-      "ultima_ts": 1798641784
+      "ultima_ts": 1798642115
     },
     {
       "chiave": "s",
@@ -117,13 +141,13 @@
       "chiave": "sc",
       "nome": "Scrittore",
       "classe": "sc",
-      "ultima_ts": 1798642044
+      "ultima_ts": 1798642118
     },
     {
       "chiave": "ml",
       "nome": "Developer",
       "classe": "ml",
-      "ultima_ts": 1798641398
+      "ultima_ts": 1798642116
     },
     {
       "chiave": "rv",
@@ -251,9 +275,9 @@
         "regia": "fatto",
         "stratega": "fatto",
         "scrittore": "in-corso",
-        "ml": "da-fare",
+        "ml": "in-corso",
         "revisore": "da-fare",
-        "revisore-tecnico": "fatto",
+        "revisore-tecnico": "da-fare",
         "designer": "fatto"
       }
     },
