@@ -1,8 +1,44 @@
 {
-  "generato": "2026-12-30T17:38:49+01:00",
+  "generato": "2026-12-30T17:39:24+01:00",
   "fuso": "Europe/Rome",
   "giorno": "mercoledì 30 dicembre",
   "eventi": [
+    {
+      "id": "41470",
+      "ts": 1798648763,
+      "ora": "17:39",
+      "inizio_ts": 1798648739,
+      "inizio": "17:38",
+      "agente": "rv",
+      "agente_nome": "Revisore",
+      "classe": "rv",
+      "pezzo": "ollama vs llama cpp",
+      "azione": "revisione, passaggio 7"
+    },
+    {
+      "id": "A42A9",
+      "ts": 1798648761,
+      "ora": "17:39",
+      "inizio_ts": 1798648739,
+      "inizio": "17:38",
+      "agente": "s",
+      "agente_nome": "Stratega",
+      "classe": "s",
+      "pezzo": "ollama vs llama cpp",
+      "azione": "sessione di lavoro"
+    },
+    {
+      "id": "D7D35",
+      "ts": 1798648760,
+      "ora": "17:39",
+      "inizio_ts": 1798648739,
+      "inizio": "17:38",
+      "agente": "rt",
+      "agente_nome": "Revisore tecnico",
+      "classe": "rt",
+      "pezzo": "ollama vs llama cpp",
+      "azione": "sessione di lavoro"
+    },
     {
       "id": "0557D",
       "ts": 1798648715,
@@ -423,7 +459,7 @@
       "chiave": "s",
       "nome": "Stratega",
       "classe": "s",
-      "ultima_ts": 1798647272
+      "ultima_ts": 1798648761
     },
     {
       "chiave": "sc",
@@ -441,13 +477,13 @@
       "chiave": "rv",
       "nome": "Revisore",
       "classe": "rv",
-      "ultima_ts": 1798648654
+      "ultima_ts": 1798648763
     },
     {
       "chiave": "rt",
       "nome": "Revisore tecnico",
       "classe": "rt",
-      "ultima_ts": 1798648515
+      "ultima_ts": 1798648760
     },
     {
       "chiave": "d",
@@ -561,10 +597,10 @@
       "gate": "via-libera",
       "stadi": {
         "regia": "fatto",
-        "stratega": "fatto",
+        "stratega": "in-corso",
         "scrittore": "fatto",
         "ml": "fatto",
-        "revisore": "fatto",
+        "revisore": "in-corso",
         "revisore-tecnico": "fatto",
         "designer": "fatto"
       }
