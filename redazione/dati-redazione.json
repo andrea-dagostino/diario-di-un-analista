@@ -1,12 +1,12 @@
 {
-  "generato": "2026-12-30T17:40:49+01:00",
+  "generato": "2026-12-30T17:41:24+01:00",
   "fuso": "Europe/Rome",
   "giorno": "mercoledì 30 dicembre",
   "eventi": [
     {
       "id": "9450F",
-      "ts": 1798648849,
-      "ora": "17:40",
+      "ts": 1798648884,
+      "ora": "17:41",
       "inizio_ts": 1798648840,
       "inizio": "17:40",
       "agente": "r",
@@ -465,7 +465,7 @@
       "chiave": "r",
       "nome": "Regia",
       "classe": "r",
-      "ultima_ts": 1798648849
+      "ultima_ts": 1798648884
     },
     {
       "chiave": "s",
@@ -608,7 +608,7 @@
       "stato": "Pronto",
       "gate": "via-libera",
       "stadi": {
-        "regia": "in-corso",
+        "regia": "fatto",
         "stratega": "fatto",
         "scrittore": "fatto",
         "ml": "fatto",
