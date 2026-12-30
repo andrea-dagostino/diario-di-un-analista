@@ -1,11 +1,23 @@
 {
-  "generato": "2026-12-30T17:51:24+01:00",
+  "generato": "2026-12-30T17:52:49+01:00",
   "fuso": "Europe/Rome",
   "giorno": "mercoledì 30 dicembre",
   "eventi": [
     {
+      "id": "75707",
+      "ts": 1798649558,
+      "ora": "17:52",
+      "inizio_ts": 1798649529,
+      "inizio": "17:52",
+      "agente": "s",
+      "agente_nome": "Stratega",
+      "classe": "s",
+      "pezzo": "ollama vs llama cpp",
+      "azione": "sessione di lavoro"
+    },
+    {
       "id": "46CA8",
-      "ts": 1798649483,
+      "ts": 1798649518,
       "ora": "17:51",
       "inizio_ts": 1798649478,
       "inizio": "17:51",
@@ -561,13 +573,13 @@
       "chiave": "r",
       "nome": "Regia",
       "classe": "r",
-      "ultima_ts": 1798649483
+      "ultima_ts": 1798649518
     },
     {
       "chiave": "s",
       "nome": "Stratega",
       "classe": "s",
-      "ultima_ts": 1798648777
+      "ultima_ts": 1798649558
     },
     {
       "chiave": "sc",
@@ -704,7 +716,7 @@
       "stato": "Pronto",
       "gate": "via-libera",
       "stadi": {
-        "regia": "in-corso",
+        "regia": "fatto",
         "stratega": "fatto",
         "scrittore": "fatto",
         "ml": "fatto",
