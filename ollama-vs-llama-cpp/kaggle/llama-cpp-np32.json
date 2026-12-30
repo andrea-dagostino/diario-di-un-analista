@@ -6,15 +6,24 @@
     "model": "qwen25-7b-q4km",
     "label": "llama-cpp-np32",
     "concurrency": [
-      1
+      1,
+      4,
+      8,
+      32
     ],
-    "requests_per_level": 10,
+    "requests_per_level": {
+      "1": 10,
+      "4": 12,
+      "8": 12,
+      "32": 32
+    },
     "repeats": 3,
     "max_tokens": 64,
     "temperature": 0.0,
     "prompts": 12,
-    "started_at_utc": "2026-12-30T15:37:30+00:00",
-    "finished_at_utc": "2026-12-30T15:39:44+00:00"
+    "started_at_utc": "2026-12-30T15:37:40+00:00",
+    "finished_at_utc": "2026-12-30T15:41:09+00:00",
+    "note": "meta ricostruito al COLLECT (B1 giro 5): il merge di 4 chiamate per livello teneva concurrency/requests/started/finished della sola chiamata c1; qui sono complessivi del braccio, con orari ancorati al primo comando uvx dal log del kernel."
   },
   "rows": [
     {

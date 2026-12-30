@@ -6,15 +6,24 @@
     "model": "qwen25-7b",
     "label": "vllm-awq",
     "concurrency": [
-      1
+      1,
+      4,
+      8,
+      32
     ],
-    "requests_per_level": 10,
+    "requests_per_level": {
+      "1": 10,
+      "4": 12,
+      "8": 12,
+      "32": 32
+    },
     "repeats": 3,
     "max_tokens": 64,
     "temperature": 0.0,
     "prompts": 12,
-    "started_at_utc": "2026-12-30T15:44:27+00:00",
-    "finished_at_utc": "2026-12-30T15:46:32+00:00"
+    "started_at_utc": "2026-12-30T15:44:37+00:00",
+    "finished_at_utc": "2026-12-30T15:48:06+00:00",
+    "note": "meta ricostruito al COLLECT (B1 giro 5): il merge di 4 chiamate per livello teneva concurrency/requests/started/finished della sola chiamata c1; qui sono complessivi del braccio, con orari ancorati al primo comando uvx dal log del kernel."
   },
   "rows": [
     {

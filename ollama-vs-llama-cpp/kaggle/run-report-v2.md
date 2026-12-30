@@ -74,11 +74,17 @@ Totale 792 richieste, 0 fallite, nessun OOM. VRAM picco = massimo per GPU via `n
 
 ---
 
-## Tempi (da `run-meta.json`)
+## Tempi (da `run-meta.json` e dai CSV)
 Download GGUF 44,0 s · install Ollama 25,3 s · `ollama create` 33,7 s · Ollama default
-ready 16,1 s · griglia Ollama default 544,2 s · Ollama np32 ready 4,3 s · griglia np32
-137,5 s · llama.cpp download+estrazione 15,1 s · llama ready 68,0 s · griglia llama.cpp
-208,9 s · install vLLM 54,2 s · vLLM ready 140,0 s · griglia vLLM 208,1 s.
+ready 16,1 s · Ollama np32 ready 4,3 s · llama.cpp download+estrazione 15,1 s · llama ready
+68,0 s · install vLLM 54,2 s · vLLM ready 140,0 s.
+**Wall del braccio (comprende warmup e avvii del tool)**, cioè `grid_<braccio>_s` =
+somma delle 4 invocazioni `uvx`: Ollama default 544,2 s · Ollama np32 137,5 s · llama.cpp
+208,9 s · vLLM 208,1 s.
+**Griglia misurata** (somma dei 12 `elapsed_s` dei CSV, warmup escluso): Ollama default
+**381,3 s** · Ollama np32 **130,3 s** · llama.cpp **132,6 s** · vLLM **199,5 s**.
+(La differenza tra i due valori è il warmup non misurato + gli avvii delle 4 invocazioni
+del tool per livello.)
 
 ## Anomalie e limiti da dichiarare
 
@@ -96,9 +102,12 @@ ready 16,1 s · griglia Ollama default 544,2 s · Ollama np32 ready 4,3 s · gri
    (non a 0,90 di util): VRAM 11,29 GB vs 12,09 della configurazione precedente.
 6. **Risposte corte**: `max_tokens=64` per richiesta (limite dichiarato, non allungato in
    questo giro).
-7. **12 domande distinte, ciclate**: a c32 (32 richieste) il ciclo ripete le prime 8
-   domande nella seconda passata; nessun prompt identico consecutivo, ma non 32 domande
-   uniche. Niente più cache del prefisso da prompt identico.
+7. **12 domande distinte, ciclate (cache del prefisso non esclusa)**: le 12 domande si
+   ripetono tra i livelli e, a c32, nelle due passate (q1–12, q1–12, q1–8): niente più 32
+   prompt identici contemporanei, ma Ollama **riusa il prefisso** (log `cached n_tokens`
+   24–47 token, decine di volte in `ollama-default.log` e `ollama-np32.log`) mentre vLLM
+   no (`Prefix cache hit rate: 0.0%` in tutti i 20 campioni del log). I TTFT non sono di
+   richieste indipendenti.
 8. **Seed**: nessun seed esplicito, `temperature=0`.
 9. **Contesti pari per slot** (2.048) su Ollama e llama.cpp; per Ollama default 1 slot;
    llama.cpp `n_slots = 32`; `n_ctx_slot = 2048` verificato.
