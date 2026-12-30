@@ -1,12 +1,12 @@
 {
-  "generato": "2026-12-30T17:01:24+01:00",
+  "generato": "2026-12-30T17:02:49+01:00",
   "fuso": "Europe/Rome",
   "giorno": "mercoledì 30 dicembre",
   "eventi": [
     {
       "id": "DE4E0",
-      "ts": 1798646484,
-      "ora": "17:01",
+      "ts": 1798646569,
+      "ora": "17:02",
       "inizio_ts": 1798646409,
       "inizio": "17:00",
       "agente": "rv",
@@ -237,7 +237,7 @@
       "chiave": "rv",
       "nome": "Revisore",
       "classe": "rv",
-      "ultima_ts": 1798646484
+      "ultima_ts": 1798646569
     },
     {
       "chiave": "rt",
