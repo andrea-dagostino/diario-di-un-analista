@@ -1,8 +1,32 @@
 {
-  "generato": "2026-12-30T15:38:49+01:00",
+  "generato": "2026-12-30T15:42:49+01:00",
   "fuso": "Europe/Rome",
   "giorno": "mercoledì 30 dicembre",
   "eventi": [
+    {
+      "id": "499BA",
+      "ts": 1798641769,
+      "ora": "15:42",
+      "inizio_ts": 1798641757,
+      "inizio": "15:42",
+      "agente": "rt",
+      "agente_nome": "Revisore tecnico",
+      "classe": "rt",
+      "pezzo": "ollama vs llama cpp",
+      "azione": "controllo tecnico, passaggio 4"
+    },
+    {
+      "id": "74B1E",
+      "ts": 1798641768,
+      "ora": "15:42",
+      "inizio_ts": 1798641757,
+      "inizio": "15:42",
+      "agente": "r",
+      "agente_nome": "Regia",
+      "classe": "r",
+      "pezzo": "ollama vs llama cpp",
+      "azione": "sessione di lavoro"
+    },
     {
       "id": "45546",
       "ts": 1798641458,
@@ -69,7 +93,7 @@
       "chiave": "r",
       "nome": "Regia",
       "classe": "r",
-      "ultima_ts": null
+      "ultima_ts": 1798641768
     },
     {
       "chiave": "s",
@@ -99,7 +123,7 @@
       "chiave": "rt",
       "nome": "Revisore tecnico",
       "classe": "rt",
-      "ultima_ts": 1798641458
+      "ultima_ts": 1798641769
     },
     {
       "chiave": "d",
@@ -212,12 +236,12 @@
       "stato": "Pronto",
       "gate": "via-libera",
       "stadi": {
-        "regia": "fatto",
+        "regia": "in-corso",
         "stratega": "fatto",
         "scrittore": "fatto",
         "ml": "fatto",
         "revisore": "fatto",
-        "revisore-tecnico": "fatto",
+        "revisore-tecnico": "in-corso",
         "designer": "fatto"
       }
     },
