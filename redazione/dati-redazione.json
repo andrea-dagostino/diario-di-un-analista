@@ -1,24 +1,12 @@
 {
-  "generato": "2026-12-30T17:34:49+01:00",
+  "generato": "2026-12-30T17:35:24+01:00",
   "fuso": "Europe/Rome",
   "giorno": "mercoledì 30 dicembre",
   "eventi": [
     {
-      "id": "88D1A",
-      "ts": 1798648489,
-      "ora": "17:34",
-      "inizio_ts": 1798648418,
-      "inizio": "17:33",
-      "agente": "rt",
-      "agente_nome": "Revisore tecnico",
-      "classe": "rt",
-      "pezzo": "ollama vs llama cpp",
-      "azione": "controllo tecnico, passaggio 7"
-    },
-    {
       "id": "55085",
-      "ts": 1798648489,
-      "ora": "17:34",
+      "ts": 1798648524,
+      "ora": "17:35",
       "inizio_ts": 1798648418,
       "inizio": "17:33",
       "agente": "rv",
@@ -26,6 +14,18 @@
       "classe": "rv",
       "pezzo": "ollama vs llama cpp",
       "azione": "revisione, passaggio 6"
+    },
+    {
+      "id": "88D1A",
+      "ts": 1798648515,
+      "ora": "17:35",
+      "inizio_ts": 1798648418,
+      "inizio": "17:33",
+      "agente": "rt",
+      "agente_nome": "Revisore tecnico",
+      "classe": "rt",
+      "pezzo": "ollama vs llama cpp",
+      "azione": "controllo tecnico, passaggio 7"
     },
     {
       "id": "DBAB7",
@@ -429,13 +429,13 @@
       "chiave": "rv",
       "nome": "Revisore",
       "classe": "rv",
-      "ultima_ts": 1798648489
+      "ultima_ts": 1798648524
     },
     {
       "chiave": "rt",
       "nome": "Revisore tecnico",
       "classe": "rt",
-      "ultima_ts": 1798648489
+      "ultima_ts": 1798648515
     },
     {
       "chiave": "d",
@@ -553,7 +553,7 @@
         "scrittore": "fatto",
         "ml": "fatto",
         "revisore": "in-corso",
-        "revisore-tecnico": "in-corso",
+        "revisore-tecnico": "fatto",
         "designer": "fatto"
       }
     },
