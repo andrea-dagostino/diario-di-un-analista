@@ -1,12 +1,36 @@
 {
-  "generato": "2026-12-30T17:07:24+01:00",
+  "generato": "2026-12-30T17:08:49+01:00",
   "fuso": "Europe/Rome",
   "giorno": "mercoledì 30 dicembre",
   "eventi": [
     {
+      "id": "95F4C",
+      "ts": 1798646929,
+      "ora": "17:08",
+      "inizio_ts": 1798646914,
+      "inizio": "17:08",
+      "agente": "sc",
+      "agente_nome": "Scrittore",
+      "classe": "sc",
+      "pezzo": "ollama vs llama cpp",
+      "azione": "riscrittura, passaggio 8"
+    },
+    {
+      "id": "16C1D",
+      "ts": 1798646929,
+      "ora": "17:08",
+      "inizio_ts": 1798646914,
+      "inizio": "17:08",
+      "agente": "s",
+      "agente_nome": "Stratega",
+      "classe": "s",
+      "pezzo": "ollama vs llama cpp",
+      "azione": "sessione di lavoro"
+    },
+    {
       "id": "83BBD",
-      "ts": 1798646844,
-      "ora": "17:07",
+      "ts": 1798646896,
+      "ora": "17:08",
       "inizio_ts": 1798646798,
       "inizio": "17:06",
       "agente": "ml",
@@ -243,19 +267,19 @@
       "chiave": "s",
       "nome": "Stratega",
       "classe": "s",
-      "ultima_ts": null
+      "ultima_ts": 1798646929
     },
     {
       "chiave": "sc",
       "nome": "Scrittore",
       "classe": "sc",
-      "ultima_ts": 1798646779
+      "ultima_ts": 1798646929
     },
     {
       "chiave": "ml",
       "nome": "Developer",
       "classe": "ml",
-      "ultima_ts": 1798646844
+      "ultima_ts": 1798646896
     },
     {
       "chiave": "rv",
@@ -381,9 +405,9 @@
       "gate": "in-attesa",
       "stadi": {
         "regia": "fatto",
-        "stratega": "fatto",
-        "scrittore": "fatto",
-        "ml": "in-corso",
+        "stratega": "in-corso",
+        "scrittore": "in-corso",
+        "ml": "fatto",
         "revisore": "fatto",
         "revisore-tecnico": "fatto",
         "designer": "fatto"
