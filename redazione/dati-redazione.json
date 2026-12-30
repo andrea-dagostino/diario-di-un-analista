@@ -1,8 +1,20 @@
 {
-  "generato": "2026-12-30T15:51:24+01:00",
+  "generato": "2026-12-30T15:52:49+01:00",
   "fuso": "Europe/Rome",
   "giorno": "mercoledì 30 dicembre",
   "eventi": [
+    {
+      "id": "ACFC3",
+      "ts": 1798642315,
+      "ora": "15:51",
+      "inizio_ts": 1798642095,
+      "inizio": "15:48",
+      "agente": "ml",
+      "agente_nome": "Developer",
+      "classe": "ml",
+      "pezzo": "ollama vs llama cpp",
+      "azione": "sessione di lavoro"
+    },
     {
       "id": "E0681",
       "ts": 1798642249,
@@ -14,18 +26,6 @@
       "classe": "sc",
       "pezzo": "ollama vs llama cpp",
       "azione": "riscrittura, passaggio 5"
-    },
-    {
-      "id": "ACFC3",
-      "ts": 1798642244,
-      "ora": "15:50",
-      "inizio_ts": 1798642095,
-      "inizio": "15:48",
-      "agente": "ml",
-      "agente_nome": "Developer",
-      "classe": "ml",
-      "pezzo": "ollama vs llama cpp",
-      "azione": "sessione di lavoro"
     },
     {
       "id": "DD79C",
@@ -147,7 +147,7 @@
       "chiave": "ml",
       "nome": "Developer",
       "classe": "ml",
-      "ultima_ts": 1798642244
+      "ultima_ts": 1798642315
     },
     {
       "chiave": "rv",
@@ -275,7 +275,7 @@
         "regia": "fatto",
         "stratega": "fatto",
         "scrittore": "fatto",
-        "ml": "in-corso",
+        "ml": "fatto",
         "revisore": "da-fare",
         "revisore-tecnico": "da-fare",
         "designer": "fatto"
