@@ -1,12 +1,12 @@
 {
-  "generato": "2026-12-30T17:10:49+01:00",
+  "generato": "2026-12-30T17:11:24+01:00",
   "fuso": "Europe/Rome",
   "giorno": "mercoledì 30 dicembre",
   "eventi": [
     {
       "id": "F8130",
-      "ts": 1798647034,
-      "ora": "17:10",
+      "ts": 1798647083,
+      "ora": "17:11",
       "inizio_ts": 1798646959,
       "inizio": "17:09",
       "agente": "rv",
@@ -297,7 +297,7 @@
       "chiave": "rv",
       "nome": "Revisore",
       "classe": "rv",
-      "ultima_ts": 1798647034
+      "ultima_ts": 1798647083
     },
     {
       "chiave": "rt",
