@@ -1,8 +1,32 @@
 {
-  "generato": "2026-12-30T18:09:23+01:00",
+  "generato": "2026-12-30T18:10:49+01:00",
   "fuso": "Europe/Rome",
   "giorno": "mercoledì 30 dicembre",
   "eventi": [
+    {
+      "id": "E2FCA",
+      "ts": 1798650648,
+      "ora": "18:10",
+      "inizio_ts": 1798650584,
+      "inizio": "18:09",
+      "agente": "rv",
+      "agente_nome": "Revisore",
+      "classe": "rv",
+      "pezzo": "ollama vs llama cpp",
+      "azione": "revisione, passaggio 10"
+    },
+    {
+      "id": "72B03",
+      "ts": 1798650604,
+      "ora": "18:10",
+      "inizio_ts": 1798650584,
+      "inizio": "18:09",
+      "agente": "rt",
+      "agente_nome": "Revisore tecnico",
+      "classe": "rt",
+      "pezzo": "ollama vs llama cpp",
+      "azione": "sessione di lavoro"
+    },
     {
       "id": "B30D4",
       "ts": 1798650559,
@@ -609,13 +633,13 @@
       "chiave": "rv",
       "nome": "Revisore",
       "classe": "rv",
-      "ultima_ts": 1798649466
+      "ultima_ts": 1798650648
     },
     {
       "chiave": "rt",
       "nome": "Revisore tecnico",
       "classe": "rt",
-      "ultima_ts": 1798649403
+      "ultima_ts": 1798650604
     },
     {
       "chiave": "d",
@@ -732,7 +756,7 @@
         "stratega": "fatto",
         "scrittore": "fatto",
         "ml": "fatto",
-        "revisore": "fatto",
+        "revisore": "in-corso",
         "revisore-tecnico": "fatto",
         "designer": "fatto"
       }
