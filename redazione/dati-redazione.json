@@ -1,8 +1,20 @@
 {
-  "generato": "2026-12-30T17:16:49+01:00",
+  "generato": "2026-12-30T17:28:49+01:00",
   "fuso": "Europe/Rome",
   "giorno": "mercoledì 30 dicembre",
   "eventi": [
+    {
+      "id": "820F1",
+      "ts": 1798648090,
+      "ora": "17:28",
+      "inizio_ts": 1798648059,
+      "inizio": "17:27",
+      "agente": "ml",
+      "agente_nome": "Developer",
+      "classe": "ml",
+      "pezzo": "ollama vs llama cpp",
+      "azione": "sessione di lavoro"
+    },
     {
       "id": "7E07C",
       "ts": 1798647346,
@@ -375,7 +387,7 @@
       "chiave": "ml",
       "nome": "Developer",
       "classe": "ml",
-      "ultima_ts": 1798646896
+      "ultima_ts": 1798648090
     },
     {
       "chiave": "rv",
@@ -503,7 +515,7 @@
         "regia": "fatto",
         "stratega": "fatto",
         "scrittore": "fatto",
-        "ml": "fatto",
+        "ml": "in-corso",
         "revisore": "fatto",
         "revisore-tecnico": "fatto",
         "designer": "fatto"
