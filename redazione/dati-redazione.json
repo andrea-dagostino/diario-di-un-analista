@@ -1,8 +1,21 @@
 {
-  "generato": "2026-12-30T00:00:50+01:00",
+  "generato": "2026-12-30T15:30:49+01:00",
   "fuso": "Europe/Rome",
   "giorno": "mercoledì 30 dicembre",
-  "eventi": [],
+  "eventi": [
+    {
+      "id": "B7E94",
+      "ts": 1798641048,
+      "ora": "15:30",
+      "inizio_ts": 1798641010,
+      "inizio": "15:30",
+      "agente": "d",
+      "agente_nome": "Designer",
+      "classe": "d",
+      "pezzo": "ollama vs llama cpp",
+      "azione": "sessione di lavoro"
+    }
+  ],
   "bot": [
     {
       "chiave": "r",
@@ -44,7 +57,7 @@
       "chiave": "d",
       "nome": "Designer",
       "classe": "d",
-      "ultima_ts": null
+      "ultima_ts": 1798641048
     }
   ],
   "pezzi": [
@@ -157,7 +170,7 @@
         "ml": "fatto",
         "revisore": "fatto",
         "revisore-tecnico": "fatto",
-        "designer": "fatto"
+        "designer": "in-corso"
       }
     },
     {
