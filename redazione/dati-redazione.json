@@ -1,11 +1,35 @@
 {
-  "generato": "2026-12-30T17:45:23+01:00",
+  "generato": "2026-12-30T17:46:49+01:00",
   "fuso": "Europe/Rome",
   "giorno": "mercoledì 30 dicembre",
   "eventi": [
     {
+      "id": "40E72",
+      "ts": 1798649208,
+      "ora": "17:46",
+      "inizio_ts": 1798649172,
+      "inizio": "17:46",
+      "agente": "rv",
+      "agente_nome": "Revisore",
+      "classe": "rv",
+      "pezzo": "ollama vs llama cpp",
+      "azione": "revisione, passaggio 8"
+    },
+    {
+      "id": "99676",
+      "ts": 1798649194,
+      "ora": "17:46",
+      "inizio_ts": 1798649172,
+      "inizio": "17:46",
+      "agente": "rt",
+      "agente_nome": "Revisore tecnico",
+      "classe": "rt",
+      "pezzo": "ollama vs llama cpp",
+      "azione": "sessione di lavoro"
+    },
+    {
       "id": "01F5E",
-      "ts": 1798649120,
+      "ts": 1798649147,
       "ora": "17:45",
       "inizio_ts": 1798649094,
       "inizio": "17:44",
@@ -489,7 +513,7 @@
       "chiave": "sc",
       "nome": "Scrittore",
       "classe": "sc",
-      "ultima_ts": 1798649120
+      "ultima_ts": 1798649147
     },
     {
       "chiave": "ml",
@@ -501,13 +525,13 @@
       "chiave": "rv",
       "nome": "Revisore",
       "classe": "rv",
-      "ultima_ts": 1798648824
+      "ultima_ts": 1798649208
     },
     {
       "chiave": "rt",
       "nome": "Revisore tecnico",
       "classe": "rt",
-      "ultima_ts": 1798648760
+      "ultima_ts": 1798649194
     },
     {
       "chiave": "d",
@@ -622,9 +646,9 @@
       "stadi": {
         "regia": "fatto",
         "stratega": "fatto",
-        "scrittore": "in-corso",
+        "scrittore": "fatto",
         "ml": "fatto",
-        "revisore": "fatto",
+        "revisore": "in-corso",
         "revisore-tecnico": "fatto",
         "designer": "fatto"
       }
