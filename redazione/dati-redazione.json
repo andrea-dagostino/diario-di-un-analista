@@ -1,12 +1,12 @@
 {
-  "generato": "2026-12-30T15:46:49+01:00",
+  "generato": "2026-12-30T15:47:24+01:00",
   "fuso": "Europe/Rome",
   "giorno": "mercoledì 30 dicembre",
   "eventi": [
     {
       "id": "E0681",
-      "ts": 1798642009,
-      "ora": "15:46",
+      "ts": 1798642044,
+      "ora": "15:47",
       "inizio_ts": 1798641958,
       "inizio": "15:45",
       "agente": "sc",
@@ -117,7 +117,7 @@
       "chiave": "sc",
       "nome": "Scrittore",
       "classe": "sc",
-      "ultima_ts": 1798642009
+      "ultima_ts": 1798642044
     },
     {
       "chiave": "ml",
