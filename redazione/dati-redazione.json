@@ -1,11 +1,11 @@
 {
-  "generato": "2026-12-30T17:41:24+01:00",
+  "generato": "2026-12-30T17:42:49+01:00",
   "fuso": "Europe/Rome",
   "giorno": "mercoledì 30 dicembre",
   "eventi": [
     {
       "id": "9450F",
-      "ts": 1798648884,
+      "ts": 1798648889,
       "ora": "17:41",
       "inizio_ts": 1798648840,
       "inizio": "17:40",
@@ -465,7 +465,7 @@
       "chiave": "r",
       "nome": "Regia",
       "classe": "r",
-      "ultima_ts": 1798648884
+      "ultima_ts": 1798648889
     },
     {
       "chiave": "s",
