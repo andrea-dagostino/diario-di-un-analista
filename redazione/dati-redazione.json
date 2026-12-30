@@ -1,12 +1,12 @@
 {
-  "generato": "2026-12-30T18:10:49+01:00",
+  "generato": "2026-12-30T18:11:24+01:00",
   "fuso": "Europe/Rome",
   "giorno": "mercoledì 30 dicembre",
   "eventi": [
     {
       "id": "E2FCA",
-      "ts": 1798650648,
-      "ora": "18:10",
+      "ts": 1798650683,
+      "ora": "18:11",
       "inizio_ts": 1798650584,
       "inizio": "18:09",
       "agente": "rv",
@@ -633,7 +633,7 @@
       "chiave": "rv",
       "nome": "Revisore",
       "classe": "rv",
-      "ultima_ts": 1798650648
+      "ultima_ts": 1798650683
     },
     {
       "chiave": "rt",
