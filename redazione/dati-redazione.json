@@ -1,11 +1,23 @@
 {
-  "generato": "2026-12-30T16:51:25+01:00",
+  "generato": "2026-12-30T16:52:49+01:00",
   "fuso": "Europe/Rome",
   "giorno": "mercoledì 30 dicembre",
   "eventi": [
     {
+      "id": "FA6F1",
+      "ts": 1798645969,
+      "ora": "16:52",
+      "inizio_ts": 1798645876,
+      "inizio": "16:51",
+      "agente": "rt",
+      "agente_nome": "Revisore tecnico",
+      "classe": "rt",
+      "pezzo": "ollama vs llama cpp",
+      "azione": "controllo tecnico, passaggio 5"
+    },
+    {
       "id": "53278",
-      "ts": 1798645885,
+      "ts": 1798645896,
       "ora": "16:51",
       "inizio_ts": 1798645876,
       "inizio": "16:51",
@@ -14,18 +26,6 @@
       "classe": "d",
       "pezzo": "ollama vs llama cpp",
       "azione": "sessione di lavoro"
-    },
-    {
-      "id": "FA6F1",
-      "ts": 1798645883,
-      "ora": "16:51",
-      "inizio_ts": 1798645876,
-      "inizio": "16:51",
-      "agente": "rt",
-      "agente_nome": "Revisore tecnico",
-      "classe": "rt",
-      "pezzo": "ollama vs llama cpp",
-      "azione": "controllo tecnico, passaggio 5"
     },
     {
       "id": "12FC7",
@@ -195,13 +195,13 @@
       "chiave": "rt",
       "nome": "Revisore tecnico",
       "classe": "rt",
-      "ultima_ts": 1798645883
+      "ultima_ts": 1798645969
     },
     {
       "chiave": "d",
       "nome": "Designer",
       "classe": "d",
-      "ultima_ts": 1798645885
+      "ultima_ts": 1798645896
     }
   ],
   "pezzi": [
@@ -314,7 +314,7 @@
         "ml": "fatto",
         "revisore": "da-fare",
         "revisore-tecnico": "in-corso",
-        "designer": "in-corso"
+        "designer": "fatto"
       }
     },
     {
