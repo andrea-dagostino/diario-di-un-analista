@@ -1,14 +1,14 @@
 {
-  "generato": "2026-12-30T15:34:49+01:00",
+  "generato": "2026-12-30T15:35:24+01:00",
   "fuso": "Europe/Rome",
   "giorno": "mercoledì 30 dicembre",
   "eventi": [
     {
       "id": "07212",
-      "ts": 1798641286,
-      "ora": "15:34",
-      "inizio_ts": null,
-      "inizio": null,
+      "ts": 1798641323,
+      "ora": "15:35",
+      "inizio_ts": 1798641286,
+      "inizio": "15:34",
       "agente": "rt",
       "agente_nome": "Revisore tecnico",
       "classe": "rt",
@@ -75,7 +75,7 @@
       "chiave": "rt",
       "nome": "Revisore tecnico",
       "classe": "rt",
-      "ultima_ts": 1798641286
+      "ultima_ts": 1798641323
     },
     {
       "chiave": "d",
