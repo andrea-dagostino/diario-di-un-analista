@@ -1,12 +1,24 @@
 {
-  "generato": "2026-12-30T17:48:49+01:00",
+  "generato": "2026-12-30T17:49:24+01:00",
   "fuso": "Europe/Rome",
   "giorno": "mercoledì 30 dicembre",
   "eventi": [
     {
+      "id": "F6A5F",
+      "ts": 1798649363,
+      "ora": "17:49",
+      "inizio_ts": 1798649358,
+      "inizio": "17:49",
+      "agente": "sc",
+      "agente_nome": "Scrittore",
+      "classe": "sc",
+      "pezzo": "ollama vs llama cpp",
+      "azione": "riscrittura, passaggio 15"
+    },
+    {
       "id": "753CF",
-      "ts": 1798649329,
-      "ora": "17:48",
+      "ts": 1798649341,
+      "ora": "17:49",
       "inizio_ts": 1798649316,
       "inizio": "17:48",
       "agente": "sc",
@@ -525,7 +537,7 @@
       "chiave": "sc",
       "nome": "Scrittore",
       "classe": "sc",
-      "ultima_ts": 1798649329
+      "ultima_ts": 1798649363
     },
     {
       "chiave": "ml",
