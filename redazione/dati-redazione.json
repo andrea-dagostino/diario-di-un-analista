@@ -1,5 +1,5 @@
 {
-  "generato": "2026-12-30T15:50:49+01:00",
+  "generato": "2026-12-30T15:51:24+01:00",
   "fuso": "Europe/Rome",
   "giorno": "mercoledì 30 dicembre",
   "eventi": [
@@ -274,7 +274,7 @@
       "stadi": {
         "regia": "fatto",
         "stratega": "fatto",
-        "scrittore": "in-corso",
+        "scrittore": "fatto",
         "ml": "in-corso",
         "revisore": "da-fare",
         "revisore-tecnico": "da-fare",
