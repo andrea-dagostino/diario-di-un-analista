@@ -1,12 +1,12 @@
 {
-  "generato": "2026-12-30T16:58:50+01:00",
+  "generato": "2026-12-30T16:59:24+01:00",
   "fuso": "Europe/Rome",
   "giorno": "mercoledì 30 dicembre",
   "eventi": [
     {
       "id": "622CB",
-      "ts": 1798646328,
-      "ora": "16:58",
+      "ts": 1798646364,
+      "ora": "16:59",
       "inizio_ts": 1798646206,
       "inizio": "16:56",
       "agente": "sc",
@@ -213,7 +213,7 @@
       "chiave": "sc",
       "nome": "Scrittore",
       "classe": "sc",
-      "ultima_ts": 1798646328
+      "ultima_ts": 1798646364
     },
     {
       "chiave": "ml",
