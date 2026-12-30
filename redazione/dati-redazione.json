@@ -1,8 +1,32 @@
 {
-  "generato": "2026-12-30T18:12:49+01:00",
+  "generato": "2026-12-30T18:13:24+01:00",
   "fuso": "Europe/Rome",
   "giorno": "mercoledì 30 dicembre",
   "eventi": [
+    {
+      "id": "1016A",
+      "ts": 1798650803,
+      "ora": "18:13",
+      "inizio_ts": 1798650781,
+      "inizio": "18:13",
+      "agente": "s",
+      "agente_nome": "Stratega",
+      "classe": "s",
+      "pezzo": "ollama vs llama cpp",
+      "azione": "sessione di lavoro"
+    },
+    {
+      "id": "69483",
+      "ts": 1798650793,
+      "ora": "18:13",
+      "inizio_ts": 1798650781,
+      "inizio": "18:13",
+      "agente": "r",
+      "agente_nome": "Regia",
+      "classe": "r",
+      "pezzo": "ollama vs llama cpp",
+      "azione": "pacchetto del venerdì"
+    },
     {
       "id": "E2FCA",
       "ts": 1798650765,
@@ -609,13 +633,13 @@
       "chiave": "r",
       "nome": "Regia",
       "classe": "r",
-      "ultima_ts": 1798649518
+      "ultima_ts": 1798650793
     },
     {
       "chiave": "s",
       "nome": "Stratega",
       "classe": "s",
-      "ultima_ts": 1798649558
+      "ultima_ts": 1798650803
     },
     {
       "chiave": "sc",
@@ -752,8 +776,8 @@
       "stato": "Pronto",
       "gate": "via-libera",
       "stadi": {
-        "regia": "fatto",
-        "stratega": "fatto",
+        "regia": "in-corso",
+        "stratega": "in-corso",
         "scrittore": "fatto",
         "ml": "fatto",
         "revisore": "fatto",
