@@ -1,11 +1,11 @@
 {
-  "generato": "2026-12-30T15:37:24+01:00",
+  "generato": "2026-12-30T15:38:49+01:00",
   "fuso": "Europe/Rome",
   "giorno": "mercoledì 30 dicembre",
   "eventi": [
     {
       "id": "45546",
-      "ts": 1798641444,
+      "ts": 1798641458,
       "ora": "15:37",
       "inizio_ts": 1798641426,
       "inizio": "15:37",
@@ -99,7 +99,7 @@
       "chiave": "rt",
       "nome": "Revisore tecnico",
       "classe": "rt",
-      "ultima_ts": 1798641444
+      "ultima_ts": 1798641458
     },
     {
       "chiave": "d",
@@ -217,7 +217,7 @@
         "scrittore": "fatto",
         "ml": "fatto",
         "revisore": "fatto",
-        "revisore-tecnico": "in-corso",
+        "revisore-tecnico": "fatto",
         "designer": "fatto"
       }
     },
