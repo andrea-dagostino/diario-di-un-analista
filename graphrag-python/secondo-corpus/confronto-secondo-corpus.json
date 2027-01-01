@@ -1,0 +1,97 @@
+{
+ "corpus": {
+  "source": "https://huggingface.co/datasets/scholarweave/Jobs-Dataset-v2 (OpenJobData)",
+  "licence": "Apache-2.0",
+  "config": "minimal-active-current",
+  "split": "active",
+  "frozen_at": "2027-01-01T22:56:46Z",
+  "documents": 100,
+  "chars": 359958,
+  "tokens_o200k": 66686,
+  "text_units": 106,
+  "excluded": "posting_id e testo in comune con i 372 annunci del pezzo"
+ },
+ "estimate_before_index": {
+  "tool": "graphrag-cost 0.2.0 (commit 01b45a8)",
+  "default_prices": {
+   "low": {
+    "reports": 80,
+    "llm_calls": 684,
+    "prompt_tokens": 1199210,
+    "completion_tokens": 495366,
+    "cost_usd": 0.0781
+   },
+   "high": {
+    "reports": 450,
+    "llm_calls": 1054,
+    "prompt_tokens": 2132350,
+    "completion_tokens": 714406,
+    "cost_usd": 0.1187
+   },
+   "prices": "0,02 / 0,10 / 0,01 USD per 1M"
+  },
+  "today_list_prices": {
+   "low": {
+    "reports": 80,
+    "llm_calls": 684,
+    "prompt_tokens": 1199210,
+    "completion_tokens": 495366,
+    "cost_usd": 0.1
+   },
+   "high": {
+    "reports": 450,
+    "llm_calls": 1054,
+    "prompt_tokens": 2132350,
+    "completion_tokens": 714406,
+    "cost_usd": 0.1543
+   },
+   "prices": "0,03 / 0,12 / 0,01 USD per 1M"
+  },
+  "old_minutes_forecast_v0_1_0": {
+   "low": 5.1,
+   "high": 7.9
+  }
+ },
+ "actual_index": {
+  "wall_seconds": 1060.5,
+  "wall_minutes": 17.7,
+  "chat_calls": 1013,
+  "embed_calls": 225,
+  "prompt_tokens": 2010853,
+  "completion_tokens": 727438,
+  "embedding_tokens": 556024,
+  "cost_default_prices_usd": 0.1185,
+  "cost_today_list_prices_usd": 0.1532,
+  "documents": 100,
+  "text_units": 106,
+  "entities": 2714,
+  "relationships": 3709,
+  "communities": 417,
+  "reports": 417,
+  "communities_per_level": {
+   "0": 36,
+   "1": 170,
+   "2": 198,
+   "3": 13
+  },
+  "reports_per_level": {
+   "0": 36,
+   "1": 170,
+   "2": 198,
+   "3": 13
+  }
+ },
+ "comparison": {
+  "cost_default_in_interval": true,
+  "cost_today_in_interval": true,
+  "reports_in_interval": true,
+  "calls_in_interval": true,
+  "prompt_tokens_in_interval": true,
+  "completion_tokens_in_interval": false,
+  "minutes_forecast_v0_1_0_in_interval": false,
+  "minutes_ratio_actual_to_forecast": [
+   2.24,
+   3.47
+  ]
+ }
+}

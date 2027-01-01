@@ -1,0 +1,19 @@
+   Building graphrag-cost @ git+file:///workspace/team/blog/repos/diario-di-un-analista-tools@71605fd2ccf51ce2326a89ccd4378aba84bf9ce6#subdirectory=graphrag-cost
+      Built graphrag-cost @ git+file:///workspace/team/blog/repos/diario-di-un-analista-tools@71605fd2ccf51ce2326a89ccd4378aba84bf9ce6#subdirectory=graphrag-cost
+Installed 8 packages in 3ms
+documenti            100
+caratteri            359.958
+token (o200k_base)    66.686  (5.4 caratteri/token)
+TextUnit (1200/100)  106  (67.286 token)
+chiamate extract     212  (2 per TextUnit, gleanings=1)
+token extract        645.280 in / 237.016 out
+chiamate summarize   390  (3.9 per documento)
+token embedding      459.967 (stima x6.836 dei TextUnit)
+
+scenario             report   chiamate   token in      token out      costo USD   ~minuti
+minimo                   80        684     1.199.210       495.366       0.078      5.1
+massimo                 450       1054     2.132.350       714.406       0.119      7.9
+
+prezzi: 0.02 / 0.1 USD per 1M token (in/out), 0.01 USD per 1M di embedding
+nota: i token per chiamata (template, completion, report) sono assunzioni misurate su
+GraphRAG 3.3.0; i community report sono la voce incerta (intervallo).

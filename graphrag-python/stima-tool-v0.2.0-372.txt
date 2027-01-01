@@ -1,0 +1,16 @@
+documenti            372
+caratteri            1.553.291
+token (o200k_base)    284.851  (5.45 caratteri/token)
+TextUnit (1200/100)  417  (289.351 token)
+chiamate extract     834  (2 per TextUnit, gleanings=1)
+token extract        2.587.808 in / 932.412 out
+chiamate summarize   1.451  (3.9 per documento)
+token embedding      1.978.003 (stima x6.836 dei TextUnit)
+
+scenario             report   chiamate   token in      token out      costo USD
+minimo                  298       2585     4.649.617     1.893.819       0.302
+massimo                1674       3961     8.119.889     2.708.411       0.453
+
+prezzi: 0.02 / 0.1 USD per 1M token (in/out), 0.01 USD per 1M di embedding
+nota: i token per chiamata (template, completion, report) sono assunzioni misurate su
+GraphRAG 3.3.0; i community report sono la voce incerta (intervallo).

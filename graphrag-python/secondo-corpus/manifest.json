@@ -1,0 +1,806 @@
+{
+ "n": 100,
+ "total_chars": 359958,
+ "rows": [
+  {
+   "file": "ad001.txt",
+   "posting_id": "adp:b3a2d579-80d4-4007-a74d-37a9f80cdb14:wfn/9202643245882_74",
+   "title": "Salon Consultant",
+   "country": "United States",
+   "employment_type": "Full Time",
+   "chars": 3620
+  },
+  {
+   "file": "ad002.txt",
+   "posting_id": "adp:b4b0649d-3f21-4a73-b5be-92d4b252e4ce:wfn/9205276659862_74",
+   "title": "Maintenance Technician I - Concord Apartments",
+   "country": "United States",
+   "employment_type": "Regular Full-Time",
+   "chars": 7113
+  },
+  {
+   "file": "ad003.txt",
+   "posting_id": "adp:b5261c31-a541-4d0c-ab80-269afbcaedae:wfn/9201478188705_1",
+   "title": "Highland NY - Store Manager",
+   "country": "United States",
+   "employment_type": "FULL TIME",
+   "chars": 4192
+  },
+  {
+   "file": "ad004.txt",
+   "posting_id": "adp:b6b43a92-20cb-43da-9702-087962aaab60:wfn/9201797710096_1",
+   "title": "Survey Project Manager (RPLS)",
+   "country": "United States",
+   "employment_type": "Full Time Regular",
+   "chars": 6472
+  },
+  {
+   "file": "ad005.txt",
+   "posting_id": "adp:b90574b2-c178-4b8c-9526-1bdf40e133d9:wfn/9202128734308_76",
+   "title": "Assistant Manager",
+   "country": "United States",
+   "employment_type": "Full Time",
+   "chars": 4170
+  },
+  {
+   "file": "ad006.txt",
+   "posting_id": "adp:b92f9c6c-4d87-46c8-b471-894da00a585f:wfn/9200987371743_1",
+   "title": "After-School Counselor– South Philadelphia Boys & Girls Club",
+   "country": "United States",
+   "employment_type": null,
+   "chars": 5527
+  },
+  {
+   "file": "ad007.txt",
+   "posting_id": "adp:ba3d12f1-3065-4649-a0cc-c50af04b66fd:wfn/9202245266967_1",
+   "title": "People Operations Manager",
+   "country": "United States",
+   "employment_type": "Regular Full-Time",
+   "chars": 7884
+  },
+  {
+   "file": "ad008.txt",
+   "posting_id": "adp:baccd793-aedb-4bc1-9650-0361e1494e90:wfn/9201988685414_7",
+   "title": "Maintenance Supervisor - Proximo at Pena Station",
+   "country": "United States",
+   "employment_type": null,
+   "chars": 4502
+  },
+  {
+   "file": "ad009.txt",
+   "posting_id": "adp:bba3a31e-752a-43eb-9a9a-d3c1d20e6475:wfn/9201267733943_34",
+   "title": "Part-Time Registered Dental Hygienist",
+   "country": "United States",
+   "employment_type": "Part Time",
+   "chars": 1617
+  },
+  {
+   "file": "ad010.txt",
+   "posting_id": "adp:be954b64-7fc6-4568-9664-abaab3f9354e:wfn/9201666161045_1",
+   "title": "Head of Sales Analytics and Strategic Programs",
+   "country": "United States",
+   "employment_type": null,
+   "chars": 4627
+  },
+  {
+   "file": "ad011.txt",
+   "posting_id": "adp:belforusa:myjobs/5001008609000",
+   "title": "General Application",
+   "country": "United States",
+   "employment_type": "Any Shifts - Sourcing only",
+   "chars": 840
+  },
+  {
+   "file": "ad012.txt",
+   "posting_id": "adp:belforusa:myjobs/5001201911306",
+   "title": "Basic Water Technician",
+   "country": "United States",
+   "employment_type": "Full Time",
+   "chars": 5139
+  },
+  {
+   "file": "ad013.txt",
+   "posting_id": "adp:belforusa:myjobs/5001210936606",
+   "title": "Water Tech Intermediate",
+   "country": "United States",
+   "employment_type": "Full Time",
+   "chars": 4860
+  },
+  {
+   "file": "ad014.txt",
+   "posting_id": "adp:belforusa:myjobs/5001216235506",
+   "title": "Sales Account Manager",
+   "country": "United States",
+   "employment_type": "Full Time",
+   "chars": 2876
+  },
+  {
+   "file": "ad015.txt",
+   "posting_id": "adp:belforusa:myjobs/5001235717406",
+   "title": "Director of Emergency Services",
+   "country": "United States",
+   "employment_type": "Full Time",
+   "chars": 1951
+  },
+  {
+   "file": "ad016.txt",
+   "posting_id": "adp:bfa6ebc7-0011-44f4-8e7d-90ae732a929f:wfn/9201040914452_1",
+   "title": "Research & Development Specialist",
+   "country": "United States",
+   "employment_type": null,
+   "chars": 2539
+  },
+  {
+   "file": "ad017.txt",
+   "posting_id": "adp:bfaf7fcf-3dca-4d0b-a1f7-2575cdaa9c51:wfn/9200663015212_1",
+   "title": "Field Service Technician- Zeiss Focus",
+   "country": "United States",
+   "employment_type": "Full-time Regular",
+   "chars": 2357
+  },
+  {
+   "file": "ad018.txt",
+   "posting_id": "adp:bfb233f9-2e2d-4a56-b58a-c4bfa4857b9e:wfn/9205284530551_2",
+   "title": "Senior Administrator I - Bronx",
+   "country": "United States",
+   "employment_type": "Regular Full-Time",
+   "chars": 6948
+  },
+  {
+   "file": "ad019.txt",
+   "posting_id": "adp:bfba3fa2-ab09-4f04-807d-dc7f5d631938:wfn/9201752149410_1",
+   "title": "Subsidy Navigator, Level II (Prev. CC Fin. Aid Spec. II)",
+   "country": "United States",
+   "employment_type": "Regular Full-Time",
+   "chars": 3270
+  },
+  {
+   "file": "ad020.txt",
+   "posting_id": "adp:bffae3d3-efc0-4b0f-972b-a377a9ea7aeb:wfn/9201325380869_91",
+   "title": "Plum Market Foodservice Production Cook - Detroit",
+   "country": "United States",
+   "employment_type": "Full Time Hourly",
+   "chars": 4414
+  },
+  {
+   "file": "ad021.txt",
+   "posting_id": "adp:bluskycareers:myjobs/5001239912006",
+   "title": "Restoration Supervisor",
+   "country": "United States",
+   "employment_type": "Full Time Regular Full Time",
+   "chars": 5016
+  },
+  {
+   "file": "ad022.txt",
+   "posting_id": "adp:boudinexternal:myjobs/5001211636106",
+   "title": "Assistant General Manager",
+   "country": "United States",
+   "employment_type": "Full-time",
+   "chars": 481
+  },
+  {
+   "file": "ad023.txt",
+   "posting_id": "adp:boudinexternal:myjobs/5001235481006",
+   "title": "Cook & Kitchen position",
+   "country": "United States",
+   "employment_type": "Part-time",
+   "chars": 2076
+  },
+  {
+   "file": "ad024.txt",
+   "posting_id": "adp:bphcinternalcareers:myjobs/5001218147806",
+   "title": "Intern - Residential Alcohol and Drug Counseling (4 Positions)",
+   "country": "United States",
+   "employment_type": "Internship",
+   "chars": 5038
+  },
+  {
+   "file": "ad025.txt",
+   "posting_id": "adp:bradycorp:myjobs/5001200007806",
+   "title": "Manufacturing Engineer",
+   "country": "United States",
+   "employment_type": "Full-time",
+   "chars": 1361
+  },
+  {
+   "file": "ad026.txt",
+   "posting_id": "adp:bradycorp:myjobs/5001235386500",
+   "title": "Learning & Development Specialist",
+   "country": "United States",
+   "employment_type": "Full-time",
+   "chars": 1489
+  },
+  {
+   "file": "ad027.txt",
+   "posting_id": "adp:bradycorp:myjobs/5001239370300",
+   "title": "Senior Product Manager - Hardware",
+   "country": "United States",
+   "employment_type": "Full-time",
+   "chars": 2714
+  },
+  {
+   "file": "ad028.txt",
+   "posting_id": "adp:bradycorp:myjobs/5001242787606",
+   "title": "Contract Coordinator",
+   "country": "United States",
+   "employment_type": "Full-time",
+   "chars": 2859
+  },
+  {
+   "file": "ad029.txt",
+   "posting_id": "adp:bradycorp:myjobs/5001244668000",
+   "title": "Master Scheduler",
+   "country": "United States",
+   "employment_type": "Full-time",
+   "chars": 1684
+  },
+  {
+   "file": "ad030.txt",
+   "posting_id": "adp:brc:myjobs/5001228925600",
+   "title": "Community Technician - Vanderbilt - Thursday-Monday 3pm-11:30pm",
+   "country": "United States",
+   "employment_type": "Regular Full-time",
+   "chars": 2472
+  },
+  {
+   "file": "ad031.txt",
+   "posting_id": "adp:brickyardhealthcare:myjobs/5001154300806",
+   "title": "Unit Manager (RN)",
+   "country": "United States",
+   "employment_type": "Full-time",
+   "chars": 2116
+  },
+  {
+   "file": "ad032.txt",
+   "posting_id": "adp:brickyardhealthcare:myjobs/5001202830000",
+   "title": "Cook",
+   "country": "United States",
+   "employment_type": "Full-time",
+   "chars": 1524
+  },
+  {
+   "file": "ad033.txt",
+   "posting_id": "adp:brickyardhealthcare:myjobs/5001217842706",
+   "title": "Qualified Medication Aide (QMA)",
+   "country": "United States",
+   "employment_type": "Full-time",
+   "chars": 2468
+  },
+  {
+   "file": "ad034.txt",
+   "posting_id": "adp:brickyardhealthcare:myjobs/5001220541106",
+   "title": "Registered Nurse (RN)",
+   "country": "United States",
+   "employment_type": "Full-time",
+   "chars": 1982
+  },
+  {
+   "file": "ad035.txt",
+   "posting_id": "adp:brickyardhealthcare:myjobs/5001220541506",
+   "title": "Weekend Licensed Practical Nurse (LPN)",
+   "country": "United States",
+   "employment_type": "Full-time",
+   "chars": 2404
+  },
+  {
+   "file": "ad036.txt",
+   "posting_id": "adp:brownandrootexternal:myjobs/5001191677706",
+   "title": "Crane Operator",
+   "country": "United States",
+   "employment_type": "Regular Full-Time",
+   "chars": 3166
+  },
+  {
+   "file": "ad037.txt",
+   "posting_id": "adp:brownandrootexternal:myjobs/5001223271600",
+   "title": "Lab Technician",
+   "country": "United States",
+   "employment_type": "Regular Full-Time",
+   "chars": 1646
+  },
+  {
+   "file": "ad038.txt",
+   "posting_id": "adp:brownandrootexternal:myjobs/5001233803000",
+   "title": "Scaffold Lead",
+   "country": "United States",
+   "employment_type": "Regular Full-Time",
+   "chars": 3623
+  },
+  {
+   "file": "ad039.txt",
+   "posting_id": "adp:brownandrootexternal:myjobs/5001234697300",
+   "title": "Specialty Pipefitter",
+   "country": "United States",
+   "employment_type": "Regular Full-Time",
+   "chars": 4225
+  },
+  {
+   "file": "ad040.txt",
+   "posting_id": "adp:brownandrootexternal:myjobs/5001237803600",
+   "title": "Cooling Tower Carpenter",
+   "country": "United States",
+   "employment_type": "Regular Full-Time",
+   "chars": 5489
+  },
+  {
+   "file": "ad041.txt",
+   "posting_id": "adp:brownandrootexternal:myjobs/5001238118900",
+   "title": "Combo Welder(Maintenance)",
+   "country": "United States",
+   "employment_type": "Regular Full-Time",
+   "chars": 4884
+  },
+  {
+   "file": "ad042.txt",
+   "posting_id": "adp:c02c953b-e6db-45df-b5e3-1303e59d27a7:wfn/9201251064980_37",
+   "title": "Radiology Technician Assistant (Student)",
+   "country": "United States",
+   "employment_type": "Part-time Regular",
+   "chars": 2782
+  },
+  {
+   "file": "ad043.txt",
+   "posting_id": "adp:c05c05a9-8e72-4980-9c07-14964d87e8bf:wfn/9200870566229_1",
+   "title": "Demand & Supply Chain Analyst",
+   "country": "United States",
+   "employment_type": null,
+   "chars": 4322
+  },
+  {
+   "file": "ad044.txt",
+   "posting_id": "adp:c08c6ddc-1fa1-4e8d-bbca-bb86e27989c5:wfn/9200377436334_1",
+   "title": "Upper School Counselor",
+   "country": "United States",
+   "employment_type": "Full Time",
+   "chars": 4222
+  },
+  {
+   "file": "ad045.txt",
+   "posting_id": "adp:c11d5e83-d606-44fb-b80f-065d053dc432:wfn/9207169164762_1",
+   "title": "Occupational Therapy Assistant",
+   "country": "United States",
+   "employment_type": "Full Time",
+   "chars": 3974
+  },
+  {
+   "file": "ad046.txt",
+   "posting_id": "adp:c2075b73-f2dc-4645-922f-cf51735cf032:wfn/9151392422449_1",
+   "title": "Orthodontist",
+   "country": "United States",
+   "employment_type": "Full Time",
+   "chars": 1497
+  },
+  {
+   "file": "ad047.txt",
+   "posting_id": "adp:c277c689-75a7-486c-b02a-06548721c568:wfn/9203207638729_33",
+   "title": "Branch Manager I",
+   "country": "United States",
+   "employment_type": "Regular Full-Time",
+   "chars": 4704
+  },
+  {
+   "file": "ad048.txt",
+   "posting_id": "adp:c2851c50-99a0-406b-a0ac-404e3cef2a1f:wfn/9201084915539_1",
+   "title": "Membership Growth & Retention Specialist (NW 1)",
+   "country": "United States",
+   "employment_type": "Full Time",
+   "chars": 4709
+  },
+  {
+   "file": "ad049.txt",
+   "posting_id": "adp:c290352d-3277-4e96-bdda-c95efd4b3b68:wfn/9202045809211_9",
+   "title": "X-Ray Technologist",
+   "country": "United States",
+   "employment_type": "Full Time",
+   "chars": 3876
+  },
+  {
+   "file": "ad050.txt",
+   "posting_id": "adp:c3822bc1-fb77-4002-9344-ac27b6a069c0:wfn/148175766_1",
+   "title": "Retail Sales Associate-PT- Citadel Factory Store (Commerce, CA)",
+   "country": "United States",
+   "employment_type": "Part Time Regular",
+   "chars": 2386
+  },
+  {
+   "file": "ad051.txt",
+   "posting_id": "adp:c3cf205d-9677-4dfd-ab98-87a0f91551f4:wfn/9201441516648_1",
+   "title": "Inpatient ER Nursing Manager - $15K Sign On/$15K Relocation",
+   "country": "United States",
+   "employment_type": "Full-Time",
+   "chars": 4572
+  },
+  {
+   "file": "ad052.txt",
+   "posting_id": "adp:c5000cfb-6829-49c4-a140-83fac296ce02:wfn/9200702491247_290",
+   "title": "Maintenance Technician - Weekend-Nights",
+   "country": "United States",
+   "employment_type": "Full Time",
+   "chars": 6046
+  },
+  {
+   "file": "ad053.txt",
+   "posting_id": "adp:c53f43f5-7b3b-4780-ac11-f06b74021e8c:wfn/9201475293727_40",
+   "title": "Nurse Practitioner",
+   "country": "United States",
+   "employment_type": "Part Time",
+   "chars": 5968
+  },
+  {
+   "file": "ad054.txt",
+   "posting_id": "adp:c5640952-7867-44e8-ad0c-ae4d77a034de:wfn/9201187178995_1",
+   "title": "FQHC Family Medicine Provider (MD/DO/NP)",
+   "country": "United States",
+   "employment_type": "Regular Full-Time",
+   "chars": 8561
+  },
+  {
+   "file": "ad055.txt",
+   "posting_id": "adp:c58607d4-2b95-4715-834d-b3deab740f49:wfn/9201899797892_53",
+   "title": "Mental Health Therapist (LMSW)",
+   "country": "United States",
+   "employment_type": "Full-Time",
+   "chars": 4310
+  },
+  {
+   "file": "ad056.txt",
+   "posting_id": "adp:c5994f3e-48d6-4873-a321-46b40d59ca92:wfn/9201132469893_8",
+   "title": "Insurance Partnerships Coordinator",
+   "country": "United States",
+   "employment_type": "Full Time",
+   "chars": 4404
+  },
+  {
+   "file": "ad057.txt",
+   "posting_id": "adp:c59f969e-9f2f-4e42-8656-6edd51af073f:wfn/9201424329106_1",
+   "title": "Maintenance Technician (Rice Terrace Apts!)",
+   "country": "United States",
+   "employment_type": "Full Time Regular Full-Time",
+   "chars": 3032
+  },
+  {
+   "file": "ad058.txt",
+   "posting_id": "adp:c5bf927d-75b0-4e6e-8d59-de5517866227:wfn/9201328608033_60",
+   "title": "Service Technician II - HVAC",
+   "country": "United States",
+   "employment_type": "Full Time",
+   "chars": 5382
+  },
+  {
+   "file": "ad059.txt",
+   "posting_id": "adp:c5cc9213-df17-41aa-b695-17fe5e14f746:wfn/9201314669478_6",
+   "title": "Parts Route Sales Representative",
+   "country": "United States",
+   "employment_type": "Full Time",
+   "chars": 3873
+  },
+  {
+   "file": "ad060.txt",
+   "posting_id": "adp:c657fecb-eda2-42b3-a456-16fb4622b44a:wfn/9201461077464_27",
+   "title": "Controller",
+   "country": "United States",
+   "employment_type": "Full-Time",
+   "chars": 9804
+  },
+  {
+   "file": "ad061.txt",
+   "posting_id": "adp:c6a7e337-e58e-49c8-97f6-e293212db11e:wfn/9201256488260_1",
+   "title": "QA/QC - ASME Welding Manager",
+   "country": "United States",
+   "employment_type": null,
+   "chars": 4362
+  },
+  {
+   "file": "ad062.txt",
+   "posting_id": "adp:c71d6f86-c7a1-4265-9ed4-5f090a1996cf:wfn/9204463987884_1",
+   "title": "Direct Support Professional- Columbus, GA",
+   "country": "United States",
+   "employment_type": null,
+   "chars": 3151
+  },
+  {
+   "file": "ad063.txt",
+   "posting_id": "adp:c7752696-b921-4d8d-97d4-fbd2c952d0b6:wfn/107166273_1",
+   "title": "Heat Transfer/Secondary Flow Engineer (All Experience Levels)",
+   "country": "United States",
+   "employment_type": "Full Time",
+   "chars": 3783
+  },
+  {
+   "file": "ad064.txt",
+   "posting_id": "adp:c77dff2c-a031-4a23-9e4b-bef16b74328c:wfn/421739596_1",
+   "title": "Civil Engineer",
+   "country": "United States",
+   "employment_type": null,
+   "chars": 1796
+  },
+  {
+   "file": "ad065.txt",
+   "posting_id": "adp:c96f16ad-4791-4bd3-beb8-8c7bf107542b:wfn/9200571995484_1",
+   "title": "Kitchen lead",
+   "country": "United States",
+   "employment_type": null,
+   "chars": 2674
+  },
+  {
+   "file": "ad066.txt",
+   "posting_id": "adp:cad93959-d9d7-41a1-8c5b-299669d7fde2:wfn/9200385442160_1",
+   "title": "Mechanic",
+   "country": "United States",
+   "employment_type": "Permanent Hourly",
+   "chars": 512
+  },
+  {
+   "file": "ad067.txt",
+   "posting_id": "adp:caseysstore:myjobs/5001216912706",
+   "title": "Store Inventory Control Specialist - Cedar Rapids, IA",
+   "country": "United States",
+   "employment_type": "Full-time",
+   "chars": 2162
+  },
+  {
+   "file": "ad068.txt",
+   "posting_id": "adp:caseysstore:myjobs/5001233601100",
+   "title": "Store Manager - Detroit Lakes, MN",
+   "country": "United States",
+   "employment_type": "Full-time",
+   "chars": 4005
+  },
+  {
+   "file": "ad069.txt",
+   "posting_id": "adp:caseysstore:myjobs/5001243044806",
+   "title": "Store Manager - Baxter, MN",
+   "country": "United States",
+   "employment_type": "Full-time",
+   "chars": 4072
+  },
+  {
+   "file": "ad070.txt",
+   "posting_id": "adp:caseysstore:myjobs/5001244441800",
+   "title": "Center Store Manager - Carbondale, KS",
+   "country": "United States",
+   "employment_type": "Full-time",
+   "chars": 2527
+  },
+  {
+   "file": "ad071.txt",
+   "posting_id": "adp:casinodelsolcareers:myjobs/5001239709706",
+   "title": "Surveillance Lead Agent",
+   "country": "United States",
+   "employment_type": "Full Time",
+   "chars": 5253
+  },
+  {
+   "file": "ad072.txt",
+   "posting_id": "adp:cc4e3a9d-def4-43f1-9fc1-3c5810a5c7db:wfn/9202604219180_6",
+   "title": "NIGHT AUDITOR-Dual Hampton Inn & Home2 Ontario",
+   "country": "United States",
+   "employment_type": null,
+   "chars": 2456
+  },
+  {
+   "file": "ad073.txt",
+   "posting_id": "adp:cc6eae77-65ac-464f-bd1b-4b23eb0c91a4:wfn/9203196030099_118",
+   "title": "Provisional Certified Medical Assistant",
+   "country": "United States",
+   "employment_type": "Full Time",
+   "chars": 10641
+  },
+  {
+   "file": "ad074.txt",
+   "posting_id": "adp:cca4a08b-0755-407f-bc11-3bfe9629a8e7:wfn/9202050227636_82",
+   "title": "SMB/MDU Engineer",
+   "country": "United States",
+   "employment_type": "Full Time",
+   "chars": 3141
+  },
+  {
+   "file": "ad075.txt",
+   "posting_id": "adp:cciindustrialservicesjobs:myjobs/5001245921106",
+   "title": "MPU Lead Insulator",
+   "country": "United States",
+   "employment_type": "Full-time",
+   "chars": 6125
+  },
+  {
+   "file": "ad076.txt",
+   "posting_id": "adp:cclcareers:myjobs/5001240905006",
+   "title": "Shipping Supervisor",
+   "country": "United States",
+   "employment_type": "Full-time",
+   "chars": 4705
+  },
+  {
+   "file": "ad077.txt",
+   "posting_id": "adp:cclcareers:myjobs/5001243810406",
+   "title": "F&P Operator",
+   "country": "United States",
+   "employment_type": "Full-time",
+   "chars": 1711
+  },
+  {
+   "file": "ad078.txt",
+   "posting_id": "adp:ccpcareers:myjobs/5001233955806",
+   "title": "Family Practice Nurse Practitioner/Physician Assistant",
+   "country": "United States",
+   "employment_type": "Full-time",
+   "chars": 4818
+  },
+  {
+   "file": "ad079.txt",
+   "posting_id": "adp:ccpcareers:myjobs/5001244053400",
+   "title": "Executive Assistant",
+   "country": "United States",
+   "employment_type": "Full-time",
+   "chars": 2817
+  },
+  {
+   "file": "ad080.txt",
+   "posting_id": "adp:cd85669d-3b73-4493-a4ce-73701e44cf08:wfn/9201274332660_19",
+   "title": "Activity Assistant",
+   "country": "United States",
+   "employment_type": "Regular Full-Time",
+   "chars": 2514
+  },
+  {
+   "file": "ad081.txt",
+   "posting_id": "adp:cdfb7e3b-7f93-4d84-96b3-772b8bf2b407:wfn/9200860422029_20",
+   "title": "Production Supervisor",
+   "country": "United States",
+   "employment_type": "REGULAR FULL TIME",
+   "chars": 3639
+  },
+  {
+   "file": "ad082.txt",
+   "posting_id": "adp:ce270cca-dd2b-4de9-872e-091473bd3ecb:wfn/9205657959994_1",
+   "title": "Manufacturing Technician",
+   "country": "United States",
+   "employment_type": "Full Time",
+   "chars": 2650
+  },
+  {
+   "file": "ad083.txt",
+   "posting_id": "adp:ceb3bafb-6b20-474c-80a0-44fca457727e:wfn/9202038599591_1",
+   "title": "CDL A Driver",
+   "country": "United States",
+   "employment_type": "Full Time",
+   "chars": 4696
+  },
+  {
+   "file": "ad084.txt",
+   "posting_id": "adp:centralbancompany:myjobs/5001223446000",
+   "title": "Mortgage Loan Originator - Westminster",
+   "country": "United States",
+   "employment_type": "Full Time - Regular",
+   "chars": 3436
+  },
+  {
+   "file": "ad085.txt",
+   "posting_id": "adp:centralbancompany:myjobs/5001237423006",
+   "title": "Mortgage Loan Officer",
+   "country": "United States",
+   "employment_type": "Full Time - Regular",
+   "chars": 3782
+  },
+  {
+   "file": "ad086.txt",
+   "posting_id": "adp:cenveo:myjobs/5001187907306",
+   "title": "Machine Adjuster",
+   "country": "United States",
+   "employment_type": "Full-time",
+   "chars": 1805
+  },
+  {
+   "file": "ad087.txt",
+   "posting_id": "adp:cenveo:myjobs/5001187907406",
+   "title": "Skilled Machine Operators (Machine Adjuster Level 1)",
+   "country": "United States",
+   "employment_type": "Full-time",
+   "chars": 1796
+  },
+  {
+   "file": "ad088.txt",
+   "posting_id": "adp:cf5a30b0-f0dc-4f21-974b-4af7d1505ffe:wfn/9200793051820_119",
+   "title": "Meat Cutter",
+   "country": "United States",
+   "employment_type": "Part Time",
+   "chars": 967
+  },
+  {
+   "file": "ad089.txt",
+   "posting_id": "adp:cf7e554b-5e49-41b6-bd4d-7d71d20b5a30:wfn/9202245339995_1",
+   "title": "Legal Assistant",
+   "country": "United States",
+   "employment_type": null,
+   "chars": 3169
+  },
+  {
+   "file": "ad090.txt",
+   "posting_id": "adp:cf9510fa-6c09-4c01-a8b3-ef05d33fe0c4:wfn/9200779381623_1",
+   "title": "Jr. Geologist or Environmental Scientist",
+   "country": "United States",
+   "employment_type": "Regular Full Time",
+   "chars": 5325
+  },
+  {
+   "file": "ad091.txt",
+   "posting_id": "adp:cf95120a-d6ce-4074-8fad-0c6b2ee5c27f:wfn/9201059202586_55",
+   "title": "Associate Attorney - Litigation Defense - Austin",
+   "country": "United States",
+   "employment_type": "Full-time Regular",
+   "chars": 3409
+  },
+  {
+   "file": "ad092.txt",
+   "posting_id": "adp:championaerospace:myjobs/5001237136600",
+   "title": "Technical Machining Team Lead",
+   "country": "United States",
+   "employment_type": "Full-time",
+   "chars": 3874
+  },
+  {
+   "file": "ad093.txt",
+   "posting_id": "adp:chh:myjobs/5001207770006",
+   "title": "Director of Physician Services",
+   "country": "United States",
+   "employment_type": "Full-time",
+   "chars": 757
+  },
+  {
+   "file": "ad094.txt",
+   "posting_id": "adp:chh:myjobs/5001221648500",
+   "title": "Patient Care Assistant - Float Pool",
+   "country": "United States",
+   "employment_type": "Full-time",
+   "chars": 1345
+  },
+  {
+   "file": "ad095.txt",
+   "posting_id": "adp:chh:myjobs/5001230363300",
+   "title": "RN - Maternal Fetal Med",
+   "country": "United States",
+   "employment_type": "Part-time",
+   "chars": 1233
+  },
+  {
+   "file": "ad096.txt",
+   "posting_id": "adp:chh:myjobs/5001234875106",
+   "title": "Radiology Tech",
+   "country": "United States",
+   "employment_type": "Full-time",
+   "chars": 2113
+  },
+  {
+   "file": "ad097.txt",
+   "posting_id": "adp:chh:myjobs/5001236397000",
+   "title": "Specimen Collection Tech",
+   "country": "United States",
+   "employment_type": "Full-time",
+   "chars": 937
+  },
+  {
+   "file": "ad098.txt",
+   "posting_id": "adp:chh:myjobs/5001239095200",
+   "title": "Trauma Registrar",
+   "country": "United States",
+   "employment_type": "Full-time",
+   "chars": 1120
+  },
+  {
+   "file": "ad099.txt",
+   "posting_id": "adp:childdevelopmentschoolsexternal:myjobs/5001221961906",
+   "title": "Bus Driver",
+   "country": "United States",
+   "employment_type": "Full-time",
+   "chars": 4397
+  },
+  {
+   "file": "ad100.txt",
+   "posting_id": "adp:childdevelopmentschoolsexternal:myjobs/5001230058100",
+   "title": "Assistant Teacher - Early Childhood Classrooms",
+   "country": "United States",
+   "employment_type": "Full-time",
+   "chars": 4224
+  }
+ ]
+}

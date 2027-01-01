@@ -1,0 +1,49 @@
+{
+  "documents": 100,
+  "chars": 359958,
+  "tokens": 66686,
+  "chars_per_token": 5.4,
+  "text_units": 106,
+  "tokens_in_units": 67286,
+  "extract_calls": 212,
+  "extract_prompt_tokens": 645280,
+  "extract_completion_tokens": 237016,
+  "summarize_calls": 390,
+  "embedding_tokens": 459967,
+  "low": {
+    "reports": 80,
+    "llm_calls": 684,
+    "prompt_tokens": 1199210,
+    "completion_tokens": 495366,
+    "cost_usd": 0.0781
+  },
+  "high": {
+    "reports": 450,
+    "llm_calls": 1054,
+    "prompt_tokens": 2132350,
+    "completion_tokens": 714406,
+    "cost_usd": 0.1187
+  },
+  "config": {
+    "chunk_size": 1200,
+    "chunk_overlap": 100,
+    "encoding": "o200k_base",
+    "gleanings": 1,
+    "template_tokens": 1850,
+    "extract_completion_tokens": 1118,
+    "report_prompt_tokens": 2522,
+    "report_completion_tokens": 592,
+    "summarize_per_doc": 3.9,
+    "summarize_prompt_tokens": 903,
+    "summarize_completion_tokens": 541,
+    "embedding_factor": 6.836,
+    "reports_low": null,
+    "reports_high": null,
+    "reports_per_doc_low": 0.8,
+    "reports_per_doc_high": 4.5,
+    "price_prompt_per_m": 0.02,
+    "price_completion_per_m": 0.1,
+    "price_embedding_per_m": 0.01,
+    "fields": []
+  }
+}

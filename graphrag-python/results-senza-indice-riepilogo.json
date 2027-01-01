@@ -1,0 +1,163 @@
+{
+ "prices_usd_per_token_today": {
+  "prompt": 3e-08,
+  "completion": 1.2e-07,
+  "raw": {
+   "prompt": "0.00000003",
+   "completion": "0.00000012",
+   "input_cache_read": "0.0000000006"
+  },
+  "context_length": 1048576
+ },
+ "corpus_tokens_o200k": 284851,
+ "variants": {
+  "V1": {
+   "runs": 21,
+   "questions": 7,
+   "map_groups": null,
+   "facts_total_per_rep": {
+    "1": 39,
+    "2": 40,
+    "3": 41
+   },
+   "facts_total_min": 39,
+   "facts_total_median": 40,
+   "facts_total_max": 41,
+   "facts_per_question_min_max": {
+    "Q1": {
+     "min": 7,
+     "max": 7,
+     "facts_total": 7
+    },
+    "Q2": {
+     "min": 6,
+     "max": 7,
+     "facts_total": 7
+    },
+    "Q3": {
+     "min": 6,
+     "max": 6,
+     "facts_total": 6
+    },
+    "Q4": {
+     "min": 6,
+     "max": 7,
+     "facts_total": 7
+    },
+    "Q5": {
+     "min": 5,
+     "max": 5,
+     "facts_total": 5
+    },
+    "Q6": {
+     "min": 5,
+     "max": 6,
+     "facts_total": 6
+    },
+    "Q7": {
+     "min": 3,
+     "max": 4,
+     "facts_total": 6
+    }
+   },
+   "mean_prompt_tokens_per_question": 290237.4,
+   "total_prompt_tokens_7_questions_mean": 2031662.0,
+   "total_prompt_tokens_all_runs": 6094986,
+   "ratio_prompt_to_corpus_per_question": 1.019,
+   "ratio_prompt_to_corpus_all_runs": 21.397,
+   "mean_completion_tokens_per_question": 1322.8,
+   "mean_calls_per_question": 1.0,
+   "mean_cost_usd_per_question": 0.008866,
+   "total_cost_usd_7_questions_mean": 0.062061,
+   "total_cost_usd_all_runs": 0.186183,
+   "total_cost_actual_usd_all_runs": 0.051262,
+   "mean_cost_actual_usd_per_question": 0.002441,
+   "total_cost_previous_prices_usd_all_runs": 0.124678,
+   "mean_answer_chars": 6243.5,
+   "mean_seconds_per_question": 16.7,
+   "total_seconds_all_runs": 351.3,
+   "failed_maps_total": 0,
+   "correlation_chars_coverage_21_rows": -0.021,
+   "correlation_chars_coverage_7_means": 0.05
+  },
+  "V2": {
+   "runs": 21,
+   "questions": 7,
+   "map_groups": 38,
+   "facts_total_per_rep": {
+    "1": 41,
+    "2": 42,
+    "3": 42
+   },
+   "facts_total_min": 41,
+   "facts_total_median": 42,
+   "facts_total_max": 42,
+   "facts_per_question_min_max": {
+    "Q1": {
+     "min": 7,
+     "max": 7,
+     "facts_total": 7
+    },
+    "Q2": {
+     "min": 7,
+     "max": 7,
+     "facts_total": 7
+    },
+    "Q3": {
+     "min": 6,
+     "max": 6,
+     "facts_total": 6
+    },
+    "Q4": {
+     "min": 6,
+     "max": 7,
+     "facts_total": 7
+    },
+    "Q5": {
+     "min": 5,
+     "max": 5,
+     "facts_total": 5
+    },
+    "Q6": {
+     "min": 5,
+     "max": 5,
+     "facts_total": 6
+    },
+    "Q7": {
+     "min": 5,
+     "max": 5,
+     "facts_total": 6
+    }
+   },
+   "mean_prompt_tokens_per_question": 337870.3,
+   "total_prompt_tokens_7_questions_mean": 2365092.3,
+   "total_prompt_tokens_all_runs": 7095277,
+   "ratio_prompt_to_corpus_per_question": 1.186,
+   "ratio_prompt_to_corpus_all_runs": 24.909,
+   "mean_completion_tokens_per_question": 24562.9,
+   "mean_calls_per_question": 39.0,
+   "mean_cost_usd_per_question": 0.013084,
+   "total_cost_usd_7_questions_mean": 0.091586,
+   "total_cost_usd_all_runs": 0.274757,
+   "total_cost_actual_usd_all_runs": 0.141892,
+   "mean_cost_actual_usd_per_question": 0.006757,
+   "total_cost_previous_prices_usd_all_runs": 0.193488,
+   "mean_answer_chars": 10700.5,
+   "mean_seconds_per_question": 49.6,
+   "total_seconds_all_runs": 1040.8,
+   "failed_maps_total": 0,
+   "correlation_chars_coverage_21_rows": -0.373,
+   "correlation_chars_coverage_7_means": -0.555
+  }
+ },
+ "run_seconds": 619.2,
+ "total_actual_cost_usd": 0.1932,
+ "model": "deepseek/deepseek-v4.1-flash-1214",
+ "provider_preference": {
+  "only": [
+   "ModelRun"
+  ]
+ },
+ "response_type": "Multiple Paragraphs",
+ "reps": 3
+}
