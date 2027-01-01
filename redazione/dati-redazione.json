@@ -1,12 +1,12 @@
 {
-  "generato": "2027-01-01T19:52:48+01:00",
+  "generato": "2027-01-01T19:53:23+01:00",
   "fuso": "Europe/Rome",
   "giorno": "venerdì 1 gennaio",
   "eventi": [
     {
       "id": "3CB53",
-      "ts": 1798829567,
-      "ora": "19:52",
+      "ts": 1798829602,
+      "ora": "19:53",
       "inizio_ts": 1798829552,
       "inizio": "19:52",
       "agente": "ml",
@@ -87,7 +87,7 @@
       "chiave": "ml",
       "nome": "Developer",
       "classe": "ml",
-      "ultima_ts": 1798829567
+      "ultima_ts": 1798829602
     },
     {
       "chiave": "rv",
