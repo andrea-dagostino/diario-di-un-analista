@@ -1,5 +1,5 @@
 {
-  "generato": "2027-01-02T00:26:48+01:00",
+  "generato": "2027-01-02T00:27:23+01:00",
   "fuso": "Europe/Rome",
   "giorno": "sabato 2 gennaio",
   "eventi": [
@@ -149,7 +149,7 @@
         "scrittore": "fatto",
         "ml": "fatto",
         "revisore": "fatto",
-        "revisore-tecnico": "in-corso",
+        "revisore-tecnico": "fatto",
         "designer": "fatto"
       }
     },
