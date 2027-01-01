@@ -1,8 +1,32 @@
 {
-  "generato": "2027-01-01T20:10:49+01:00",
+  "generato": "2027-01-01T20:11:24+01:00",
   "fuso": "Europe/Rome",
   "giorno": "venerdì 1 gennaio",
   "eventi": [
+    {
+      "id": "3313F",
+      "ts": 1798830684,
+      "ora": "20:11",
+      "inizio_ts": 1798830666,
+      "inizio": "20:11",
+      "agente": "r",
+      "agente_nome": "Regia",
+      "classe": "r",
+      "pezzo": "ollama vs llama cpp",
+      "azione": "chiusura del lavoro"
+    },
+    {
+      "id": "901DB",
+      "ts": 1798830684,
+      "ora": "20:11",
+      "inizio_ts": 1798830666,
+      "inizio": "20:11",
+      "agente": "s",
+      "agente_nome": "Stratega",
+      "classe": "s",
+      "pezzo": "ollama vs llama cpp",
+      "azione": "sessione di lavoro"
+    },
     {
       "id": "83F67",
       "ts": 1798830586,
@@ -153,13 +177,13 @@
       "chiave": "r",
       "nome": "Regia",
       "classe": "r",
-      "ultima_ts": 1798829864
+      "ultima_ts": 1798830684
     },
     {
       "chiave": "s",
       "nome": "Stratega",
       "classe": "s",
-      "ultima_ts": 1798829870
+      "ultima_ts": 1798830684
     },
     {
       "chiave": "sc",
@@ -296,8 +320,8 @@
       "stato": "Uscito",
       "gate": "via-libera",
       "stadi": {
-        "regia": "fatto",
-        "stratega": "fatto",
+        "regia": "in-corso",
+        "stratega": "in-corso",
         "scrittore": "fatto",
         "ml": "fatto",
         "revisore": "fatto",
