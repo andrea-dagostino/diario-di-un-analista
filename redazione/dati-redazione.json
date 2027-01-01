@@ -1,12 +1,12 @@
 {
-  "generato": "2027-01-01T19:39:23+01:00",
+  "generato": "2027-01-01T19:40:48+01:00",
   "fuso": "Europe/Rome",
   "giorno": "venerdì 1 gennaio",
   "eventi": [
     {
       "id": "B9BB4",
-      "ts": 1798828763,
-      "ora": "19:39",
+      "ts": 1798828823,
+      "ora": "19:40",
       "inizio_ts": 1798828733,
       "inizio": "19:38",
       "agente": "rv",
@@ -57,7 +57,7 @@
       "chiave": "rv",
       "nome": "Revisore",
       "classe": "rv",
-      "ultima_ts": 1798828763
+      "ultima_ts": 1798828823
     },
     {
       "chiave": "rt",
