@@ -15,6 +15,10 @@
   finale: 740 px — gruppi affiancati, steli, punti, trattini, annotazione, legenda in
   basso su una riga, assi 0–550; 360 px — nessuna sovrapposizione né taglio, legenda
   leggibile (4 righe a destra del titolo x, dentro l'iframe 460).
+- **Pubblicazione**: commit Cavalorn Bot `0252ef245d9a9c24a14bf9393dd0c18482c86850` su
+  `main` locale; **push bloccato dal gate** (approvazione richiesta in modalità
+  single-query) → da pushare dal coordinatore. Prima del push l'URL risponde **404**
+  (verificato); dopo il push verificare 200 e MD5 `b7f5a427a4cfcda702245896e1b633cf`.
 - **Conformità §11**: x numerica 0–3 con offset fissi -0,30/-0,10/+0,10/+0,30 e tick
   1/4/8/32; stelo min–max 1 px al 35%; punti cerchio 8 px al 62% con bordo bianco 1 px;
   mediana trattino 16×2,5 px al 100% (marker `line-ew`, misura in px anche a 360);
