@@ -1,8 +1,32 @@
 {
-  "generato": "2027-01-01T19:58:49+01:00",
+  "generato": "2027-01-01T20:08:49+01:00",
   "fuso": "Europe/Rome",
   "giorno": "venerdì 1 gennaio",
   "eventi": [
+    {
+      "id": "83F67",
+      "ts": 1798830525,
+      "ora": "20:08",
+      "inizio_ts": null,
+      "inizio": null,
+      "agente": "rv",
+      "agente_nome": "Revisore",
+      "classe": "rv",
+      "pezzo": "ollama vs llama cpp",
+      "azione": "revisione, passaggio 13"
+    },
+    {
+      "id": "8DCB6",
+      "ts": 1798830498,
+      "ora": "20:08",
+      "inizio_ts": 1798830481,
+      "inizio": "20:08",
+      "agente": "sc",
+      "agente_nome": "Scrittore",
+      "classe": "sc",
+      "pezzo": "ollama vs llama cpp",
+      "azione": "riscrittura, passaggio 19"
+    },
     {
       "id": "87A5B",
       "ts": 1798829870,
@@ -141,7 +165,7 @@
       "chiave": "sc",
       "nome": "Scrittore",
       "classe": "sc",
-      "ultima_ts": 1798829678
+      "ultima_ts": 1798830498
     },
     {
       "chiave": "ml",
@@ -153,7 +177,7 @@
       "chiave": "rv",
       "nome": "Revisore",
       "classe": "rv",
-      "ultima_ts": 1798829804
+      "ultima_ts": 1798830525
     },
     {
       "chiave": "rt",
@@ -276,7 +300,7 @@
         "stratega": "fatto",
         "scrittore": "fatto",
         "ml": "fatto",
-        "revisore": "fatto",
+        "revisore": "in-corso",
         "revisore-tecnico": "fatto",
         "designer": "fatto"
       }
