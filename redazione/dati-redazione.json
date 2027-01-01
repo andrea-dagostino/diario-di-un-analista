@@ -1,8 +1,32 @@
 {
-  "generato": "2027-01-01T19:56:48+01:00",
+  "generato": "2027-01-01T19:57:23+01:00",
   "fuso": "Europe/Rome",
   "giorno": "venerdì 1 gennaio",
   "eventi": [
+    {
+      "id": "B6178",
+      "ts": 1798829843,
+      "ora": "19:57",
+      "inizio_ts": 1798829828,
+      "inizio": "19:57",
+      "agente": "r",
+      "agente_nome": "Regia",
+      "classe": "r",
+      "pezzo": "ollama vs llama cpp",
+      "azione": "pacchetto del venerdì"
+    },
+    {
+      "id": "87A5B",
+      "ts": 1798829843,
+      "ora": "19:57",
+      "inizio_ts": 1798829828,
+      "inizio": "19:57",
+      "agente": "s",
+      "agente_nome": "Stratega",
+      "classe": "s",
+      "pezzo": "ollama vs llama cpp",
+      "azione": "sessione di lavoro"
+    },
     {
       "id": "0A2E8",
       "ts": 1798829804,
@@ -105,13 +129,13 @@
       "chiave": "r",
       "nome": "Regia",
       "classe": "r",
-      "ultima_ts": null
+      "ultima_ts": 1798829843
     },
     {
       "chiave": "s",
       "nome": "Stratega",
       "classe": "s",
-      "ultima_ts": null
+      "ultima_ts": 1798829843
     },
     {
       "chiave": "sc",
@@ -248,8 +272,8 @@
       "stato": "Pronto",
       "gate": "via-libera",
       "stadi": {
-        "regia": "fatto",
-        "stratega": "fatto",
+        "regia": "in-corso",
+        "stratega": "in-corso",
         "scrittore": "fatto",
         "ml": "fatto",
         "revisore": "fatto",
