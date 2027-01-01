@@ -1,12 +1,12 @@
 {
-  "generato": "2027-01-01T23:59:23+01:00",
+  "generato": "2027-01-02T00:00:48+01:00",
   "fuso": "Europe/Rome",
-  "giorno": "venerdì 1 gennaio",
+  "giorno": "sabato 2 gennaio",
   "eventi": [
     {
       "id": "DA474",
-      "ts": 1798844362,
-      "ora": "23:59",
+      "ts": 1798844421,
+      "ora": "00:00",
       "inizio_ts": 1798843959,
       "inizio": "23:52",
       "agente": "ml",
@@ -14,174 +14,6 @@
       "classe": "ml",
       "pezzo": "graphrag python",
       "azione": "sessione di lavoro"
-    },
-    {
-      "id": "901DB",
-      "ts": 1798830744,
-      "ora": "20:12",
-      "inizio_ts": 1798830666,
-      "inizio": "20:11",
-      "agente": "s",
-      "agente_nome": "Stratega",
-      "classe": "s",
-      "pezzo": "ollama vs llama cpp",
-      "azione": "sessione di lavoro"
-    },
-    {
-      "id": "3313F",
-      "ts": 1798830713,
-      "ora": "20:11",
-      "inizio_ts": 1798830666,
-      "inizio": "20:11",
-      "agente": "r",
-      "agente_nome": "Regia",
-      "classe": "r",
-      "pezzo": "ollama vs llama cpp",
-      "azione": "chiusura del lavoro"
-    },
-    {
-      "id": "83F67",
-      "ts": 1798830586,
-      "ora": "20:09",
-      "inizio_ts": 1798830525,
-      "inizio": "20:08",
-      "agente": "rv",
-      "agente_nome": "Revisore",
-      "classe": "rv",
-      "pezzo": "ollama vs llama cpp",
-      "azione": "revisione, passaggio 13"
-    },
-    {
-      "id": "8DCB6",
-      "ts": 1798830498,
-      "ora": "20:08",
-      "inizio_ts": 1798830481,
-      "inizio": "20:08",
-      "agente": "sc",
-      "agente_nome": "Scrittore",
-      "classe": "sc",
-      "pezzo": "ollama vs llama cpp",
-      "azione": "riscrittura, passaggio 19"
-    },
-    {
-      "id": "87A5B",
-      "ts": 1798829870,
-      "ora": "19:57",
-      "inizio_ts": 1798829828,
-      "inizio": "19:57",
-      "agente": "s",
-      "agente_nome": "Stratega",
-      "classe": "s",
-      "pezzo": "ollama vs llama cpp",
-      "azione": "sessione di lavoro"
-    },
-    {
-      "id": "B6178",
-      "ts": 1798829864,
-      "ora": "19:57",
-      "inizio_ts": 1798829828,
-      "inizio": "19:57",
-      "agente": "r",
-      "agente_nome": "Regia",
-      "classe": "r",
-      "pezzo": "ollama vs llama cpp",
-      "azione": "pacchetto del venerdì"
-    },
-    {
-      "id": "0A2E8",
-      "ts": 1798829804,
-      "ora": "19:56",
-      "inizio_ts": 1798829710,
-      "inizio": "19:55",
-      "agente": "rv",
-      "agente_nome": "Revisore",
-      "classe": "rv",
-      "pezzo": "ollama vs llama cpp",
-      "azione": "revisione, passaggio 12"
-    },
-    {
-      "id": "A2BC6",
-      "ts": 1798829790,
-      "ora": "19:56",
-      "inizio_ts": 1798829710,
-      "inizio": "19:55",
-      "agente": "rt",
-      "agente_nome": "Revisore tecnico",
-      "classe": "rt",
-      "pezzo": "ollama vs llama cpp",
-      "azione": "sessione di lavoro"
-    },
-    {
-      "id": "10C7C",
-      "ts": 1798829678,
-      "ora": "19:54",
-      "inizio_ts": 1798829661,
-      "inizio": "19:54",
-      "agente": "sc",
-      "agente_nome": "Scrittore",
-      "classe": "sc",
-      "pezzo": "ollama vs llama cpp",
-      "azione": "riscrittura, passaggio 18"
-    },
-    {
-      "id": "3CB53",
-      "ts": 1798829635,
-      "ora": "19:53",
-      "inizio_ts": 1798829552,
-      "inizio": "19:52",
-      "agente": "ml",
-      "agente_nome": "Developer",
-      "classe": "ml",
-      "pezzo": "ollama vs llama cpp",
-      "azione": "sessione di lavoro"
-    },
-    {
-      "id": "66B92",
-      "ts": 1798829487,
-      "ora": "19:51",
-      "inizio_ts": 1798829446,
-      "inizio": "19:50",
-      "agente": "d",
-      "agente_nome": "Designer",
-      "classe": "d",
-      "pezzo": "ollama vs llama cpp",
-      "azione": "sessione di lavoro"
-    },
-    {
-      "id": "07411",
-      "ts": 1798829485,
-      "ora": "19:51",
-      "inizio_ts": 1798829341,
-      "inizio": "19:49",
-      "agente": "ml",
-      "agente_nome": "Developer",
-      "classe": "ml",
-      "pezzo": "ollama vs llama cpp",
-      "azione": "sessione di lavoro"
-    },
-    {
-      "id": "B9BB4",
-      "ts": 1798828867,
-      "ora": "19:41",
-      "inizio_ts": 1798828733,
-      "inizio": "19:38",
-      "agente": "rv",
-      "agente_nome": "Revisore",
-      "classe": "rv",
-      "pezzo": "ollama vs llama cpp",
-      "azione": "revisione, passaggio 11"
-    },
-    {
-      "id": "5FA21",
-      "ts": 1798828706,
-      "ora": "19:38",
-      "inizio_ts": 1798828680,
-      "inizio": "19:38",
-      "agente": "sc",
-      "agente_nome": "Scrittore",
-      "classe": "sc",
-      "pezzo": "ollama vs llama cpp",
-      "azione": "riscrittura, passaggio 17"
     }
   ],
   "bot": [
@@ -189,43 +21,43 @@
       "chiave": "r",
       "nome": "Regia",
       "classe": "r",
-      "ultima_ts": 1798830713
+      "ultima_ts": null
     },
     {
       "chiave": "s",
       "nome": "Stratega",
       "classe": "s",
-      "ultima_ts": 1798830744
+      "ultima_ts": null
     },
     {
       "chiave": "sc",
       "nome": "Scrittore",
       "classe": "sc",
-      "ultima_ts": 1798830498
+      "ultima_ts": null
     },
     {
       "chiave": "ml",
       "nome": "Developer",
       "classe": "ml",
-      "ultima_ts": 1798844362
+      "ultima_ts": 1798844421
     },
     {
       "chiave": "rv",
       "nome": "Revisore",
       "classe": "rv",
-      "ultima_ts": 1798830586
+      "ultima_ts": null
     },
     {
       "chiave": "rt",
       "nome": "Revisore tecnico",
       "classe": "rt",
-      "ultima_ts": 1798829790
+      "ultima_ts": null
     },
     {
       "chiave": "d",
       "nome": "Designer",
       "classe": "d",
-      "ultima_ts": 1798829487
+      "ultima_ts": null
     }
   ],
   "pezzi": [
