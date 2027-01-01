@@ -1,12 +1,12 @@
 {
-  "generato": "2027-01-01T23:53:23+01:00",
+  "generato": "2027-01-01T23:54:48+01:00",
   "fuso": "Europe/Rome",
   "giorno": "venerdì 1 gennaio",
   "eventi": [
     {
       "id": "DA474",
-      "ts": 1798843999,
-      "ora": "23:53",
+      "ts": 1798844083,
+      "ora": "23:54",
       "inizio_ts": 1798843959,
       "inizio": "23:52",
       "agente": "ml",
@@ -207,7 +207,7 @@
       "chiave": "ml",
       "nome": "Developer",
       "classe": "ml",
-      "ultima_ts": 1798843999
+      "ultima_ts": 1798844083
     },
     {
       "chiave": "rv",
