@@ -1,11 +1,11 @@
 {
-  "generato": "2027-01-01T20:09:24+01:00",
+  "generato": "2027-01-01T20:10:49+01:00",
   "fuso": "Europe/Rome",
   "giorno": "venerdì 1 gennaio",
   "eventi": [
     {
       "id": "83F67",
-      "ts": 1798830561,
+      "ts": 1798830586,
       "ora": "20:09",
       "inizio_ts": 1798830525,
       "inizio": "20:08",
@@ -177,7 +177,7 @@
       "chiave": "rv",
       "nome": "Revisore",
       "classe": "rv",
-      "ultima_ts": 1798830561
+      "ultima_ts": 1798830586
     },
     {
       "chiave": "rt",
@@ -291,16 +291,16 @@
     },
     {
       "id": "ollama-vs-llama-cpp",
-      "data": "mar 2 mar 2027",
+      "data": "ven 1 gen 2027",
       "titolo": "Ollama vs llama.cpp vs vLLM: il confronto misurato",
-      "stato": "Pronto",
+      "stato": "Uscito",
       "gate": "via-libera",
       "stadi": {
         "regia": "fatto",
         "stratega": "fatto",
         "scrittore": "fatto",
         "ml": "fatto",
-        "revisore": "in-corso",
+        "revisore": "fatto",
         "revisore-tecnico": "fatto",
         "designer": "fatto"
       }
@@ -400,10 +400,10 @@
       "stato": "Riserva"
     },
     {
-      "mese": "Marzo 2027",
-      "quando": "2 mar",
+      "mese": "Gennaio 2027",
+      "quando": "1 gen",
       "titolo": "Ollama vs llama.cpp vs vLLM: il confronto misurato",
-      "stato": "Pronto"
+      "stato": "Uscito"
     },
     {
       "mese": "Marzo 2027",
