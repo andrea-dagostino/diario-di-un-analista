@@ -1,11 +1,23 @@
 {
-  "generato": "2027-01-02T00:37:23+01:00",
+  "generato": "2027-01-02T00:38:48+01:00",
   "fuso": "Europe/Rome",
   "giorno": "sabato 2 gennaio",
   "eventi": [
     {
+      "id": "E30EF",
+      "ts": 1798846728,
+      "ora": "00:38",
+      "inizio_ts": 1798846719,
+      "inizio": "00:38",
+      "agente": "sc",
+      "agente_nome": "Scrittore",
+      "classe": "sc",
+      "pezzo": "graphrag python",
+      "azione": "sessione di lavoro"
+    },
+    {
       "id": "93544",
-      "ts": 1798846643,
+      "ts": 1798846672,
       "ora": "00:37",
       "inizio_ts": 1798846548,
       "inizio": "00:35",
@@ -81,7 +93,7 @@
       "chiave": "sc",
       "nome": "Scrittore",
       "classe": "sc",
-      "ultima_ts": 1798846643
+      "ultima_ts": 1798846728
     },
     {
       "chiave": "ml",
