@@ -1,12 +1,12 @@
 {
-  "generato": "2027-01-02T00:33:23+01:00",
+  "generato": "2027-01-02T00:34:48+01:00",
   "fuso": "Europe/Rome",
   "giorno": "sabato 2 gennaio",
   "eventi": [
     {
       "id": "74BB5",
-      "ts": 1798846403,
-      "ora": "00:33",
+      "ts": 1798846487,
+      "ora": "00:34",
       "inizio_ts": 1798846184,
       "inizio": "00:29",
       "agente": "sc",
@@ -69,7 +69,7 @@
       "chiave": "sc",
       "nome": "Scrittore",
       "classe": "sc",
-      "ultima_ts": 1798846403
+      "ultima_ts": 1798846487
     },
     {
       "chiave": "ml",
