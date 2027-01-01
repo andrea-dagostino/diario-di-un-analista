@@ -1,14 +1,14 @@
 {
-  "generato": "2027-01-01T19:51:24+01:00",
+  "generato": "2027-01-01T19:52:48+01:00",
   "fuso": "Europe/Rome",
   "giorno": "venerdì 1 gennaio",
   "eventi": [
     {
-      "id": "07411",
-      "ts": 1798829484,
-      "ora": "19:51",
-      "inizio_ts": 1798829341,
-      "inizio": "19:49",
+      "id": "3CB53",
+      "ts": 1798829567,
+      "ora": "19:52",
+      "inizio_ts": 1798829552,
+      "inizio": "19:52",
       "agente": "ml",
       "agente_nome": "Developer",
       "classe": "ml",
@@ -17,13 +17,25 @@
     },
     {
       "id": "66B92",
-      "ts": 1798829472,
+      "ts": 1798829487,
       "ora": "19:51",
       "inizio_ts": 1798829446,
       "inizio": "19:50",
       "agente": "d",
       "agente_nome": "Designer",
       "classe": "d",
+      "pezzo": "ollama vs llama cpp",
+      "azione": "sessione di lavoro"
+    },
+    {
+      "id": "07411",
+      "ts": 1798829485,
+      "ora": "19:51",
+      "inizio_ts": 1798829341,
+      "inizio": "19:49",
+      "agente": "ml",
+      "agente_nome": "Developer",
+      "classe": "ml",
       "pezzo": "ollama vs llama cpp",
       "azione": "sessione di lavoro"
     },
@@ -75,7 +87,7 @@
       "chiave": "ml",
       "nome": "Developer",
       "classe": "ml",
-      "ultima_ts": 1798829484
+      "ultima_ts": 1798829567
     },
     {
       "chiave": "rv",
@@ -93,7 +105,7 @@
       "chiave": "d",
       "nome": "Designer",
       "classe": "d",
-      "ultima_ts": 1798829472
+      "ultima_ts": 1798829487
     }
   ],
   "pezzi": [
@@ -206,7 +218,7 @@
         "ml": "in-corso",
         "revisore": "fatto",
         "revisore-tecnico": "fatto",
-        "designer": "in-corso"
+        "designer": "fatto"
       }
     },
     {
