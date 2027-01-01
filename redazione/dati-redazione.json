@@ -1,14 +1,14 @@
 {
-  "generato": "2027-01-02T00:41:23+01:00",
+  "generato": "2027-01-02T00:42:48+01:00",
   "fuso": "Europe/Rome",
   "giorno": "sabato 2 gennaio",
   "eventi": [
     {
       "id": "85268",
-      "ts": 1798846881,
-      "ora": "00:41",
-      "inizio_ts": null,
-      "inizio": null,
+      "ts": 1798846968,
+      "ora": "00:42",
+      "inizio_ts": 1798846881,
+      "inizio": "00:41",
       "agente": "sc",
       "agente_nome": "Scrittore",
       "classe": "sc",
@@ -105,7 +105,7 @@
       "chiave": "sc",
       "nome": "Scrittore",
       "classe": "sc",
-      "ultima_ts": 1798846881
+      "ultima_ts": 1798846968
     },
     {
       "chiave": "ml",
