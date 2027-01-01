@@ -1,8 +1,20 @@
 {
-  "generato": "2027-01-02T00:27:23+01:00",
+  "generato": "2027-01-02T00:28:48+01:00",
   "fuso": "Europe/Rome",
   "giorno": "sabato 2 gennaio",
   "eventi": [
+    {
+      "id": "857E2",
+      "ts": 1798846108,
+      "ora": "00:28",
+      "inizio_ts": 1798846059,
+      "inizio": "00:27",
+      "agente": "s",
+      "agente_nome": "Stratega",
+      "classe": "s",
+      "pezzo": "graphrag python",
+      "azione": "brief SEO"
+    },
     {
       "id": "69539",
       "ts": 1798845958,
@@ -39,7 +51,7 @@
       "chiave": "s",
       "nome": "Stratega",
       "classe": "s",
-      "ultima_ts": null
+      "ultima_ts": 1798846108
     },
     {
       "chiave": "sc",
@@ -145,7 +157,7 @@
       "gate": "via-libera",
       "stadi": {
         "regia": "fatto",
-        "stratega": "fatto",
+        "stratega": "in-corso",
         "scrittore": "fatto",
         "ml": "fatto",
         "revisore": "fatto",
