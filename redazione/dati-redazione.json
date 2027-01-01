@@ -1,12 +1,12 @@
 {
-  "generato": "2027-01-02T00:28:48+01:00",
+  "generato": "2027-01-02T00:29:22+01:00",
   "fuso": "Europe/Rome",
   "giorno": "sabato 2 gennaio",
   "eventi": [
     {
       "id": "857E2",
-      "ts": 1798846108,
-      "ora": "00:28",
+      "ts": 1798846142,
+      "ora": "00:29",
       "inizio_ts": 1798846059,
       "inizio": "00:27",
       "agente": "s",
@@ -51,7 +51,7 @@
       "chiave": "s",
       "nome": "Stratega",
       "classe": "s",
-      "ultima_ts": 1798846108
+      "ultima_ts": 1798846142
     },
     {
       "chiave": "sc",
@@ -157,7 +157,7 @@
       "gate": "via-libera",
       "stadi": {
         "regia": "fatto",
-        "stratega": "in-corso",
+        "stratega": "fatto",
         "scrittore": "fatto",
         "ml": "fatto",
         "revisore": "fatto",
