@@ -1,12 +1,12 @@
 {
-  "generato": "2027-01-02T02:32:48+01:00",
+  "generato": "2027-01-02T02:33:23+01:00",
   "fuso": "Europe/Rome",
   "giorno": "sabato 2 gennaio",
   "eventi": [
     {
       "id": "0B5D0",
-      "ts": 1798853567,
-      "ora": "02:32",
+      "ts": 1798853603,
+      "ora": "02:33",
       "inizio_ts": 1798853502,
       "inizio": "02:31",
       "agente": "rv",
@@ -249,7 +249,7 @@
       "chiave": "rv",
       "nome": "Revisore",
       "classe": "rv",
-      "ultima_ts": 1798853567
+      "ultima_ts": 1798853603
     },
     {
       "chiave": "rt",
