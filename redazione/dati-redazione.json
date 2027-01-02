@@ -1,5 +1,5 @@
 {
-  "generato": "2027-01-02T11:38:48+01:00",
+  "generato": "2027-01-02T18:38:48+01:00",
   "fuso": "Europe/Rome",
   "giorno": "sabato 2 gennaio",
   "eventi": [
@@ -534,6 +534,22 @@
       }
     },
     {
+      "id": "llm-locale-vps-pc",
+      "data": "mar 2 mar 2027",
+      "titolo": "LLM locale: come farlo girare su una VPS o sul tuo PC",
+      "stato": "Pronto",
+      "gate": "via-libera",
+      "stadi": {
+        "regia": "fatto",
+        "stratega": "fatto",
+        "scrittore": "fatto",
+        "ml": "fatto",
+        "revisore": "fatto",
+        "revisore-tecnico": "fatto",
+        "designer": "fatto"
+      }
+    },
+    {
       "id": "llm-italiani-open-locale",
       "data": "mar 16 mar 2027",
       "titolo": "LLM italiani open source in locale: Minerva, Velvet, Domyn",
@@ -644,6 +660,12 @@
       "quando": "4 mag",
       "titolo": "Valutare un RAG con Ragas: quattro metriche su un corpus italiano",
       "stato": "Da fare"
+    },
+    {
+      "mese": "Marzo 2027",
+      "quando": "2 mar",
+      "titolo": "LLM locale: come farlo girare su una VPS o sul tuo PC",
+      "stato": "Pronto"
     }
   ]
 }
