@@ -1,12 +1,12 @@
 {
-  "generato": "2027-01-02T02:09:23+01:00",
+  "generato": "2027-01-02T02:10:48+01:00",
   "fuso": "Europe/Rome",
   "giorno": "sabato 2 gennaio",
   "eventi": [
     {
       "id": "00D48",
-      "ts": 1798852161,
-      "ora": "02:09",
+      "ts": 1798852241,
+      "ora": "02:10",
       "inizio_ts": 1798852087,
       "inizio": "02:08",
       "agente": "ml",
@@ -171,7 +171,7 @@
       "chiave": "ml",
       "nome": "Developer",
       "classe": "ml",
-      "ultima_ts": 1798852161
+      "ultima_ts": 1798852241
     },
     {
       "chiave": "rv",
@@ -267,7 +267,7 @@
         "regia": "fatto",
         "stratega": "fatto",
         "scrittore": "fatto",
-        "ml": "in-corso",
+        "ml": "fatto",
         "revisore": "fatto",
         "revisore-tecnico": "fatto",
         "designer": "fatto"
