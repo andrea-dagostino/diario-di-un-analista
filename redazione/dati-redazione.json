@@ -1,12 +1,12 @@
 {
-  "generato": "2027-01-02T02:36:48+01:00",
+  "generato": "2027-01-02T02:37:23+01:00",
   "fuso": "Europe/Rome",
   "giorno": "sabato 2 gennaio",
   "eventi": [
     {
       "id": "75948",
-      "ts": 1798853785,
-      "ora": "02:36",
+      "ts": 1798853843,
+      "ora": "02:37",
       "inizio_ts": 1798853698,
       "inizio": "02:34",
       "agente": "r",
@@ -249,7 +249,7 @@
       "chiave": "r",
       "nome": "Regia",
       "classe": "r",
-      "ultima_ts": 1798853785
+      "ultima_ts": 1798853843
     },
     {
       "chiave": "s",
@@ -356,7 +356,7 @@
     {
       "id": "graphrag-python",
       "data": "mar 5 gen 2027",
-      "titolo": "GraphRAG in Python: grafo della conoscenza vs database vettoriale (con confronto misurato)",
+      "titolo": "GraphRAG in Python: serve l'indice? Il confronto misurato (H1 proposto)",
       "stato": "Pronto",
       "gate": "via-libera",
       "stadi": {
