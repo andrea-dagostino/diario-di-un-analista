@@ -1,14 +1,14 @@
 {
-  "generato": "2027-01-02T02:21:23+01:00",
+  "generato": "2027-01-02T02:22:48+01:00",
   "fuso": "Europe/Rome",
   "giorno": "sabato 2 gennaio",
   "eventi": [
     {
       "id": "49C4F",
-      "ts": 1798852879,
-      "ora": "02:21",
-      "inizio_ts": null,
-      "inizio": null,
+      "ts": 1798852966,
+      "ora": "02:22",
+      "inizio_ts": 1798852879,
+      "inizio": "02:21",
       "agente": "rv",
       "agente_nome": "Revisore",
       "classe": "rv",
@@ -225,7 +225,7 @@
       "chiave": "rv",
       "nome": "Revisore",
       "classe": "rv",
-      "ultima_ts": 1798852879
+      "ultima_ts": 1798852966
     },
     {
       "chiave": "rt",
@@ -317,7 +317,7 @@
         "scrittore": "fatto",
         "ml": "fatto",
         "revisore": "in-corso",
-        "revisore-tecnico": "in-corso",
+        "revisore-tecnico": "fatto",
         "designer": "fatto"
       }
     },
