@@ -1,12 +1,12 @@
 {
-  "generato": "2027-01-02T01:04:48+01:00",
+  "generato": "2027-01-02T01:05:23+01:00",
   "fuso": "Europe/Rome",
   "giorno": "sabato 2 gennaio",
   "eventi": [
     {
       "id": "C8109",
-      "ts": 1798848288,
-      "ora": "01:04",
+      "ts": 1798848316,
+      "ora": "01:05",
       "inizio_ts": 1798848228,
       "inizio": "01:03",
       "agente": "sc",
@@ -153,7 +153,7 @@
       "chiave": "sc",
       "nome": "Scrittore",
       "classe": "sc",
-      "ultima_ts": 1798848288
+      "ultima_ts": 1798848316
     },
     {
       "chiave": "ml",
