@@ -1,8 +1,20 @@
 {
-  "generato": "2027-01-02T02:38:48+01:00",
+  "generato": "2027-01-02T11:12:48+01:00",
   "fuso": "Europe/Rome",
   "giorno": "sabato 2 gennaio",
   "eventi": [
+    {
+      "id": "A5CB7",
+      "ts": 1798884765,
+      "ora": "11:12",
+      "inizio_ts": 1798884689,
+      "inizio": "11:11",
+      "agente": "ml",
+      "agente_nome": "Developer",
+      "classe": "ml",
+      "pezzo": "graphrag python",
+      "azione": "controllo del codice, passaggio 7"
+    },
     {
       "id": "75948",
       "ts": 1798853887,
@@ -267,7 +279,7 @@
       "chiave": "ml",
       "nome": "Developer",
       "classe": "ml",
-      "ultima_ts": 1798852241
+      "ultima_ts": 1798884765
     },
     {
       "chiave": "rv",
@@ -363,7 +375,7 @@
         "regia": "fatto",
         "stratega": "fatto",
         "scrittore": "fatto",
-        "ml": "fatto",
+        "ml": "in-corso",
         "revisore": "fatto",
         "revisore-tecnico": "fatto",
         "designer": "fatto"
