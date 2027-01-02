@@ -1,8 +1,32 @@
 {
-  "generato": "2027-01-02T02:34:48+01:00",
+  "generato": "2027-01-02T02:35:23+01:00",
   "fuso": "Europe/Rome",
   "giorno": "sabato 2 gennaio",
   "eventi": [
+    {
+      "id": "75948",
+      "ts": 1798853723,
+      "ora": "02:35",
+      "inizio_ts": 1798853698,
+      "inizio": "02:34",
+      "agente": "r",
+      "agente_nome": "Regia",
+      "classe": "r",
+      "pezzo": "graphrag python",
+      "azione": "pacchetto del venerdì, v6"
+    },
+    {
+      "id": "83D75",
+      "ts": 1798853722,
+      "ora": "02:35",
+      "inizio_ts": 1798853698,
+      "inizio": "02:34",
+      "agente": "s",
+      "agente_nome": "Stratega",
+      "classe": "s",
+      "pezzo": "graphrag python",
+      "azione": "checklist SEO, v11"
+    },
     {
       "id": "0B5D0",
       "ts": 1798853672,
@@ -225,13 +249,13 @@
       "chiave": "r",
       "nome": "Regia",
       "classe": "r",
-      "ultima_ts": null
+      "ultima_ts": 1798853723
     },
     {
       "chiave": "s",
       "nome": "Stratega",
       "classe": "s",
-      "ultima_ts": 1798846142
+      "ultima_ts": 1798853722
     },
     {
       "chiave": "sc",
@@ -336,8 +360,8 @@
       "stato": "Pronto",
       "gate": "via-libera",
       "stadi": {
-        "regia": "fatto",
-        "stratega": "fatto",
+        "regia": "in-corso",
+        "stratega": "in-corso",
         "scrittore": "fatto",
         "ml": "fatto",
         "revisore": "fatto",
