@@ -1,12 +1,12 @@
 {
-  "generato": "2027-01-02T11:32:48+01:00",
+  "generato": "2027-01-02T11:33:23+01:00",
   "fuso": "Europe/Rome",
   "giorno": "sabato 2 gennaio",
   "eventi": [
     {
       "id": "AD17F",
-      "ts": 1798885968,
-      "ora": "11:32",
+      "ts": 1798885985,
+      "ora": "11:33",
       "inizio_ts": 1798885860,
       "inizio": "11:31",
       "agente": "sc",
@@ -345,7 +345,7 @@
       "chiave": "sc",
       "nome": "Scrittore",
       "classe": "sc",
-      "ultima_ts": 1798885968
+      "ultima_ts": 1798885985
     },
     {
       "chiave": "ml",
@@ -446,7 +446,7 @@
       "stadi": {
         "regia": "fatto",
         "stratega": "fatto",
-        "scrittore": "in-corso",
+        "scrittore": "fatto",
         "ml": "fatto",
         "revisore": "fatto",
         "revisore-tecnico": "fatto",
