@@ -1,12 +1,12 @@
 {
-  "generato": "2027-01-02T02:37:23+01:00",
+  "generato": "2027-01-02T02:38:48+01:00",
   "fuso": "Europe/Rome",
   "giorno": "sabato 2 gennaio",
   "eventi": [
     {
       "id": "75948",
-      "ts": 1798853843,
-      "ora": "02:37",
+      "ts": 1798853887,
+      "ora": "02:38",
       "inizio_ts": 1798853698,
       "inizio": "02:34",
       "agente": "r",
@@ -249,7 +249,7 @@
       "chiave": "r",
       "nome": "Regia",
       "classe": "r",
-      "ultima_ts": 1798853843
+      "ultima_ts": 1798853887
     },
     {
       "chiave": "s",
@@ -360,7 +360,7 @@
       "stato": "Pronto",
       "gate": "via-libera",
       "stadi": {
-        "regia": "in-corso",
+        "regia": "fatto",
         "stratega": "fatto",
         "scrittore": "fatto",
         "ml": "fatto",
@@ -486,7 +486,7 @@
     {
       "mese": "Gennaio 2027",
       "quando": "5 gen",
-      "titolo": "GraphRAG in Python",
+      "titolo": "GraphRAG in Python: serve l'indice? Il confronto misurato",
       "stato": "Pronto"
     },
     {
