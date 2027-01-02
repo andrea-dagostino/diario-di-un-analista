@@ -1,8 +1,20 @@
 {
-  "generato": "2027-01-02T11:34:48+01:00",
+  "generato": "2027-01-02T11:36:48+01:00",
   "fuso": "Europe/Rome",
   "giorno": "sabato 2 gennaio",
   "eventi": [
+    {
+      "id": "1E4C6",
+      "ts": 1798886206,
+      "ora": "11:36",
+      "inizio_ts": 1798886157,
+      "inizio": "11:35",
+      "agente": "rv",
+      "agente_nome": "Revisore",
+      "classe": "rv",
+      "pezzo": "graphrag python",
+      "azione": "sessione di lavoro"
+    },
     {
       "id": "C777C",
       "ts": 1798886083,
@@ -369,7 +381,7 @@
       "chiave": "rv",
       "nome": "Revisore",
       "classe": "rv",
-      "ultima_ts": 1798886083
+      "ultima_ts": 1798886206
     },
     {
       "chiave": "rt",
@@ -460,7 +472,7 @@
         "stratega": "fatto",
         "scrittore": "fatto",
         "ml": "fatto",
-        "revisore": "fatto",
+        "revisore": "in-corso",
         "revisore-tecnico": "fatto",
         "designer": "fatto"
       }
